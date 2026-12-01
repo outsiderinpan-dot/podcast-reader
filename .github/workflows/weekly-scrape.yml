@@ -50,9 +50,10 @@ jobs:
             const fs = require("fs");
             const filter = (process.env.FILTER || "").trim();
             const ALL = [
-              { name: "official", shows: "inside-active,trillions,odd-lots,money-stuff,top-traders-unplugged,invest-like-the-best,capital-allocators,etf-edge,macro-voices,exchanges,swimming-with-allocators" },
-              { name: "whisper-iheart", shows: "rational-reminder,the-bid,without-boundaries,behind-the-ticker" },
-              { name: "whisper-rss", shows: "the-long-view,etf-prime,alpha-exchange,the-derivative,absolute-return,alternative-fund-insight" }
+              { name: "official", shows: "inside-active,trillions,odd-lots,money-stuff,top-traders-unplugged,invest-like-the-best,capital-allocators,etf-edge,macro-voices,exchanges,swimming-with-allocators", model: "", max: "" },
+              { name: "whisper-iheart", shows: "rational-reminder,the-bid,without-boundaries,behind-the-ticker", model: "", max: "" },
+              { name: "whisper-rss", shows: "the-long-view,etf-prime,alpha-exchange,the-derivative,absolute-return,alternative-fund-insight", model: "", max: "" },
+              { name: "whisper-mm", shows: "monetary-matters", model: "small", max: "4" }
             ];
             let groups;
             if (!filter) {
@@ -60,9 +61,9 @@ jobs:
             } else {
               const want = filter.split(",").map(s => s.trim()).filter(Boolean);
               groups = ALL
-                .map(g => ({ name: g.name, shows: g.shows.split(",").filter(s => want.includes(s)).join(",") }))
+                .map(g => ({ name: g.name, shows: g.shows.split(",").filter(s => want.includes(s)).join(","), model: g.model, max: g.max }))
                 .filter(g => g.shows);
-              if (!groups.length) groups = [{ name: "custom", shows: filter }];
+              if (!groups.length) groups = [{ name: "custom", shows: filter, model: "", max: "" }];
             }
             const matrix = JSON.stringify({ group: groups });
             fs.appendFileSync(process.env.GITHUB_OUTPUT, "matrix=" + matrix + "\n");
@@ -102,7 +103,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/whisper
-          key: whisper-model-${{ github.event.inputs.whisper_model || 'base' }}
+          key: whisper-model-${{ matrix.group.model || github.event.inputs.whisper_model || 'base' }}
 
       - name: Install openai-whisper
         run: pip install -U openai-whisper
@@ -115,7 +116,7 @@ jobs:
           FEISHU_TABLE_ID: ${{ secrets.FEISHU_TABLE_ID }}
           MAX_NEW: ${{ github.event.inputs.max_new || '5' }}
           WHISPER_ENABLED: 'true'
-          WHISPER_MODEL: ${{ github.event.inputs.whisper_model || 'base' }}
-          WHISPER_MAX_PER_RUN: ${{ github.event.inputs.whisper_max || '8' }}
+          WHISPER_MODEL: ${{ matrix.group.model || github.event.inputs.whisper_model || 'base' }}
+          WHISPER_MAX_PER_RUN: ${{ matrix.group.max || github.event.inputs.whisper_max || '8' }}
           SHOWS_FILTER: ${{ matrix.group.shows }}
         run: node scripts/enqueue.mjs

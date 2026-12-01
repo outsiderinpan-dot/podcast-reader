@@ -331,6 +331,31 @@ async function fetchFeed(feedUrl) {
   return parseItems(xml);
 }
 
+// 归一化标题：小写 + 去掉所有非字母数字，用于跨 feed 匹配（标点/HTML 实体/大小写差异无关）
+function normalizeTitle(title) {
+  return decodeEntities(title || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '');
+}
+
+// 姊妹节目 feed 的标题黑名单（带缓存）。同网络交叉发布的单集在两个 feed 里 GUID/音频 URL 都不同，
+// 只有标题对得上，因此用归一化标题做去重。
+const _excludeCache = new Map();
+async function fetchExcludeTitles(feedUrl) {
+  if (!feedUrl) return new Set();
+  if (_excludeCache.has(feedUrl)) return _excludeCache.get(feedUrl);
+  let set = new Set();
+  try {
+    const items = await fetchFeed(feedUrl);
+    set = new Set(items.map((it) => normalizeTitle(it.title)).filter(Boolean));
+    log(`  ⛔ exclude_feed 载入 ${set.size} 个标题用于去重: ${feedUrl}`);
+  } catch (err) {
+    log(`  ⚠ exclude_feed 拉取失败 (${err.message})，本次不做标题去重: ${feedUrl}`);
+  }
+  _excludeCache.set(feedUrl, set);
+  return set;
+}
+
 // ================= 通用工具 =================
 function slugifyTitle(title) {
   return (title || '')
@@ -582,8 +607,17 @@ async function discoverCandidates(show, existingIds) {
       }
     }
   } else if (source === 'rss') {
-    const items = await fetchFeed(show.feedUrl);
+    let items = await fetchFeed(show.feedUrl);
     log(`${show.slug}: RSS 取到 ${items.length} 集`);
+    if (show.exclude_feed) {
+      const excludeTitles = await fetchExcludeTitles(show.exclude_feed);
+      if (excludeTitles.size) {
+        const before = items.length;
+        items = items.filter((it) => !excludeTitles.has(normalizeTitle(it.title)));
+        const dropped = before - items.length;
+        if (dropped) log(`${show.slug}: 标题去重剔除 ${dropped} 集姊妹节目单集，剩 ${items.length} 集`);
+      }
+    }
     const fresh = items
       .map((it) => resolveRssEp(show, it))
       .filter((c) => !existingIds.has(String(c.ep_id)))
@@ -669,6 +703,7 @@ export {
   parseSubRip,
   parseItems,
   decodeEntities,
+  normalizeTitle,
   parseDuration,
   tsToSec,
   slugify,

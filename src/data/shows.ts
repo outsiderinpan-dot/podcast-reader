@@ -13,6 +13,7 @@ export interface Show {
   homeUrl: string;
   rssUrl?: string;
   feedUrl?: string;
+  exclude_feed?: string; // 姊妹节目 feed：其标题命中的单集从本节目剔除（同网络交叉发布去重）
   description_zh: string;
   accent: string; // 主题色
   default_host?: string;
