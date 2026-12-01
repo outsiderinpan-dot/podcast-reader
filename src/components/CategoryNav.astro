@@ -7,7 +7,8 @@ interface Props { counts: Record<string, number>; }
 const { counts } = Astro.props;
 ---
 <nav class="cat-chips" aria-label="按内容主题浏览">
-  {CATEGORIES.map((c) => (
+  {/* 只渲染有节目的分类：公众号（wechat）不计入播客分类，counts 里为 0 自然隐藏 */}
+  {CATEGORIES.filter((c) => (counts[c.id] || 0) > 0).map((c) => (
     <a class="cat-chip" href={`#cat-${c.id}`} style={`--accent:${c.accent}`}>
       <span class="cc-dot"></span>
       <span class="cc-label">{c.label}</span>

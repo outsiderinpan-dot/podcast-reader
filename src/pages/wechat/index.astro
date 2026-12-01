@@ -1,0 +1,86 @@
+---
+// 公众号精读：订阅的微信公众号长文独立入口。
+// 与播客侧（首页 / 节目页 / 全站时间线）完全分开：这里只列 source='wechat' 的账号与文章。
+// 账号详情复用 /shows/<slug>/，文章阅读复用 /ep/<show>/<slug>/，不重复造基础设施。
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { WECHAT_SHOWS } from '../../data/shows';
+import { WECHAT_EPISODES, lengthLabel, relDays } from '../../lib/episodes';
+
+const base = import.meta.env.BASE_URL;
+
+const accounts = WECHAT_SHOWS.map((s) => {
+  const eps = WECHAT_EPISODES.filter((e) => e.show === s.slug);
+  return { show: s, count: eps.length, lastDate: eps[0]?.date || null };
+});
+const feed = WECHAT_EPISODES; // loadAll 已按日期倒序
+---
+<BaseLayout title="公众号精读 · Podcast Reader" description="订阅的微信公众号长文，保留原文段落与配图" nav="wechat">
+  <div class="wrap-wide">
+    <section class="hero">
+      <h1>公众号精读</h1>
+      <div class="stat-row">
+        <div class="stat"><b>{accounts.length}</b>个公众号</div>
+        <div class="stat"><b>{feed.length}</b>篇文章</div>
+        <div class="stat"><b>{feed[0] ? relDays(feed[0].date) : '—'}</b>最近更新</div>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2 class="section-title">订阅的公众号</h2>
+      <span class="section-note">共 {accounts.length} 个</span>
+    </div>
+    <div class="show-grid">
+      {accounts.map(({ show, count, lastDate }) => (
+        <a class="wx-card" href={`${base}shows/${show.slug}/`} style={`--accent:${show.accent}`}>
+          {show.avatar_url ? (
+            <>
+              {/* 头像域名（wx.qlogo.cn）在部分网络下被拦；加载失败时降级为首字色块，不影响布局 */}
+              <img
+                class="wx-avatar"
+                src={show.avatar_url}
+                alt=""
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                onerror="this.style.display='none';var f=this.nextElementSibling;if(f)f.style.display='flex';"
+              />
+              <span class="wx-avatar-fallback" style="display:none">{show.title_zh.slice(0, 1)}</span>
+            </>
+          ) : (
+            <span class="wx-avatar-fallback">{show.title_zh.slice(0, 1)}</span>
+          )}
+          <div class="wx-main">
+            <div class="wx-title">{show.title_zh}</div>
+            <div class="wx-desc">{show.description_zh}</div>
+            <div class="wx-meta">{count > 0 ? `${count} 篇 · ${lastDate ? relDays(lastDate) + '更新' : ''}` : '暂无文章'}</div>
+          </div>
+        </a>
+      ))}
+    </div>
+
+    <div class="section-head">
+      <h2 class="section-title">全部文章（最新在前）</h2>
+      <span class="section-note">共 {feed.length} 篇</span>
+    </div>
+    {feed.length > 0 ? (
+      <div class="feat-list">
+        {feed.map((e) => {
+          const acc = accounts.find((a) => a.show.slug === e.show);
+          const show = acc?.show;
+          return (
+            <a class="feat-row" href={`${base}ep/${e.show}/${e.slug}/`} style={`--accent:${show?.accent || 'var(--accent)'}`}>
+              <div class="fr-main">
+                <div class="fr-title">{e.title_zh}</div>
+                <div class="fr-sub">
+                  {show?.title_zh || e.show} · {e.date} · {lengthLabel(e)}{e.read_num != null ? ` · 阅读 ${e.read_num.toLocaleString()}` : ''}
+                </div>
+              </div>
+              <span class="fr-arrow">→</span>
+            </a>
+          );
+        })}
+      </div>
+    ) : (
+      <p style="color:var(--text-faint);padding:20px 0">还没有收录任何公众号文章。</p>
+    )}
+  </div>
+</BaseLayout>

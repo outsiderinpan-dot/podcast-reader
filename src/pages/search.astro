@@ -55,8 +55,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         Object.keys(byEp).forEach(function (slug) {
           byEp[slug].forEach(function (h) {
             count++;
+            var badge = h.ep.source === 'wechat'
+              ? '<span class="sr-badge sr-badge-wx">公众号</span>'
+              : '<span class="sr-badge">播客</span>';
+            var meta = h.ep.date + (h.ep.show_zh ? ' · ' + esc(h.ep.show_zh) : '');
             html += '<a class="search-result search-hit" href="' + BASE + 'ep/' + h.ep.show + '/' + h.ep.slug + '/">' +
-              '<div class="sr-title">' + esc(h.ep.title_zh) + ' <span style="color:var(--text-faint);font-weight:400;font-size:12px">' + h.ep.date + '</span></div>' +
+              '<div class="sr-title">' + badge + esc(h.ep.title_zh) + ' <span style="color:var(--text-faint);font-weight:400;font-size:12px">' + meta + '</span></div>' +
               '<div class="sr-snippet">' + h.snippet + '</div></a>';
           });
         });

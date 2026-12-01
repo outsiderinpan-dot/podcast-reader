@@ -6,7 +6,7 @@ export interface Show {
   title: string;
   title_zh: string;
   publisher: string;
-  source: 'iheart' | 'rss' | 'official';
+  source: 'iheart' | 'rss' | 'official' | 'wechat';
   iheartId?: number;
   appleId?: number;
   omnyOrgId?: string;
@@ -19,6 +19,9 @@ export interface Show {
   content_style?: 'transcript' | 'article'; // 节目默认内容形态
   transcript_quality?: 'official' | 'whisper' | 'rss-or-whisper';
   category?: string; // 内容主题分类，取值见 ./categories.ts 的 id
+  // —— 微信公众号专属 ——
+  avatar_url?: string; // 公众号头像（用于卡片代替播客封面）
+  account_biz?: string; // 公众号 biz 编号（十进制字符串）
 }
 
 export const SHOWS: Show[] = raw as Show[];
@@ -26,3 +29,12 @@ export const SHOWS: Show[] = raw as Show[];
 export function getShow(slug: string): Show | undefined {
   return SHOWS.find((s) => s.slug === slug);
 }
+
+// —— 信息架构：公众号与播客两个视图 ——
+// 公众号内容有自己的入口（/wechat/），不混入播客侧列表（首页最新更新 / 节目页 / 全站时间线）。
+// 判定只看 source 字段，未来新增公众号账号无需改任何页面代码。
+export function isWechatShow(s: Show): boolean {
+  return s.source === 'wechat';
+}
+export const WECHAT_SHOWS: Show[] = SHOWS.filter(isWechatShow);
+export const PODCAST_SHOWS: Show[] = SHOWS.filter((s) => !isWechatShow(s));

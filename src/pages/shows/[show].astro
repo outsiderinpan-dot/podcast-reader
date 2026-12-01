@@ -14,13 +14,16 @@ const base = import.meta.env.BASE_URL;
 const stats = showStats(show.slug);
 const cat = getCategory(show.category) || UNCATEGORIZED;
 const isArticle = show.content_style === 'article';
+// 公众号账号页归属「公众号」入口：返回链接与导航高亮都指向 /wechat/，而不是播客分类锚点
+const isWx = show.source === 'wechat';
+const backHref = isWx ? `${base}wechat/` : `${base}shows/#cat-${cat.id}`;
 ---
-<BaseLayout title={`${show.title_zh} · 全部单集`} description={show.description_zh}>
+<BaseLayout title={`${show.title_zh} · 全部单集`} description={show.description_zh} nav={isWx ? 'wechat' : ''}>
   <div class="wrap-wide">
     <section class="hero" style={`--accent:${show.accent}`}>
-      <a class="back" href={`${base}shows/#cat-${cat.id}`}>← {cat.label}</a>
+      <a class="back" href={backHref}>← {isWx ? '公众号精读' : cat.label}</a>
       <div class="ep-kicker">
-        <a class="pill" href={`${base}shows/#cat-${cat.id}`} style={`--accent:${cat.accent}`}>
+        <a class="pill" href={backHref} style={`--accent:${cat.accent}`}>
           <span class="pill-dot"></span>{cat.label}
         </a>
         {isArticle && <span class="tag tag-article">长文精读</span>}

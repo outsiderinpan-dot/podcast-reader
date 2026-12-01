@@ -7,10 +7,11 @@ import { SHOWS, type Show } from '../data/shows';
 import ShowCard from './ShowCard.astro';
 
 // 按分类顺序组织；只渲染"有节目"的分类，未匹配的归入兜底组放到最后。
+// 公众号（source='wechat')不属于播客分类体系，这里有意识地排除，统一走 /wechat/ 入口。
 const known = new Set(CATEGORIES.map((c) => c.id));
 const ordered = [...CATEGORIES, UNCATEGORIZED];
 const groups = ordered
-  .map((c) => ({ cat: c, shows: SHOWS.filter((s: Show) => (s.category || UNCATEGORIZED.id) === c.id) }))
+  .map((c) => ({ cat: c, shows: SHOWS.filter((s: Show) => s.source !== 'wechat' && (s.category || UNCATEGORIZED.id) === c.id) }))
   .filter((g) => g.shows.length > 0);
 const totalShows = SHOWS.length;
 ---

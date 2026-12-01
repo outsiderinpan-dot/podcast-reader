@@ -52,6 +52,13 @@ export const CATEGORIES: Category[] = [
     blurb: '三小时级别的跨界长谈，整理成一篇能静心读完的中文长文。',
     accent: '#0ea5e9',
   },
+  {
+    id: 'wechat',
+    label: '公众号精选',
+    en: 'WeChat',
+    blurb: '订阅的微信公众号长文，保留原文段落与配图。',
+    accent: '#d97706',
+  },
 ];
 
 export function getCategory(id?: string): Category | undefined {

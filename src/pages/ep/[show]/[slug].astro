@@ -96,7 +96,8 @@ type Group =
   | { type: 'h2'; text: string; id: string }
   | { type: 'p'; text: string }
   | { type: 'quote'; text: string; attr?: string }
-  | { type: 'list'; items: string[] };
+  | { type: 'list'; items: string[] }
+  | { type: 'img'; src: string; alt?: string; caption?: string };
 const groups: Group[] = [];
 const toc: { text: string; id: string }[] = [];
 if (article && ep.blocks) {
@@ -108,12 +109,13 @@ if (article && ep.blocks) {
     flushLi();
     if (b.type === 'h2') { const id = `sec-${++secN}`; toc.push({ text: b.text, id }); groups.push({ type: 'h2', text: b.text, id }); }
     else if (b.type === 'quote') groups.push({ type: 'quote', text: b.text, attr: b.attr });
+    else if (b.type === 'img' && b.src) groups.push({ type: 'img', src: b.src, alt: b.alt, caption: b.caption });
     else groups.push({ type: 'p', text: b.text });
   }
   flushLi();
 }
 ---
-<BaseLayout title={`${ep.title_zh} · ${show.title}`} description={summary(ep)}>
+<BaseLayout title={`${ep.title_zh} · ${show.title}`} description={summary(ep)} nav={show.source === 'wechat' ? 'wechat' : ''}>
   <!-- 阅读进度条（顶部细线，JS 驱动宽度） -->
   <div class="progress-bar" aria-hidden="true"><span id="progress-fill"></span></div>
   <div class="wrap has-player" style={`--accent:${show.accent}`}>
@@ -135,6 +137,8 @@ if (article && ep.blocks) {
               {ep.guest && <span>🎙 嘉宾 {ep.guest}</span>}
               {ep.word_count && <span>✍️ 约 {ep.word_count.toLocaleString()} 字</span>}
               <span>⏱ 阅读 {rt} 分钟</span>
+              {ep.read_num != null && <span>👁 阅读 {ep.read_num.toLocaleString()}</span>}
+              {ep.like_num != null && <span>👍 {ep.like_num.toLocaleString()}</span>}
             </>
           ) : (
             <>
@@ -159,7 +163,8 @@ if (article && ep.blocks) {
         </div>
       )}
 
-      <!-- 固定底部播放器：有 audio_url 用内置播放器，否则跳转官方 -->
+      <!-- 固定底部播放器：有 audio_url 用内置播放器，否则跳转官方；纯长文（无音频）不渲染 -->
+      {(ep.audio_url || !article) && (
       <div class="player" data-audio={ep.audio_url || ''}>
         <div class="player-inner">
           <button class="play" id="play-btn" aria-label="播放/暂停">▶</button>
@@ -173,6 +178,7 @@ if (article && ep.blocks) {
           <a class="ext" href={ep.audio_url || ep.episode_url} target="_blank" rel="noopener">官方音频 ↗</a>
         </div>
       </div>
+      )}
 
       {article ? (
         <>
@@ -205,6 +211,16 @@ if (article && ep.blocks) {
                   {g.attr && <cite>—— {g.attr}</cite>}
                 </blockquote>
               );
+              if (g.type === 'img') {
+                // 本地化的图片存的是 BASE 相对路径（img/wechat/…），远端 URL 保留原样
+                const src = /^https?:\/\//.test(g.src) ? g.src : `${base}${g.src.replace(/^\/+/, '')}`;
+                return (
+                  <figure class="art-img">
+                    <img src={src} alt={g.alt || ''} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+                    {g.caption && <figcaption class="art-img-caption">{g.caption}</figcaption>}
+                  </figure>
+                );
+              }
               return <ol class="art-list">{g.items.map((it) => <li>{it}</li>)}</ol>;
             })}
           </div>

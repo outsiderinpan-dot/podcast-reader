@@ -1,11 +1,12 @@
 ---
 import '../styles/global.css';
-interface Props { title: string; description?: string; }
-const { title, description = '金融播客中英精读 · 每周自动更新' } = Astro.props;
+import { WECHAT_SHOWS } from '../data/shows';
+interface Props { title: string; description?: string; nav?: string; }
+const { title, description = '金融播客中英精读 · 每周自动更新', nav = '' } = Astro.props;
 const base = import.meta.env.BASE_URL; // '/' 或 '/repo/'，用于 GitHub Pages 子路径
 ---
 <!doctype html>
-<html lang="zh-CN" data-theme="light" data-base={base}>
+<html lang="zh-CN" data-theme="light" data-base={base} data-nav-force={nav}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -43,6 +44,7 @@ const base = import.meta.env.BASE_URL; // '/' 或 '/repo/'，用于 GitHub Pages
         <nav class="nav">
           <a href={base} data-nav="home">首页</a>
           <a href={`${base}shows/`} data-nav="shows">节目</a>
+          {WECHAT_SHOWS.length > 0 && <a href={`${base}wechat/`} data-nav="wechat">公众号</a>}
           <a href={`${base}search/`} data-nav="search">搜索</a>
           <button class="icon-btn" id="theme-btn" title="切换主题" aria-label="切换主题">☾</button>
         </nav>
@@ -53,7 +55,7 @@ const base = import.meta.env.BASE_URL; // '/' 或 '/repo/'，用于 GitHub Pages
     </main>
     <footer class="site-foot">
       <div class="wrap">
-        内容版权归各播客出品方所有 · 本站为个人学习研究用途 ·
+        内容版权归各播客 / 公众号出品方所有 · 本站为个人学习研究用途 ·
         <a href={`${base}rss.xml`}>RSS 订阅</a>
       </div>
     </footer>
@@ -75,12 +77,17 @@ const base = import.meta.env.BASE_URL; // '/' 或 '/repo/'，用于 GitHub Pages
           apply(next);
         });
         // 高亮当前导航（兼容 GitHub Pages 子路径：先剥掉 base 前缀）
+        // data-nav-force：服务端指定的归属（如公众号账号页/文章页要高亮「公众号」），优先于路径推断
+        var force = document.documentElement.getAttribute('data-nav-force') || '';
         var b = document.documentElement.getAttribute('data-base') || '/';
         var p = location.pathname;
         if (b !== '/' && p.indexOf(b) === 0) p = '/' + p.slice(b.length);
         document.querySelectorAll('[data-nav]').forEach(function (a) {
           var k = a.getAttribute('data-nav');
-          if ((k === 'home' && p === '/') || (k === 'shows' && p.indexOf('/shows/') === 0) || (k === 'search' && p.indexOf('/search') === 0)) a.classList.add('active');
+          var on = force
+            ? (k === force)
+            : ((k === 'home' && p === '/') || (k === 'shows' && p.indexOf('/shows/') === 0) || (k === 'wechat' && p.indexOf('/wechat/') === 0) || (k === 'search' && p.indexOf('/search') === 0));
+          if (on) a.classList.add('active');
         });
       })();
     </script>

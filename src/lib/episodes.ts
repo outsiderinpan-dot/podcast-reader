@@ -2,6 +2,8 @@
 // 支持两种内容形态：
 //   kind='transcript'（默认）—— 逐句双语对照，数据在 turns[]
 //   kind='article'            —— 中文长文精读，数据在 blocks[]
+import { getShow } from '../data/shows';
+
 export interface Turn {
   i: number;
   speaker: number;
@@ -12,9 +14,13 @@ export interface Turn {
 }
 
 export interface ArticleBlock {
-  type: 'h2' | 'p' | 'quote' | 'li';
+  type: 'h2' | 'h3' | 'p' | 'quote' | 'li' | 'img';
   text: string;
   attr?: string; // 引用出处（人名）
+  // —— 仅当 type='img' 时使用 ——
+  src?: string; // 图片 URL（微信文章通常是 mmbiz.qpic.cn 域名）
+  alt?: string; // 图片替代文本
+  caption?: string; // 图片说明（可选）
 }
 
 export interface Resource {
@@ -61,6 +67,13 @@ export interface Episode {
   resources?: Resource[];
   to_reader?: string;
   blocks?: ArticleBlock[];
+
+  // —— wechat 公众号专属（仅 kind='article' 且 source='wechat' 时填充） ——
+  read_num?: number; // 微信阅读数
+  like_num?: number; // 点赞数
+  cover?: string; // 封面图 URL
+  account_biz?: string; // 公众号 biz 编号（十进制字符串）
+  weread_url?: string; // 微信读书镜像页链接
 }
 
 const modules = import.meta.glob<{ default: Episode }>(
@@ -81,6 +94,16 @@ function loadAll(): Episode[] {
 }
 
 export const ALL_EPISODES: Episode[] = loadAll();
+
+// —— 信息架构：公众号 / 播客两个视图 ——
+// ALL_EPISODES 仍是全集（搜索、RSS、文章页生成用它）；
+// 播客侧列表（首页最新更新、节目页、全站时间线）只用 PODCAST_EPISODES，
+// 公众号侧（/wechat/）只用 WECHAT_EPISODES。
+export function isWechatEpisode(ep: Episode): boolean {
+  return getShow(ep.show)?.source === 'wechat';
+}
+export const WECHAT_EPISODES: Episode[] = ALL_EPISODES.filter(isWechatEpisode);
+export const PODCAST_EPISODES: Episode[] = ALL_EPISODES.filter((e) => !isWechatEpisode(e));
 
 export function episodesByShow(show: string): Episode[] {
   return ALL_EPISODES.filter((e) => e.show === show);

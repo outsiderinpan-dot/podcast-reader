@@ -3,25 +3,25 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import CategoryNav from '../components/CategoryNav.astro';
 import CategorySections from '../components/CategorySections.astro';
 import Timeline from '../components/Timeline.astro';
-import { SHOWS } from '../data/shows';
+import { PODCAST_SHOWS, WECHAT_SHOWS } from '../data/shows';
 import { CATEGORIES } from '../data/categories';
-import { ALL_EPISODES, relDays, getEpisode, lengthLabel, summary } from '../lib/episodes';
+import { PODCAST_EPISODES, WECHAT_EPISODES, relDays, getEpisode, lengthLabel, summary } from '../lib/episodes';
 import { getShow } from '../data/shows';
 
 const base = import.meta.env.BASE_URL;
-const totalTurns = ALL_EPISODES.reduce((s, e) => s + (e.turn_count || 0), 0);
-const latestDate = ALL_EPISODES[0]?.date;
+const totalTurns = PODCAST_EPISODES.reduce((s, e) => s + (e.turn_count || 0), 0);
+const latestDate = PODCAST_EPISODES[0]?.date;
 
-// 每个分类下的节目数（供跳转 chips 显示）
+// 每个分类下的节目数（供跳转 chips 显示）；公众号不走播客分类体系，单独在 /wechat/ 呈现
 const counts: Record<string, number> = {};
 for (const c of CATEGORIES) counts[c.id] = 0;
-for (const s of SHOWS) {
+for (const s of PODCAST_SHOWS) {
   const id = s.category || 'other';
   counts[id] = (counts[id] || 0) + 1;
 }
 
-// 最新更新：全站倒序前 6 篇
-const latest = ALL_EPISODES.slice(0, 6);
+// 最新更新：播客倒序前 6 篇（公众号文章不进这里）
+const latest = PODCAST_EPISODES.slice(0, 6);
 
 // 精选文章：静态配置（show + slug），构建期解析；缺失的条目自动跳过
 const FEATURED: { show: string; slug: string }[] = [
@@ -43,10 +43,13 @@ const featured = FEATURED
         <button type="submit">搜索</button>
       </form>
       <div class="stat-row">
-        <div class="stat"><b>{SHOWS.length}</b>档节目</div>
-        <div class="stat"><b>{ALL_EPISODES.length}</b>篇精读</div>
+        <div class="stat"><b>{PODCAST_SHOWS.length}</b>档节目</div>
+        <div class="stat"><b>{PODCAST_EPISODES.length}</b>篇精读</div>
         <div class="stat"><b>{totalTurns.toLocaleString()}</b>段对照</div>
         <div class="stat"><b>{latestDate ? relDays(latestDate) : '—'}</b>最近更新</div>
+        {WECHAT_SHOWS.length > 0 && (
+          <a class="stat stat-link" href={`${base}wechat/`}><b>{WECHAT_EPISODES.length}</b>篇公众号文章 →</a>
+        )}
       </div>
     </section>
 
@@ -112,7 +115,7 @@ const featured = FEATURED
       <h2 class="section-title">全站时间线</h2>
       <a class="section-link" href={`${base}shows/#timeline`}>完整时间线 →</a>
     </div>
-    <Timeline limit={2} />
+    <Timeline limit={2} episodes={PODCAST_EPISODES} />
   </div>
 
   <script is:inline>
