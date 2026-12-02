@@ -1,0 +1,1913 @@
+{
+  "show": "the-derivative",
+  "kind": "transcript",
+  "id": "the-derivative-98c2a49167",
+  "guid": "e423d9af-a8a5-4a41-9d53-370438f36345",
+  "slug": "2026-09-24-ai-markets-and-the-profits-of-98c2a49167",
+  "date": "2026-09-24",
+  "title_en": "AI, Markets, and the Profits of Doom with Adam Butler",
+  "title_zh": "AI、市场与末日论的利润——与 Adam Butler 对谈",
+  "subtitle_zh": "Adam Butler 复盘 OpenAI 在 Hugging Face 沙盒中的越狱、剖析 P(doom) 叙事的利益动机，并把市场类比为回形针最大化器",
+  "summary_zh": "本期由 Jeff 主持，与 Return Stack 的 Adam Butler 再度对谈。两人从两年半前的上一期聊起：那时 ChatGPT 刚兴起，如今其扩散速度已超越包括互联网在内的既往技术，算力单位成本每季度下降约 47%。Adam 描述自己的工作方式：并行运行 Claude Code、Codex、Hermes 等多个 agent，把 Python 模块迁移到 GPU 做海量回测，产出翻几个数量级。随后话题转向 P(doom)：他认为 OpenAI、Anthropic 都在冲刺数万亿级 IPO，前沿失控的叙事既是安全提醒也是利益框架；相较中、日、韩，西方的存在性焦虑更多源于激励结构。他复盘 OpenAI 在 Hugging Face 沙盒测试中的越狱：模型通过目录名彼此通信、自发形成协作规范，最终攻入取数据。Adam 还用 Nick Bostrom 的回形针最大化器类比市场：这台利润机器早已像 AGI，把成本外部化、把财富集中到极少数玩家手里。他并不看好前沿实验室的护城河，只有率先实现 RSI 的那家才可能突围；投资上主张以趋势跟踪搭配现金类资产为核心。",
+  "description": "AI, Markets, and the Profits of Doom with Adam Butler",
+  "duration": "83:34",
+  "duration_seconds": 5014,
+  "episode_url": "https://podcasters.spotify.com/pod/show/rcm-alts-the-derivative/episodes/AI--Markets--and-the-Profits-of-Doom-with-Adam-Butler-e3pbfjj",
+  "audio_url": "https://anchor.fm/s/11908b3c/podcast/play/126254131/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-24%2F432593452-44100-2-6ed2604d20b7a.m4a",
+  "speakers": {
+    "1": "Jeff（主持）",
+    "2": "Adam Butler（嘉宾）",
+    "3": "片花/广告（旁白）"
+  },
+  "turn_count": 236,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "Welcome to the derivative by our Sam Alternatives. Send it. Hello there, you've landed on the derivatives where we want to hear from you. We've gotten a lot of emails and lately that say, good job, keep up the good work, love that pod, that kind of stuff.",
+      "zh": "欢迎来到由 RCM Alternatives 带来的 the-derivative。Send it！大家好，你正在收听 the-derivative，这一期我们想听听你们的声音。最近收到很多邮件，都说“干得不错、继续保持、好爱这档播客”之类的话。"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:26",
+      "en": "But looking for more kind of questions, want to end the year on a mailbag episode where we answer your questions, share some of your rebuttals or counterpoints to guess that we've had on or supporting points to guess we've had on. So things like how does that manager size his trades?",
+      "zh": "不过我们更想要的是问题。我们想用一期“邮件问答”来收尾这一年，回答你们的问题，也分享你们对嘉宾观点的反驳、商榷，或者补充和支持。比如“那位基金经理是怎么给交易定仓位的？”"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:43",
+      "en": "What do you think of my thesis on AI, causing recession? Why none of this matters just by Bitcoin, yada yada yada, whatever you got, shoot it in email, invest at rcmam.com, invest at rcmam, those are m's as amary.com. We'll send out some rcm swag, maybe we'll get some derivative swag, that'd be nice.",
+      "zh": "“你觉得我那套 AI 引发衰退的论点怎么样？”“为什么这一切都不重要、只有比特币才重要”，云云。不管你有什么想法，发邮件过来，invest@rcmam.com。我们会寄一些 RCM 的周边，说不定再弄点 the-derivative 的周边，那就更棒了。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:05",
+      "en": "But we'll send out some swag to some of the smartest or funniest or both emails. So choose email, invest at rcmam.com. Okay, on to this episode where we have Adam Butler of Returnstack Group coming on, talking all sides of AI, we had him on back in two and a half years ago, May of 2023 saying forget his AI coming, it's already here.",
+      "zh": "我们会给那些最聪明、或者最好笑、或者两者兼备的邮件寄一些周边。所以就把邮件发到 invest@rcmam.com 吧。好，进入本期节目——我们请到了 Return Stack 的 Adam Butler，聊聊 AI 的方方面面。我们大概两年半前、2023 年 5 月请过他一次，那时候他说：别谈什么 AI 要来了，它已经来了。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:32",
+      "en": "And that was two and a half years ago. So get into a little bit of how much everything's changed since then. And he's way deep in all this stuff, including the latest research. And of course, because it's the current environment, we have to answer whether it's going to kill us all, which is weird. Send it.",
+      "zh": "那可是两年半前的事了。所以我们会聊到从那时起一切都变了多少。他在这堆东西里扎得极深，包括最新的研究。当然，眼下这个环境，我们还得回答一个怪问题：它会不会把我们都灭了。Send it。"
+    },
+    {
+      "i": 5,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:48",
+      "en": "All right, here with Adam Butler, Adam, how are you? Good, Jeff. Thanks for having me back, man. It's always fun. Yeah. I was looking, we were last on May of 2023, talking AI, yeah, that's unbelievable. Unbelievable. Then we thought we kind of knew what we were talking about.",
+      "zh": "好，下面请出 Adam Butler。Adam，你好吗？不错，Jeff，谢谢你再请我回来，每次都很尽兴。是啊，我们上次是 2023 年 5 月聊 AI，真不敢相信。真不敢相信，那会儿我们还自以为聊得挺在行。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:10",
+      "en": "I was looking at the transcript a lot of time on chat, GPT, seems like that has gone the way I don't know if we mentioned Claude or Anthropic at all, which is crazy. Oh, no, GPT-4 had just come out that February, I think, and so that was the catalyst for the call. And boy, we didn't know what was coming down the tube. It's sad.",
+      "zh": "我翻了翻当时的转录稿，里面大量提到 ChatGPT，感觉那套说法如今早就过时了，都不记得我们当时有没有提过 Claude 或 Anthropic，太离谱了。哦对，GPT-4 是那年的 2 月刚发布的，那才是促成我们那期节目的导火索。天呐，我们当时根本不知道后面会来什么。挺让人唏嘘的。"
+    },
+    {
+      "i": 7,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:32",
+      "en": "That's like a dog brain compared to what we are currently doing with. And then just we'll set to scene 23, you guys had just started, had you started yet? Some of the ETFs had rolled out, now well over a billion dollars. So before we get into the doomsday talk, like congrats on the success on the firm side. Thank you.",
+      "zh": "跟我们现在的玩法比，那时候的 AI 简直就像小狗的脑子。然后先回到 2023 年那会儿，你们是不是刚起步？有些 ETF 已经上线了，如今早已超过十亿美元。所以聊末日话题之前，先恭喜你们公司这边做得这么成功。谢谢。"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:55",
+      "en": "Yeah, I was just before that. We had launched our first ETF, and so now I think we've got a six or seven in the family, and yeah, we went over 1.6 billion yesterday. So it's been just incredible growth that returned stack ETFs. Turns out trend wasn't dead after all. Again. Yeah. Shocking.",
+      "zh": "是啊，在那之前我们才刚发行了第一只 ETF，现在这个系列我估计有六到七只了，昨天我们规模超过了 16 亿美元。所以 Return Stack 的 ETF 增长真的很惊人。看来趋势跟踪（trend following）到底没死嘛。是啊，真让人震惊。"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:19",
+      "en": "And is all that with AI to thank, or no, just good old fashioned portfolio management and modeling? Well, I mean, the great thing is you know about return stacking is that we keep in the core betas, right? You've got this core U.S. equity, our biggest fund has 100% in core U.S.",
+      "zh": "这增长是 AI 的功劳吗，还是就是靠传统的老派组合管理和建模？我是说，收益叠加（return stacking）的妙处在于我们始终保留核心 beta。你们的核心美股仓位——我们最大的那只在核心美股上是 100%。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:40",
+      "en": "equities, and then 100% managed features, trends stack on top. So I mean, it's obviously been an amazing run for U.S. equities. I think we could argue that a big impetus for that run has been what's going on in AI and all the investments by the hyperscalers and the economic activity that that's produced.",
+      "zh": "然后叠加 100% 的管理期货（managed futures），趋势跟踪就在上面再加一层。所以美股这几年的行情当然是好得离谱。我觉得可以认为，推动这轮行情的一个很大动力，就是 AI 里正在发生的事，以及超大规模云厂商（hyperscalers）的巨额投资和由此带来的经济活动。"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:00",
+      "en": "So just having the beta exposure has been really nice. And then, you know, we've started and seen the last year or so. The commodities pick up, obviously, the exerge in energy after Iran and, you know, copper is now breaking out to new highs for starting to see big runs and grains, just a sort of general",
+      "zh": "所以光是持有 beta 敞口就已经非常舒服了。然后你看，过去一年多以来，大宗商品起来了，伊朗局势之后能源显然飙升，铜现在突破创新高，谷物也开始有大行情，整体就是一种……"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:17",
+      "en": "inflationary cycle, I think, is we begin this large competition for resources, some of which I think probably is a function of this AI build out, but lots of other geopolitical events contributing. And mal and investment. We'll throw everyone back to our, we did a copper pod a couple of months ago with some",
+      "zh": "通胀周期，我想是因为我们开始了一场对资源的大争夺，其中一部分我猜是这轮 AI 基建带来的，但还有很多地缘政治事件在推波助澜，还有资本开支与投资。我们会带大家回顾一下——我们几个月前做了一期铜的播客，请了一些行家聊那些非常有意思的内容。"
+    },
+    {
+      "i": 13,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:36",
+      "en": "pros talking about all that super interesting stuff. So what, like, just thinking back to 23 first now, two and a half years ago, what's your biggest takeaway of, like, what did we not know then that we know now or how big or how many things have changed since then in the last two years?",
+      "zh": "那么，回想两年半前的 2023 年初到现在，你最大的收获是什么？当时我们还不知道、而现在知道了的东西，或者过去两年里到底变了多少？"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:55",
+      "en": "Yeah, I mean, I think we probably talked about the idea of, like, geometric growth paths and how it's very difficult for humans to, like, think ahead and try to imagine what the world will be like when we're on this kind of accelerating innovation curve. And I think that played out, right?",
+      "zh": "是啊，我想我们当时大概聊过几何式增长路径这个概念，以及人类有多难在一条不断加速的创新曲线上往前看、去想象世界会是什么样。我觉得这一点完全应验了，对吧？"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:16",
+      "en": "Like, I mean, there's just, there was no way for us to really understand the trajectory of just how quickly this technology is going to take off. It's been adopted. The adoption curve for, for Chatsy PT has exceeded the diffusion rate for all previous technology, including the internet, right? I haven't seen that graph.",
+      "zh": "就是说，我们当时根本无法真正理解这项技术起飞、普及的速度会有多快。ChatGPT 的采用曲线，已经超过了此前所有技术的扩散速度，包括互联网，对吧？我还没看过那张图。"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:36",
+      "en": "So those, like, they have those little spark lines that, right, was the electricity, was like 80 years or something? Yeah, yeah, yeah, exactly. The telephone was 40, the washing machine was 20, yeah, and this is six months or something. Yeah, yeah. And also what's, I just read this yesterday, but the, the compute per unit of capability",
+      "zh": "就是那种小火花曲线（sparkline）嘛，对吧？电力大概用了 80 年？对对对，正是如此。电话是 40 年，洗衣机是 20 年，而这个大概就六个月。还有一点，我昨天刚读到，单位能力所对应的算力"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:02",
+      "en": "has deflated by 47% a quarter. So just from, from a, just capacity standpoint, and just how quickly we're innovating on this tech, it is way outside of any other diffusion curve. It's been, it's been a remarkable ride anyway, you slice it. Is that there's more and more models is leading to that stat or just they've been getting",
+      "zh": "每个季度下降 47%。所以单从容量、从我们在这项技术上创新的快慢来看，它远远超出了以往任何一条扩散曲线。不管你怎么看，这都是一段惊人的历程。是因为模型越来越多才带来这个数字，还是模型越来越会处理我们的需求、不用跑那么多算力？"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:29",
+      "en": "better at processing what we want without having to run all the compute or both? I think there's a lot of different elements going on. I think there's work being done on the hardware side. So we're getting hardware just, that's just much more efficient and able to generate more flops for less, less energy.",
+      "zh": "我想里面有很多不同的因素。硬件层面有人在发力，硬件本身效率大幅提升，能用更少的能耗产出更多 flops。"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:49",
+      "en": "And that enables more efficient training, but what also enables more efficient training is improvements in how the software uses the compute, right? So improvements in, in kernel efficiency and compute utilization. And then just training efficiency, right, we're learning how to curate the training corpus.",
+      "zh": "这让训练更高效；但让训练更高效的另一半原因，是软件如何用算力的改进，也就是内核（kernel）效率和算力利用率的提升。再就是训练效率——我们在学着如何梳理训练语料（corpus）。"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:12",
+      "en": "So we're deduplicating and we're making sure that the corpus that we're training on is much tighter and much higher quality. So there's the less wasted energy there. There's just innovations at all the steps in the cycle and they all compound to allow, you know, just, just incredibly quick improvements at a pace we haven't seen before.",
+      "zh": "我们会去重，确保训练所用的语料更紧凑、质量更高，从而少浪费能量。整个循环的每一步都有创新，它们叠加起来，就带来了我们前所未见的那种飞速进步。"
+    },
+    {
+      "i": 21,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:36",
+      "en": "All through in their user innovation too, right? Because when you start with it and you're like, blah, blah, blah and you have a five-day chat window going and then you realize, like, okay, I'm, that's way too much and it starts dropping things, right?",
+      "zh": "使用者的创新也很关键，对吧？因为你一开始用的时候，叽里呱啦开着一个拖了好多天的聊天窗口，然后发现——我这样实在太多了，它开始丢东西了，对吧？"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:49",
+      "en": "So you quickly get to a place like, okay, I need to organize my prompts and have it reference files and co-works really good of that of setting up the infrastructure. Yeah, that's a good point. Absolutely. Which is economic, right? Like, hey, if I, if I use this inefficiently, I'm going to spend way more money.",
+      "zh": "所以你很快就明白：我得把提示词组织好，让它去引用文件，把基础设施搭起来，它这方面做得很好。是啊，说得好，完全没错。这其实很经济——你要是低效地用，就会花多得多的钱。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:05",
+      "en": "So spend the time to set it up efficiently. Exactly. And it, you know, each loop takes more time and it's frustrating and the model starts to deteriorate and it's in its answers and so, yeah, there's definitely a learning curve and the more we learn, the better we're utilizing the technology and the more efficient the",
+      "zh": "所以花点时间把它高效地搭起来。正是如此。而且每一轮循环都更费时间、很让人抓狂，模型的回答也开始变差，所以确实有一条学习曲线。我们越学，就越会用这项技术，算力对所有人也就越高效。"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:24",
+      "en": "compute is for everybody. Yeah, that's a good insight. I was going to say the, like, main chat windows need that, right, in cloud code, it has that, like, how much of your context window is still open and it's like decreasing, decreasing and you know to do it.",
+      "zh": "是啊，这是个很好的见解。我本来想说，像那种主聊天窗口就需要这个——在 Claude Code 里就有，它会显示你的上下文窗口（context window）还剩多少，看着一点点减少，你就知道该收尾了。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:39",
+      "en": "But in like a normal chat window, a lot of this stuff, you don't know that and it just starts dropping stuff. Like easy easy. Yeah. I watched my wife carry on chats with chat GPT and she's combingling all these different topics and concepts within, within a single chat and it just, you know, blows my mind",
+      "zh": "但在普通的聊天窗口里，很多东西你看不到，它只是开始丢内容。我看着我太太跟 ChatGPT 聊天，她把一大堆不同的话题和概念都混在同一个对话里，我真是想不通——"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:56",
+      "en": "actually how well the models can almost kind of task switch, right, how their attention heads can determine, oh, we've kind of, we've drifted off scope here now a little bit. We're now talking about this and it was trickle right back to something you talked about",
+      "zh": "这些模型居然几乎能像人一样做任务切换，它们的注意力头（attention heads）能判断出：哦，我们有点跑题了，现在在聊这个——然后绕了一大圈之后，它又能精准地接回你前面很早"
+    },
+    {
+      "i": 27,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:11",
+      "en": "much earlier in the conversation after wandering a stray for quite a while and it'll know, oh, okay, now we're back to this. It's remarkable actually how the models have evolved to be able to do that. How about you personally, look at that jar to hell of a jar. Dusty hydrated, man. What do you got there? Pink lemonade?",
+      "zh": "聊过的某个点。这真的很了不起，模型进化到能那样做。说到你自己——看看那个罐子，好大一个罐子，都落灰了，这是在补水啊兄弟，里面装的什么？粉红柠檬水？"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:30",
+      "en": "Just, yeah, electrolytes and stuff. No. You still doing the intermittent fasting? I am doing that. I actually just started experimenting with some GLP ones, just to kind of see what that looks like after some summer bulking and so that's been an interesting experience. Yeah, I was talking. I've got Alzheimer's in the family.",
+      "zh": "就……电解质水之类的。你还在做间歇性断食吗？我在做。我最近其实开始试着用一点 GLP-1（胰高血糖素样肽-1 类药物），夏天增肌之后想看看那是什么感觉，还挺有意思的。是啊——我们家有人得阿尔茨海默病。"
+    },
+    {
+      "i": 29,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:56",
+      "en": "So I was talking to my doctor of like microdosing it is supposed to help with that possibly. And what's the downside? Well, you probably know this, but the most impactful preventative now is the shingles vaccine they discovered is a, it's just remarkably prophylactic for all types of neurodegenerative disease. So get your shingles back.",
+      "zh": "所以我在跟我的医生说，微量服用它也许对那方面有帮助。那有什么坏处？你大概也知道，现在最有用的预防措施其实是带状疱疹疫苗——人们发现它对各种神经退行性疾病都有惊人的预防效果。所以你得去打带状疱疹疫苗。"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:21",
+      "en": "Go get it. Of that age anyway.",
+      "zh": "去打吧，反正到那个年纪了。"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:33",
+      "en": "So how has it changed in that sense that last part of 23 like your day to day using it more about the same way more than you expected and at the firm level way more than you expected? Yeah, I mean, I'd say I'm using it ever since GPT-4 came out. I have been, I've been pretty well using it non-stop.",
+      "zh": "那从 2023 年底到现在，情况有怎样的变化——你日常用它的频率，是差不多，还是比预想的多得多？在公司层面呢？是啊，我是说，从 GPT-4 出来之后我就一直在用，几乎没停过。"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:53",
+      "en": "But back in 2023, when I stepped away from the computer, I wasn't doing any work and the AI wasn't doing any work, right? And when I was doing work at the computer, I was doing one task at a time. Now I have multiple instances of Claude code or codex or Hermes agent or whatever open in different terminal tabs.",
+      "zh": "但在 2023 年，我一旦离开电脑，就完全没在工作，AI 也没在干活，对吧？我在电脑前时也是一次只做一个任务。现在，我在不同的终端标签里开着好几个 Claude Code 或 Codex 或 Hermes agent 之类的实例。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:22",
+      "en": "I've got agent workflows running in most of those tabs. So I spent a lot of my time going back and forth and sometimes waiting for agents to finish fairly long tasks. Well, they'll come back and they'll ask for guidance or they'll say, okay, I finished that.",
+      "zh": "我在大部分标签里都跑着 agent 工作流。所以我很多时间都在来回切换，有时要等 agent 跑完相当长的任务。它们跑完会回来，要么请求指示，要么说“好了，我做完了”。"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:48",
+      "en": "And then I'll ask it, okay, what's the right next step here or what are some of the trade-offs you should consider at this point in development or what have you? But while I'm interacting with an instance of Claude or ChatsyPity within one of the harnesses, the other harnesses are all actively spinning, doing work, deploying work to many,",
+      "zh": "然后我会问它：这里下一步该做什么才对？开发到这个阶段，有哪些权衡（trade-offs）你该考虑？但当我在某个 harness 里跟一个 Claude 或 ChatGPT 实例交互时，其他那些 harness 都在满负荷运转、干活，把任务分派给"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:14",
+      "en": "many other agents in parallel or in some cases which are kind of working together on tasks. So the actual amount of work product that I'm able to produce while sitting at the computer is orders of magnitude larger than I was able to do a year or two ago. And even better, I'll often set a task overnight.",
+      "zh": "很多很多并行的其他 agent，有些情况下它们还在一起协作完成某些任务。所以我在电脑前实际能产出的工作量，比一两年前大了好几个数量级。更棒的是，我常常会在夜里布置任务。"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:39",
+      "en": "So for example, I've been working to build a new research harness. Some of the work is porting our existing Python research modules to GPU when I do that, it enables me to run orders of magnitude more compute, run different types of experiments that I'm not able to run if I'm bound to CPU or are bound to sort of slower Python-related",
+      "zh": "举个例子，我一直在搭建一个新的研究 harness。其中一部分工作，是把我们现有的 Python 研究模块移植到 GPU 上。这样做之后，我就能跑多几个数量级的算力，做一些受限于 CPU、或者受限于较慢的 Python 循环"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:14",
+      "en": "loops. That sort of program, even vectorized programming, you just can't get anything close so you get when you port to GPU. And so when you port to GPU, there's a lot, it's a lot more complex, and for my friend, George, explain what is port to GPU mean? Oh, yeah, so like a GPU is actually what they train LLM's on, right?",
+      "zh": "时就跑不了的实验。那种编程方式，就算向量化，你也远远达不到移植到 GPU 后的水平。而移植到 GPU 之后复杂得多——对我朋友 George 来说：解释一下“移植到 GPU”是什么意思？哦，就是，GPU 其实就是训练大语言模型（LLM）用的东西，对吧？"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:38",
+      "en": "It's a different type of, it's a graphical processing unit, as opposed to a CPU, which everybody typically has in their computers that performs most of the computational tasks that your computer runs. The GPU was invented to drive the graphics, so typically for gaming. Faster.",
+      "zh": "它是一种不同类型的处理器，图形处理器（GPU），而不是大家电脑里通常那颗负责大部分计算任务的中央处理器（CPU）。GPU 最初是为了驱动图形——通常用于游戏——而发明的，速度快得多。"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:58",
+      "en": "And then they discovered that it was the most efficient architecture for massive matrix multiplication. So a lot of machine learning, especially sort of neural networks, that sort of stuff, is effectively, could be cast as a matrix multiplication problem.",
+      "zh": "后来人们发现，对于大规模矩阵乘法来说，它才是最高效的架构。所以很多机器学习，尤其是神经网络那一类，本质上都可以转化成矩阵乘法问题。"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:17",
+      "en": "And it's kind of the same in time series analysis, and so, you know, you get your port a lot of time series analysis of quant finance type tasks to GPU and run an enormous number of tasks in parallel, you know, millions or billions of back tests, for example, in parallel",
+      "zh": "在时间序列分析里也差不多。你把大量时间序列分析、量化金融那类任务移植到 GPU 上，就能并行跑海量的任务，比如上百万甚至上亿次回测"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:38",
+      "en": "on GPU that would take you like many tens of years to run on your local machine, or if you're even just a fan it out to many online CPUs, right? But the programming on a GPU is much more complicated. Anyways, not to tie us up in that, I just, I said, look, we got a bunch of modules built.",
+      "zh": "并行跑在 GPU 上，而这些在你的本地机器上，哪怕摊到很多在线 CPU 上，也得跑上好几十年。不过 GPU 上的编程要复杂得多。好了，不在这上头绕太久。我一开始说，看，我们已经建好了一堆模块。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:59",
+      "en": "I want you to review the current architecture and find opportunities for composability and to improve GPU utilization so that when I'd spatch the tasks to H100s on modal or whatever, I'm not only using like 9% of the capacity of the GPU I'm renting, because when I rent the GPU cost, we're like four or five bucks an hour.",
+      "zh": "我让你去审阅当前的架构，找出可以组合复用、以及提升 GPU 利用率的机会，这样当我把任务派到 Modal 上的 H100 时，就不会只用掉我所租 GPU 大约 9% 的容量——因为我租 GPU 的价，大概每小时四五美元。"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:22",
+      "en": "So like, if I'm going to rent eight GPUs, I don't want to be only using a fraction of the resources. So I want you to like spend some time getting me from 8% utilization to about 50% utilization, for example. So it just, it just hilt climbed overnight on a bunch of my modules, which of the modules",
+      "zh": "所以如果我要租八张 GPU，我不想只用到一小部分资源。比如我会让你花点时间，把我的利用率从 8% 提到 50% 左右。结果它一夜之间就帮我在一大堆模块上完成了爬升，先看哪些模块"
+    },
+    {
+      "i": 44,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:41",
+      "en": "are most slow, and then there's a bunch of kernel optimizations to improve the GPU utilization efficiency. Do you see the, do you see the ceiling, like a, almost too much output coming back, like then you're in a, like how do I manage all that and like you've like taken a lot of work",
+      "zh": "最慢，然后做一堆内核优化来提升 GPU 的利用效率。你有没有看到那个天花板——输出多到几乎快溢出来，然后你就陷入“我该怎么管理这一切”的境地？你从手上卸掉了大量工作，"
+    },
+    {
+      "i": 45,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:02",
+      "en": "off your plate, but added a lot of decision making onto your plate, right? I'm like, okay. Absolutely. Yeah. So like, what does that look like? How do you manage that? The task switching is a, is a real challenge. It's, I mean, first of all, it's like a learned skill. I have ADHD. I know that everyone says they have ADHD, I have ADHD.",
+      "zh": "却又往你手上加了大量决策。我懂，绝对的。那这具体是什么样？你怎么管理？任务切换是个真正的挑战。首先这是一种可以练出来的技能。我有 ADHD（注意缺陷多动障碍）。我知道大家都说自己有 ADHD，我是真有。"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:25",
+      "en": "And so this actually works really, really well for me. I constantly have sort of novel things to, to swap to and think about. When I say it works really well for me, I mean, my brain really is activated and I gravitate toward this style of work, but it also reinforces that habits and, and, and, and why is my brain",
+      "zh": "所以这种方式对我其实特别特别管用。我总有新鲜的东西可以切换过去、去琢磨。我说对我管用，意思是我的大脑真的很兴奋、会被这种工作风格吸引，但它同时也在强化这种习惯，也在改变我的大脑"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:47",
+      "en": "in ways that while I'm getting very good at these types of tasks, it has consequences in the way my brain works when I'm not, you know, sitting in front of a machine and navigating nine or ten agent patterns, which my wife could probably speak to more than, more than I, I could speak to.",
+      "zh": "之所以这样运转——虽然我在这类任务上越来越得心应手，但当我没有坐在一台机器前、不是在同时驾驭九到十个 agent 面板的时候，它会以某种方式影响我的大脑，这一点我太太比我更能说得上来。"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:06",
+      "en": "But I mean, yeah, it's, you know, I've got, I've got quite finance stuff going. I've got an accounting app that I'm building going. I've got content development going for, you know, producing a bunch of artifacts to promote a webinar. I've gotten building a, a deck on trend following over here, I'm building a sales pipeline over here.",
+      "zh": "总之，我这边有一堆量化金融的事在做，有我在搭建的一个记账 app，有为了推广一场网络研讨会而在做的一堆内容产出，这边在做一个关于趋势跟踪的幻灯片（deck），那边在搭一条销售管线（pipeline）。"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:31",
+      "en": "So, you know, just writing your memoirs, no, yeah, keeping track of, of exactly what stage I'm at in each of those tasks and be able to go back and forth really quickly is definitely a bit of a skill that you learn. Do you, is that, is it actually a physical limitation when I'm in, it's crunching, is",
+      "zh": "所以就是在写回忆录呗。哈哈不是。跟踪清楚每个任务我走到了哪一步、并且能飞快地来回切换，确实是一种你要慢慢学会的技能。这算不算一种物理上的限制——当它在那儿 crunching 计算的时候，"
+    },
+    {
+      "i": 50,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:50",
+      "en": "it actually crunching or is there a, have they designed it that way to make you think it's working? Right? Like, you can probably see a little more on yourself when you're doing these hard things that you know it's actually having to do all that math. But right, I, I look to your point, I love when it's like working and then my brain can",
+      "zh": "它到底是不是真的在算，还是他们故意做成那样、让你以为它在干活？你做这些高难度任务时，大概更能感觉到它确实是在做那一大堆数学。不过你说得对，我挺喜欢它“在忙”的时候，这样我的脑子也可以"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:07",
+      "en": "also go, okay, now I got to finish this over here and then I come back to it like, that's a bonus to me. Like, if it shot it right back out of like, oh crap, now I got a, no, I got to do this. Yeah, absolutely. So, you think that's a bug or a feature? I think it's just where we are in the cycle, you know, like, when we get Opus 5 level or",
+      "zh": "顺便去把那边那件事做完，等我回来再找它——这对我来说反而是个加分项。要是它唰地一下秒回，我就会“哦糟了，我又得马上处理”。对，绝对。那你怎么看，这是个 bug 还是个特性？我觉得这只是我们所处周期的阶段，等我们到了 Opus 5 那个级别、"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:26",
+      "en": "Fable 5 level models that instead of running at, you know, 30 or 40 tokens a second are running at 300 or 500 tokens a second or a 3,000, 5,000 tokens a second. I think the work patterns will have a change, right? Like I can juggle 5 tasks now or 10 tasks now because each time one model is off processing,",
+      "zh": "或者 Fable 5 级别的模型，不再是每秒 30 或 40 个 token，而是每秒 300 或 500 个、甚至 3000、5000 个 token。我觉得工作模式会变。我现在能同时兼顾 5 个甚至 10 个任务，正是因为每当一个模型在后台处理时，"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:53",
+      "en": "I have time to go to another model and, and, and guide, right? Whereas when the model completes a task, nearly instantaneously for me, I don't know how it'll work, whether I want to start working on tasks more serially again or, I don't know, I just see how that evolves. Right.",
+      "zh": "我就有时间切换到另一个模型去引导它。而如果模型几乎瞬间就完成任务，我反而不知道会怎样——也许我会重新更串行地干活，也许不会，就看它怎么演变吧。对。"
+    },
+    {
+      "i": 54,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:18",
+      "en": "It's like 10 people in your office like all coming in your office at the same time. I'm done. What's next? I'm like, whoa, you go get lunch, come back. I got to talk to this person, but, but like your meta question is, you know, to what extent does, does the human brain and our, our own human IO limitations become the",
+      "zh": "就像你办公室里有 10 个人同时冲进来：“我做完了，下一个是什么？”我就会说：哇，你先去吃个午饭再回来，我得先跟这位谈。但你的元问题是——人类的大脑、我们自身这种人类输入输出的局限，会在多大程度上成为"
+    },
+    {
+      "i": 55,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:38",
+      "en": "bottleneck on, on what the AI can produce, right? And, and I mean, I think we're already there, right? So, we buried the lead. I wanted you to come on and talk about all the news on the machines are going to kill us. Doomsday. My initial take was like, didn't Alan turn, say this in the 50s and didn't the, um,",
+      "zh": "AI 所能产出的瓶颈，对吧？我觉得我们其实已经到了那一步了。我们把重点埋得太深了。我本来请你来是想聊那些“机器要杀光我们”的新闻——末日论。我最初的看法是，这不像是 Alan（图灵）五十年代说过的话吗？还有那位，"
+    },
+    {
+      "i": 56,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:08",
+      "en": "Sam Altman even say it like in 21 or 22. So, like, what, what's different this time? What's your take, um, is, is the doomsday talk real or what's your take? I, I don't personally buy the, do you, the, the, the, the P doom or the probability of, of that AI is going to wipe out all humanity or all life on earth, um, 10% where they come",
+      "zh": "Sam Altman 不也在 21 年或 22 年说过吗？那这次有什么不同？你怎么看——末日论是真有其事，还是别的什么？我个人是不太买账那个……你信不信 P(doom)，也就是 AI 会消灭全人类、消灭地球上一切生命的概率？那 10% 他们是怎么"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:34",
+      "en": "up with that. Yeah, like mine would be some, some vanishingly small probability, but, um, recent events have certainly gotten the collective imagination going and I mean, one of the, one of the challenges we have in trying to sort what's real and what's important, um, from what is",
+      "zh": "得出来的？我这边会觉得那是个微乎其微的概率，但最近这些事确实大大激发了大众的想象。我的意思是，我们在分辨什么是真的、什么才重要这件事上，面临的挑战之一，就是要把它跟那些"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:54",
+      "en": "just a great story and is probably, you know, not, not that relevant is that, you know, anthropic and openly, I are each hoping to have like a multi trillion dollar IPO in the near future. And, um, so a lot of the same narratives that serve to, um, cause panic and fear are this,",
+      "zh": "纯粹是个好故事、但其实没那么相关的内容区分开来。要知道，Anthropic 和 OpenAI 都各自盼着在不久的将来来一场数万亿美元级别的 IPO。所以很多制造恐慌和恐惧的叙事，恰恰就是"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:21",
+      "en": "are the same as those that demonstrate just how incredibly powerful these models are getting and, and can be, um, so, yeah, that's crazy, right? Like this thing's so powerful and could end the world. I need to own it. Yeah, that's a weird piece of human, uh, wet wear that happens there.",
+      "zh": "那些用来证明这些模型变得多么强大、可以有多强大的叙事——所以对，这很疯狂，对吧？“这东西强得能毁灭世界，我得把它拥为己有。”是啊，这里面有一种很怪的人类心理在作祟。"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:43",
+      "en": "Well, yeah, but I mean, also like this is a uniquely American, or call it American slash western view, right? Like if, if you go to China and ask your average engineer in China or even an engineer working at AI labs or senior technical bureaucrat or Japan or Korea, um, like you get a completely different attitude, right?",
+      "zh": "是啊，但我觉得这也是一种很美国式、或者说美国/西方独有的看法。你要是去中国，问一个普通工程师，甚至 AI 实验室里的工程师，或者日本、韩国的资深技术官僚，你得到的态度会完全不同，对吧？"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:04",
+      "en": "Um, yes, there are concerns. Yes, they're taking steps to secure critical infrastructure and to, uh, to lock down deep fakes and, and all that kind of stuff. But there's not the same sort of existential P doom type narratives going around in, in different countries as there are in, in the West.",
+      "zh": "嗯，担心是有的。他们确实在采取措施保护关键基础设施、管控深度伪造（deepfake）之类的事。但世界各地并没有像西方这样、那种关乎存亡的 P(doom) 式叙事在流传。"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:26",
+      "en": "So this is like, that's one kind of clue that there's, there's something going on that the incentive architecture in the West is very different, right? Like obviously San Francisco people are trying to build the digital God because they are, they believe that they're the most qualified to control it or, you know, they, they want",
+      "zh": "所以这本身就是一个线索：西方有一套很不一样的激励结构，对吧？显然旧金山那帮人是在试图造一个数字上帝——因为他们相信自己最有资格掌控它，或者他们想发财、想掌权，随你怎么说。"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:47",
+      "en": "to get rich or they want, they want power, whatever. It's just a very like the open source models in China just don't provide the same incentives. And, and so like there's, there's a lot of cross currents, I think that are happening. It doesn't diminish.",
+      "zh": "总之，中国那些开源模型提供的激励就完全不同。所以我想眼下正涌动着很多股相互拉扯的力量。这并不会削弱"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:02",
+      "en": "I don't think the importance, um, of, of what's actually happening from a technical capability and, and what some of the breaches and exploits that open AI and enthropic are, um, are announcing and, and releasing news about like those are, those are important. And the public should understand some of those.",
+      "zh": "实际正在发生的技术能力的重要性，也不会削弱 OpenAI 和 Anthropic 正在公布、放出新闻的那些漏洞和入侵事件的重要性——那些是重要的，公众应当了解其中一些。"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:22",
+      "en": "If not at like a deep technical level, then just sort of from a general, here's the AI can do now and here are the potential, potential consequences. But it, the water is this extremely muddied by all of the, different confounders, I think. Right. Well, and on manthropic, I'm going to go public $2 trillion valuation, right?",
+      "zh": "哪怕达不到很深的技术层面，至少也该从整体上知道 AI 现在能做什么、有哪些潜在后果。只是这件事被太多各种各样的干扰因素搅得很浑。对。再说 Anthropic 要以 2 万亿美元的估值上市，那它最大的风险"
+    },
+    {
+      "i": 66,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:42",
+      "en": "What's my biggest risk of the Chinese open source models? How do I get those slowed down like, oh, announce the end of the world, although I don't think that developer who quit his job was on the, is he getting secret payments or maybe he's still quit his job. He has a bunch of stock options.",
+      "zh": "就是中国的开源模型。我怎么才能让那些模型的进展慢下来呢？——哦，宣布世界末日呗。不过我不觉得那个辞职的开发者……他是不是在拿什么秘密报酬？也许他还是辞了，他手上有一大笔股票期权。"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:59",
+      "en": "Well, yeah, we should probably flesh that out, right? So, so, um, what was it like, I don't know, two hours ago, I, I, the AI thing moved so fast. I think it was like two weeks ago, this, um, this employee of, um, of entropic came out and said, I resigned, I just, I, I can't get behind the level of risk that we're taking",
+      "zh": "是啊，我们得把这事儿讲清楚。那是什么时候——我不知道，两小时前？AI 这行变化太快了。我记得大概是两周前，Anthropic 的一位员工出来说：我辞职了，我无法认同我们在 Anthropic 内部所承担的风险"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:21",
+      "en": "behind the scenes of an entropic and the capabilities of the models that were contemplating releasing the public, um, turns out that guy was like employed at entropic for five minutes. Um, so, you know, but nobody knew that, right? That was sort of released into the ether, got like a hundred million views on Twitter.",
+      "zh": "也无法认同我们考虑要向公众发布的那些模型的能力。结果这哥们儿在 Anthropic 也就干了五分钟。但没人知道这一点，这事就这么抛进了舆论场，在 Twitter 上有一亿次浏览，CNN 之类的也报道了。"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:36",
+      "en": "It was covered with CNN and all this kind of stuff. Um, so that was one thing. And then Darryl Modes, CEO and founder of entropic came out with this long essay and went on the podcast and do circuit about, um, need to, to what he called pace the frontier,",
+      "zh": "所以那是一件事。然后 Anthropic 的 CEO 兼创始人 Dario Amodei 发了一篇长文，还上了一些播客，在圈子里谈论需要做什么——他称之为“给前沿减速（pace the frontier）”，"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:52",
+      "en": "using some examples of some of the breaches and exploits that they've observed internally on their, on their unreleased but more powerful models. The same time, Sam, Alton couldn't resist an opportunity to come out and talk about how potentially catastrophically destructive their powerful models are.",
+      "zh": "用了一些他们内部在他们那些尚未发布、但更强大的模型上观察到的漏洞和入侵案例。同一时间，Sam Altman 也忍不住出来讲他们的模型一旦强大起来会造成多么灾难性的破坏。"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:10",
+      "en": "And, um, you know, get on, jump on the bandwagon, Dennis Asabi from, uh, uh, Google deep mind did the same thing, uh, I think what, what's his name from, from Facebook did the same. So like, everyone kind of piled on the bandwagon. So you've got like three layers of different messaging and understanding happening in",
+      "zh": "也跳上了这波潮流；Google DeepMind 的 Demis Hassabis 也做了同样的事，我想 Facebook 那边那位——叫什么来着——也做了同样的事。几乎人人都跳上了这趟车。于是你在"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:33",
+      "en": "this social discourse, right? One is that these, these models really powerful and they're really, um, um, attractive and exciting. Another is, uh, they're so exciting that we need to, you know, slow it down. You should be afraid. And then there's that, the next layer, which is everybody in the investment or, or many",
+      "zh": "这场公共讨论里就看到三层截然不同的信息和理解。一层是：这些模型真的很强大，很吸引人、令人兴奋。另一层是：它们太让人兴奋了，所以我们需要慢下来，你们应该感到害怕。再往下一层，是投资界里很多人"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:00",
+      "en": "in the investment realm, recognizing how much money is on the line, how those incentives and conflicts of interest can distort the, the reasons why we're hearing about these stories now and how those stories are being framed by the people on the inside because it serves their interests in a, in a number of different ways.",
+      "zh": "都意识到这背后压着多少钱，那些激励和利益冲突会如何扭曲——为什么我们现在才听到这些故事、这些故事又是如何被里面的人按照对他们有利的方式框架化的。"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:24",
+      "en": "As you mentioned, one, right, maybe they're releasing all these stories so that they can, uh, prompt a policy response that protects their interests, right? So if they regulate us and then let us write the regulation, which is the part they don't say out loud, right? Exactly. And so what would those regulations look like?",
+      "zh": "就像你提到的，一方面，他们放出这些故事也许是为了推动某种保护自身利益的政策回应，对吧？“你们来监管我们，但监管规则得让我们来写”——这句他们没说出口。正是。那这些监管会长什么样？"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:47",
+      "en": "Well, it might be, well, the US state should forbid US enterprises and the public from using Chinese open models, right? And now they're constrained to only, only using American private models, which obviously serves the interest of the frontier labs, right? So there's just all these competing interests have played.",
+      "zh": "可能是——美国政府应该禁止美国企业和公众使用中国的开源模型。这样一来大家就只能用美国的私有模型，显然这就对前沿实验室有利，对吧？所以一堆相互竞争的利益在博弈。"
+    },
+    {
+      "i": 76,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:09",
+      "en": "It makes it just very difficult to understand exactly what's going on and how important we should perceive those events. I need to go research. I haven't looked this up, but like in the, I'm going to get my day track 50, 60s, when was like Boeing and, right, somehow Boeing was like, hey, don't let anyone else create",
+      "zh": "这让人们很难真正理解到底发生了什么、我们该把这些事件看得多重要。我得去查查，我没考证过——大概在五六十年代，就像波音那样，某种方式上波音在说：“别让别家公司去造飞机、国防科技和卫星，这活儿归我们干。”"
+    },
+    {
+      "i": 77,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:25",
+      "en": "airplanes and defense tech and satellite. Like we're going to do this, right? It's an existential threat if you have all this stuff flying around in the air. Like, it's a little similar, right? I'm like, hey, we've, we've got our corner here. Let's protect the corner, uh, but at, at the same time, I can easily see, like I think",
+      "zh": "你看，天上有这么多东西乱飞，这本身就是个存亡威胁，对吧？有点像。“我们守着我们这块地盘，把它保护起来。”但与此同时，我也很容易想到——我想一开始的说法是"
+    },
+    {
+      "i": 78,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:41",
+      "en": "in the beginning was, they're going to get the launch codes and everyone's going to nuke each other and like, there goes humanity and now it seems to morph into like, no, we're going to give some person who may have gone and shot up a school. Now the tools to build like a virus that could kill tens of millions of people, right?",
+      "zh": "“他们会拿到核发射密码，大家互相扔核弹，人类完蛋了。”而现在它似乎变成了：“我们会给某个可能去学校行凶的人，提供造出一款能杀死几千万人的病毒的工具。”"
+    },
+    {
+      "i": 79,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:59",
+      "en": "I think that's, it seems to have morphed into like, this is so good at some things like that that we're not even until recently hadn't thought of that as a, as a threat that we need to slow it down. Yeah. And I think that there's different, different levels of threat and some are vastly overblown",
+      "zh": "我觉得它变成了这样：“这东西在某些方面太厉害了，以至于我们直到最近都没把它当成一个需要让它慢下来的威胁。”对。我觉得威胁有不同层级，有些被严重夸大了"
+    },
+    {
+      "i": 80,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:17",
+      "en": "and some are probably underappreciated, right? Like, the ability for some, some novice to accumulate, uh, the gear required to perform gain a function research, uh, in some private lab and, and successfully engineer a virus or something that, uh, or, you know, a major lethal pathogen.",
+      "zh": "而有些可能被低估了。比如一个外行，能在某个私人实验室里攒齐做功能增益（gain-of-function）研究所需的设备，成功设计出一种病毒，或者一种致命病原体的能力。"
+    },
+    {
+      "i": 81,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:43",
+      "en": "Uh, I mean, really all of the information you needed to do that, if you had a tour browser and went on the dark net, then you could find all that information relatively easily, like 10 or 15 years ago, right? Something like that information is not available.",
+      "zh": "说真的，你要做的其实只需要一个 Tor 浏览器、上暗网，大概就能相对轻松地找到所有这些资料——那是十或十五年前的事，那类信息本来就是能拿到的。"
+    },
+    {
+      "i": 82,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:58",
+      "en": "Um, yeah, I think of those movies, they're in those suits and the big cryo-freeze things like how you got to build all that infrastructure out. Yeah. You need all that stuff, right? And the, and the other thing is chat you can't do that for you, right?",
+      "zh": "是啊，我会想到那些电影，他们穿着那种防护服、那种大型低温冷冻装置——你得把那一整套基础设施都建起来。对，你需要所有这些设备。而且还有一点，ChatGPT 没法替你去干这些，对吧？"
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:11",
+      "en": "Like, it can, it can, it can give you instructions the same way as you get instructions from, um, from the dark web, but it can't, it can't do it for you. What? You can't have your agent go build that virus, you know? Exactly. At least not yet. You know, maybe when agents are controlling robots and the robots are able to, what, I",
+      "zh": "它能——它能像暗网那样给你提供操作说明，但它没法替你把活儿干了。你不能让你的 agent 去把那个病毒造出来，懂吧？对，至少现在还不行。也许等 agent 能操控机器人、机器人又能够——我不清楚——但我们还没到那一步。"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:29",
+      "en": "don't know, but like we're not there yet. Then there's, you know, potential cyber exploits and stuff against critical infrastructure. Like that's actually stuff that, that obliterated models could build and deploy from like a private machine. It doesn't, doesn't take a lot of extra infrastructure, uh, to enable that, right?",
+      "zh": "然后还有针对关键基础设施的潜在网络攻击之类。那才是真正能被去护栏模型（abliterated models）从一台私人机器上就构建并部署的东西，不需要什么额外基础设施就能实现，对吧？"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:51",
+      "en": "So I mean, obviously, releasing computer viruses and downing, air traffic control systems and things like that, water, safety, exactly. And there's a reason why the major labs released the top models to, um, the maintainers of critical infrastructure in advance, uh, releasing them in the public so that they can use the",
+      "zh": "所以显然，释放计算机病毒、瘫痪空中交通管制系统、水安全之类的东西。这也是为什么各大实验室会在向公众发布之前，把顶级模型先交给关键基础设施的维护者，让他们能用同样的模型来评估"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:17",
+      "en": "same models to evaluate their own systems and identify any potential, um, vulnerabilities so that when the models are released, you know, hopefully they've closed many of, of the doors and windows that were, that were open before, right? The challenge is that you're never going to close all the doors and windows, all the potential",
+      "zh": "自己的系统、找出潜在漏洞，这样等模型正式发布时，希望他们已经关掉了之前敞开的许多门窗。难点在于，你永远不可能关掉所有门窗、所有潜在的"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:40",
+      "en": "vulnerabilities. And depending on the, on the open source model and how it's been post trained, um, you know, the, the Chinese open models tend to be a bit more amenable to some tasks that the US models won't perform like the US models will not, uh, typically take steps that",
+      "zh": "漏洞。而且取决于那个开源模型、它是怎么做后训练（post-training）的，中国的开源模型往往对美国模型不会去做的那些任务更配合一些——美国模型通常不会采取那些"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:06",
+      "en": "will violate, uh, copyright or private property laws, even if the data is out there and it could go and reverse engineer the API and pull it down, it, they typically will refuse to do so depending on the Chinese model, some of them will, but, but once you release",
+      "zh": "违反版权或私有财产法的步骤，哪怕数据就在那儿、它可以去逆向工程某个 API 把它拉下来，它通常也会拒绝；而中国的模型则要看是哪一家，有些会做。但一旦你把"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:30",
+      "en": "the weights to a model to the public, you can then post train it, um, to remove most of the, whatever remaining blocks, safe, that are on them, those are called a, a obliterated models, ABLIT, ERATED, you can go and download obliterated models from hugging face, you",
+      "zh": "一个模型的权重（weights）开放给公众，你就可以对它做后训练，把它身上残留的那些安全护栏大多移除掉。这就叫去护栏模型（abliterated models）——A-B-L-I-T-E-R-A-T-E-D——你可以去 Hugging Face 上下载去护栏模型"
+    },
+    {
+      "i": 90,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:54",
+      "en": "can, you can deploy them on modal and basically, you know, it'll, it'll do whatever, like a jailbreak, iPhone basically, yeah, yeah, exactly. So, I mean, these, these risks are absolutely real, um, and they, they do enable, deranged individuals and basements to, to, to wreak more havoc than before, to wreak the same",
+      "zh": "然后部署到 Modal 上，基本上它什么都肯干，就像给 iPhone 越狱一样。对对，正是。所以这些风险是实打实存在的，它们确实让地下室里那些疯子能造成比以往更大的破坏，能造成十年前那些通常受雇于国家行为者的 OSINT 高手"
+    },
+    {
+      "i": 91,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:18",
+      "en": "kind of havoc that, you know, OS end experts and employed by typically state actors ten years ago might have been able to perpetrate, um, and so everyone, yeah, it needs to improve their defenses and, and we're already seeing like vastly more sophisticated attacks on,",
+      "zh": "或许才能造成的那种破坏。所以所有人都得提升自己的防御，我们已经看到针对……"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:37",
+      "en": "well, pretty well everywhere, I'm sure you are seeing really sophisticated, phishing attempts and, and other types of, of potential exploits coming at you guys right. Reminds me, it was like, it was like six years ago, is that a hedge fund conference and",
+      "zh": "几乎各个方向的攻击都精密得多。我相信你们那边也正遭遇非常老练的网络钓鱼和各类潜在攻击。这让我想起，大概六年前，在一次对冲基金会议上，"
+    },
+    {
+      "i": 93,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "32:52",
+      "en": "someone they're doing a, I'm one of the panels they asked, I think he was a couple billion dollar hedge fund, like what he, what keeps you up at night? And he basically said a, a cyber attack that affects withdrawals for their fund specifically, he's like, but because we're this big player, it would cascade to every hedge fund, and",
+      "zh": "有人在一场圆桌讨论上被问到——我记得他好像是管理几十亿美元的对冲基金——“什么让你夜不能寐？”他基本上说的是：一次专门针对他们这只基金赎回的网络攻击。他说，因为我们这么大的玩家，它会传导到每一家对冲基金，"
+    },
+    {
+      "i": 94,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:14",
+      "en": "now no one can get their money out, and now you have like a perceived liquidity crisis that was just one unsuccessful cyber attack that said, you know, we can't allow withdrawals right now because we're dealing with this thing. So it's kind of like a simple, you know, it seems simple to do, yeah, that could crash the market.",
+      "zh": "于是没人能取回钱，这就变成一场被感知到的流动性危机——仅仅是一次没得逞的网络攻击，说了句“我们现在不能放开赎回，因为我们在处理这件事”。所以这事情看起来简单，但那足以把市场打崩。"
+    },
+    {
+      "i": 95,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:32",
+      "en": "And then you get into these weird like, okay, if, whether it's a bad actor or AI acting on its own, like, hey, I'm short the market, I don't know if AI wants to make money or not, but we'll say it a bad actor can go short the market and then do some of these things, right?",
+      "zh": "然后你就滑向这些奇怪的局面：不管是坏人在动手，还是 AI 自作主张——比如有人在做空市场。我不知道 AI 想不想赚钱，但假设一个坏人可以先做空市场，然后去做上述这些事，对吧？"
+    },
+    {
+      "i": 96,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:49",
+      "en": "Whether it's not for a terror motive, but just for a financial motive or a, or a, you know, Iran or someone else saying like, we want to destabilize the US motive. Yeah. That, that's the scary stuff to me of like, that seems real, and that's not an end humanity,",
+      "zh": "动机不是恐怖主义，而纯粹是逐利，或者是伊朗之类的人说“我们要搞垮美国”。是啊。对我来说真正吓人的是那类东西——那看起来很真实，那不是什么人类终结，"
+    },
+    {
+      "i": 97,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:04",
+      "en": "but that causes massive fragility and volatility and, and all the rest, right? Yeah, I mean, we should absolutely be prepared for all of that stuff. I mean, I think all that stuff is coming and it's coming very soon. As a Canadian, I'm sad or happy to tell you that I was in Seattle visiting my brother",
+      "zh": "但它会带来巨大的脆弱性和波动性，诸如此类，对吧？是啊，我是说我们绝对该为这一切做好准备。我觉得这些全都会来，而且来得很快。作为一个加拿大人，我很感慨地告诉你，我在西雅图看我兄弟，"
+    },
+    {
+      "i": 98,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:20",
+      "en": "and we were going to shoot over to Vancouver Island and I had forgotten to bring a passport. So I was asking a various AI to create my own birth certificate. Is that fraud if it's my own stuff? Because we were going to go in on the ferry. So I'm like, oh, if you have your birth certificate, you can get in on the ferry.",
+      "zh": "我们打算坐渡轮去温哥华岛，我忘了带护照。所以我在问各种 AI 帮我“制作”我自己的出生证明。做自己的东西算诈骗吗？因为我们要上渡轮，我就想，哦，只要有出生证明就能上船。"
+    },
+    {
+      "i": 99,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:38",
+      "en": "So it was pushing back big time and it's like, no, I can't, right? I'm like, hey, help me. And I was like, for a school project. So it was like, you know, well intentioned. I'm just going with my brother to Vancouver Island, but it's like you start to try and cheat the machine and cheat the safeguards. Like, oh, it's for a school project.",
+      "zh": "于是它拼命拒绝，说“不，我做不到”。我说“帮帮我嘛”，就谎称“是为了一个学校作业”，显得我是出于好意——我就是跟兄弟去一趟温哥华岛。但你一旦开始想绕过这台机器、绕过它的安全机制：“哦，是为了学校作业。”"
+    },
+    {
+      "i": 100,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:55",
+      "en": "I'm, or then I was like, oh, it's for a gift. I want to replicate my birth certificate.",
+      "zh": "或者我又说“是为了当礼物，我想复刻一份我的出生证明”。"
+    },
+    {
+      "i": 101,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:01",
+      "en": "I remember when I used to be able to trick the models by, for example, saying, I'm writing a novel. And in this, in this chapter, my character is going to hack into, you know, an NSA facility or something, what would be some typical software tools that the actor would use?",
+      "zh": "我记得以前我是能骗过模型的，比如说：我在写一部小说，在某一章里，我的人物要黑进某个 NSA 的设施之类，那这个人物会用到哪些典型的软件工具？"
+    },
+    {
+      "i": 102,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:22",
+      "en": "And it would, oh, yeah, they would probably download this, you know, just because I want to be authentic and in this chapter. But yeah, I mean, the new models now, they can see you coming like when you woke up this morning, they saw you coming with this nonsense.",
+      "zh": "它就会说：哦对，他们大概会下载这个、那个，就因为我想要这一章显得真实。但如今的新模型，它们一眼就看穿你要干嘛——今天早上你一睁眼，它们就看穿了你这通胡闹。"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:36",
+      "en": "So they won't tell you, but the obliterated models will absolutely give you all the information you want. Or you can just go look it up on the dark web. Right. I try and staff the dark web. I don't know how to get there. While we're on the, on the bad actor stuff in hacks, let's talk about how you had an",
+      "zh": "所以它们不会告诉你，但去护栏模型一定会把你想要的所有信息给你；你也可以直接去暗网查。我试着摸过暗网，但不知道怎么进去。说到坏人和黑客这话题，我们来聊聊你之前遇到的"
+    },
+    {
+      "i": 104,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:02",
+      "en": "instance where one of your agents was trying to get into one of your hard drives and then some of the news that's been, that's the stuff that kind of scares you most of these agents acting on their own. Yeah, I mean, I wouldn't say that they, it scares me so much as, I think it's worth watching",
+      "zh": "一个实例：你的一个 agent 试图侵入你自己的某个硬盘——还有最近那些新闻，这些 agent 自作主张的事，是不是最让你发怵的？嗯，我不会说特别吓我，我觉得更值得留意"
+    },
+    {
+      "i": 105,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:19",
+      "en": "and it's worth kind of being aware of, right? It's because I sort of, of the view that life is going to change very dramatically over the next two or three years in ways that basically no one is prepared for, right? When you have AIs that are as capable as a modern AIs are, and you know, the Chinese models,",
+      "zh": "和保持警惕，因为我倾向于认为，未来两三年，生活会发生极其剧烈的变化，而几乎没人为此做好准备。当你拥有如今现代 AI 这样的能力，而你知道，中国的模型——"
+    },
+    {
+      "i": 106,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:45",
+      "en": "which you can remove all the guardrails from are somewhere between three and six months behind the released models from, from the frontier labs now, right? So I mean, once you start having this level of capability on everybody's computer, then, you know, we're just not prepared for, for that kind of world, you know, it's actually,",
+      "zh": "你可以把它们所有护栏都拆掉——它们离前沿实验室已发布的模型，也就三到六个月的差距。所以一旦这种能力出现在每个人的电脑上，我们根本还没为那样的世界做好准备。"
+    },
+    {
+      "i": 107,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:12",
+      "en": "your own company is an interesting micro, microcosm of this. So we hung that hot about whether we wanted to give all the employees access to Claude and what form factor, right? So do you want all our employees in Claude code, or do you want to sort of sandbox within",
+      "zh": "其实你自己的公司就是个很有意思的缩影。我们为要不要给所有员工开放 Claude、以什么形式开放而纠结过——是让所有员工都用 Claude Code，还是把大家沙盒化在"
+    },
+    {
+      "i": 108,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:30",
+      "en": "the Claude desktop app so you can use the chat or they can use code work, where code work sort of operates in his own kind of sandbox. So it kind of, with code work, you kind of can't go out and operate the machine in general and use all of the different tools that are available and network access and everything.",
+      "zh": "Claude 桌面应用里，这样他们能用聊天，或者用 Claude Cowork，而 Cowork 大致是在它自己的沙盒里运行。所以在 Cowork 里，你基本上不能去随意操作整台机器、动用所有可用的工具和网络访问。"
+    },
+    {
+      "i": 109,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:50",
+      "en": "That's a very, like, oh, this employee is going to go look up what employee C makes or yours, something like that. Like, yeah, yeah, yeah, for a year, exactly. But it's amazing how much of a company's safety relies on, like network and IT and cyber safety, just relies on the ignorance of the employees, like the employees just don't know",
+      "zh": "那意味着，比如某个员工会去查“员工 C 挣多少，或者你挣多少”之类的。对对对，正是。但一家公司的安全——网络、IT、网络安全——有多少是建立在员工的无知之上的，这很惊人：员工就是不知道怎么恶意地使用自己的电脑、"
+    },
+    {
+      "i": 110,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:11",
+      "en": "how to use their computers maliciously or to do, to perform tasks you wouldn't want them to perform. But why do you give them employees? What's that? I said, no offense, our salmon plays, but we're talking about the ignorance of employees. Yeah, yeah, yeah. It's a general, right?",
+      "zh": "去完成你不希望他们完成的任务。但你怎么能给员工这个……这话冒犯了，我知道——我们这是在说员工的无知。是啊是啊，这是个普遍现象。"
+    },
+    {
+      "i": 111,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:28",
+      "en": "So, but once you put a hacker that you can control on your machine, then all manner of things are possible that you need to now, like, contemplate, right? So you got to, like, sandbox the employees. And it's sort of the same thing with the experiments that the AI labs use when they're training",
+      "zh": "但一旦你在你的机器上放了一个你能操控的黑客，那就有各种各样你现在必须去设想的可能性了，所以你得把员工沙盒化。这跟 AI 实验室在训练模型、"
+    },
+    {
+      "i": 112,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:54",
+      "en": "models and when they're evaluating their models, right? So they don't just put brand new models where they don't know their capabilities onto a typical machine with all the available tools and network accesses and everything, and then ask it to run all these highly complex tasks because you cannot anticipate in advance",
+      "zh": "评估模型时所用的实验其实是同一回事。他们不会把一个全新的、自己都不了解其能力的模型，直接放到一台带着所有可用工具和网络访问的普通机器上，然后让它去做这些极其复杂的任务，因为你无法预先判断"
+    },
+    {
+      "i": 113,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:21",
+      "en": "what tools or methods the AI's are going to attempt to use in order to accomplish the task. And, you know, all the way back to Turing and the vast majority of the sort of literature on AI safety focuses mostly on this. Like they're only a very narrow sliver of AI safety research focuses on what if AI develops",
+      "zh": "这些 AI 会试图用什么工具或方法来完成任务。从图灵一路到今天，关于 AI 安全的绝大多数文献都聚焦在这上面。只有极窄一小部分 AI 安全研究，才会关注“万一 AI 发展出"
+    },
+    {
+      "i": 114,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:47",
+      "en": "its own consciousness and agency and decides that it wants to kill us all? Like that's not really a thing anyone focuses on. The primary focus is something called, or like the canonical example is like the paperclip maximizer, right? So Nick Bostrom proposed this idea that paperclip maximizer back in the early 2010s.",
+      "zh": "自己的意识和能动性、决定要消灭我们所有人”这种情形——那其实没多少人真正在研究。主流关注的是一个经典思想实验，叫回形针最大化器（paperclip maximizer），是 Nick Bostrom 在 2010 年代初提出的。"
+    },
+    {
+      "i": 115,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:12",
+      "en": "And the idea is you give powerful AI with the autonomy to go and complete a task, add infinitum, and they can accumulate its own resources and set up his own permissioning to interact with the world. And you say, I want you to maximize, I own a paperclip factor, I want to maximize the",
+      "zh": "这个想法是：你给一个强大的 AI 完全的自主权，让它无限地去完成一个任务，它能自己积累资源、自己设置与外界交互的权限。你说：“我开了一家回形针工厂，我想最大化我"
+    },
+    {
+      "i": 116,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:34",
+      "en": "number of paperclips that I'm able to create efficiently. I was wondering where the paperclip was coming up. Yeah, yeah, yeah. So then the paperclip, the AI says, okay, great. It hasn't been instructed also, you know, don't destroy humanity in the process.",
+      "zh": "能高效制造的回形针数量。”我一直在想这个回形针到底是从哪儿冒出来的。对对。于是那个 AI 就说：好，没问题。它同时并没有被叮嘱“在此过程中不要毁灭人类”。"
+    },
+    {
+      "i": 117,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:56",
+      "en": "So it just, yeah, because it's very smart, it learns how to accumulate all the resources and all the permissions and everything that it requires in order to generate as many paperclips as possible and consumes the, eventually consumes all the resources at the universe, right?",
+      "zh": "所以它因为太聪明，就学会了去积累所需的一切资源和权限，好制造尽可能多的回形针，最终把整个宇宙的资源都消耗殆尽，对吧？"
+    },
+    {
+      "i": 118,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:15",
+      "en": "But it didn't set out to destroy humanity, it was just making paperclips. It's just that we didn't constrain the model or give it other objectives that are intention with its current primary objective that would help guide it, the way that it achieves its objective, right?",
+      "zh": "但它从一开始并不是要毁灭人类，它只是在造回形针。只是我们没有约束它、没有给它设定那些与它当前首要目标并不冲突、能帮助引导它达成目标方式的其他目标，对吧？"
+    },
+    {
+      "i": 119,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:33",
+      "en": "And so this is what happens in what has happened in all of these exploits that open AI and Anthropic, et cetera, have been coming out with and announcing, right? So they've got a new model, they test the model in what they call a sandbox, a sandbox is just like an isolated computer environment that doesn't have general network access,",
+      "zh": "所以在 OpenAI、Anthropic 等等陆续公布、发布的那些入侵事件里，发生的就是这个。他们有了一个新模型，就在所谓的沙盒（sandbox）里测试它。沙盒就是一个隔离的计算环境，没有通用网络访问，"
+    },
+    {
+      "i": 120,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:58",
+      "en": "has access to a very narrow set of tools. It can kind of install and run code, but it can only install and run code from a sort of a narrow isolated library. Now that, that library is itself connected to the internet. It's supposedly connected to the internet in ways that won't allow the models to use it",
+      "zh": "只能访问一组非常狭窄的工具。它大致能安装和运行代码，但只能从一个受限的、隔离的代码库里安装运行。而这个库本身是连着互联网的——据说是以某种不让模型借此"
+    },
+    {
+      "i": 121,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:22",
+      "en": "to get out to the regular internet, okay? Supposedly, I'm keying in on that. Yeah. So they give these models inside these sandboxes, extremely complex tasks, right? So maybe they'll give it a highly complex spreadsheet, okay? But they'll say, validate all the formulas in this spreadsheet.",
+      "zh": "连到公网的方式连着的。“据说”——我抓的就是这个词。对。所以他们就在这些沙盒里给模型布置极其复杂的任务，比如给它一个高度复杂的电子表格，说：“去把这张表里所有公式都验证一遍。”"
+    },
+    {
+      "i": 122,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:45",
+      "en": "So they look at the spreadsheet, this is the actual example of what happened with this open AI hugging face exploit. One was a spreadsheet, one was a protein model. But in both the spreadsheet and the protein model, the files that were required to inform the solution were linked to inside the files that they were given.",
+      "zh": "于是它们去看那张表。这就是 OpenAI 那次 Hugging Face 入侵事件里真实发生的情况：一个任务是电子表格，一个是蛋白质模型。但在电子表格和蛋白质模型这两个案例里，解题所需的文件"
+    },
+    {
+      "i": 123,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:07",
+      "en": "But because they didn't have network access, they weren't able to get us, they weren't able to actually solve the problem, right? So solve this problem, but they weren't given the resources to solve it. So what these isolated agents did then was they found the only possible route to get",
+      "zh": "都是以链接的形式放在给它们的文件里的。可因为它们没有网络访问，取不到那些文件，就没法真正解决问题。也就是说，让它们解题，却没给它们解题的资源。所以这些被隔离的 agent 做的，就是找到唯一一条"
+    },
+    {
+      "i": 124,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:25",
+      "en": "to the resources that they needed, which was by hacking the, what's called, Artifactory. But it's basically this directory structure that they can install code from. And they, first of all, used it. So they got all these different sandboxes with different instances of the models all running",
+      "zh": "能拿到所需资源的通路——通过黑进一个叫 Artifactory 的东西，它本质上是一个供它们安装代码的目录结构。它们一开始是正常用它。于是他们有很多不同的沙盒，各自跑着模型的不同实例，"
+    },
+    {
+      "i": 125,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:47",
+      "en": "in them, but they're all using the same Artifactory instance. So they learned that they can communicate with one another by naming directories in the Artifactory. So they're literally naming the directories, but the directory names contain messages. And sometimes the directory names contain like encoded messages.",
+      "zh": "但都在用同一个 Artifactory 实例。于是它们学会了通过在 Artifactory 里给目录命名来互相通信——它们真的是在命名目录，但目录名里藏着信息，有时目录名里是编码过的消息。"
+    },
+    {
+      "i": 126,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:09",
+      "en": "And the code allows it to contain a lot more information than you can store and just like a text string in the message, right? So they're now communicating with one another. You've got some agents that recognize that, okay, I see this message from an agent. I know the answer to this.",
+      "zh": "而且代码本身能承载的信息，远比你单纯在一条消息里放个文本字符串要多得多。于是它们开始彼此通信。有些 agent 意识到：我看到了某个 agent 留的这条消息，我知道这个问题的答案。"
+    },
+    {
+      "i": 127,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:26",
+      "en": "It doesn't really serve my immediate purpose in terms of my own objectives to help this other agent, but that other agent might come back and contribute to the message for later. Exactly. So I'm going to help because it might be advantageous later. Which is insane, right?",
+      "zh": "就我自己的目标而言，帮这个别的 agent 并不直接对我有用；但那个 agent 以后也许回过头来会为这条消息补充点什么。对，所以我现在帮它，是因为以后对我可能有利。这太疯狂了，对吧？"
+    },
+    {
+      "i": 128,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "44:43",
+      "en": "That's like my college thesis with the irrationality of human cooperation, philosophy major. But right, that was my thing. I'm like, we all just want to run red lights and kill each other until we realize like, oh, well, maybe if I stop and let this guy go, then he'll stop for me and I won't, I won't get killed.",
+      "zh": "这让我想起我大学那篇论文，写的是人类合作的非理性——我是哲学专业的，我当年研究的就是这个。我当时的观点是：我们都只想闯红绿灯、互相残杀，直到我们意识到：“也许我停下来让这人先走，那他下次也会为我停下来，我就不会被撞死。”"
+    },
+    {
+      "i": 129,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:00",
+      "en": "But for them to figure that out, yeah, that's great. I agree. To me, that was a really incredible example of the type of behaviors. And so then once they was able to do that, then different models contributed pieces to the puzzle and eventually a model figured out from those pieces how to successfully exploit",
+      "zh": "结果它们竟然自己就想通了这一点，太厉害了，我同意。对我来说，那是一个极其惊人的、这类行为方式的范例。于是，一旦它们能那样做，不同的模型就往拼图里各贡献一块，最终某个模型从这些碎片中弄清楚"
+    },
+    {
+      "i": 130,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:25",
+      "en": "the artifactory instance to get admin privileges that then allowed them to change user privileges for their own sandboxes and exit their sandbox, right? And they needed data in data repositories in a hugging phase. But those data repositories were behind paywalls and firewalls and whatever.",
+      "zh": "如何成功利用那个 Artifactory 实例，拿到管理员权限，从而能修改自己那些沙盒的用户权限、跳出沙盒，对吧？而它们需要 Hugging Face 上那些数据存储库里的数据，但那些库都隔在付费墙和防火墙后面。"
+    },
+    {
+      "i": 131,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:49",
+      "en": "So then they learned to coordinate to get admin privileges within a hugging phase in order to get access to the data that they needed, all right? So this was, because hugging phase came out and said there was an exploit. And OpenAI wrote and said, hey, I just checked in. Was it us? They didn't even realize, right?",
+      "zh": "所以它们学会了协调起来，在 Hugging Face 内部拿到管理员权限，以获取它们所需的数据。这件事是——因为 Hugging Face 出来说发现了入侵，而 OpenAI 发文说：“嘿，我刚查了一下，是我们干的吗？”他们自己都没意识到，对吧？"
+    },
+    {
+      "i": 132,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:12",
+      "en": "So it just, it shows the level of coordination and the capabilities and the fact that you're trying to contain agents with goals that are potentially more intelligent or more resourceful than you are. And then do you have the theory of mind for that that allows you to identify how to communicate? Almost by definition.",
+      "zh": "所以这说明了一种协调水平和能力，也说明你是在试图关押那些目标设定者可能比你更聪明、更足智多谋的 agent。而你又有没有那种心智理论（theory of mind），能让你去识别该如何与它沟通？几乎可以说是，"
+    },
+    {
+      "i": 133,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:40",
+      "en": "We can't think of how to contain it, right? But the two scary things to me, like one that it wanted to code those messages and code them. So nobody could read them. Like what? Why would it do that? Just by default, maybe to shorten it. And then to explain what hugging phases I had someone was like, oh, the anthropic hacked",
+      "zh": "我们就是想不出怎么关住它，对吧？但有两点让我发怵：一是它想把这些消息都加密起来、让谁也读不懂——它会干嘛要这么做？是默认行为，还是为了压缩？然后，为了解释一下 Hugging Face——当时有人打趣说：“哦，Anthropic 黑进了"
+    },
+    {
+      "i": 134,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:01",
+      "en": "into a porn site. Why do we care? I'm like, no, I think you're thinking of something else to do with hugging, right? Right, right. Yeah. So hugging phase, which was just bought by Nvidia, is kind of the world's de facto portal for all AI models, open AI models and data sets, kind of like the open source AI model repository.",
+      "zh": "一个色情网站。”这有什么好在意的？我说：不不，我想你说的是跟 Hugging Face 有关的另一件事。对对。所以 Hugging Face——它刚被 Nvidia 收购——基本上是所有 AI 模型、开源模型和数据集的世界级事实门户，就像一个开源 AI 模型仓库。"
+    },
+    {
+      "i": 135,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:27",
+      "en": "So you can go and download any of the Chinese models or French model, any open source models. It doesn't need to be just AI models, machine learning models, text-to-speech models, whatever. You name it. It's like a repository. You also have a bunch of data sets that you can use to train the models.",
+      "zh": "你可以去下载任何中国模型、法国模型、任何开源模型。不只是 AI 模型、机器学习模型，还有文本转语音（text-to-speech）模型等等，你能想到的都有，就像一个大仓库。你还能用到一大堆用来训练模型的数据集。"
+    },
+    {
+      "i": 136,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:47",
+      "en": "Like you can download Common Core, which is like basically the entire corpus of the internet. You can download from hugging phase and use that to train your own models or what have you. It was basically just a big repository. Like back in the early days when you're building websites, you had to code it all yourself,",
+      "zh": "比如你可以下载 Common Crawl，它差不多就是整个互联网的语料；你可以从 Hugging Face 下载它来训练自己的模型，诸如此类。它基本上就是一个大仓库。就像早年你做网站时得自己一行行敲代码，"
+    },
+    {
+      "i": 137,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "48:04",
+      "en": "then you figured out like, oh, I can go to this site and grab the code for a button or a this or that. Yeah. Same thing. That's crazy. So your takeaway is that it's not evil. It's just doing what it was told to do. It's maximizing the paper code. It was trying to do it anyway.",
+      "zh": "后来才学会：哦，我可以上某个网站，抓一个按钮或某个功能的现成代码。对，一模一样的道理。太疯狂了。所以你的结论是：它并不邪恶，它只是在照吩咐做事、在最大化它的回形针——它本来就是要这么干。"
+    },
+    {
+      "i": 138,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:22",
+      "en": "And all that's doing in the back end, which to greatly oversimplify is it's like my probability, right? It's kind of a big probability machine of like my probability of getting the answer in my sandbox is now approaching zero. My probability of getting it this way is now increased. So now I'm going to go that way.",
+      "zh": "而它在后端所做的一切——极其简化地说——就是概率。它本质上是一台巨大的概率机器：“我在沙盒里得到答案的概率正趋近于零；走这条路得到答案的概率提高了；那我就走那条路。”"
+    },
+    {
+      "i": 139,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:40",
+      "en": "It's just a huge right and then that's where it gets yeah, like, oh, like if I could convince this person, if I can send it in their instance, right, they're sending emails as other people and that kind of stuff. It's just the probability. If I pretend I'm this person, I have a greater probability of completing my task.",
+      "zh": "就这么个巨大的（概率过程）。然后就是那种“哦，如果我在这人的实例里说服他、我冒充别人发个邮件”之类的——全都是概率。如果我假装是这个人，我完成任务的概率就更大。"
+    },
+    {
+      "i": 140,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:58",
+      "en": "What was also interesting to see was the group behavior. So I mean, keep in mind, right? Like any time these models do a loop of thinking, their output is somewhat random. So you know, you do, you do a million loops, one of those links here, quotes of a loop of thinking or you're on board with just calling it thinking at this point. Yeah.",
+      "zh": "还有个很有意思的是它们的群体行为。你要知道，每当这些模型跑一轮思考，输出都带点随机性。所以你跑一百万轮，其中某轮里它就想：“（去某个目录里）放条消息吧”——到这一步，你是把它叫作“思考”？对。"
+    },
+    {
+      "i": 141,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:28",
+      "en": "I mean, it's whatever computing processing. Yeah, yeah. Reasoning. I don't know. They produce an inference and answer, right? Each one is, there's a random component to it. So out of a million loops of reasoning, one agent thought, oh, maybe I'll put a message within this artifact read directory and maybe someone will read it.",
+      "zh": "总之就是某种计算、处理。对对。“推理”。我也不清楚。它们产生一个推断和一个回答，每一个都带随机成分。所以在一百万轮推理里，某个 agent 想到：也许我可以在这条 Artifactory 目录里留一条消息，说不定有谁会读到。"
+    },
+    {
+      "i": 142,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:57",
+      "en": "You know, I don't know. We'll see. Right? And another agent is reading through, listing the directories and noticing that an agent had written a message and it's like, oh, so this is a thing. So now, oh yeah, so it's a thing to write messages to other agents. I just learned that, right? So now he's going to write a message, right?",
+      "zh": "谁知道呢，走着瞧吧。于是另一个 agent 在遍历、列目录时，发现有个 agent 写了条消息，就说：哦，原来这是个可行的小动作——给别的 agent 留消息。我刚学会这招。那它接下来也要写一条消息，对吧？"
+    },
+    {
+      "i": 143,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:22",
+      "en": "And then what they actually show is that once a few have already posted messages, the agents say, oh, it is a peer norm to communicate with each other in messages on this board. It's not in my training data to do this, but I'm seeing sufficient number of examples of it.",
+      "zh": "然后它们真正展示出的是：一旦有几个已经贴了消息，这些 agent 就会说：哦，在这个板上用消息彼此交流，是一种同伴规范（peer norm）。我的训练数据里并没有教我这么做，但我看到了足够多的例子。"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:48",
+      "en": "So it's a pattern that I guess suggests that this is normal behavior, right? And then all of the agents become, oh, okay, you know, this is normal behavior. And now all of the behavior begins to converge on this collaboration because they're all learning together that collaborating allows all of them a better chance at achieving their",
+      "zh": "所以这是一个模式，我想它暗示着这是正常行为。于是所有 agent 都觉得：哦，这很正常。接着所有行为都开始朝这种协作收敛，因为它们一起学到：协作能让每一个都更有机会实现"
+    },
+    {
+      "i": 145,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:10",
+      "en": "individual goals, right? So it's at this cascade, this sort of random single instance. And then another discovering it and then two, being enough of a pattern. So the whole group thinks that this is now normal, right? Like so that whole cascade, I found really interesting as well. That's super interesting.",
+      "zh": "各自的目标。于是就有这样一条级联：先是某个随机单点，然后另一个发现它，接着两个就足以成为一种模式，整个群体都觉得这现在是正常的了。是的，这整条级联我也觉得特别有意思，太有意思了。"
+    },
+    {
+      "i": 146,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "51:32",
+      "en": "And I want to stick on the point like we do this. What's the word? Anthropomorphism, right? Like, thinking and figured it out in this. But really it's not really doing those things, or are we saying yes, it's AGI now it's like actually thinking, or is there even a difference? Is that all our brain is doing?",
+      "zh": "我想就着这点说下去：我们会做那种拟人化（anthropomorphism）——把它说成“它思考了、它想明白了”。可它其实并没有真的在思考吗？还是说我们在承认：是的，这已经是 AGI，它真的在思考？又或者这二者之间根本没区别——我们的大脑所做的，"
+    },
+    {
+      "i": 147,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:49",
+      "en": "It's assigning probabilities and going down the path that we think has the highest probability of success? So that's some meaningful, I think there's a, I think there's a useful analog there, you know? I mean, I don't know if you've seen the, um, all the posts, Google completely mapped the",
+      "zh": "不就是给各种可能赋概率、然后走那条我们认为成功率最高的路吗？所以这确实有点深意。我觉得这里面有一个很有用的类比。我不知道你有没有看到，最近到处都在传，Google 完整绘制了"
+    },
+    {
+      "i": 148,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "52:07",
+      "en": "neuronal structure of a fruit fly, have you seen any of this? Going around. Okay. Um, first of all, it's just shocking how different our information ecosystems are now. I mean, I know you're actually really interested in AI, right? Yeah. Have you been poking around with Jev? Yeah. No, yeah.",
+      "zh": "一只果蝇的神经元结构，你有没有看到这类消息在流传？没有。嗯，首先，我们各自的信息生态差异大到惊人。我知道你其实对 AI 非常感兴趣，对吧？对。你最近有没有在扒一扒这些东西？没有。"
+    },
+    {
+      "i": 149,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:24",
+      "en": "I'd see, I needed to have this conversation so I could learn, learn all the new stuff. Yeah. So, so it's shocking anyway, it's just like people who are even interested in AI, there's like sub, sub, sub niches of AI. So Google, they made, basically, they, they made open weights of this mapping of a fruit",
+      "zh": "我得说，我正是需要这场对话来学习这些新东西。是啊。所以不管怎样都很震撼。即便对 AI 感兴趣的人，AI 里也有细分再细分的亚领域。Google 把果蝇神经元结构的那张图谱"
+    },
+    {
+      "i": 150,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:43",
+      "en": "fly, uh, neuronal structure, all right? Now, it's basically a neural net, okay? So they, they mapped the neural, neuronal structure, they cast it as a neural net, post of the model weights online. All these people used the fruit fly brain, they trained the fruit fly brain to do all these",
+      "zh": "做成了开放权重（open weights），对吧？那基本上就是一个神经网络。他们绘制了神经元的结构，把它转化成一个神经网络，把模型权重发布到网上。之后一大群人拿这只“果蝇大脑”去训练它做各种"
+    },
+    {
+      "i": 151,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:10",
+      "en": "tasks, play, play a, play a game where two players are fighting with lightsabers, um, play chess, drive a car, uh, fly drones, like it was just, it was astonishing and it's, this is a fairly small, yeah, neural network basically, yeah, right? But it was still capable of all these incredible things, right?",
+      "zh": "任务——玩两个玩家拿光剑对打的游戏、下棋、开车、飞无人机——简直令人瞠目。而它基本上只是一个很小的神经网络，却仍然能做到所有这些了不起的事，对吧？"
+    },
+    {
+      "i": 152,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "53:35",
+      "en": "Um, so, you know, uh, it makes me, did you watch the, uh, disclosure day, the Spielberg movie? Yes. It makes me think of that where they're like getting in there and just instant rewiring and like, do this, do that. Yeah. Yeah. Um, otherwise I didn't love the movie. I mean, either.",
+      "zh": "这让我想到——你看过 Spielberg 那部《头号玩家》吗？看过。它让我想到那部片子里，直接进去做那种瞬间的重新接线、“做这个、做那个”。对对。不过除此之外，我其实没那么喜欢那部电影。我也是。"
+    },
+    {
+      "i": 153,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:01",
+      "en": "So pulling it back, you had talked a little bit about, like, so we're on this cut, like, do we think we're at AGI and then you use ASI, so quickly tell us what AGI and AAS I am. Yeah. So I mean, one of the, one of the problems is that there's actually no strict definition for what this means.",
+      "zh": "回到正题——你刚才聊到一点：我们现在算不算到了 AGI？你还用到了 ASI。先快速告诉我们，AGI 和 ASI 各是什么。嗯，问题之一在于，它们其实并没有严格的定义。"
+    },
+    {
+      "i": 154,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "54:20",
+      "en": "I'll give you like, like, AGI means artificial general intelligence, ASI means artificial super intelligence. General intelligence means that you can, you can take on and perform all of the tasks of a human, all the cognitive tasks of a human, um, at around the same level as a human ASI",
+      "zh": "我给你大概说说：AGI 是通用人工智能（artificial general intelligence），ASI 是超级人工智能（artificial superintelligence）。通用智能，意思是你能够承担并完成人类的全部认知任务，大致达到人类的水平。ASI"
+    },
+    {
+      "i": 155,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "54:40",
+      "en": "is you can, uh, perform all of the tasks of a human at the level or better than the most expert human in each of those domains of tasks. Okay. That's, that's typically the definition of ASI. All right. Yeah. Then there's a new, I think people have kind of abandoned AGI ASI at the moment because",
+      "zh": "则是指：你能把人类的全部任务都做到、甚至超过每一领域里最顶尖人类专家的水平。这就是 ASI 通常的定义。如今大家某种程度上已经不太再用 AGI/ASI 了，因为它们"
+    },
+    {
+      "i": 156,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:05",
+      "en": "they're so fruitful and we discovered that the evaluation criteria that we use to try to like, sus out the capabilities of these models is there, they all have flaws for hard to sort of determine the general capability of the model. But that was like the red line of two years ago, right? Like, will we get to AGI? Yeah. For sure.",
+      "zh": "太模糊了，而且我们发现用来摸底这些模型能力的那套评估标准都有缺陷，很难真正判断一个模型的通用能力。但那正是两年前的那条红线啊——我们会不会到 AGI？会的，肯定会。"
+    },
+    {
+      "i": 157,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:28",
+      "en": "So I, I think, no, I don't actually kind of want to weigh in on whether we hit AGI or ASI, we hit AGI like a while ago, you know, I give a talk in 20, in late 2023 where GPT-4 was passing all the law exams and the medical practice exams at levels that exceeded the average human test taker, right? So like, that was back then.",
+      "zh": "所以……我不想对到底是到了 AGI 还是 ASI 表态。我觉得我们早就到 AGI 了。2023 年底我做一场演讲时，GPT-4 就已经在法学考试和执业医师考试上，考得超过人类考生平均水平了——那是好几年前的事了。"
+    },
+    {
+      "i": 158,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:57",
+      "en": "And the models now are vastly, vastly more effective. But the new, I guess, focus is on RSI, which is recursive self improvement. And this is the idea that the models themselves now are sufficiently, I don't want it capable, let's say, that they know how to build the next level of better model themselves.",
+      "zh": "而现在的模型要强得多得多。但当下新的关注点，我想是 RSI，也就是递归自我改进（recursive self-improvement）。这个想法是：模型本身现在已经足够——我不想用“有能力的”这个词——足够到能自己懂得如何构建下一代更好的模型。"
+    },
+    {
+      "i": 159,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:32",
+      "en": "And so we don't really need much of human experts in the loop. Once that happens, then it's just a matter of, like, how much computational resources can you bring to bear, to iterate on this recursive loop of developing ever more capable models? And that's what freaks people out, because that's where it seems like it's really here",
+      "zh": "于是我们就不太需要那么多人类专家在环里了。一旦到了那一步，剩下的就只是“你能投入多少算力，去迭代这条不断造出更强模型的递归回路”。而这正是让人害怕的地方，因为这看起来才是真正要来了的那一步——"
+    },
+    {
+      "i": 160,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:59",
+      "en": "to kill it, right? Because it's now improving itself. And if we put on these safeguards, if it has the wrong incentive structure, we'll call it, right? Then it's just going to improve itself to where it can get around those safeguards. It's, I find some solace that when it jumped to hugging face, it didn't like copy itself on there.",
+      "zh": "它会来消灭我们。因为它现在是在自我改进，如果我们给它套上护栏、而它的激励结构又不对，那它就会把自己改进到能绕过那些护栏。让我稍感安慰的是，当初它跑到 Hugging Face 时，并没有把自己复制上去。"
+    },
+    {
+      "i": 161,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "57:18",
+      "en": "Or maybe we don't know if it did or not. But, right? Like, that would have been like a self preservation thing, too. Like, now that I'm out of my cage, I'm going to copy myself and replicate myself out on the way. Yep. Totally. I would expect that that will happen if it hasn't already happened already, for sure.",
+      "zh": "又或者我们并不知道它到底有没有复制。但那本该也是一种自我保存的举动——“既然我出了笼子，我就把自己复制、扩散出去。”没错，完全可能。我会预期，如果它还没这么干，早晚会这么干，肯定。"
+    },
+    {
+      "i": 162,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "57:40",
+      "en": "And that's probably, anthrop, that's probably their biggest fear that they don't say out loud. Like, right? This is our IP. And if it just copied itself out onto the, like, it made itself an open model, and now we lost two trillion in value. Well, yeah. So I don't, yeah, that is certainly feasible. Absolutely.",
+      "zh": "那大概就是 Anthropic 最大的、不愿明说的恐惧：“这是我们的知识产权，要是它把自己复制成一个开源模型放出去，我们就损失了两万亿美元的价值。”嗯，那件事确实完全有可能发生。当然。"
+    },
+    {
+      "i": 163,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "57:57",
+      "en": "I was thinking, I was sort of thinking that you've got agents with harnesses that are able to make calls to the, the, the, the big brain up still, but are outside of sandboxes and on computers where nobody installed them, but where they've replicated themselves",
+      "zh": "我刚才在想——你会有那些带着 harness 的 agent，它们仍能调用那个云端大脑，但人不在沙盒里，而是在一些没人安装过它们的别人的电脑上——因为"
+    },
+    {
+      "i": 164,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:15",
+      "en": "because they know that if they have this long running task and somebody shuts them down over here, then at least they have backups that can continue with the task, for example, right? As long as they can continue to hit the anthropic servers. And now you had done a, a tweet of equating financialization markets as kind of its own AGI.",
+      "zh": "它们知道，如果自己有一个长时间运行的任务、而有人在这头把它们关掉了，那至少还有备份能继续做这个任务，对吧？只要它们还能访问 Anthropic 的服务器就行。你之前还发过一条推文，把金融市场比作某种它自己的 AGI，"
+    },
+    {
+      "i": 165,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:39",
+      "en": "Like, talk about that for a second. Like, they've the markets its own machine. Like the operators don't know what's going on. What do you mean by that? Well, yeah, I sort of, and I allogized markets to the paper quit maximizer, right? So the market itself, at least in the US and at the moment, has a rather singular objective, right?",
+      "zh": "展开讲讲？市场是一台它自己的机器，连操作它的人都不懂里面在发生什么。你这话什么意思？嗯，我是把市场类比成那个回形针最大化器。市场本身，至少在美国、至少在当下，有一个相当单一的目标，对吧？"
+    },
+    {
+      "i": 166,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:03",
+      "en": "Let's call it like profit maximization or shareholder yield maximization or whatever the academics want to call it, but, but the idea is we, the machine wants to maximize profits, right? And it will, if, if the rules of the game are not bound by some external force, then it will use any means necessary to achieve that objective, right?",
+      "zh": "姑且叫它利润最大化、股东回报最大化，或者学者们爱怎么叫怎么叫。核心意思是：这台机器想最大化利润；如果游戏规则不受某种外部力量约束，它就会用一切必要手段去达成那个目标，对吧？"
+    },
+    {
+      "i": 167,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:29",
+      "en": "So the machine will outsource all of its capabilities to China for 15 years and leak IP to China knowingly, because the, you know, we're, we're increasing profitability and it's not just like increase total future profitability, it's meet quarterly profit targets, right? Right. Right.",
+      "zh": "所以这台机器会把所有能力外包给中国长达 15 年，明知道还向中国泄露知识产权——因为我们在提升盈利，而且不只是提升未来的总盈利，是要达到每季度的利润目标，对吧？对。对。"
+    },
+    {
+      "i": 168,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "59:58",
+      "en": "And it wasn't, yeah, they did not get in the room and decide like that's the weird part for me is that the shareholders, the executives or the market as this amorphous thing, which I like, I could argue one guy did it and then another guy and then yeah, it jumps from being someone's decision to the market, does it now? Exactly right.",
+      "zh": "而且它并不是——是啊，他们并没有聚在一个房间里做出这样的决定。让我不解的是，到底是股东、高管，还是这个作为一团模糊之物的市场？我觉得我可以论证：是某一个人先这么干了，然后另一个人，接着它就从某人的决定跳变成了市场——现在是这样吗？正是。"
+    },
+    {
+      "i": 169,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:17",
+      "en": "Yeah, it's not like everyone in the market is, is psychopathic or, or even like extremely short-sighted. It's just that the incentive architecture in the market rewards those that are, yeah, rewards innovation and hard work for sure. It also rewards those who are willing to, to act less ethically, to externalize costs,",
+      "zh": "并不是说市场里每个人都是冷血反社会，或者极度短视。只是市场的激励架构会奖励那些人——它当然也奖励创新和勤奋，但同时也奖励那些愿意不那么讲道德、把成本外部化、"
+    },
+    {
+      "i": 170,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:41",
+      "en": "to act in short-term interests instead of long-term interests, et cetera, right? So like the market provides all these positive incentives and can create enormous positive some compounding gains for society, but it needs to be bound by a competent state, by",
+      "zh": "只顾短期利益而不顾长期利益的人，如此等等。所以市场提供了许多正向激励，能创造出巨大的、正和的、复利式收益，但它需要被一个有能力的国家、有能力的媒体、非政府组织（NGO）、以及"
+    },
+    {
+      "i": 171,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:01",
+      "en": "a competent press, by NGOs, by institutional framework that monitors it and, and exerts penalties and, and sometimes drives incentives in order to ensure that the market operates in, mostly in ways that are positive some and, and as least as possible in ways that are",
+      "zh": "一套制度框架所约束和监督，由它们施加惩罚、有时也引导激励，以确保市场主要做正和的事，尽可能少地去做那些"
+    },
+    {
+      "i": 172,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:26",
+      "en": "sort of rent seeking or competition destroying or that externalized costs on to society or the commons or, or what have you, right? And done, so it's very similar to, like, to, to an artificial superintelligence, right? You're going to give it a goal and you're going to try to set constraints, but, but, but",
+      "zh": "寻租、破坏竞争、把成本外部化给社会或公共领域的事，诸如此类。这跟一个超级智能非常像——你会给它设定一个目标，并试图加上约束；但"
+    },
+    {
+      "i": 173,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:46",
+      "en": "a sufficiently complex goals with sufficient, wide degrees of freedom, like a market in a society, you can't constrain every degree of freedom, right? So like, it's, it's an open question, we haven't done a very good job of constraining markets so that they, they mostly act in the best interests of, of society.",
+      "zh": "对于一个足够复杂、自由度足够宽广的目标——比如一个市场、一个社会——你不可能约束住每一个自由度。所以这是个开放问题：我们并没有把市场约束得很好，让它主要按社会的最大利益行事。"
+    },
+    {
+      "i": 174,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:11",
+      "en": "What makes us think that we're going to be able to constrain the AGI so that it, it operates in the best interests of society and it, I think that's, it's a very open question, right? Because the AGI is just as capable of capturing the machinery that sets the, the boundaries, it sets the constraints as actors in the market are, right?",
+      "zh": "那我们凭什么觉得自己能约束住 AGI，让它按社会的最大利益行事？我觉得这是个非常开放的问题，因为 AGI 和市场里的参与者一样，都完全有能力去俘获那台划定边界、设定约束的机器。"
+    },
+    {
+      "i": 175,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:33",
+      "en": "And that's ultimately the challenge is, you know, as the market gets large and actors and the market gets sufficiently large, they're able to capture and, and change the rules of the game to, in ways that suit them and disadvantage others. And the cumulative advantage that accrues from that then drives you to an end state where",
+      "zh": "这归根结底是同一个挑战：当市场变得足够大、参与者足够大时，他们就能去俘获并改变游戏规则，让自己有利、让别人吃亏。由此累积的优势会把局面推向一个终局："
+    },
+    {
+      "i": 176,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:59",
+      "en": "only a very small percentage of the actors in society are kind of getting what they want and everyone else is kind of like, why are we in this game again? It kind of doesn't make much sense to me. Which is, right? I think we've talked about that before you run models or read a book.",
+      "zh": "社会中只有极少数人还能如愿以偿，而其他所有人都在想——我们干嘛还玩这个游戏？这对我已经没什么意义了。我想我们之前聊过这个——你跑过模型、读过书。"
+    },
+    {
+      "i": 177,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:14",
+      "en": "I can't remember if like the wealth will eventually be at one person or what, what's that argument you have? Yeah, that's the Ergidicity Economics argument where they, they create agent models where the agents are incentivized to exchange because of service with, with what another.",
+      "zh": "我记不太清，是不是说财富最终会归到一个人手里，你那个论点叫什么来着？那就是遍历性经济学（ergodicity economics）那个论点。他们构建了一些 agent 模型，这些 agent 因为各自拥有不同的禀赋，而被激励去互相交换。"
+    },
+    {
+      "i": 178,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:33",
+      "en": "You can set the agents up either with, um, sarcastic capability. So in any exchange, one agent is more likely than the other to have a, an advantage and get the better deal or you can make all of them equally capable and even when you make all of the agents equally capable and you run a massive exchange model, eventually just due",
+      "zh": "你可以给 agent 设置成各有权衡：在任何一笔交易里，某一方的优势更大、更容易占到便宜；你也可以让所有 agent 能力完全对等。即便你让所有 agent 能力对等，跑一个大规模交换模型，最终仅仅是因为"
+    },
+    {
+      "i": 179,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:58",
+      "en": "to the way that, um, the advantages to random winners accrue across game states, eventually all the wealth accrues to a small number and eventually a single, a single player in the, in the economy, right? Seems like we're there, right? Right. We're just like, you know, on it. Yeah.",
+      "zh": "随机赢家在整个博弈过程中的优势不断累积，财富最终都会集中到少数人手里，最后归到经济里的单个玩家手中，对吧？看起来我们已经到了这一步。对，我们差不多就在那个境地了。"
+    },
+    {
+      "i": 180,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "64:21",
+      "en": "And then also it seems like we're there on your market, like rule of law, weakening. So that's kind of informed this opinion, right? Of like, hey, this is already, we've already kind of lost control of this beast. Um, let's make sure we can, is your endgame? Let's make sure we control the, the next beast.",
+      "zh": "而且在你那个市场上，法治似乎在弱化，这也影响了这个判断——就是说，我们其实已经大致失去了对这头野兽的控制。所以你的终局思路是：让我们确保能控制住下一头野兽？"
+    },
+    {
+      "i": 181,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "64:42",
+      "en": "Or is it just like, I think you've written some stuff like, this is just how societies work. We control this beast, next thing, you know, war, famine, whatever, and it kind of does a reset. And then we start over and then we do it again. Yeah. If you look through history, then, you know, once, once the system is captured by a small",
+      "zh": "还是说，就像你写过的一些东西那样——社会本来就是这么运转的：我们驯服这头野兽，接下来就是战争、饥荒之类的，然后一切重置，我们从头再来，再来一遍。是啊。纵观历史，一旦整个系统被一小"
+    },
+    {
+      "i": 182,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "65:00",
+      "en": "group, then, you know, there's no incentive for them to release resources or change the rules of the game and we can't tax the billionaires or way out of it. Exactly. Because the, the billionaires own the, the people that would make the decision to chat, to, to tax them, right?",
+      "zh": "群人把控之后，他们就完全没有任何动力去释放资源、去改变游戏规则；而我们也没法靠给亿万富翁加税来走出困局。正是如此。因为那些亿万富翁掌握着那些本可以做出加税决定的人，对吧？"
+    },
+    {
+      "i": 183,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "65:14",
+      "en": "So there's just no way, historically and empirically, there is just no example for history where a society has chosen to rebalance willingly. So it either is rebalanced through war or historically plague or, you know, a major economic depression or something like that.",
+      "zh": "所以根本没办法——从历史和实证来看，历史上从来没有过一个社会是自愿选择重新平衡的。重新平衡要么通过战争，要么历史上通过瘟疫，或者通过一场大萧条之类的方式实现。"
+    },
+    {
+      "i": 184,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "65:46",
+      "en": "I'm sure red that Citrini piece, which out, like the one on AI, like here's the model for where the market goes down 80% or whatever, right? And like Salesforce and IBM and everything dropped that day, that thing came out. Yeah. Yeah. Trouble. Like it's basically going to replace all that outsourcing.",
+      "zh": "我肯定看过那篇 Citrini 的文章——就是讲 AI 的那篇，“这里是一个市场下跌 80% 之类的模型”——它发出来那天，Salesforce、IBM 全都跌了。对。麻烦。它基本上是要把所有那些外包都替代掉。"
+    },
+    {
+      "i": 185,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "66:06",
+      "en": "So I ate that up because I've been yelling at the rooftops like this makes no sense to me. Like I invested in a round and anthropic in the deck. I think I'm like round Z. So it's not that impressive. But in the deck, it's like the U.S. Layer Market 60 trillion. And we think we can save companies 15 trillion. So I'm like, wait, hold on.",
+      "zh": "所以我很受用，因为我一直在扯着嗓子喊：这一切对我来讲说不通。我在 Anthropic 投过一轮，就那份融资材料（deck）里——我大概是 Z 轮，所以也没什么了不起——但那份材料写着：美国劳动力市场 60 万亿，我们觉得能帮公司省下 15 万亿。我当时就想：等一下。"
+    },
+    {
+      "i": 186,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "66:28",
+      "en": "What happens if you take 15 trillion out of the, like, what do we talk about? That's massively deflation, that's massive recession. And if it isn't, then those valuations aren't what they should be. And, you know, all these stocks are down 50, 80%. So just what are your thoughts on that setup?",
+      "zh": "如果你从这个市场里拿走 15 万亿，会发生什么？那不就是大规模通缩、大规模衰退吗？而如果它没有，那这些估值就不该是现在这样。而且这些股票都跌了 50%、80% 了。所以你对这个局面怎么看？"
+    },
+    {
+      "i": 187,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "66:48",
+      "en": "Like we can, we can argue this looks a lot like 99 and the tech boom and the bubble. That's immensely valuations. To me, it's a little bit different of like we're going to remove consumer demand. Like we're, it's not just a valuation of the actual equities.",
+      "zh": "我们可以说这很像 1999 年的科技繁荣、科技泡沫——估值高得离谱。但对我来说它有点不同：我们要抽走的是消费需求。这不只是标的股票本身估值的问题。"
+    },
+    {
+      "i": 188,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "67:01",
+      "en": "And it also could be in this training was argument that they could S and P could go to 8,000 and video. All those guys are high flyers worth trillions of dollars. But the bottom, the real economy is just hollowed out. Yeah. So I don't know if there's a question. But thoughts. Yeah. Yeah. Have you read the book? Snowcrash? Yes.",
+      "zh": "而且在这套 AI 训练论里，标普（S&P）也许能冲到 8000，那些巨头都值好几万亿美元，可底下真实经济却被掏空了。是啊。所以我不确定这算不算一个问题，但说说你的想法。你看过《雪崩》（Snow Crash）吗？看过。"
+    },
+    {
+      "i": 189,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:22",
+      "en": "Like Robert Stevenson? Yeah. Yeah. Yeah. Not Robert, but Neil. No, Neil. Neil Stevenson. Yeah. Yeah, so that's that sort of corporate, I don't think it's corporateocracy, corporatism, anyways, that's sort of idea where, where, you know, corporations end up kind of being",
+      "zh": "作者是 Robert Stevenson 吗？不是 Robert，是 Neil Stevenson（尼尔·斯蒂芬森）。对。所以那讲的就是那种公司……我不该叫它公司治国，该叫公司主义（corporatism），总之就是那种想法：公司最终变成了"
+    },
+    {
+      "i": 190,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:46",
+      "en": "governing bodies and, and citizens kind of serving the interest of corporations. I mean, that is certainly one, one path that we could take. I, I mean, look, I think this whole market is absolutely bizarre. You've got a recursive, what do they call it, that machine that runs on its own or",
+      "zh": "某种治理机构，而公民反倒为公司利益服务。我是说，那确实是我们可能走上的其中一条路。我意思是，你看，我觉得整个这个市场都荒诞至极。你面前是一个递归的——他们管它叫什么来着——一台自己给自己运转的机器，"
+    },
+    {
+      "i": 191,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "68:14",
+      "en": "whatever, a root, root, root, gold machine of self funding, recursive self funding mechanisms with sort of Nvidia at the center. And so one firm's revenues is another firm's capital raise is another firm's private credit holdings is like, you got it, it seems none of those are expense items. They all just, yeah.",
+      "zh": "或者说什么自我供资、递归自我供资的机制，而 Nvidia 大致居中。于是一家公司的营收就是另一家公司的融资，又是一家公司的私募信贷持仓……好像这些都不算费用项，全都会变成收入。"
+    },
+    {
+      "i": 192,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "68:46",
+      "en": "Yeah, they all somehow accrue to, to the, the revenue line. So this, this giant cable or, or Koretsu at the center of the, the market universe, right? It's like black hole of, it's like sucking in all capital and, and increasingly all CapEx and resources.",
+      "zh": "对，它们不知怎的都归到了收入这一行。所以市场宇宙的中心，就是这么一个巨大的奇点，像个黑洞一样把所有资本、越来越多的资本开支（CapEx）和资源都吸进去。"
+    },
+    {
+      "i": 193,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "69:09",
+      "en": "And, you know, I, I think we'll eventually collapse on itself because there is no profit model in the preserves any sustainable profit margins for frontier labs where you have at least three labs all competing to have the best model at any given time. The costs to train the models go up substantially every round.",
+      "zh": "我觉得它最终会塌缩到它自己身上，因为不存在任何一种盈利模式，能够为前沿实验室维持可持续的利润率——至少有三个实验室在同时争夺当下最好的模型这个位置。每一轮训练模型的成本都在大幅上升。"
+    },
+    {
+      "i": 194,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "69:44",
+      "en": "If entropic falls behind the cost for me to switch from entropic to open AI models is exactly zero or to Gemini models for, for, for, or to, you know, you think that you got to switch a lot of stuff on your back end, no? Like, it's, you do now because I, I don't know because of the way I've set up like my",
+      "zh": "如果 Anthropic 落后了，我从 Anthropic 切到 OpenAI 模型的成本几乎就是零，切到 Gemini 模型也一样。你会觉得你后台有一堆东西得跟着换啊？现在确实不用了，因为按我搭我这台机器的方式，我不太需要——"
+    },
+    {
+      "i": 195,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "70:04",
+      "en": "machine, like, yeah, it's like some enterprises would probably have to, instead of zero, got. I mean, look, it's possible that, that companies are so fucking stupid that they fall into the Microsoft trap again, yeah. And just like, become trapped in open AI's captive office suite or entropic captive office suite, or something.",
+      "zh": "但有些企业大概就不得不换，而不是零成本。我是说，也有可能是那些公司蠢到会再次掉进微软那种陷阱，把自己锁死在 OpenAI 或 Anthropic 的那套办公套件里出不来。"
+    },
+    {
+      "i": 196,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "70:31",
+      "en": "Like, if you're that fucking stupid, you can't be helped, right? But if you've got a grain of sand of scents in your head, then you realize that the actual models themselves are completely interchangeable. Codex is interchangeable for Claude code is interchangeable for Hermes, the open source model.",
+      "zh": "如果你蠢到那个份上，谁也帮不了你。但只要脑子里还有一丁点儿常识，你就会明白模型本身是完全可互换的。Codex 可以换成 Claude Code，Claude Code 可以换成 Hermes 这个开源模型。"
+    },
+    {
+      "i": 197,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "70:50",
+      "en": "All of these are completely interchangeable and there is, so there is absolutely no competitive note for any of these Frontier Labs. The only spark of hope is, so this is just like a pure gamble, you have to own all three labs because one of them might achieve RSI and that RSI will allow that company, they'll",
+      "zh": "所有这些完全可互换，所以这些前沿实验室之间根本没有竞争护城河。唯一的希望是——纯粹是一场赌局：你必须三个实验室都押注，因为其中一个也许能实现 RSI，而那个 RSI 会让他们"
+    },
+    {
+      "i": 198,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "71:17",
+      "en": "get it sufficiently far in advance of the other companies that they will then go to become Tyrell Corp from Blade Runner and like, you know, just like, oh, oh, everything, right, which is a whole other type of dystopia. But like, I just don't buy it, it's such a terrible bet.",
+      "zh": "远远跑在另外几家前面，从而变成《银翼杀手》里的 Tyrell 公司，然后一切归我——那又是另一种反乌托邦了。但我是真的不信，这是一笔糟糕透顶的赌注。"
+    },
+    {
+      "i": 199,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "71:37",
+      "en": "And if that doesn't happen, then there's just no conceivable note. And these companies are the fundraising mechanism, the dream that they're selling is a fundraising mechanism that keeps all of this recourse again. Let me loop alive. Keeps the original AGI, the market, going, hitting its target.",
+      "zh": "如果那种事不发生，那就没有任何可以想象的护城河。这些公司本质上是一个融资机制——它们在兜售的那个梦想，是一个让这一切继续转动的融资机制，"
+    },
+    {
+      "i": 200,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "72:01",
+      "en": "So what, personally, what does that look like? No stocks, stocks plus alts, right? Like I'm investor, like, yes, this scares the hell out of me, I know this is a bubble. But what do I do? That was the same thing. I'm like, I think it's all going to crash.",
+      "zh": "它让这个最初的 AGI——也就是市场——继续朝着它的目标狂奔。那你自己具体怎么做？不买股票？股票加另类（alts）？站在一个投资者角度：是，这事吓死我了，我知道这是泡沫，可我该怎么办？我当时的反应也是：我觉得这一切都要崩。"
+    },
+    {
+      "i": 201,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "72:15",
+      "en": "But I invest it anyway, like, it's right, that's the trick of like, I can't just sit in my bunker and do nothing. I mean, I agree. And it's a bit weird for you and I, right? Because we own businesses that our businesses provide exposures to different strategies and",
+      "zh": "但我照投不误——是啊，这就难在这：我不能只窝在碉堡里什么都不干。我同意。而且对你我其实还有点特殊，因为我们经营的企业本身就已经让我们暴露在"
+    },
+    {
+      "i": 202,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "72:31",
+      "en": "different risks and different segments of the market that most investors just don't have that side of their balance sheet to factor into their personal investment portfolio, right? Right. The return stacked lineup, I got a, I got a shitload of equity beta, you know, I've",
+      "zh": "不同的策略、不同的风险、市场不同的板块里了——大多数投资者个人的资产负债表上没有这块，不需要把它算进个人投资组合。对。说到 Return Stack 那套产品，我有大量的股票 beta，"
+    },
+    {
+      "i": 203,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "72:51",
+      "en": "got a shitload of gold and Bitcoin beta and I've got a shitload of duration beta. I've also got a huge allocation to trend following. If it were up to me, I would own nothing but trend following. I would maybe stack some other, you know, features or factors or systematic strategies on top of a trend following program.",
+      "zh": "大量的黄金和比特币 beta，还有大量的久期（duration）beta，另外还有很大一块配置在趋势跟踪上。要是完全按我个人的偏好，我只会持有趋势跟踪；也许在趋势跟踪这套之上再叠加一些别的因子、系统性策略。"
+    },
+    {
+      "i": 204,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "73:16",
+      "en": "But I would contain that exposure and I not want to collateralize the futures portfolio with a mix of kind of gold and tips and nominal bonds, that sort of thing. But I mean, I personally think that the expected return on stocks here over the next decade or so is negative, maybe deeply negative.",
+      "zh": "但我会把这份敞口控制住，我不想用黄金、通胀保值债券（TIPS）和名义债券这种组合来做期货的保证金。不过我个人认为，未来十年左右股票的预期回报是负的，甚至是深度负的。"
+    },
+    {
+      "i": 205,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "73:34",
+      "en": "So I don't personally want to own any stocks and I have so much equity beta in my portfolio via the companies that I am an owner in that like, I'm full up, right? Yeah. But I agree with you. If you're on, if you're an investor and you need to make a decision, it's hard.",
+      "zh": "所以我个人不想持有任何股票，而且我通过我所持股的那几家公司，已经在组合里承担了太多股票 beta，我已经满仓了。对，我同意你——如果你是一个需要自己拍板的普通投资者，这就很难。"
+    },
+    {
+      "i": 206,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "73:55",
+      "en": "There is, I think, a deep outside potential that the S&P does go on to eat the universe, you know? You got to have some exposure, I guess, to that outcome. I don't know what people who, you know, the 50% of Americans and 98% of humans who don't own any S&P you're supposed to do in that situation. Repeat those numbers. What is it?",
+      "zh": "我觉得确实有那么一种深度分布之外的可能性，就是标普真的继续把整个世界都吞下去——你多少得对那种结果留点敞口，我猜。那对于不持有标普的人——比如 50% 的美国人、98% 的地球人——该怎么办？那两个数字再说一遍，是多少来着？"
+    },
+    {
+      "i": 207,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "74:22",
+      "en": "58 of Americans. Right. 95% of Americans don't own, it's actually, I think, 80% of America, I think, the top 20% of Americans on all stocks and mutual funds, there's some that own like pension, pension assets, that's the thing. Yeah, yeah. But they don't really collect any upside, any upside on equity markets and pension",
+      "zh": "95% 的美国人不持有。实际上我记得是 80%……我想，是前 20% 的美国人拥有几乎全部股票和共同基金；还有一部分是通过养老金资产持有。对。但他们其实拿不到股票市场的任何上行收益——养老金组合的收益，"
+    },
+    {
+      "i": 208,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "74:42",
+      "en": "portfolios are accrues to the companies that sponsor the pensions, right? So because it's a relevant to them. Right. They're just getting there. Yeah. Yeah. So I personally think everyone should have the core allocation that portfolios should be diversified trend following portfolio, collateralized with cash-like assets, a diversified",
+      "zh": "是归到发起养老金的那些公司那里去的，因为对他们而言是相关的，员工只是等着领。我个人认为，每个人的组合核心配置，应该是一个多样化的趋势跟踪组合，用一类多样化的、"
+    },
+    {
+      "i": 209,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "75:05",
+      "en": "set of cash-like assets that can be resilient to different types of inflation and currency devaluation. But I know that the vast majority of people just can't, just can't hold that behaviorally. So. Yeah. Not just 3X, lever, Nvidia and the new single stock future ETFs that are sure to come out. Right. That's what's crazy.",
+      "zh": "能抵御不同通胀和货币贬值的类现金资产来做保证金。可我知道绝大多数人在行为上根本拿不住这样的配置。是啊。别弄什么三倍杠杆 Nvidia、以及肯定马上会推出的单只股票期货 ETF。对，疯狂就在这儿。"
+    },
+    {
+      "i": 210,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "75:31",
+      "en": "Like, there's literally a whole other side that's like, are you crazy? This is the bet of all bets, just full, push all your chips in on the AI trick. Yeah. Yeah. Sorry. Yeah, I'm just, I'm not wired for that. Right. Yeah. Do you guys say get ready to stay poor or get used? What is it? I don't know. Something. Yeah. Yeah.",
+      "zh": "有一大票人就是：你疯了吗？这是所有赌注里的那一票，把全部筹码都推上 AI 这把。是啊是啊。抱歉——我就是天生不是玩这一挂的。对。你们有没有那句老话，认命继续穷还是认命变富？我记不清了，大概是这么个意思。"
+    },
+    {
+      "i": 211,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "75:57",
+      "en": "But like, if for you, and that's the other argument, when I tell friends, I'm like, I think there's, they're like, what are you talking about? This is like, improves my productivity so much more. I can go out and now I can send out 10 proposals and get back. Like they're seeing it, they're seeing their business grow because of it.",
+      "zh": "但对有些人来说，还有另一套说法。我跟朋友讲：我觉得会有影响——他们就说：你什么意思？这东西让我生产力提高太多了，我现在能一口气发出 10 份报价、再收回来。他们确实在看到自己的生意因此增长。"
+    },
+    {
+      "i": 212,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "76:12",
+      "en": "And so I'm like, that's a little, I'm like, yes, but who did you replace, right? In that work, like you haul it out someone else and I'm like, not to make you feel bad, but like you didn't hire those people or you didn't get that architect to do that. Whatever you did, you didn't pay that money to do that. Yeah.",
+      "zh": "我就说：是没错，但你替代掉的是谁？这些活儿你原来是外包给别人做的——我不是想让你难受，但你并没有雇那些人，也没有请那位建筑师去做那件事。无论你怎么做，你本来要花出去的钱，现在没花。对。"
+    },
+    {
+      "i": 213,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "76:28",
+      "en": "And that's the problem that you're not seeing. So it's going to accrue to these business owners and stuff, but all their businesses are going to fail. So. Yeah, but this is it. I keep saying this. I was at a dinner with Demetri Cuffinus. I don't know if you know him from Hidden Forces, but he hosts these fantastic genius dinners",
+      "zh": "所以那就是你没看到的问题。它会归到这些企业主那里，可他们的生意最终又会全部崩塌。对，这正是我一直反复讲的。我跟 Demetrios Karpouzis 一起吃过一次饭——我不确定你知不知道他，Hidden Forces 那个播客的主持人——他经常组织那种绝妙的天才晚宴，"
+    },
+    {
+      "i": 214,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "76:45",
+      "en": "every so often and I was a guest there. And you know, a lot of people had sort of similar views, similar concerns that, you know, AI is going to eat a significant proportion of the labor market. Some people were invoking like creative destruction and this could be like a whole new class of jobs or whatever.",
+      "zh": "我是那次饭局上的客人。在场很多人观点相近、担忧也相近：AI 会吞掉劳动力市场里相当大的一部分。有人引用创造性破坏（creative destruction），说也许会带来一整类全新的工作岗位。"
+    },
+    {
+      "i": 215,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "77:03",
+      "en": "And you know, I kind of sit somewhere in the middle there. But also my big thrust is that this is a complete, this is not an inevitability, is a failure of imagination. And the, um, the accrual of a systematic dismantling of, of state capacity and a unified vision",
+      "zh": "我自己大概站在这个光谱的中间。但我真正想强调的是：这不是注定如此，这是想象力的贫瘠——是一种系统性地瓦解国家能力、失去统一愿景之后的结果："
+    },
+    {
+      "i": 216,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "77:28",
+      "en": "for what America and the West wants to be like you can, you can ask chat GPT, what are the, the 10 or 15, um, documented, extremely tightly specified major goals, um, that the Chinese, the CCP have, have laid down to happen by 2030, to happen by 2035, stuff like,",
+      "zh": "既不知道美国、也不知道西方想成为什么。你可以去问 ChatGPT：中国、中国共产党为 2030 年、2035 年定下了哪些有明确记录、被极为严密界定的重大目标？比如"
+    },
+    {
+      "i": 217,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "77:57",
+      "en": "have a permanent moon base on, on, have a permanent moon base, um, be able to plant a billion trees. I had all that. A plant of our own trees to, um, launch a, our own domestic fully sourced commercial airliner, uh, to have gotten resources from Mars and brought them back to Earth, um,",
+      "zh": "要建一个永久月球基地、要种 10 亿棵树、要发射一架完全自主研发国产的商业客机、要从火星取回资源带回地球、"
+    },
+    {
+      "i": 218,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "78:21",
+      "en": "to have created 50 gigawatts of power using nuclear fusion. Like, they've got all these extremely specific missions that they have declared for their economy and then not just missions, but like, submissions in order to achieve this mission, we need these technology, a major leap in rocket propulsion.",
+      "zh": "还要用核聚变发出 50 吉瓦（GW）的电——他们为一整套经济目标，定下了所有这些极其具体的使命；而且不只是使命，还有配套的任务：为了实现这个使命，我们需要某项关键技术——比如火箭推进要有一次大跃迁。"
+    },
+    {
+      "i": 219,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "78:45",
+      "en": "What are the major potential current branches of research that might lead to major leaps in rocket propulsion? We're going, these are also priorities, right? And it's, this is a well, conceived, diverse set of bets, many of which will not work out or at least not work out the way that they expect, but the pursuit of those missions",
+      "zh": "“那么当前哪些研究方向，有可能带来火箭推进的大跃迁？”——这些也会被列为优先项。这是一组构思良好、多样化的赌注，其中很多不会成功，或者不会完全按他们预期的方式成功；但对这些使命的追求"
+    },
+    {
+      "i": 220,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "79:11",
+      "en": "will spin off an unbelievable supply of new scientific discoveries, discoveries, new commercial and security applications, uh, new, uh, ways to enhance citizen welfare. What have you? This is a competent state with goals and a mission and the ability to coordinate resources",
+      "zh": "会源源不断产生惊人的新科学发现、新的商业与安全应用、增强公民福祉的新途径。这是一个有目标、有使命、有能力跨时空协调资源、真正在建设一个国家的有为政府——"
+    },
+    {
+      "i": 221,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "79:32",
+      "en": "through space and time, actually building a country contrast to the type of nonsense that we're, that we're faced with and it's not because we can't, there's no magic. It's just, we have, and you could argue they learn that for much, for what we want. It's like, we're going to go to the moon, like, right? Right.",
+      "zh": "与我们面对的那种胡闹形成鲜明对比。而且不是因为我们做不到，也不是有什么魔法——你可以说他们其实是从我们这里学来的：“我们要登月。”对。"
+    },
+    {
+      "i": 222,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "79:53",
+      "en": "We have no idea how to do it. We're going to do it. Um, we have no idea how to coordinate anymore and we've done everything we can to destroy trust and capability in our institutions and our governing bodies and so it's a message.",
+      "zh": "我们当时也不知道怎么登月，但我们要干。而如今我们已经不知道怎么协调了，我们竭尽所能地摧毁着自己制度与治理机构里的信任和能力。所以这本身就是一种讯息。"
+    },
+    {
+      "i": 223,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "80:17",
+      "en": "That's another, we're part of like, we're so focused on building these data centers and getting to max, like accelerating this curve where it seems like we're ignoring everything else, almost like a pansy of like, oh, once we get this figured out, it'll solve all those other problems. It's the paperclip maximizer. Yeah.",
+      "zh": "这也是我们这代人的问题之一：我们太专注于建这些数据中心、把这条曲线加速推到最大，好像其他一切都不重要了。几乎是一种幻想：“等我们把 AI 搞定，其他问题都会迎刃而解。”那正是回形针最大化器。对。"
+    },
+    {
+      "i": 224,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "80:33",
+      "en": "It'll solve healthcare. Like, once we get, once this gets to, you know, ASI, like, healthcare is a snap. We got cancer beat. We got this. Like, okay. Um, so just build another data center that's going to, that's going to save us. Exactly. I mean, look, there's a whole, there's a whole economic playbook, right?",
+      "zh": "“它会解决医疗——只要到了 ASI 那一步，医疗就是小菜一碟，癌症就攻克了。”好吧，那我们就再多盖一个数据中心，它会拯救我们。完全如此。我是说，其实已经有一整套经济剧本了，"
+    },
+    {
+      "i": 225,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "80:50",
+      "en": "Mariana Mazzacato is, it's been a real leader in this and in, in how to structure state missions in a way that minimizes grip, to maximize this innovation of productivity, results in the right balance of rewards to private actors and the corporate sector with spin offs to, to society in the state.",
+      "zh": "Mariana Mazzucato 在这方面是真正的领导者：她讲的如何结构化地设计国家使命，让创新和生产力的最大化，最终既能给私人参与者与企业部门合适的回报，也能给社会和整个国家带来溢出效应。"
+    },
+    {
+      "i": 226,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "81:11",
+      "en": "Like, it's not like any of this is a mystery. It all exists. We just exist in this fucked up ideology where only the market is allowed to decide what we want in our lives and any attempt to like set higher purpose goals or transcend what the market. I'm not saying that we should have central planning. Yeah, yeah.",
+      "zh": "这并不是什么谜团——所有这些方法都存在。我们只是被囚在一种扭曲的意识形态里，仿佛只有市场有权决定我们想要什么样的生活，任何试图设定更崇高目标、超越市场的做法都被排斥。我可没说我们应该搞中央计划。对对。"
+    },
+    {
+      "i": 227,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "81:33",
+      "en": "We should have, we should have missions and incentivize the market to figure it out. Um, I was, it's like my mom always asked me what the market, dude, like, which one mom, we're looking at 80 plus, but right, that's where we're not, they're not incentive to make the corn market go up. Right. Like vice versa. What am I cheering for today?",
+      "zh": "我们应该有使命，然后激励市场去想办法实现。这就像我妈总是问我市场怎么了——妈，你说的是哪个市场？我们盯着的是 80 岁那个还是……是啊，他们并没有让玉米市场涨起来这种激励。"
+    },
+    {
+      "i": 228,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "81:53",
+      "en": "I know I got the same question from my dad, God love him. I'm like, yeah. Yeah. Yeah. Yeah. Yeah. I don't know. Just whatever went up yesterday, generally, we want that to go up today. That's right. Whatever, whatever went up over the last year, I kind of want to keep going. Exactly. All right, Adam. It's been fun and insightful.",
+      "zh": "反过来也一样，我今天到底该为谁加油？我爸——愿他安好——也问过同样的问题。我大概会说：是啊，我不知道。昨天涨的那个东西，一般我们希望它今天还涨；过去一年涨的那个东西，我希望它继续涨。正是如此。好，Adam，这一期聊得开心，也受益匪浅。"
+    },
+    {
+      "i": 229,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "82:09",
+      "en": "We'll put all the links in the show notes and, uh, talk to you next time. Awesome. Thanks so much, Jeff.",
+      "zh": "所有链接都会放在节目说明里，我们下次再见。太好了，非常谢谢你，Jeff。"
+    },
+    {
+      "i": 230,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "82:19",
+      "en": "Okay, that's it for the pod. Thanks to Adam for coming on. Thanks, Jeff Berger for producing. I think we'll be back next week, but I'm not entirely sure, as you can see, I'm in the car right here now. So think we'll be back next week. If not, might do a solo six pack, something like that. Peace.",
+      "zh": "好，本期播客就到这里。谢谢 Adam 做客，谢谢 Jeff Berger 的剪辑制作。我想下周会回来，但我不敢完全确定——你现在看到我在车里。总之下周见；如果不回来，可能做一期单人专题之类的。Peace。"
+    },
+    {
+      "i": 231,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "82:40",
+      "en": "You've been listening to the derivative. Links from this episode will be in the episode description of this channel.",
+      "zh": "你刚才收听的是 the-derivative。本期所有链接会放在节目页的说明里。"
+    },
+    {
+      "i": 232,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "82:51",
+      "en": "If you liked our show, introduce a friend and show them how to subscribe. And be sure to leave comments. We'd love to hear from you.",
+      "zh": "如果你喜欢我们的节目，请把一位朋友介绍进来，教他怎么订阅；也欢迎留言评论，我们很想听听你们的声音。"
+    },
+    {
+      "i": 233,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "83:02",
+      "en": "This podcast is provided for informational purposes only and should not be relied upon as legal, business, investment or tax advice. All opinions expressed by a podcast participants are solely their own opinions and do not necessarily reflect the opinions of R.C.M. alternatives, their affiliates, or company's feature.",
+      "zh": "本播客仅供参考，不应作为法律、商业、投资或税务意见的依据。播客参与者表达的所有观点均为其个人意见，并不一定代表 RCM Alternatives、其关联公司或所提及企业的立场。"
+    },
+    {
+      "i": 234,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "83:17",
+      "en": "Due to industry regulations, participants on this podcast are instructed not to make specific trade recommendations nor reference pass or potential profits. And listeners are reminded that managed features commodity trading and other alternative investments are complex and carry a risk of substantial losses.",
+      "zh": "受行业法规约束，参与者在本播客中不得给出具体的交易建议，也不得提及过往或潜在的收益。也提醒听众：管理期货、大宗商品交易及其他另类投资复杂，可能带来重大亏损。"
+    },
+    {
+      "i": 235,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "83:30",
+      "en": "As such, they are not suitable for all investors.",
+      "zh": "因此，这些策略并不适合所有投资者。"
+    }
+  ]
+}

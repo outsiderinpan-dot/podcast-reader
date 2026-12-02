@@ -1,0 +1,639 @@
+{
+  "show": "alpha-exchange",
+  "kind": "transcript",
+  "id": "alpha-exchange-c2fc56729e",
+  "guid": "b514fa7c-7161-40c8-9619-7a7b196aca05",
+  "slug": "2026-11-27-the-six-stressors-c2fc56729e",
+  "date": "2026-11-27",
+  "title_en": "The Six Stressors",
+  "title_zh": "六大压力源（The Six Stressors）：低相关性、AI 融资链与政治极化",
+  "subtitle_zh": "Dean Curnutt 独自复盘 11 月 5 日的 4 个标准差暴跌，拆解集中度、估值、相关性、久期、通胀与极化六大压力源如何相互叠加。",
+  "summary_zh": "本期没有嘉宾，Dean Curnutt 独自梳理过去几周的市场动荡：标普既有单日 4% 的下跌也有 4% 的上涨、中期选举的蓝色海啸、VVIX 波动率创下纪录，以及 11 月 5 日相当于 4 个标准差的走势。他回到自己的六大压力源框架——集中度、估值、相关性、久期、通胀与极化，首先聚焦直到最近还遮蔽着其他风险的低相关性：标普成分股 6 个月已实现相关性在 10 月初低到 4%，他把此归因于 pod shops 近似对冲相对表现期权的交易行为，并警告杠杆与相关性假设会让这套减震器迅速反转。他把今天的 AI 融资安排与 2005 和 2006 年的结构化金融对照，认为 Nvidia 作为「AI 的央行」可能正从宽松转向紧缩，其残值担保等于卖出以 GPU 为抵押的看跌期权，属于错向相关性；再借 Rick Bookstaber 的紧密耦合思路与凯利公式指出体系加总规模过大。最后他提出「政治相关性」：传票、战争权力、弹劾与拨款之争并非独立事件，叠加 2 万亿美元赤字与连续 66 个月高于目标的通胀，极化的风险无法定价但不可忽视。",
+  "description": "The Six Stressors",
+  "duration": "28:24",
+  "duration_seconds": 1704,
+  "episode_url": "https://alphaexchange.simplecast.com/episodes/the-six-stressors-ajC0N5wh",
+  "audio_url": "https://cdn.simplecast.com/media/audio/transcoded/d3ecbb55-76a4-4204-bc4f-e03cea58585f/1f4671ad-c08e-4d33-affe-576e0f8c1d66/episodes/audio/group/4ffa4585-3973-43cf-8b44-90864b945a12/group-item/2f01b9d8-ce2d-4c74-bb7b-313772c0d8e6/128_default_tc.mp3?aid=rss_feed&feed=8g9ryFGf",
+  "speakers": {
+    "1": "Dean Curnutt（主持）"
+  },
+  "turn_count": 77,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "Hello, this is Dean Kernut and welcome to the Alpha Exchange, where we explore topics in financial markets associated with managing risk, generating return, and the deployment of capital and the alternative investment industry. Welcome to the Alpha Exchange.",
+      "zh": "大家好，我是 Dean Curnutt，欢迎收听 Alpha Exchange。在这个节目里，我们探讨金融市场中与风险管理、收益创造、资本配置以及另类投资行业相关的议题。欢迎收听 Alpha Exchange。"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:23",
+      "en": "Thanks to some outrageously good guests, this podcast has been on a heater, as they say. Today, it's just me and a set of ideas I've been working through in my discussions with investors over the past several weeks. To be sure, it's been quite a stretch, both a 4% down day and a 4% update in the S&P,",
+      "zh": "用现在的话说，靠着一批极其出色的嘉宾，这档节目最近算是「杀疯了」。今天这一期只有我一个人，讲的是过去几周我和投资人交流时一直在推敲的一批想法。确实，这段时间相当不平静，标普（S&P）既有单日下跌 4% 的日子，也有单日 4% 的上涨，"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:45",
+      "en": "a blue tsunami in the midterms, a record in the volatility of the VVIX and the founder of the world's most consequential company being forced out only to return in short order. When it comes to markets and possibilities, never say never is a good starting point. I've been doing this a long, long time.",
+      "zh": "中期选举掀起蓝色海啸，VVIX 的波动率创下纪录，世界上最重要的那家公司的创始人被赶出门、转眼又回来了。谈到市场和可能性，「永远别说永远」是个不错的起点。我干这行已经很久很久了。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:08",
+      "en": "My memory generally works in ordering events around market vol episodes, the 94 implosion of Orange County, the 95 tequila crisis, Asia in 1997, LTCM of course in 98, the terrorist attacks of 9-11 and Enron's bankruptcy, the telco bust with a helping of accounting scandals in 2002.",
+      "zh": "我的记忆一般是围绕市场的波动事件来给事情排序的：1994 年橙县（Orange County）的崩盘、1995 年的龙舌兰危机（Tequila Crisis）、1997 年的亚洲、1998 年当然还有 LTCM、9·11 恐袭和安然（Enron）破产，以及 2002 年电信泡沫破裂外加一堆会计丑闻。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:33",
+      "en": "After an incredibly long stretch of quiet, as the leverage machine created credit that sponsored a housing bubble, it began to unravel. B. Sam in July 2007, BNP in the Quant Quake a month later. The VIX had started the year at 10 and smart hedge funds were selling one month variance",
+      "zh": "在经历了难以置信的漫长平静之后——那时加杠杆的机器不断创造信贷，催生了房地产泡沫——一切开始瓦解。2007 年 7 月的 Bear Stearns，一个月后的 BNP 与「量化地震」（Quant Quake）。VIX 这一年开局只有 10，聪明的对冲基金在那个水平上卖出一个月期的方差"
+    },
+    {
+      "i": 5,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:54",
+      "en": "swaps at that level and they were winning as realize vol came at at five in the early part of 2007. If we've observed one thing in markets, it is just how quickly the risk environment is apt to change. One of my sayings is that, quote, risk on and risk off or curious cousins, especially",
+      "zh": "互换合约，而且他们赢了，因为 2007 年上半年的已实现波动率只有 5。如果说我们在市场上确实观察到了一件事，那就是风险环境的变化能有多快。我有句老话：「risk on 和 risk off 是奇妙的表亲」，尤其"
+    },
+    {
+      "i": 6,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:16",
+      "en": "with respect to being short vol, the very conditions that make the trade profitable also tend to lead to crowding. In this way, short vol exposures can sometimes sow the seeds of their own demise. In trying to untangle the why of a market move, it's always a challenge as to how much weight to assign to crowding.",
+      "zh": "是在做空波动率这件事上——让这笔交易赚钱的条件，本身也往往导致拥挤。就这样，做空波动率的敞口有时会种下自我毁灭的种子。想理清一次市场波动的「为什么」时，该给拥挤分配多大权重，永远是个难题。"
+    },
+    {
+      "i": 7,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:39",
+      "en": "In the limit, 2018's Volmageddon event is a good example, it is pretty obvious. Many would also say that the especially large losses realized an equity derivatives in 2020 resulted from a crowding into deep out of the money short vol exposures. When I step back from the daily flow, I keep returning to a framework I call the six",
+      "zh": "极端情况下，2018 年的 Volmageddon 事件就是一个很好的例子，那一次相当明显。很多人也会说，2020 年股票衍生品上实现的那些特别巨大的亏损，源自大家拥挤地做深度虚值（deep out of the money）的做空波动率敞口。当我从每天的行情流里退后一步，我总会回到一个我称之为「六大"
+    },
+    {
+      "i": 8,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:03",
+      "en": "stressors, concentration, valuation, correlation, duration, inflation and polarization. Each of these contribute individually to the market risk environment. They also overlap with one another and their interactions need to be understood as well. Let's start with correlation because it's the stressor that has until recently hidden",
+      "zh": "压力源」的框架：集中度（concentration）、估值（valuation）、相关性（correlation）、久期（duration）、通胀（inflation）与极化（polarization）。每一项都会单独塑造市场的风险环境，它们彼此重叠，相互之间的作用同样需要被理解。我们先从相关性说起，因为直到最近，它都是那个把其他压力源隐藏起来的"
+    },
+    {
+      "i": 9,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:29",
+      "en": "the others. A market can carry enormous concentration and still realize very little vol as long as its parts refuse to move together. If you've been following my thinking, you've heard me say the following countless times. The same set of macro uncertainties that make stocks more volatile also make them more correlated.",
+      "zh": "压力源。一个市场可以承载极高的集中度，但只要它的各个组成部分不肯一起动，实际波动率就可以很小。如果你一直在听我的思考，下面这句话你大概已经听我说过无数遍：让股票波动更大的那同一组宏观不确定性，同时也会让股票的相关性更高。"
+    },
+    {
+      "i": 10,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:53",
+      "en": "This is a basic but important empirical observation on how markets work. The implications for diversification and portfolio risk are real. For a long time, the elephant in the room has been absurdly and unsustainably low correlation among stocks. The six month realized correlation among stocks in the S&P reached an impossibly low 4%",
+      "zh": "这是关于市场如何运作的一个基础但重要的经验观察。它对分散化和组合风险的影响是实实在在的。很长时间里，房间里的大象是股票之间低到荒谬、低到不可持续的相关性。标普成分股的 6 个月已实现相关性在 10 月初降到了不可能的 4%，"
+    },
+    {
+      "i": 11,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:17",
+      "en": "in early October. As Trump would say, we've never seen anything like it and he would have been correct. It is difficult to overstate the amount of volatility that this low correlation stole from volatility at the index level. A portfolio in which the average stock has a 35 vol and a five correlation among the",
+      "zh": "正如特朗普会说的，我们从来没见过这种场面，而这次他会说对。这种低相关性从指数层面的波动率里「偷走」了多少波动，怎么夸大都不为过。一个组合里，如果单只股票的平均波动率是 35%、股票之间的相关性是 5，"
+    },
+    {
+      "i": 12,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:41",
+      "en": "stocks has an overall vol of 8%. Use 40% for the correlation still nowhere near what we've seen during large risk offs and the portfolio vol nearly triples from 8 to 22%. And of course, that is with the single stock vols unchanged. To get higher correlation for an incredibly top heavy index like the S&P, you need the",
+      "zh": "整体波动率就是 8%。把相关性换成 40%——那还远不及我们在大幅 risk off 时见过的水平——组合波动率就从 8% 几乎翻了三倍到 22%。当然，这还是在单只股票波动率不变的前提下。要让标普这样一个极度头重脚轻的指数出现更高的相关性，你需要"
+    },
+    {
+      "i": 13,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:08",
+      "en": "mega caps to move together on volatile days. Two charts I showed on Twitter. The first showed the period leading into Trump's 2025 tariff tantrum. The second, the most recent period. The top four stocks in video, Apple, Microsoft and Google had a recent stretch when the",
+      "zh": "巨头股在波动大的日子里一起动。我在 Twitter 上放过两张图：第一张是特朗普 2025 年关税闹剧之前的那段时期，第二张是最近这段时期。市值前四的股票——Nvidia、Apple、Microsoft 和 Google——在最近有段时间，它们的"
+    },
+    {
+      "i": 14,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:31",
+      "en": "average of the pairwise correlations of their daily returns was literally zero. The combined weight of those four stocks, Alphabet, Apple and video and Microsoft had risen from about 9% of the S&P's market cap in early 2015 to as high as 33% recently. And yet the rolling three month average correlation among the stocks stood at 4%.",
+      "zh": "日收益两两相关性的平均值字面意义上就是零。这四只股票——Alphabet、Apple、Nvidia 和 Microsoft——的合计权重已经从 2015 年初约占标普市值的 9% 升到最近的 33% 之高。然而这些股票滚动 3 个月的平均相关性还停在 4%。"
+    },
+    {
+      "i": 15,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:59",
+      "en": "And this flipped upside down world of risk over the same period. The correlation between the S&P and the TLT was positive 43%. Wow. Until recently, the market at large remained under the supportive blanket of rotation. The six month realized correlation between the consumer staples ETF, the XLP and tech reached as low as negative 60%.",
+      "zh": "而且在同一段时间里，风险的世界被翻了个底朝天：标普与 TLT 的相关性居然是正 43%，哇。直到最近，整个市场还躺在「轮动」这张保护毯下面。必需消费 ETF（XLP）与科技板块的 6 个月已实现相关性低到负 60%。"
+    },
+    {
+      "i": 16,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:29",
+      "en": "One of the strong views I had pre GFC is that we'd know the vulnerability was growing when the market ran out of places to hide. In 2007, staples were up 10% while financials were down 21%. In 2018, however, staples fell by 18%. Energy was up 35% in 2007 and up again in the first half of 2008.",
+      "zh": "全球金融危机（GFC）之前我有一个很坚定的看法：当市场再也找不到可躲的地方时，我们就知道脆弱性在增长。2007 年必需消费涨 10%，金融却跌 21%；而在 2018 年，必需消费下跌了 18%。能源在 2007 年涨 35%，2008 年上半年又继续涨。"
+    },
+    {
+      "i": 17,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:55",
+      "en": "And that performance masked the building fragility in the financial sector. The energy sector would buckle in late 2008 as well. So where has today's extraordinarily low correlation come from? Through lots of discussions with very smart clients, my working answer is the pod shops.",
+      "zh": "那种表现掩盖了金融部门不断积累的脆弱性。能源部门在 2008 年底同样塌了。那么，今天这种异常低的相关性是从哪儿来的？通过与很多非常聪明的客户大量讨论，我目前的答案是：pod shops（多策略平台型基金）。"
+    },
+    {
+      "i": 18,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:16",
+      "en": "I think you can model the trading behavior of the pods in the context of how a dealer would hedge an outperformance option. Now outperformance options don't really trade in markets, but they serve as a useful framework for thinking about low correlation.",
+      "zh": "我觉得你可以用「交易商如何对冲一只相对表现期权（outperformance option）」来给 pod 们的交易行为建模。相对表现期权在市场上其实并不真正交易，但它是个很有用的框架，帮我们思考低相关性。"
+    },
+    {
+      "i": 19,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:34",
+      "en": "If stock A rallies relative to stock B, the dealer who is short and outperformance option needs to buy stock A and sell stock B. If stock A then declines, the dealer has to sell stock A and buy stock B. Another way the effect is to dampen how much the two stocks move together.",
+      "zh": "如果 A 股相对 B 股上涨，做空相对表现期权的交易商就需要买入 A 股、卖出 B 股。如果 A 股随后下跌，交易商就得卖出 A 股、买回 B 股。换个说法，效果就是抑制这两只股票一起运动的程度。"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:57",
+      "en": "As mentioned, these outperformance options don't really trade in markets, but the pods in the way they behave are essentially manufacturing them. The tight stop is like option premium being put at risk. How does it break? First as we saw, I think, on November 5th, leverage.",
+      "zh": "如前所述，这些相对表现期权在市场上并不真实存在，但 pod 们按其行事方式，本质上就是在制造它们。紧止损就像是被拿去冒险的期权费。那它会在哪儿断裂？第一，我想我们在 11 月 5 日已经看到了，是杠杆。"
+    },
+    {
+      "i": 21,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:16",
+      "en": "If the cost or availability of financing is disrupted, that can matter quickly. And second, correlation assumptions, never ever trust correlation. If there's one lesson from episodes of disruption, it is that we underestimate sameness and think our portfolios are more diversified than they really are.",
+      "zh": "一旦融资的成本或可得性被打断，影响会来得非常快。第二是相关性假设——永远、永远不要相信相关性。如果说每一次失序都留下一个教训，那就是我们低估了持仓的雷同程度，以为自己的组合比实际更分散。"
+    },
+    {
+      "i": 22,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:40",
+      "en": "Since 1990, there have been 46 days in which the S&P fell by 4% or more. And November 5th to that short list. 36 of these days came during a period we call crisis. Kevin Warch told me on this same Alpha Exchange podcast, quote, if you've seen one financial crisis, you've seen one financial crisis.",
+      "zh": "自 1990 年以来，标普单日跌幅达到或超过 4% 的日子一共 46 天，11 月 5 日也加进了这份短名单。这些日子里有 36 天出现在我们称之为「危机」的时期。Kevin Warsh 曾在这同一档 Alpha Exchange 节目里跟我说过：「如果你见过一次金融危机，你就只见过一次金融危机。」"
+    },
+    {
+      "i": 23,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:07",
+      "en": "And yet, amid the carnage of November 5th, 73 stocks in the S&P were actually up that day. If the S&P was a 15-vol asset going into November 5th, we just experienced a 4 standard deviation move. As Ace Rothman said in Casino, it could not happen. It would not happen. But it did. Who did it? I say the market did it.",
+      "zh": "然而在 11 月 5 日的一片狼藉之中，标普里居然还有 73 只股票当天是上涨的。如果把标普当成一个波动率 15 的资产来看待 11 月 5 日，那么我们刚刚经历的是一次 4 个标准差的波动。正如 Ace Rothman 所说，在赌场里这种事不可能发生，也不会发生，但它确实发生了。是谁干的？我说是市场自己干的。"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:35",
+      "en": "The low correlation regime that had been in place was an incredible shock absorber for daily moves. But that regime itself is a product of positioning and a regime built on leverage can reverse itself very quickly. Let's move on to my thoughts on the AI financing chain.",
+      "zh": "此前一直存在的那个低相关性机制，是日内波动一个惊人的减震器。但这个机制本身就是持仓的产物，而建立在杠杆上的机制反转起来可以非常快。接下来说说我对 AI 融资链条的想法。"
+    },
+    {
+      "i": 25,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:55",
+      "en": "My strongest view on the AI financing chain is that its size, growth trajectory, interconnectedness and complexity leave it accident prone. I see neither the gross overvaluation of the internet bubble nor the banking system leverage of the pre-GFC period.",
+      "zh": "关于 AI 融资链条，我最坚定的观点是：它的体量、增长轨迹、相互关联程度和复杂度，注定它事故多发。我既没看到互联网泡沫那种严重的估值过高，也没看到全球金融危机前银行体系的杠杆。"
+    },
+    {
+      "i": 26,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:16",
+      "en": "What's different is the sheer scale, the complexity and the behavior of the main players who see the risk of moving too slowly as much greater than the risk of moving too fast. Just as risk on and risk off are curious cousins, so too are shortages and gluts.",
+      "zh": "不同的是绝对的规模、复杂度，以及主要参与者的行为——在他们看来，走得太慢的风险远大于走得太快的风险。就像 risk on 和 risk off 是奇妙的表亲，短缺和过剩之间也是。"
+    },
+    {
+      "i": 27,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:35",
+      "en": "I've been mapping today's AI financing arrangements against the structured finance of 2005 and 2006. The labels have changed, then it was SIV's structured investment vehicles and CDOs. Now it's leasing vendor financing, equity for compute deals and special purpose vehicles.",
+      "zh": "我一直在把今天的 AI 融资安排与 2005 和 2006 年的结构化金融做对照。标签换了：当年是 SIV（结构化投资工具）和 CDO，现在是租赁、供应商融资、以股权换算力（equity for compute）的交易，以及特殊目的载体。"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:56",
+      "en": "Rhymes is the architecture, obligations that loop back among the same handful of counterparties, so the health of the customer and the health of the supplier become the same bet. All too often we fail to appreciate these overlapping exposures as asset prices inflate.",
+      "zh": "历史只是押韵，架构也一样：偿付义务在同一小撮交易对手之间循环回流，于是客户的健康状况和供应商的健康状况变成了同一笔押注。在资产价格不断膨胀的过程中，我们太常常常意识不到这些重叠的敞口。"
+    },
+    {
+      "i": 29,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:15",
+      "en": "It's too early to say so definitively, but it could be that the reflexive process that elevated asset prices threatens now to reverse itself. Lower and much more volatile stock prices and materially wider credit spreads mean that both equity and debt capital are much more expensive than they were.",
+      "zh": "现在就下这么绝对的结论还太早，但推高资产价格的那个反身性（reflexive）过程，现在可能正威胁要反向运转。股价更低、波动大得多，信用利差显著走阔，意味着股权资本和债务资本都比过去贵了很多。"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:37",
+      "en": "In 2006, housing prices were the asset that collateralized credit and enabled its growth. In 2026, Nvidia's stock price in the overall equity wealth boom and AI have played the same role. Thus the valuation profile of the market really does matter. If the market awards lynch pin assets like Nvidia with a much less generous valuation",
+      "zh": "2006 年，房价是为信贷提供抵押并支撑其扩张的那个资产；2026 年，Nvidia 的股价、整体的股权财富繁荣和 AI 扮演了同样的角色。因此市场的估值状况确实重要。如果市场给 Nvidia 这类枢纽（linchpin）资产一个远不那么慷慨的估值"
+    },
+    {
+      "i": 31,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:02",
+      "en": "multiple, it reduces the company's ability to throw cash back into the system. I'm trying to learn about the AI financial system because I see similarities to the interconnectedness of the pre-GFC period. No, there's not 30X leverage on bank balance sheets, CDOs, or Lyre loans right now.",
+      "zh": "倍数，那就会削弱这家公司把现金重新投回系统的能力。我一直在研究 AI 金融体系，因为我看到它与全球金融危机前那种相互关联性的相似之处。不，现在银行资产负债表上没有 30 倍杠杆，也没有 CDO 或杠杆贷款（leveraged loans）。"
+    },
+    {
+      "i": 32,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:25",
+      "en": "But today's system is similarly tightly wound, interwoven, and running too fast. The podcast I recently did with Paul Kodroski is really worth a listen. He's a very strong thinker and brings great historical perspective to this discussion, helping us think about the complex system that is funding the AI build out.",
+      "zh": "但今天的体系同样绷得很紧、彼此交织，而且跑得过快。我最近和 Paul Kedrosky 做的那期节目非常值得一听。他是个思考力很强的人，为这场讨论带来了很好的历史视角，帮我们思考正在为 AI 建设提供资金的这个复杂系统。"
+    },
+    {
+      "i": 33,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:48",
+      "en": "We should think about a central bank of AI as moving from easing to tightening mode and what that means for the system at large. Given that Nvidia has been named the central bank of AI, there's at least some analog to LTCM dubbed the central bank of volatility back in 1998.",
+      "zh": "我们应该思考「AI 的央行」正在从宽松模式转向紧缩模式，以及这对整个体系意味着什么。既然 Nvidia 被称作 AI 的央行，那它至少在某种程度上可与 1998 年被称作「波动率央行」的 LTCM 相类比。"
+    },
+    {
+      "i": 34,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:08",
+      "en": "No Jensen Huang is not short $80 million of five-year Vega on global equity indices. He's short personal vol for sure and has sold options, not just on the S&P or Eurostock's 50. But both central bank monitors speak to the roles each firm played in their respective ecosystem. LTCM sold vol in such size that it set the price of insurance.",
+      "zh": "不，Jensen Huang 并没有做空 8000 万美元的全球股票指数五年期 vega。他个人的确在做空波动率，也确实卖过期权，不只是标普或 Euro Stoxx 50 的期权。但这两个「央行」称号说的都是各自公司在自己生态中扮演的角色。LTCM 卖波动率的规模大到由它来给保险定价。"
+    },
+    {
+      "i": 35,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:35",
+      "en": "Nvidia has been doing something structurally similar. As recently as September, it revealed plans to mobilize more than $500 billion of investments in AI infrastructure with six firms by guaranteeing the value of the equipment it sells to such projects. A residual value guarantee is economically a written put option on GPU collateral.",
+      "zh": "Nvidia 一直在做结构上类似的事情。就在 9 月，它披露了与六家公司一起撬动 5000 多亿美元 AI 基础设施投资的计划，方式是为其出售给这些项目的设备提供价值担保。从经济学角度看，残值担保（residual value guarantee）就是卖出一份以 GPU 为抵押物的看跌期权。"
+    },
+    {
+      "i": 36,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:59",
+      "en": "LTCM wrote puts and calls on the S&P. Nvidia is writing puts on the asset its own revenue depends on. That feels to me like wrong way correlation. Its map model saying otherwise LTCM was vastly concentrated and undiversified. Nvidia and the system at large may be the same.",
+      "zh": "LTCM 卖出的是标普的看跌和看涨期权，而 Nvidia 卖出的是自身营收所依赖的那个资产的看跌期权。在我看来这是一种错向相关性（wrong-way correlation），哪怕它的 map 模型另有说法。LTCM 高度集中、几乎没有分散，Nvidia 乃至整个体系可能也是如此。"
+    },
+    {
+      "i": 37,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:22",
+      "en": "More broadly, LTCM's capital and risk appetite kept the system of financial market insurance running. Nvidia's capital has done the same with respect to the AI financing system. Nvidia's market cap is down by roughly $2 trillion and its share price is incredibly volatile.",
+      "zh": "更宽泛地看，LTCM 的资本和风险偏好维持了整个金融市场保险体系的运转；Nvidia 的资本对 AI 融资体系也起了同样的作用。Nvidia 的市值已经缩水约 2 万亿美元，股价波动剧烈得惊人。"
+    },
+    {
+      "i": 38,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:42",
+      "en": "Even with Jensen back as CEO, the company might be in tightening mode in its unwritten role as the system's central bank. Perhaps in addition, the market is telling him and other leaders to slow down. Some are saying to me that the market moves appear much greater than the news flow would seem to justify. I do see this point.",
+      "zh": "即便 Jensen 重新出任 CEO，这家公司作为体系中不成文的央行，可能也已经进入紧缩模式。又或者，市场是在告诉他和别的领导者们慢一点。有些人跟我说，市场波动的幅度看起来远远超过新闻流所能支撑的程度。这一点我认同。"
+    },
+    {
+      "i": 39,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:05",
+      "en": "And this is where we have to consider that the proximate cause of the unwind may be the market itself. It is a pretty reflexive system. We may not have really noticed how self reinforcing it was on the way up. And now perhaps we underappreciate just how sharp it can work on the way down.",
+      "zh": "也正是在这里，我们必须考虑：这轮解杠杆的近因可能就是市场本身。这是一个相当反身性的系统。在上行的路上，我们也许并没有真正注意到它有多自我强化；而现在，我们可能又低估了它在下行时能有多猛烈。"
+    },
+    {
+      "i": 40,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:26",
+      "en": "Housing prices were very uncorrelated in 2005 and 2006, much more so in 2008. Today's powerful financial cycle has been underpinned by a growth in the market value of asset prices, both public and private that has been truly astonishing. The collateral value of these assets gets recycled through the system in many formats providing",
+      "zh": "房价在 2005 和 2006 年彼此相关性极低，2008 年更是如此。今天这轮强劲的金融周期，靠的是资产市场价值——无论公开还是私人——那种真正令人惊叹的增长。这些资产的抵押价值以多种形式在体系内循环再生，并在这个过程中"
+    },
+    {
+      "i": 41,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:50",
+      "en": "leverage in the process. There is just so much to finance and markets are excellent at finding solutions to satisfied demands for capital. It's easy when the investment cycle is so strong. The Kelly criterion says even a bet with a real edge destroys wealth when it becomes too",
+      "zh": "提供了杠杆。要融资的规模实在太大，而市场非常擅长为满足资本需求找出解决方案。投资周期如此强劲的时候，这一切都很容易。凯利公式（Kelly criterion）说，即便是一笔真有优势的押注，当它变得太"
+    },
+    {
+      "i": 42,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:09",
+      "en": "large, past roughly twice the size, expected growth turns negative and a blow up becomes more likely. The AI build out is a positive expected value bet sized past its Kelly fraction applied to today's AI build out being right about the technology doesn't protect the system sized beyond what its uncertainty can support.",
+      "zh": "大、超过约两倍的规模，预期增长率就会转为负值，爆仓的可能性也随之上升。当下的 AI 建设是一笔期望值为正、但仓位已经超过其凯利比例的押注。在今天的 AI 建设上，看对技术并不能保护这个规模已超出其不确定性所能支撑的体系。"
+    },
+    {
+      "i": 43,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:34",
+      "en": "The over sizing comes less from overestimating the payoff than from underestimating the variance around it, treating AI's long run return as roughly known when the range of outcomes is wide. Each component firms seeking capital and investors providing it of the system feels appropriately",
+      "zh": "超额的部分更多不是因为高估了回报，而是因为低估了回报周围的方差——把 AI 的长期回报当成大致已知的东西，而结果的区间其实很宽。这个体系的每个组成部分——寻求资本的公司和提供资本的投资者——感觉上都是"
+    },
+    {
+      "i": 44,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:54",
+      "en": "sized, but the aggregate size of the system is too big. Following from the incredible thinking of podcast guest Rick Bookstaber, leverage circular financing and tight coupling between labs, neoclouds, data centers, credit and ship suppliers, then make the system accident prone.",
+      "zh": "规模合适的，但体系加总起来的规模太大了。沿着播客嘉宾 Rick Bookstaber 那套精彩的思考往下推：杠杆、循环融资，以及 labs、neoclouds（新型云厂商）、数据中心、信贷与芯片供应商之间的紧密耦合，共同让这个体系事故多发。"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:17",
+      "en": "Stress in one area travels to the others faster than anyone can respond. A logical conclusion has been that a large drawdown in AI linked assets was highly likely, not because the technology fails, but because the system has been sized for the bull case and has underpriced the variance around it.",
+      "zh": "一个环节的压力传导到其他环节的速度，比任何人反应的速度都快。于是合乎逻辑的结论是：AI 相关资产出现大幅回撤的可能性很高——不是因为技术会失败，而是因为整个体系是按照牛市情形配置规模的，并且低估了它周围的方差。"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:37",
+      "en": "That does it make strategies like put options a layup, timing these risks is very difficult and costs to owning insurance can add up along the way. So there's some thinking on correlation and to repeat, never ever trust correlation. Let's move on to the US political landscape and how it collides with markets.",
+      "zh": "但这并不意味着买入看跌期权之类的策略是送分题：给这类风险择时非常困难，而持有保险的成本一路累积起来也很可观。关于相关性就先说到这里，再重复一遍：永远不要相信相关性。接下来谈谈美国政治版图，以及它如何与市场相撞。"
+    },
+    {
+      "i": 47,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:59",
+      "en": "The Democrats won resoundingly on November 3rd. To what extent has the considerably less pro AI stance of the left now made its way into asset prices? It's as always impossible to disentangle, but it's worth remembering that the new Congress and its vastly different make up has not even been seated yet.",
+      "zh": "民主党在 11 月 3 大胜。左派明显不那么亲 AI 的立场，现在已经在多大程度上反映进资产价格里了？一如既往，这无法拆解清楚，但值得记住的是：新一届国会、以及它截然不同的构成，连席位都还没正式就座。"
+    },
+    {
+      "i": 48,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:22",
+      "en": "Let make no mistake, the US political civil war is unfortunately intensifying before our very eyes. I call this politics a term I've used since the US debt ceiling crisis in 2011 to describe the collision of politics and market vol. What I've been developing further over the past few months is an idea I call political correlation.",
+      "zh": "别搞错，美国的政治内战不幸正在我们眼前加剧。我把这称为政治——自 2011 年美国债务上限危机以来我就在用这个词，来描述政治与市场波动率的相撞。过去几个月我进一步发展的一个想法，我称之为政治相关性（political correlation）。"
+    },
+    {
+      "i": 49,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:48",
+      "en": "We tend to price political events one at a time, a midterm, an impeachment vote, a filibuster fight, a scandal. They aren't independent draws. They're linked by action and reaction. Each move by one side changes the incentives of the other. In any one of these situations can make the rest worse.",
+      "zh": "我们习惯一次只给一个政治事件定价：一场中期选举、一次弹劾投票、一场冗长辩论（filibuster）之争、一桩丑闻。它们不是独立的抽签，而是被行动与反应连锁在一起的：一方的每一步动作都会改变另一方的激励，其中任何一个局面都可能让其余的更糟。"
+    },
+    {
+      "i": 50,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:11",
+      "en": "Markets are good at pricing a single event with a date on it. They're much less effective at pricing a chain with no expert. Just as I worry that stock correlations can jump to one, I worry that political risks are far more correlated with one another than the market assumes.",
+      "zh": "市场擅长给一个有明确日期的单一事件定价，却远不那么擅长给一条没有到期日的链条定价。就像我担心股票相关性会一下子跳到 1 一样，我也担心政治风险彼此之间的相关性远高于市场假设的水平。"
+    },
+    {
+      "i": 51,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:27",
+      "en": "The midterms delivered divided government and that changes the risk picture. Democrats take both chambers in January with subpoena power and they've made clear how they plan to use it. The house starts with the Trump family business interests, world liberty financial, the wider",
+      "zh": "中期选举带来的是分裂政府，这改变了风险图景。民主党 1 月同时拿下两院并掌握传票权，而且他们已经明确表示打算怎么用它。众议院会从特朗普家族的生意利益、World Liberty Financial、更大范围的"
+    },
+    {
+      "i": 52,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:44",
+      "en": "crypto operation, defense contracts tied to the suns and donors to the ballroom. The Senate opens with Iran a war powers vote and potentially taking up impeachment proceedings on Pete Hegseth. The White House has signaled it will resist subpoenas and fighting court and the president has promised a veto democratic bills.",
+      "zh": "加密业务开始查起，还有与众子挂钩的国防合同、以及宴会厅项目的捐款人。参议院则先从伊朗、一场战争权力（war powers）投票、以及可能启动针对 Pete Hegseth 的弹劾程序开始。白宫已经放话要抗拒传票并在法庭上对抗，总统也承诺否决民主党的法案。"
+    },
+    {
+      "i": 53,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:07",
+      "en": "Markets of long treated gridlock has benign and in a narrow sense it is. Everything much gets legislated. But this is in 2019. The investigations now reach past the administration into private companies, crypto platforms and defense contractors, which puts headline risk on specific names and sectors and spending",
+      "zh": "市场长期把僵局当成无害，狭隘地看确实如此——反正没什么立法能通过。但这不是 2019 年了。这轮调查越过了政府，伸向私营公司、加密平台和国防承包商，于是具体的个股和板块都承担了头条风险，而支出"
+    },
+    {
+      "i": 54,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:32",
+      "en": "bills, not new laws become the Democrats main lever. This is what I mean by political correlation. Only one of these stories, whether a subpoena standoff, a war powers fight, an impeachment push or a funding showdown is manageable on its own. The problem is action and reaction.",
+      "zh": "法案、而不是新法律，成了民主党的主要杠杆。这就是我说的政治相关性。这些故事里随便单拎一个——传票对峙、战争权力之争、弹劾推进还是拨款摊牌——本身都还应付得了。问题在于行动与反应。"
+    },
+    {
+      "i": 55,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:53",
+      "en": "Each escalation raises the stakes of the next and the outcomes stop being independent. That's the polarization leg of my six stressors. It doesn't show up in a phe multiple, but it tightens the links between risks that were already there, like concentration, valuation and duration.",
+      "zh": "每一次升级都会抬高下一回合的赌注，各事件的结果不再独立。这就是我六大压力源中的极化这一条。它不会出现在市盈率（P/E multiple）里，却把本来就存在的风险之间的联系拧紧——比如集中度、估值和久期。"
+    },
+    {
+      "i": 56,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:12",
+      "en": "For example, as the left and right are engaged in nothing less than political civil war, there's zero incentive for either side to even mention the soon to come depletion of the reserves of the Social Security Trust Fund, tackling the risk of excess government debt has become more and more difficult. It's becoming a systemic risk.",
+      "zh": "比如说，当左右两派打的无异于一场政治内战时，没有任何一方有动力去提一件近在眼前的事：社会保障信托基金准备金的即将耗尽。处置政府债务过高的风险已经变得越来越难，它正在变成一个系统性风险。"
+    },
+    {
+      "i": 57,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:36",
+      "en": "Security markets still price political noise as something that comes and goes. I'd argue that through 2027, it becomes a structural source of uncertainty and that kind of risk tends to be underpriced until it suddenly isn't. The market risks of polarization are impossible to price, but unwise to ignore.",
+      "zh": "证券市场目前仍然把政治噪音定价成来了又走的东西。我认为到 2027 年，它会变成一个结构性的不确定性来源，而这类风险往往长期被低估，直到某一天突然不再被低估。极化带来的市场风险无法定价，但忽视它是不明智的。"
+    },
+    {
+      "i": 58,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:56",
+      "en": "Let's move to duration and inflation. Equities are short the straddle on rates is my way of saying that the bond market can be a threat when rising rates hurt stock prices or can be the result of the threat. When yields fall because something is broken, there's no comfort to equities either.",
+      "zh": "接着说久期和通胀。「股票是在做空利率的跨式（straddle）」，我的意思是：债券市场可能是威胁——当利率上行打击股价时；也可能是威胁的结果——当收益率下跌是因为某个东西坏了的时候。这时候对股票同样不是安慰。"
+    },
+    {
+      "i": 59,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:16",
+      "en": "Stocks lose on a big move in either direction of rates and right now there are reasons to expect both. We'll print roughly a $2 trillion deficit for fiscal 26. That interest will be on the order of 1.1 trillion, a four-year compound growth rate of 21%. Outch.",
+      "zh": "利率朝任何一个方向大幅波动，股票都会亏钱，而现在两个方向都有理由预期到。2026 财年我们大概会录得约 2 万亿美元的赤字，利息支出会在 1.1 万亿美元的量级，四年复合增长率 21%。哎哟。"
+    },
+    {
+      "i": 60,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:38",
+      "en": "Inflation has been above target now for 66 months and implied Fed Hikes have started to behave like an inverse VIX, falling when option prices rise, rising when the coast seems clear. Hikes price through December 2027 went from 3.2 in late October to 1.6 on November 5th and back to nearly 3 within a week.",
+      "zh": "通胀已经高出目标 66 个月，而隐含的美联储加息开始表现得像一个反向 VIX：期权价格涨的时候它跌，看起来一路通畅的时候它涨。计到 2027 年 12 月的加息幅度，从 10 月底的 3.2 掉到 11 月 5 日的 1.6，又在一周之内回到接近 3。"
+    },
+    {
+      "i": 61,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:01",
+      "en": "There's a deeper point about duration that I've been working on and I call it time risk. Time and volatility are mathematically linked. Uncertainty grows with the time horizon. In a period of profound change, a 30-year bond asks you to bear 28 years more of uncertainty than a two-year and the extra yield for doing so is quite thin.",
+      "zh": "关于久期，我一直在琢磨一个更深的点，我称之为时间风险（time risk）。时间和波动率在数学上是联系在一起的，不确定性随期限增长。在一个剧变的时期，一只 30 年期债券要你比 2 年期多承担 28 年的不确定性，而为此给你的额外收益相当微薄。"
+    },
+    {
+      "i": 62,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:25",
+      "en": "Yogi Barrett told us, quote, you can observe a lot just by watching. He also said, quote, predictions are hard, especially about the future. Brilliant. I'm going to continue to watch what may be the best shorthand for the fundamentals right now. Price itself, equity prices in their daily moves, option volscus, CDS levels, correlations,",
+      "zh": "Yogi Berra 说过：「光靠看，你就能观察到很多东西。」他还说过：「预测很难，尤其是关于未来的预测。」太妙了。我会继续盯着一样东西——它可能是当下基本面最好的简写，那就是价格本身：股价的每日波动、期权波动率曲面（vol surface）、CDS 水平、相关性。"
+    },
+    {
+      "i": 63,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:48",
+      "en": "markets can't generally sustain realized volatility in the mid-30s for an extended period of time. Either the market finds a new home and capital can be put to use at lower asset prices or the de-risking accelerates. In the latter case, the Fed cycle will be in great flux.",
+      "zh": "市场通常无法长时间维持 30 出头的已实现波动率。要么市场找到新的落点、资本在更低的资产价格上重新得以运用，要么去风险化加速。如果是后者，美联储的周期就会处于剧烈的摇摆之中。"
+    },
+    {
+      "i": 64,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:08",
+      "en": "The highest VIX closed the day prior to a Fed hike was on June 14th of 2022 at 32.6.9. It's worth remembering that year over year CPI was 8.8% in the policy rate, just 87 basis points at that time. Because the Fed has said they're going to do December, the market doesn't reprice it,",
+      "zh": "在美联储加息前一天 VIX 的最高收盘出现在 2022 年 6 月 14 日，为 32.6。值得记住的是，那时同比 CPI 是 8.8%，而政策利率只有 87 个基点。因为美联储已经说了他们要动 12 月那次，市场并不对其重新定价，"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:32",
+      "en": "but it does take hikes out of the period after December into 2027. We see this, for example, in the D's 2627 calendar spread in three month sofa futures, closing recently at just 0.23. This spread is moving with the VIX, hikes come out of 2027 as vol rises.",
+      "zh": "但它确实把 12 月之后一直到 2027 年的加息从定价里拿掉了。比如我们在 3 个月 SOFR 期货的 D'26 与 D'27 日历价差上就能看到，最近仅收于 0.23。这个价差在跟着 VIX 走：波动率上升，2027 年的加息就被拿掉。"
+    },
+    {
+      "i": 66,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:55",
+      "en": "A good place to have capital from my perspective is in the short end of the yield curve, like two-year notes. It pays a healthy yield, and back to my quote, easing and tightening are opposites per related line, a Fed that is unfazed by turbulent market conditions is inviting more of them. These risk-offs sometimes do not self-correct.",
+      "zh": "在我看来，资本的一个好去处是收益率曲线的短端，比如 2 年期国债。它的收益率相当可观。还是回到我那句「宽松与紧缩相反、但彼此关联」的老话：一个对市场动荡无动于衷的美联储，其实是在招来更多的动荡。这些 risk off 有时并不会自我修复。"
+    },
+    {
+      "i": 67,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:18",
+      "en": "Back to correlation, I want to reread the ending from my last self-narrated podcast, which was towards the end of the summer with the VIX at 15. I said quote, so there are two correlations worth worrying about. First among stocks, because realized correlation is so low, the SAP moves very little.",
+      "zh": "回到相关性。我想重读一遍我上一期自己念的节目结尾，那期接近夏末、VIX 在 15。我当时说：「所以有两个相关性值得担心。第一是股票之间的相关性，因为已实现相关性太低，标普几乎不怎么动。"
+    },
+    {
+      "i": 68,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:39",
+      "en": "That means that traders can't pay much for options because low realized vol at the index level won't allow them to. They just don't carry well at higher prices. My view is that forward realized correlation could be substantially higher than the levels we are enjoying right now. That could lead to a shock higher to index volatility.",
+      "zh": "这意味着交易员不能为期权付太多钱，因为指数层面这么低的已实现波动率不允许他们这么做——价格高了它们就是 carry 不住。我的判断是，未来的已实现相关性可能远高于我们目前正在享受的水平，那可能导致指数波动率冲击式上行。"
+    },
+    {
+      "i": 69,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:01",
+      "en": "And more broadly, the connection between tech behemoths and the US economy. There's an old adage that the market does not equal the economy. Actually these days, it absolutely does. The same stocks responsible for equity market wealth are also responsible for economic growth.",
+      "zh": "更宽泛地说，还有科技巨头与美国经济之间的联系。有句老话说，市场不等于经济。可如今，它绝对等于。创造股市财富的那同一批股票，也是拉动经济增长的那同一批股票。"
+    },
+    {
+      "i": 70,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:20",
+      "en": "This is another uncomfortable and I'd argue underappreciated correlation. That's how I ended that podcast. Here's how I'd like to end this one. I feel like that thinking has been largely ratified by the events over the last two months. What does it mean for the market, policy, and the economy?",
+      "zh": "这是另一层令人不适、而且我认为被低估的相关性。」我那期节目就是这么结尾的。这期我想这样收尾：我觉得过去两个月的事件，很大程度上印证了那段思考。它对市场、政策与经济意味着什么？"
+    },
+    {
+      "i": 71,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:41",
+      "en": "This stated the same companies generating stock market wealth have been the key engine powering the economy through their capex. So a hit to the market feeds back through two channels at once, a negative wealth effect on the consumer, and a pullback in the capex itself. The market and the economy are joined at the hip.",
+      "zh": "同样地，那些创造股市财富的公司，正是通过资本开支（capex）为经济提供动力的关键引擎。所以对市场的一次打击会同时通过两条渠道反哺回去：对消费者的负财富效应，以及资本开支本身的收缩。市场与经济是绑在一起的。"
+    },
+    {
+      "i": 72,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:02",
+      "en": "With inflation this persistent, it makes for an especially front setup for monetary policy. As the old saying that the quote, cure for higher prices is higher prices. I think we can apply this to interest rates. The cure for higher rates is higher rates.",
+      "zh": "通胀如此持续，货币政策面临的局面就尤其棘手。老话说得好：「治高价的药方，是更高的价格。」我想这句话同样可以套用在利率上：治高利率的药方，是更高的利率。"
+    },
+    {
+      "i": 73,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:19",
+      "en": "Here we can see that the tightening and easing cycles are, again, opposites, but related. In this way, the Fed's commitment to the inflation fight may pave the way for a bond market rally. Well, that's it for me for now. I hope you found the discussion useful.",
+      "zh": "到这里我们能看到，紧缩与宽松周期又一次是相反但相关的。这样看，美联储对抗击通胀的承诺，反而可能为债市反弹铺平道路。好，我今天就先讲到这里，希望你觉得这段讨论有用。"
+    },
+    {
+      "i": 74,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:36",
+      "en": "This is a truly fascinating and I would say important time in markets with a lot of stake. My goal through these alpha exchange discussions is to make a contribution to your thinking on matters of risk and return. Until next time, please be well. You've been listening to the alpha exchange.",
+      "zh": "这是一个真正迷人、我也要说非常重要的市场时刻，很多东西都悬在其中。我做这些 Alpha Exchange 讨论的目标，就是为你关于风险与回报的思考做一点贡献。下次再见之前，请多保重。你刚刚收听的是 Alpha Exchange。"
+    },
+    {
+      "i": 75,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:57",
+      "en": "If you've enjoyed the show, please do tell a friend. And before we leave, I wanted to invite you to drop us some feedback. As we aim to utilize these conversations to contribute to the investment community's understanding of risk, your input is valuable and provides direction on where we should focus.",
+      "zh": "如果你喜欢这个节目，请告诉一位朋友。在结束之前，也想邀请你给我们留一些反馈。我们做这些对话的目标是帮助投资界加深对风险的理解，所以你的意见很有价值，也为我们指出该把力气花在哪儿。"
+    },
+    {
+      "i": 76,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:13",
+      "en": "Please email us at feedback at alphaexchangepodcast.com. Thanks again and catch you next time.",
+      "zh": "请发邮件到 feedback@alphaexchangepodcast.com。再次感谢，下次见。"
+    }
+  ]
+}

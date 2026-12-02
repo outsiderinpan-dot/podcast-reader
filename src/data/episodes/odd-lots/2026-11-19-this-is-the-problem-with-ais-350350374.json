@@ -1,0 +1,2275 @@
+{
+  "show": "odd-lots",
+  "kind": "transcript",
+  "id": "350350374",
+  "guid": "53c36daa-840c-48b3-b071-b5070021e016",
+  "slug": "2026-11-19-this-is-the-problem-with-ais-350350374",
+  "date": "2026-11-19",
+  "title_en": "This Is The Problem With AI's Most Bullish Chart",
+  "title_zh": "AI最看多的那张图，问题出在哪",
+  "subtitle_zh": "GPU租赁费率一路上扬成为AI多头最爱的图表，但两位嘉宾揭示其背后其实是资本成本、VC输血与循环融资的脆弱故事。",
+  "summary_zh": "本期Odd Lots录制于2026年11月18日，恰逢NVIDIA财报、丑闻发酵、中期选举与Anthropic上市前夕，分两部分讨论AI热潮的融资面。第一部分对话Liquid Compute首席产品官Stanley Lee。他指出GPU市场本质是信贷与融资生态系统：中端neocloud以约70% LTV、三年期、12%利率的贷款购买算力，甚至用客户预付款替代自有股权；GPU租赁费率上涨更多反映买方资本成本而非真实需求，背后是VC股权资金在支撑。随着信贷收紧，LTV要求已降至50%-60%，放贷人开始承销运营商本身，中端neocloud整合不可避免。第二部分，SK Ventures合伙人Paul Kudrowski质疑AI最看多的图表：数字上涨不等于商业可行，按资本开支推算，到2032年前后AI需要每年3到6万亿美元收入，而目前生产率证据集中在写代码领域，漏洞激增反而让再保险公司受益。他认为TAM叙事站不住脚，NVIDIA的循环融资如同部分准备金银行体系，逆转时将是几何级收缩；Anthropic应减少前沿训练、转向推理与企业垂直市场，IPO超额认购只是承销营销的假象。",
+  "description": "This Is The Problem With AI's Most Bullish Chart",
+  "duration": "69:30",
+  "duration_seconds": 4170,
+  "episode_url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/this-is-the-problem-with-ais-most-bullish-chart-350350374",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/53c36daa-840c-48b3-b071-b5070021e016/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83&source=iheart",
+  "speakers": {
+    "1": "Joe Weisenthal（主持）",
+    "2": "Tracy Alloway（主持）",
+    "3": "Stanley Lee（嘉宾）",
+    "4": "Paul Kudrowski（嘉宾）",
+    "5": "片花/台标（旁白）"
+  },
+  "turn_count": 281,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 5,
+      "speaker_zh": 5,
+      "ts": "00:03",
+      "en": "Bloomberg Audio Studios. Podcasts. Radio.",
+      "zh": "Bloomberg Audio Studios。播客。广播。"
+    },
+    {
+      "i": 1,
+      "speaker": 5,
+      "speaker_zh": 5,
+      "ts": "00:07",
+      "en": "News.",
+      "zh": "新闻。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:19",
+      "en": "Hello and welcome to another episode of the Odd Lots podcast.",
+      "zh": "大家好，欢迎收听新一期的Odd Lots播客。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:23",
+      "en": "I'm Joe Weisenthal.",
+      "zh": "我是Joe Weisenthal。"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:24",
+      "en": "And I'm Tracy Allaway.",
+      "zh": "我是Tracy Alloway。"
+    },
+    {
+      "i": 5,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:25",
+      "en": "Tracy, we're recording this.",
+      "zh": "Tracy，我们录制这期节目的时间是——"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:27",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 7,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:28",
+      "en": "November 18th, 9.34 a.m.",
+      "zh": "11月18日，上午9点34分。"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:31",
+      "en": "I would say arguably we're right smack dab in the middle of two or three of the most important days in like the AI industry so far.",
+      "zh": "我会说，可以说我们正处在AI行业迄今最重要的一连串日子正中间。"
+    },
+    {
+      "i": 9,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:39",
+      "en": "For sure.",
+      "zh": "没错。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:40",
+      "en": "So we've obviously had the NVIDIA scandal that broke last week.",
+      "zh": "先是上周爆出的NVIDIA丑闻。"
+    },
+    {
+      "i": 11,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:44",
+      "en": "God, it feels like a lifetime ago already. We had NVIDIA.",
+      "zh": "天哪，感觉已经像一个世纪以前了。NVIDIA。"
+    },
+    {
+      "i": 12,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:47",
+      "en": "Earnings recently and on Thursday, tomorrow, hopefully when we release this episode, we'll be getting the Anthropic IPO.",
+      "zh": "财报也刚出，然后周四——也就是明天，希望这期节目发布的时候——我们将迎来Anthropic的IPO。"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:55",
+      "en": "That's right.",
+      "zh": "对。"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:56",
+      "en": "So as far as we know, Anthropic is going to begin trading tomorrow. We'll see if it happens. Lots of stuff between the NVIDIA earnings, the Anthropic IPO. Prior to all this, the market was weakening already.",
+      "zh": "据我们所知，Anthropic明天就要开始交易了。看看会不会成真。NVIDIA财报、Anthropic IPO之间发生了很多事。而在这之前，市场就已经在走弱了。"
+    },
+    {
+      "i": 15,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:08",
+      "en": "So even setting aside the scandals.",
+      "zh": "所以哪怕把那些丑闻放在一边。"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:09",
+      "en": "I forgot to mention the midterms as well.",
+      "zh": "我还忘了提中期选举。"
+    },
+    {
+      "i": 17,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:11",
+      "en": "And the midterms. That was the other tail risk.",
+      "zh": "还有中期选举。那是另一个尾部风险。"
+    },
+    {
+      "i": 18,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:14",
+      "en": "Prior to all this, I mean, like what people call the AI trade peaked in June. We've mentioned CoreWeave credit spreads numerous times on the podcast, etc. So there's already fragility. There is one chart, though, that the bulls point to. Michael Delving, the latest, he tweeted this chart, but they all do. GPU rental rates, which you would think is like a very clean measure of demand for AI.",
+      "zh": "在这之前，我是说，人们口中的AI交易在6月就见顶了。我们在节目里提过很多次CoreWeave的信用利差，等等。所以脆弱性早就存在。不过有一张图是看多者喜欢引用的。Michael Delving最新发推用了这张图，但其实他们都用。就是GPU租赁费率——你会觉得这是衡量AI需求的一个非常干净的指标。"
+    },
+    {
+      "i": 19,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:40",
+      "en": "They continue to go up.",
+      "zh": "它在持续上涨。"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:42",
+      "en": "And so you can put to all this market volatility and all this stuff and questions about ROI, etc., GPU rental rates still have been on the rise.",
+      "zh": "所以你可以把所有这些市场波动、关于ROI（投资回报率）的疑问等等都抛在一边，GPU租赁费率依然一路上扬。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:50",
+      "en": "Yeah, that's right.",
+      "zh": "对，没错。"
+    },
+    {
+      "i": 22,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:51",
+      "en": "And even after the midterms, we saw a little bit of a spike. So the argument, the bull case argument, is that demand for GPUs is still very strong. And if anything, if data center construction is going to slow down, then maybe existing compute goes.",
+      "zh": "甚至中期选举之后我们还看到了一小波跳涨。所以这个论点、这个看多的论点是：GPU需求依然非常强劲。而且如果说数据中心建设会放缓，那也许存量算力还会涨得。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:05",
+      "en": "Up even more.",
+      "zh": "更猛。"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:05",
+      "en": "However.",
+      "zh": "然而。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:07",
+      "en": "However, a big question with that chart has to be like, what is it actually showing? And does it incorporate other things like the cost of actually securing these GPUs versus just how much the GPUs are worth?",
+      "zh": "然而，这张图的一个大问题必然是：它到底在显示什么？它有没有把其他因素算进去，比如真正拿到这些GPU的成本，而不只是GPU本身值多少钱？"
+    },
+    {
+      "i": 26,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:21",
+      "en": "Totally, because we haven't seen evidence in the productivity data. that like companies by and large are meaningfully getting productivity gains out of.",
+      "zh": "完全同意，因为我们在生产率数据里还没有看到证据，表明企业整体上正从——"
+    },
+    {
+      "i": 27,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:29",
+      "en": "AI, right?",
+      "zh": "AI——里获得有意义的生产率提升，对吧？"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:29",
+      "en": "And that's what you'd expect to see if there's going to be ongoing health for GPUs.",
+      "zh": "而如果GPU要持续保持健康，那正是你应该看到的景象。"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:34",
+      "en": "You know, it would be funny if we got a big productivity dip in the fourth quarter because of the release of Grand Theft Auto 6 and that knocked over the AI trade.",
+      "zh": "你说，要是第四季度因为Grand Theft Auto 6的发布出现一波生产率大滑坡，把AI交易给掀翻了，那就好笑了。"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:43",
+      "en": "That would be ironic.",
+      "zh": "那才叫讽刺。"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:45",
+      "en": "I don't think we're going to see that.",
+      "zh": "我觉得我们不会看到那种情况。"
+    },
+    {
+      "i": 32,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:46",
+      "en": "Probably won't be big enough.",
+      "zh": "规模可能不够大。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:47",
+      "en": "But that's the other big thing that is happening today is the release of Grand Theft Auto.",
+      "zh": "但那是今天正在发生的另一件大事：Grand Theft Auto的发布。"
+    },
+    {
+      "i": 34,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:50",
+      "en": "That's right.",
+      "zh": "对。"
+    },
+    {
+      "i": 35,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:51",
+      "en": "Anyway, I'm very excited to say.",
+      "zh": "总之，我非常高兴地说。"
+    },
+    {
+      "i": 36,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:53",
+      "en": "We have a multi-part episode today to discuss this historic moment. But right now, first up, we really do have the perfect guest. Someone who understands both the sort of GPU financing market, but also credit markets more generally. Unfortunately, I think there's a lot of people in tech who like just like, don't care about credit markets. They've all had to learn about credit for the first time.",
+      "zh": "我们今天要推出一期多段式节目，来讨论这个历史性时刻。但现在，首先，我们真的请到了完美嘉宾——一位既懂GPU融资市场、也懂更广泛的信贷市场的人。遗憾的是，我觉得科技圈有很多人就是压根不关心信贷市场。他们全都不得不第一次去学习信贷知识。"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:13",
+      "en": "Yeah, there's a big divide.",
+      "zh": "是啊，两边有很深的割裂。"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:14",
+      "en": "So a lot of the people in Silicon Valley, they view AI as just this pure technological story, whereas on Wall Street, and I would argue everywhere else, it's a financing story.",
+      "zh": "硅谷的很多人把AI纯粹看作一个技术故事，而在华尔街——我认为在其他所有地方也一样——它是一个融资故事。"
+    },
+    {
+      "i": 39,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:23",
+      "en": "It's a little bit like the shale boom, isn't it?",
+      "zh": "这有点像页岩油繁荣，是不是？"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:26",
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:26",
+      "en": "So this is my preferred analogy for what we're seeing right now is the 2015.",
+      "zh": "所以，我更喜欢用这个类比来形容我们眼下的局面：2015年。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:32",
+      "en": "Sort of break in high yield. But we can get into that with our guest.",
+      "zh": "高收益债市场的那波断裂。不过这个可以留给我们的嘉宾详细讲。"
+    },
+    {
+      "i": 43,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:35",
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "i": 44,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:35",
+      "en": "Well, I'm really excited to say we have the perfect guest because we're going to be speaking with someone who His career has really straddled both the tech world and the credit world.",
+      "zh": "嗯，我非常高兴地说，我们请到了完美的嘉宾，因为我们将要与一位职业生涯真正横跨科技界和信贷界的人对话。"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:43",
+      "en": "We're going to be speaking with Stanley Lee.",
+      "zh": "我们要对话的是Stanley Lee。"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:45",
+      "en": "Chief Product Officer at Liquid Compute. Stanley, thank you so much for coming in the studio on Oddlocks.",
+      "zh": "Liquid Compute的首席产品官。Stanley，非常感谢你来到Odd Lots的演播室。"
+    },
+    {
+      "i": 47,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:50",
+      "en": "What do you tell us?",
+      "zh": "给我们讲讲吧。"
+    },
+    {
+      "i": 48,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:51",
+      "en": "What is Liquid Compute? And just like, how did you get here? Your background, where, as I said, you straddle both worlds.",
+      "zh": "Liquid Compute是做什么的？还有你是怎么走到今天的？你的背景——正如我说的，你横跨两个世界。"
+    },
+    {
+      "i": 49,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:56",
+      "en": "Yeah, no, thanks for having me on. So Liquid Compute is a startup. We're focused on building a lot of financial infrastructure in the compute space. So a marketplace for people to buy and sell capacity. Obviously, this can be used to relight capacity if there eventually might be defaults. We maintain a rental index that tracks the prices of GPU rentals to work with a lot of the lenders that we work with in financing for potential hedges and ways to lay off residual value risk, which nobody really felt the need to a few months ago, and everybody is starting to feel the need to do that now. And then we work with financing for a lot of these folks that are buyers and sellers. I think one of the biggest things that hit me, and I'll get into my background in a second, was I didn't really see the GPU marketplace as a just marketplace of buyers and sellers. It truly is a credit and a financing ecosystem. If you look at a lot of buyers and sellers of Compute at the below investment grade level, you are looking at the buyers being potential credit worthy off takers for high yield and leveraged finance lenders to underwrite. And these operators are potential borrowers. They're either borrowers now for this cluster, or if they do a really good job, they'll be borrowers for their next cluster. So I think it's a financing ecosystem My background is in credit. I spent five years at Barclays trading high yield bonds and CDS, and then a few years on the buy side, most recently at 0.72 trading high yield and distressed credit, moved over earlier this year. But it's definitely, I would say compute, as much as I love the high yield market, compute is definitely one of the most interesting credit markets that I've seen so far.",
+      "zh": "好，谢谢你们邀请我。Liquid Compute是一家初创公司，我们专注于在算力领域搭建大量金融基础设施。包括一个买卖算力容量的市场——如果出现违约，这些容量显然可以用来重新出租。我们维护一个租赁指数，追踪GPU租赁价格，与很多放贷人合作，为他们的融资提供潜在对冲以及转移残值风险的方法——几个月前还没人觉得有必要做这个，现在人人都开始觉得有必要了。然后我们还为很多这样的买卖双方提供融资。我想让我感触最深的一点——我马上会讲我的背景——是我并没有把GPU市场仅仅看作一个买家和卖家的市场。它真正是一个信贷与融资生态系统。如果你看投资级以下的算力买家和卖家，你会发现，对于那些高收益债和杠杆融资的放贷人来说，买家是潜在有信用的采购方（off-taker），值得他们承销。而这些运营商是潜在的借款人。他们要么现在就是这个集群的借款人，要么如果干得非常好，下一个集群还会是借款人。所以我认为这是一个融资生态系统。我的背景在信贷。我在Barclays做了五年高收益债和CDS（信用违约互换）交易，然后在买方做了几年，最近是在Point72做高收益和困境信贷交易，今年早些时候转了过来。但我会说，尽管我非常喜欢高收益债市场，算力绝对是我目前见过的最有意思的信贷市场之一。"
+    },
+    {
+      "i": 50,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:18",
+      "en": "For sure.",
+      "zh": "那是肯定的。"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:19",
+      "en": "People in the AI industry, do they understand the financing aspect of all of this? Because it feels like 2026 is kind of the year where they're having to wake up to it. And again, we're talking a lot about the hyperscalers, like big cash rich companies that have never had to borrow that much in the market before. And now we're seeing them take on loans and bonds, issue new equity and things like that. Are people waking up to the reality of the financing aspect of all of this?",
+      "zh": "AI行业里的人理解这一切的融资维度吗？因为感觉2026年就是他们不得不正视这个问题的一年。再说，我们一直在谈hyperscaler（超大规模云厂商），那些现金充裕的大公司，以前基本不需要在市场上借那么多钱。现在我们看到他们开始贷款、发债、增发股票等等。大家是否正在醒悟过来，意识到这一切的融资现实？"
+    },
+    {
+      "i": 52,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:45",
+      "en": "Yeah, I think absolutely. I mean, at the top of the market, we as a sort of country and society have created this dual track economy where AI capex sustains so much of GDP growth in this country. You know, you guys have talked about that in the past. And it's trickling down to the middle market. A lot of it has been funded by venture equity and private credit has been financing a lot of these mid-market GPU loans. And I think a lot of people that are in tech and in Silicon Valley definitely did not really care that much about credit. Credit is very boring. It's negatively convex. And it was not something that people had to care about that we're building innovative solutions. They're definitely focused on it right now.",
+      "zh": "是的，我认为完全是。我是说，在市场的顶端，我们作为一个国家和社会已经创造了一种双轨经济体，AI资本开支（capex）支撑着这个国家GDP增长的很大一部分。你们以前在节目里谈过这个。它正在向中端市场蔓延。这里面很多是由风险股权出资的，私募信贷一直在为很多这类中端市场GPU贷款提供融资。我觉得很多科技圈、硅谷的人以前确实不太在意信贷。信贷很无聊。它是负凸性的。当时大家觉得不需要在意，我们在构建创新的解决方案。现在他们肯定开始在意了。"
+    },
+    {
+      "i": 53,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:20",
+      "en": "You say mid-market lending to buy GPUs. Give us a sort of like vanilla example of how that works, who the player would be, what they're buying it for, what type of lender they're looking for and how.",
+      "zh": "你说到中端市场贷款买GPU。给我们举一个最普通的例子：这种交易怎么运作，参与方会是谁，他们买它来做什么，他们找什么类型的放贷人，以及。"
+    },
+    {
+      "i": 54,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:32",
+      "en": "That transaction occurs.",
+      "zh": "这笔交易如何进行。"
+    },
+    {
+      "i": 55,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:33",
+      "en": "Yeah. So, you know, obviously there's all sorts of transactions and it's very hard for something to be so vanilla for a market that did not exist. 12 to 18 months ago. But I would say about as vanilla as it gets, we see these multi-hundred million dollar, three-year fully amortizing loans that go to a mid-market neocloud operator, whether it's a startup or a neocloud that has a few billion dollar market cap.",
+      "zh": "好。你知道，显然有各种各样的交易，对一个12到18个月前还不存在的市场来说，很难有什么东西是完全普通的。但我会说，最接近普通的形态，是我们看到这种数亿美元规模、三年期、全额摊还的贷款，借给中端市场的neocloud（新型云算力）运营商——可能是一家初创公司，也可能是一家市值几十亿美元的neocloud。"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:57",
+      "en": "Without naming names of your clients, what is a mid-market neocloud operator that someone could Google?",
+      "zh": "不点你客户的名的话，什么样的中端neocloud运营商是大家可以搜到的？"
+    },
+    {
+      "i": 57,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:01",
+      "en": "On the smaller side, a lot of these are private converted crypto and Bitcoin mining folks. Some of them might just be quite literally a couple of people. And I think we can get into why when there's a shakeout in middle market neoclouds and a lot of distress, a lot of those operators are gonna have a hard time. On the larger side, if you were to just screen NeoClouds and look for anybody with a few billion dollar market cap or below, that's who you could think about. And over the summer, when a lot of these loans were being written, about as vanilla as it gets would be a 70% LTV, three-year, fully amortizing loan. And at the time, these were pricing at 12%.",
+      "zh": "在规模小的一端，很多是私营的、从加密货币和比特币挖矿转过来的玩家。有些可能就真的是几个人。我觉得我们可以谈谈，为什么当中端neocloud市场出现洗牌、出现大量困境时，很多这类运营商会非常艰难。在规模大的一端，如果你去筛选neocloud、找市值几十亿美元或以下的任何一家，那就是你可以联想的对象。而今年夏天很多这类贷款发放的时候，最普通的形态就是70% LTV（贷款价值比）、三年期、全额摊还的贷款。当时的定价是12%。"
+    },
+    {
+      "i": 58,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:38",
+      "en": "So hold up, 70% LTV, 70% loan to value. So you buy X for $ 1, 000 worth of compute. You're putting up $ 300 worth of equity and you're borrowing $ 700.",
+      "zh": "等等，70% LTV，就是70%的贷款价值比。也就是说你花1,000美元买算力，自己出300美元股权，借700美元。"
+    },
+    {
+      "i": 59,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:47",
+      "en": "Not only is it $ 300 worth of equity, a lot of these mid-market neoclouds are not even putting in their own equity. They're using customer prepayments that they're charging the large inference providers for. And that's why there's been so much consternation in Silicon Valley about these prepayments getting higher because and it's only going to keep going from here. I mean, just look at what CoreWeave did last week, which public markets rewarded them for, which they should. CoreWeave did two things. They required higher prepayments from their customers to push more of the burden of the upfront cost onto them, and they went back upmarket. Their current delay draw term loan that's being marketed is back upmarket to IG offtakers, whereas the last one was a combination of Anthropic, HRT, and Jane Street, which is more high BBB type operators. This is trickling down to the middle market's lenders in the private credit space are doing the exact same thing. They're asking for lower LTV structures and higher upfront payments. And they're saying, okay, We don't want to finance this company that maybe is worth $ 500 million or a billion dollars. Let's keep it to the list of the five or six inference companies that are worth $ 20 billion. And this is why spot pricing and on-demand pricing and short-term pricing is remaining so high because it's so indicative, not just of the underlying demand, but of the buyer's cost of capital. A lot of the buyers of spot on-demand and short-term pricing wish that they could buy term. They cannot. So for example- By.",
+      "zh": "不光是只出300美元股权的问题——很多这类中端neocloud连自己的股权都不出。他们用的是客户预付款，是向大型推理服务商收的。这就是为什么硅谷对这些预付款越来越高怨声载道，而且这只会继续下去。我是说，看看CoreWeave上周做了什么——公开市场还奖励了他们，也应该奖励。CoreWeave做了两件事。他们要求客户付更高的预付款，把更多前期成本负担推给客户；而且他们重新回到上游市场融资。他们目前在营销的延迟提取定期贷款（delay draw term loan），又回到了投资级（IG）的off-taker，而上一次是Anthropic、HRT和Jane Street的组合，属于更高的BBB一类的运营商。这正在向中端市场蔓延。私募信贷领域的放贷人也在做完全一样的事。他们在要求更低的LTV结构和更高的前期付款。他们在说，好吧，我们不想给一家可能只值5亿美元或10亿美元的公司融资。就限定在那五六家值200亿美元的推理公司名单里。这就是为什么现货定价、按需定价和短期定价一直居高不下——它如此有指示意义，不只是反映底层需求，还反映买方的资本成本。很多现货、按需和短期定价的买家，其实希望自己能买长期合约（term）。他们买不到。举个例子——"
+    },
+    {
+      "i": 60,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:09",
+      "en": "Term, this means they wish they could buy compute on a longer scale.",
+      "zh": "长期合约，意思是他们希望能以更长的期限购买算力。"
+    },
+    {
+      "i": 61,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:13",
+      "en": "On a longer scale. So they wish that they could put 30% down at $ 4. 30 per GPU hour for B300s, and they cannot. And maybe they could six weeks ago, but increasingly their neoclouds can't sell them that because those neoclouds are unable to take that off-taker to a lender and get financed. So a lot of these people, the spot and the short-term market is just as much of a function. I think it's even more of a function right now of cost of capital than underlying demand dynamics.",
+      "zh": "以更长时期购买。所以他们希望能按每GPU小时4.30美元、预付30%订金来锁定B300，但他们做不到。也许六周前还可以，但现在越来越多的neocloud卖不了这种合约，因为那些neocloud没法把这样的off-taker拿到放贷人那里去获得融资。所以这些人里，现货和短期市场现在与其说是底层需求动态的函数，不如说更是资本成本的函数。"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:40",
+      "en": "When you think about how a loan is priced, my understanding is that most of the price is based off of the credit worthiness of the tenants, like the off-takers, right? And then if the off-takers have to get continuous financing from presumably venture capital in order to actually.",
+      "zh": "你想想贷款是怎么定价的，我的理解是，定价的大部分基于租户——也就是off-taker——的信用状况，对吧？然后如果这些off-taker必须持续从大概是风险资本那里拿到融资，才能真正。"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:00",
+      "en": "pay what they owe to.",
+      "zh": "付钱给。"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:02",
+      "en": "The data center operator, that seems like a pretty big risk at a time when maybe venture capital is starting to get more nervous about the overall ecosystem. 100%.",
+      "zh": "数据中心运营商，那在风险资本也许开始对整个生态系统变得更紧张的当下，这看起来是个相当大的风险。百分之百。"
+    },
+    {
+      "i": 65,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:11",
+      "en": "And I would say two things, and these are both shaking out in what's going on in the financing and the neocloud market. The first thing that I would say before getting into the second half of the question is you're absolutely right that at the start of this market, all anybody cared about was who the off-taker is. Everybody viewed these loans as off-taker credit wrappers and CoreWeave and the bigger neoclouds where we didn't have to worry about execution risk were the ones borrowing. As we have hundreds of smaller neoclouds, now the operator is being underwritten more and more. taker pay agreements that these off-takers sign are only as good as if the guy has to pay. And the guy only has to pay if the neocloud does their job, maintains uptime, matches SLAs, et cetera. So now, if you're in the private credit world, a lot of the lenders that I talk to, they see five to 10 different loans a week with the same few off-takers. And so what they're saying to me, you know, I had a very large private credit guy just last week say, all right, Stanley, I don't want to see any more loans where it's the Neo Cloud's first or second deployment. Only show me experienced operators. So six months ago, it was 100% off-taker profile. Now it's definitely more split. And then onto the back half of your question, Absolutely. It's super risky because at the top of the market, CoreWeave is able to ask for higher prepayments from its customers because those customers have cheap access to capital. They can continue to issue IG debt as it's been quite well documented the hyperscalers continue to do. These middle market companies, a lot of these large inference folks, they've already been raising at a blistering pace, which is why a lot of these VCs are so over-deployed. The cost of venture equity getting higher is a little bit tough. Now, where I think the gap is bridged, and I think this is what's going to truly catalyze the consolidation of neoclouds, is lenders are going to go back to these neoclouds and say, okay, you know what? I will do your loan. I'll do it in the mid-high teens. but I want a 50% LTV structure. So those neoclouds can accomplish that by two things. They can either go to their offtakers and ask for an even higher prepayment, which they're starting to do. The problem is those offtakers don't have unlimited coffers, this is venture equity, or those neoclouds can put in their own equity. So some of the neoclouds that I'm talking to are already raising more and more holdco level equity so that they can put in equity to lower the LTV of these structures. This is where the smallest neoclouds, where it might be, you know, a couple of guys who are converted Bitcoin miners, where they're using customer prepayments to bridge the 30% equity. It's going to be hard. The best way that I could say it is access to debt is going to equal access to equity in the middle market.",
+      "zh": "我想说两点，而这两点都在融资和neocloud市场正在发生的事里得到印证。在讲你问题的后半部分之前，我要说的第一点是，你完全说对了：在这个市场的初期，所有人只关心off-taker是谁。大家都把这些贷款看作off-taker信用的外壳，借款的是CoreWeave和那些不用担心执行风险的更大的neocloud。随着我们有了成百上千家小型neocloud，现在对运营商本身的承销越来越多了。这些off-taker签的照付合同（take-or-pay），只有那家伙真得付钱时才算数。而那家伙只有neocloud尽到职责——维持正常运行时间、达到SLA（服务等级协议）等等——时才需要付钱。所以现在，如果你在私募信贷圈，我聊过的很多放贷人每周会看五到十个贷款，off-taker都是那几家。所以他们跟我说的是——上周就有一家非常大的私募信贷的人跟我说：好了，Stanley，别再给我看neocloud第一次或第二次部署的贷款了。只给我看有经验的运营商。所以六个月前是100%看off-taker资质。现在肯定是更分散了。然后说到你问题的后半部分，绝对的。这超级有风险，因为在市场顶端，CoreWeave能向客户要更高的预付款，因为那些客户能以低成本获得资本。他们可以继续发行投资级债券——hyperscaler一直在这么做，这已经有充分记录。而这些中端市场公司，很多大型推理玩家已经在以惊人的速度融资，这就是为什么很多VC投放过度。风险股权成本变高就有点难了。现在，我觉得缺口是这样弥合的——我认为这将真正催化neocloud的整合——放贷人会回到这些neocloud面前说：好吧，你知道吗？你的贷款我做。我按中高十几个点的利率做，但我要50%的LTV结构。那些neocloud可以通过两件事做到：要么去找off-taker要更高的预付款——他们已经开始这么做了——问题是那些off-taker的钱不是无限的，那是风险股权；要么neocloud自己投入股权。所以我接触的一些neocloud已经在募集越来越多的控股公司层面股权，以便能投入股权、降低这些结构的LTV。这就是那些最小的neocloud——可能就是几个比特币矿工转型的人，靠客户预付款来补足那30%股权——将要艰难的地方。我能给出的最好说法是：在中端市场，拿到债的能力将等于拿到股权的能力。"
+    },
+    {
+      "i": 66,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:59",
+      "en": "So you said something interesting, which is that if you look at a company like Anthropic, its compute bills used to be mostly out of financing. But as a share of revenue, it's come down. So they have a lot of revenue to come in. It makes it a little bit more sustainable. This is a chart of the Silicon Data B200 index. So fairly contemporary chip. It continues to rise.",
+      "zh": "你说了件有意思的事：如果看Anthropic这样的公司，它的算力账单以前主要靠融资支付，但占收入的比例已经降下来了。所以他们会有很多收入进来。这让模式更可持续一点。这是Silicon Data B200指数的图。相当新的芯片。它在持续上涨。"
+    },
+    {
+      "i": 67,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:20",
+      "en": "It's up to $ 7.",
+      "zh": "已经涨到每小时7。"
+    },
+    {
+      "i": 68,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:21",
+      "en": "10 an hour.",
+      "zh": "10美元。"
+    },
+    {
+      "i": 69,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:21",
+      "en": "As recently as August, it was in the 5s. Tell me when you look at this chart, what are you seeing?",
+      "zh": "而就在8月，还在5美元出头。告诉我，你看这张图的时候，看到的是什么？"
+    },
+    {
+      "i": 70,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:28",
+      "en": "It's a combination of things. There is demand. There's demand. It's been quite well documented how much VCs have continued to deploy this year. That being said, VCs deployed less in Q3 than Q1 by about 25%. So it goes to your point about potential stress in that part of the market over time. Also, a lot of that liquidity is supposed to come back with these large IPOs over time. So part of it is demand. A lot of it is the cost of capital. I think a huge part of this is the cost of capital.",
+      "zh": "是多种因素的叠加。有需求。确实有需求。今年VC投出去多少钱，已经有充分记录。话虽如此，VC三季度投出的钱比一季度少了大约25%。所以这印证了你说的，随着时间推移，市场那个部分可能出现压力。另外，很多流动性预期会随着这些大型IPO陆续回流。所以一部分是需求。但很大程度上是资本成本。我觉得这里面有很大一部分是资本成本。"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:53",
+      "en": "But just to be clear, when you say this is demand, and of course, on some level, of course, it's demand. this demand is coming from big VC equity checks to companies who then use that equity to buy compute rather than, in the case of Anthropic, revenue being used to rebuy compute.",
+      "zh": "但要说清楚，你说这是需求——当然，从某种意义上说当然是需求——这种需求来自VC的大额股权支票，打给公司，公司再用这些股权去买算力；而不是像Anthropic那样，用收入来回购算力。"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:14",
+      "en": "This seems like a very big difference.",
+      "zh": "这似乎是很大的区别。"
+    },
+    {
+      "i": 73,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:15",
+      "en": "It's a huge difference. And I think this is where the vulnerability in these residual value assumptions are. I think if you just take a step back and there are 30 different variables that go into residual values, whether it's new chips coming out, supply coming online, remarketed capacity, it really is right now a demand side function of rental rates as you're seeing. And the demand side is a function of two things, the willingness and the ability of the buyers to pay. Right now, we have not had to worry about the willingness of these buyers to pay, but the ability of these buyers to pay is from venture equity. So if more and more people can't go the anthropic route of converting equity funded compute purchases into revenue funded compute purchases over time, then this is going to be an issue. And I think this is also, this market is thin. It's like other commodities like oil where a vast minority of the amount of compute that's procured and traded is done so in the spot market. But these are the prices that we use as our reference rates. So I think it's incredibly, incredibly vulnerable for sure.",
+      "zh": "这是巨大的区别。我认为这些残值假设的脆弱性就在这里。我想如果你退一步看，影响残值的变量有30个之多——不管是新芯片问世、新供给上线，还是转售的存量算力——现在它真的就是你看到的这种租赁费率的需求侧函数。而需求侧又取决于两件事：买方付钱的意愿和付钱的能力。目前为止，我们还不用担心这些买方付钱的意愿，但这些买方付钱的能力来自风险股权。所以，如果越来越多的人走不通Anthropic那条路——把股权融资买来的算力随时间转化成靠收入支付的算力——那这就会成为问题。而且我觉得，这个市场很薄。它像石油等其他大宗商品一样，被采购和交易的算力里，只有极少一部分在现货市场成交。但我们却拿这些价格当参考利率。所以我确实觉得它极其、极其脆弱。"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:15",
+      "en": "This is where I start to get kind of nervous and I hesitate to bring this up, but I start thinking about correlations during the subprime crisis, right? Where like everyone thought that, defaults were going to be relatively isolated from each other, but no one understood that so much of the economy, so much of the financing trade was like built on the same housing exposure and that they ended up all being extricably linked. So if I think about venture capital, like a lot of that is coming from enthusiasm for the AI trade and then it's getting plowed right back into the AI trade and you can kind of see the link and the risk there. I wanted to ask, though, about, I guess, repossession if an operator actually fails, which, you know, could be a realistic probability in the coming year or so.",
+      "zh": "这就是我开始有点不安的地方，我犹豫要不要提这个，但我开始想到次贷危机时期的相关性，对吧？当时所有人都以为违约会是彼此相对孤立的，但没人明白，经济的很大一部分、融资交易的很大一部分，都建立在同样的住房敞口上，最后它们千丝万缕地连在一起。所以如果想到风险投资，里面很多来自对AI交易的热情，然后又被原封不动地砸回AI交易，你能看到其中的关联和风险。不过我想问的是回收占有权（repossession）的问题——如果一个运营商真的倒闭了，这在未来一年左右是相当现实的概率。"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:01",
+      "en": "What happens?",
+      "zh": "会发生什么？"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:01",
+      "en": "Like, do they actually have their right? If an operator fails, can they kick out the tenant? And then like, does the lender get access to the underlying collateral and that gets like resold out?",
+      "zh": "比如，他们真的有那个权利吗？如果运营商倒闭，他们能把租户赶走吗？然后放贷人能拿到底层抵押品，把它转卖出去吗？"
+    },
+    {
+      "i": 77,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:12",
+      "en": "So this is a really important question because, you know, in a lot of the work that we do with a lot of our private credit partners, we're trying to standardize as many of these sort of middle market loans as possible. The most important thing that I would tell anybody who's lending in the space is make sure that you have the right to do that. And also these compute contracts need to be transferable and assignable.",
+      "zh": "这是个非常重要的问题，因为在我和很多私募信贷伙伴做的大量工作里，我们在尽量把这类中端市场贷款标准化。我要告诉任何在这个领域放贷的人，最重要的一件事就是：确保你有权利那么做。而且这些算力合同必须是可转让、可让与的。"
+    },
+    {
+      "i": 78,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:30",
+      "en": "So some of them don't, unless it's like specifically spelled out in the covenants?",
+      "zh": "所以有些合同不行，除非在契约条款（covenant）里明确写出来？"
+    },
+    {
+      "i": 79,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:34",
+      "en": "Correct. I mean, there's no, I wouldn't say there's no, but there's very limited standardization. Increasingly, lenders are focused on this. And also increasingly, the compute buyers who are the inference companies are focused on getting non-disturbance agreements with their existing lenders because their paranoia is, okay, well, if my operator fails- And I have this contract that I signed a year ago where I'm paying $ 380 per GPU hour. If the current going rate is $ 430, the lender is not going to honor my contract. They're just going to re-let it to someone else. Now, the actual remarketing and re-letting is not as complicated as a lot of other commodities because you don't have to ship the GPUs anywhere. You just transfer SSH keys. This can be done. And we can do this in like a matter of minutes, for example. Obviously, for larger scale projects, it might take a bit longer. But yeah, I mean, I think this entire... ecosystem has been built on the idea of two things that did not exist six to 12 months ago. Number one, that recovery in the compute asset class is re-letting the capacity. Re-letting the capacity is a lot harder to do operationally. You need the right legal structure in place from the term sheets than it is from an engineering perspective. And also the idea that through the construction of financial markets, derivatives, potential hedges, there are ways to lay off some of this residual value risk. But I think this is why it reminds me so much of There's no perfect analogy, but I think aircraft finance is a very interesting analogy. Because when you look at pre and post financial crisis with aircrafts, there were large prepayments that were required to the Boeings, the Airbuses of the world. Post 2008, everybody thought, okay, this is not very financeable. What made the asset class financeable was the construction of financial infrastructure around this, a liquid relet market, regular appraisals. So I think compute, what we're focused on building is exactly that financial infrastructure. And I genuinely believe that Silicon Valley should embrace this credit crunch. It obviously is frustrating and it sucks right now, but if you just look at all of these other historical build-outs, nothing is so linear. We believe that AI is so extraordinarily revolutionary, and that is why capital markets have been so extraordinarily generous to the AI build-out over the last 12 to 18 months. There will be corrections and steps back. What's happening right now is it's happening in the neocloud market.",
+      "zh": "对。我是说，我不会说完全没有标准化，但标准化非常有限。放贷人对此越来越重视。而且算力买方——也就是那些推理公司——也越来越重视与现有放贷人签订不受干扰协议（non-disturbance agreement），因为他们的担忧是：好吧，如果我的运营商倒闭了，而我一年前签了合同，每GPU小时付380美元，如果眼下的市价是430美元，放贷人不会认我的合同。他们只会把算力转租给别人。当然，实际的再营销和转租不像很多其他大宗商品那样复杂，因为你不用把GPU运去任何地方。你只需要转移SSH密钥。这个几分钟就能搞定。当然，更大规模的项目可能要久一点。但是的，我是说，我觉得这整个生态系统是建立在两件六到十二个月前还不存在的事情上。第一，算力资产的回收等于把容量重新出租。而重新出租在操作层面难得多——从条款清单开始就需要搭好正确的法律结构，比工程层面还难。第二，人们认为通过构建金融市场、衍生品、潜在对冲，有办法转移掉一部分这种残值风险。但我觉得这就是为什么它总让我想起——没有完美的类比，但我觉得飞机融资是一个很有意思的类比。因为你看金融危机前后，飞机领域都要求对Boeing、Airbus这些制造商支付大额预付款。2008年之后，大家都觉得这个资产类别不太可融资。让它变得可融资的，正是围绕它构建的金融基础设施——流动的转租市场、定期评估。所以我们专注于构建的，正是算力领域的这种金融基础设施。我真心认为硅谷应该拥抱这轮信贷紧缩。它现在显然让人沮丧、很难受，但如果你看看历史上所有这些其他的建设浪潮，没有什么是完全线性的。我们相信AI是极其革命的，这也正是过去12到18个月资本市场对AI建设如此慷慨的原因。会有回调、会有倒退。现在正在发生的事，就发生在neocloud市场。"
+    },
+    {
+      "i": 80,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:43",
+      "en": "It's interesting going back to the GPU market. When people talk about this boom, they reach for the telecom build out as an example. But another potential like analogy from that same time that doesn't get as much attention. A friend pointed this out to me. was a company like Sun Microsystems, which sold, I'm looking at a thing from Waverly Advisors, is that Sun Microsystems was the darling of the internet boom. The company provided servers that powered dot-com companies. Every company from pets.com to the globe was buying Sun equipment. So here is an example of VCs, VC capital being used to flatter the.",
+      "zh": "回到GPU市场，这很有意思。人们谈起这波建设热潮时，总会拿电信基建当例子。但同一时期还有另一个没那么受关注的类比——一位朋友跟我指出的——是Sun Microsystems这样的公司。我在看一份Waverly Advisors的材料，说Sun Microsystems是互联网热潮的宠儿。这家公司提供驱动.com公司的服务器。从Pets.com到每家公司都在买Sun的设备。所以这就是一个例子：VC资本被用来吹大。"
+    },
+    {
+      "i": 81,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:22",
+      "en": "Boom in a specific piece of equipment.",
+      "zh": "某种特定设备的需求热潮。"
+    },
+    {
+      "i": 82,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:25",
+      "en": "Talk to us a little bit more about like, how correlated the entire trade is to essentially the VC environment, the huge checks that they're raising, the huge checks that they're writing, the speed of zero to one billion that we see or 10 billion that we see some of these startups and just this voracious demand for compute out of VC money.",
+      "zh": "再多讲讲，整个交易与VC环境的关联度有多高——他们募到的巨额支票、开出的巨额支票、我们看到一些初创公司从零到十亿美元、百亿美元的速度，以及VC资金对算力的这种贪婪需求。"
+    },
+    {
+      "i": 83,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:47",
+      "en": "Yeah, I think this is incredibly, incredibly correlated. And I think that what it really is coming down to are two things. Number one, how much can we infiltrate AI productivity into the overall economy? And number two- So far, very little. So far, yes. And number two is the evidence that more and more companies can generate revenue to buy compute and get off of equity. And I think the idea is because of what you just said about right now, there's a lot of skepticism. It's very healthy and it's very natural for credit investors to take a step back, especially when this is happening at the public market level. I think if you were sort of in the VC lens, you should think to yourself, okay, well, Wall Street is doing what Wall Street needs to do. They're managing other people's money. They need to properly price this risk. we should be focused on investing in the financial infrastructure so that if AI is as revolutionary as we all truly believe it will be, when the evidence of that starts to come in, the financial infrastructure to finance this is there. So right now it is entirely, I wouldn't say entirely, but it is truly dependent on proving to the world that All of this equity-funded compute is going to generate revenue to buy that compute in the future.",
+      "zh": "是的，我认为这个关联度极其、极其高。我觉得归根结底是两件事。第一，我们能把AI生产率多深地渗透进整体经济？第二——到目前为止渗透得非常少。是的，到目前为止是这样。第二点是，有多少证据表明越来越多公司能产生收入来购买算力、摆脱股权融资。我觉得正因为你说到的现状，怀疑情绪很多。信贷投资者退后一步是非常健康、非常自然的，尤其当这发生在公开市场层面时。我想如果你站在VC的视角，应该对自己说：好吧，华尔街在做华尔街该做的事。他们管理的是别人的钱。他们需要给风险合理定价。我们应该专注于投资金融基础设施，这样当AI确实像我们所有人真心相信的那样具有革命性、相关证据开始出现时，为它融资的金融基础设施已经就位。所以现在这件事——我不会说完全，但它确实——真正取决于向世界证明：所有这些股权融资买来的算力，未来会产生收入来为购买算力买单。"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:57",
+      "en": "I was just remembering the Sun Microsystems, the famous statement from the CEO.",
+      "zh": "我刚好想起Sun Microsystems那位CEO的名言。"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:02",
+      "en": "He told Bloomberg, you don't need any transparency on our sales numbers.",
+      "zh": "他跟Bloomberg说，你们不需要对我们的销售数字做任何透明度披露。"
+    },
+    {
+      "i": 86,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:06",
+      "en": "Did he really say that?",
+      "zh": "他真的那么说了？"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:06",
+      "en": "Yeah, something like that.",
+      "zh": "是啊，大概是那个意思。"
+    },
+    {
+      "i": 88,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:07",
+      "en": "There were signs.",
+      "zh": "当时是有迹象的。"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:08",
+      "en": "Yeah, there were signs in retrospect.",
+      "zh": "是啊，事后看来是有迹象的。"
+    },
+    {
+      "i": 90,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:11",
+      "en": "So the other thing I want to ask about is, you know, you mentioned the need for further financialization, I guess, of this market. And a lot of people have complained about the lack of a hedge. And we've spoken to a bunch of companies who are in the process of trying to build something that could hedge compute exposure in one way or another. But like, I don't mean to keep bringing up 2008 because I really don't think it's like a perfect parallel. But I remember in 2008, the thing that kind of made the subprime market boom was The invention of the hedge. And so that like it kind of worries me a little bit. But talk to us about why people want the hedge in the market and how it would actually impact the market's growth.",
+      "zh": "另一件我想问的事是，你提到这个市场需要进一步金融化。很多人抱怨缺乏对冲工具。我们跟一堆公司聊过，他们正在尝试构建某种能以各种方式对冲算力敞口的东西。但我不想老提2008年，因为我真觉得那不是完美的类比。但我记得2008年让次贷市场繁荣起来的，正是对冲工具的发明。所以这多少让我有点担心。跟我们讲讲，为什么大家想要市场里有这个对冲，以及它会如何实际影响市场的增长。"
+    },
+    {
+      "i": 91,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:55",
+      "en": "Yeah. I mean, I think there is a very natural desire for this hedge because at the end of the day, Credit is a negatively convex product. You're sort of writing puts at the end of the day. You need to make sure you're compensated for that. So this is why these spot players are so hard to finance with credit, because the value accrual of spot being higher goes to the equity holder. Any kind of hedge that acts as a floor on recovery... is compelling. It's basically artificially, synthetically creating the same thing as an NVIDIA backstop. That's what it is. You obviously have to trust the index and minimize basis risk. But even when CDS started, there was a massive basis risk, and there still is basis risk between bonds and CDS. I think CDS is a really great analogy because we definitely are one of these companies that's also trying to work on hedges given we work closer with all of these lenders than a lot of these other companies. And I do get a lot of demand from private credit for these hedges. And what it looks like will be a strip of put options on our index, usually the B300 index. And it makes a lot of sense. If you have been convinced that relighting the capacity rather than selling the capacity is what recovery will look like, that is the recovery that you should hedge. So insurance on GPUs that are insuring scrap value is not quite as useful. I would say that I've been talking to these lenders for the last six months, and nobody really was focused on these hedges. I would say we have at least one or two, two to three inquiries from large private credit firms a day for the last two weeks inquiring about indicative pricing on B300 puts. But I think it makes sense. And I think a lot of it is any way that you can floor recovery, that is direct value accrual to the creditor, which is why the NVIDIA backstops were obviously so important for so long.",
+      "zh": "是的。我是说，我觉得对这种对冲有非常自然的需求，因为归根结底，信贷是负凸性产品。你本质上是在卖出看跌期权（put）。你需要确保自己为此得到补偿。这就是为什么这些现货玩家很难用信贷融资，因为现货上涨的价值增益归股权持有人。而任何能给回收价值托底的对冲都是有吸引力的。它基本上就是人为地、合成地制造出跟NVIDIA兜底（backstop）一样的东西。就是这么回事。你当然得信任这个指数、把基差风险降到最低。但即便是CDS刚问世时也有巨大的基差风险，债券和CDS之间至今仍有基差风险。我觉得CDS是个非常好的类比，因为我们确实也是正在努力做对冲工具的公司之一，毕竟我们跟这些放贷人的合作比很多其他公司更紧密。我确实收到私募信贷对这些对冲的大量需求。它的形态看起来会是基于我们指数的一串看跌期权，通常是B300指数。这很合理。如果你已经被说服——回收的实现方式是把算力重新出租，而不是卖掉算力——那这就是你应该对冲的那种回收。所以，给GPU的废料价值（scrap value）上保险就没那么有用了。我要说，过去六个月我一直在跟这些放贷人聊，之前没人真正关注这些对冲。我会说，最近两周，每天至少有一两家、两三家大型私募信贷公司来询问B300看跌期权的指示性报价。但我觉得这很合理。而且我认为，很大程度上，任何能给回收价值托底的方式，都是对债权人的直接价值增益——这就是为什么NVIDIA的兜底显然在很长时间里都如此重要。"
+    },
+    {
+      "i": 92,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:36",
+      "en": "So great. Let's talk about that.",
+      "zh": "太好了。让我们谈谈这个。"
+    },
+    {
+      "i": 93,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:38",
+      "en": "We don't really know yet how NVIDIA is going to be financing NeoClouds and so forth going into future financing demand of its own chips, but certainly a lot of questions. And let's say the new NVIDIA management whoever it is, really has a sort of takes a more conservative posture than Jensen and his family, really.",
+      "zh": "我们还不知道NVIDIA将来要怎么给neocloud等等提供融资、应对它自己芯片的未来融资需求，但肯定有很多疑问。假设NVIDIA的新管理层——不管是谁——真的采取一种比Jensen和他的家族更保守的姿态。"
+    },
+    {
+      "i": 94,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:59",
+      "en": "What does that do? How do you see that playing out?",
+      "zh": "那会怎么样？你觉得会怎么演变？"
+    },
+    {
+      "i": 95,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:02",
+      "en": "Yeah, this is, you know, a trillion dollar question for the ecosystem right now. Obviously, nobody knows. And obviously, I can't predict what they will do. I will say that if financial conditions get more conservative in the market, which they already are, and NVIDIA simultaneously gets more and more conservative, that will be a major stressor on the ecosystem. It will be a major stressor on the ecosystem because NVIDIA has been very relevant in helping to finance both sides of the equation. NVIDIA has backstopped and invested in many of the Neolab equity raises. They have also gone to the credit side and provided backstops to the creditors. Now, these backstops, because GPU residual values are so high, they haven't been hit on anything yet, but I think that's a possibility. I genuinely do believe though, that if you are NVIDIA right now, now is the time to stabilize the middle market. And that doesn't mean putting your own balance sheet down. What you should do is be incentivized to work with the people that are seeing the mid-market neocloud distress. Some of them will fail and that is totally okay and it's healthy. What you don't want is a total free fall in the ecosystem no control on the re-let and re-marketed capacity. And you want this consolidation to happen in a very structured and healthy way. The consolidation will happen either way. My concern would be if Nvidia pulls back entirely and the middle market is kind of a total free-for-all and it's left for dead. And the reason that this is my big concern is because what has made this asset class increasingly financeable to private credit over the last 12 months, it's that graph that you showed me of B200 rental rates going up. It's the idea that these chips continue to earn more and more, if you have this massive diaspora of neoclouds defaulting left and right and all of this remarketed capacity. And I have already had larger neoclouds call me and say, if you see distressed purchase orders from smaller guys, I want to buy it. I want to buy it on the cheap. The more data points that you get that might impact the direction of this graph going up and to the right, all it takes is one Wall Street Journal article about GPU residual values falling, even if a lot of it is distressed capacity, people are happy to buy and private credit might say, okay, whoa, whoa, whoa, let's take a step back here. Let's reevaluate our priors. What do we think of residual values?",
+      "zh": "是的，这对生态系统来说是个万亿美元级别的问题。显然没人知道。我也显然无法预测他们会怎么做。我要说的是，如果市场上的金融条件变得更保守——它们已经在变了——而NVIDIA同时又变得越来越保守，那将是生态系统的重大压力源。之所以是重大压力源，是因为NVIDIA在帮助为等式的两边融资方面一直非常关键。NVIDIA兜底并投资了许多neocloud的股权融资。他们也走到信贷一侧，为债权人提供兜底。当然，这些兜底到目前为止还没被打到过，因为GPU残值一直很高，但我认为这是有可能的。不过我真心相信，如果你现在是NVIDIA，现在正是稳定中端市场的时候。这不意味着要押上自己的资产负债表。你应该做的是，有动力去与那些亲眼看到中端neocloud困境的人合作。其中一些会失败，这完全没关系，而且是健康的。你不想要的是生态系统彻底自由落体、对转租和再营销的算力完全失控。你希望这场整合以非常有结构、非常健康的方式发生。整合无论如何都会发生。我的担忧是，如果NVIDIA完全撤出，中端市场变成彻底的丛林、被弃之不顾。我之所以这么担心，是因为过去12个月让这个资产类别对私募信贷越来越可融资的，正是你给我看的那张B200租赁费率一路上扬的图。是这些芯片能不断挣得越来越多的这个理念。如果出现neocloud大规模违约、到处都是再营销算力的局面——就已经有大型neocloud打电话给我说：如果你看到小玩家有困境中的采购订单，我想买。我想低价抄底。你得到的可能影响这张图向右上方走势的数据点越多——只需要一篇关于GPU残值下跌的《华尔街日报》报道，哪怕其中很多是困境算力、人们也乐意买——私募信贷就可能说：好了好了好了，我们先退一步。重新评估一下我们的先验判断。我们到底怎么看残值？"
+    },
+    {
+      "i": 96,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:13",
+      "en": "How often would they have to reprice based on falling GPU collateral values?",
+      "zh": "他们多久需要基于GPU抵押品价值下跌重新定价一次？"
+    },
+    {
+      "i": 97,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:18",
+      "en": "It's a lot less falling GPU collateral values, and it's a lot more these mid-market neoclouds not being able to get financing.",
+      "zh": "与其说是GPU抵押品价值下跌，不如说是这些中端neocloud拿不到融资。"
+    },
+    {
+      "i": 98,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:25",
+      "en": "Another view from Cloudland would be like, it just doesn't matter. There's going to be so much demand from Anthropic and probably OpenAI that if a bunch of these smaller inference companies dry up, it doesn't matter. There's just an infinite pool of demand from the.",
+      "zh": "Cloudland（云圈子）里还有另一种观点：这根本不重要。来自Anthropic——可能还有OpenAI——的需求会那么大，即便一批小推理公司枯竭了也无所谓。来自。"
+    },
+    {
+      "i": 99,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:43",
+      "en": "Really big AI labs. What is the role of them in this?",
+      "zh": "真正的大型AI实验室的需求池是无穷的。他们在这当中扮演什么角色？"
+    },
+    {
+      "i": 100,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:46",
+      "en": "And can that be counted on to put a floor under GPU prices wherever they are?",
+      "zh": "这能不能指望给GPU价格托底？"
+    },
+    {
+      "i": 101,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:51",
+      "en": "Chip prices wherever they are?",
+      "zh": "不管价格在什么位置？"
+    },
+    {
+      "i": 102,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:53",
+      "en": "Yeah, I mean, there will be demand. There will be a lot of residual demand, but there will be demand from hyperscalers too who are also spending a lot of their own CapEx for their own build-outs. But I don't think the demand will dwarf the negative sentiment. And at the end of the day, Anthropic is being rated as a high double B company. This will affect their cost of capital. So even if Anthropic is going to gobble up a lot of this compute, the cost at which they will do it is dependent on sentiment in the sort of middle market.",
+      "zh": "是的，我是说，会有需求。会有很多残余需求，而且hyperscaler也会有需求——他们也在为自己的建设投入大量自有资本开支。但我不认为需求会大到足以盖过负面情绪。归根结底，Anthropic被评级为高双B（high double B）的公司。这会影响它的资本成本。所以即便Anthropic要吞下大量算力，它吞下这些算力的成本，取决于中端市场的情绪。"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:17",
+      "en": "Can you just talk a little bit more about, again, going back to the B100 chart or the H100 chart? How much does this chart, is it affected by this phenomenon that you're talking about? Or any of these charts where the people buy and compute regularly, maybe on the spot market? can't lock in long-term agreements and the significance of that to what looks like sustained demand.",
+      "zh": "能不能再多谈谈——还是回到那张B100或H100的图——这张图在多大程度上受你说的这种现象影响？或者说，任何这类图：那些经常买卖算力的人，可能在现货市场，锁不定长期协议——这对看似持续的需求意味着什么？"
+    },
+    {
+      "i": 104,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:41",
+      "en": "Yeah, I think it's drastically affected because if you look at these charts, most of them, if they're worth anything, will exclude hyperscaler pricing. You're looking at a lot of neocloud pricing and where transactions are actually happening. And it's quite interesting because If the chart is going up and to the right because credit is getting harder, that is not really a healthy and sustainable environment. If there's a breaking point and people are starting to run out of money, that's where the floor can drop out from below. The spot market is pretty thin. A good question that I got from one of the large private credit firms is, how many bids do you think really need to get hit for the floor to fall out in these graphs? And the answer is probably a lot less than people think.",
+      "zh": "是的，我认为它受到的影响是巨大的，因为你看这些图，它们大多——如果有点参考价值的话——会剔除hyperscaler的定价。你看到的是大量neocloud的定价，是交易实际发生的地方。很有意思的是，如果这张图向右上方走是因为信贷在变难，那并不是一个健康、可持续的环境。如果出现断裂点、大家开始没钱了，那就是底部可能塌掉的地方。现货市场相当薄。一家大型私募信贷公司问过我一个好问题：你觉得真正需要打掉多少买单，这些图的底部才会塌？答案很可能是：远比人们以为的少。"
+    },
+    {
+      "i": 105,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:18",
+      "en": "Yeah, this is.",
+      "zh": "是的，这。"
+    },
+    {
+      "i": 106,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:19",
+      "en": "What I wanted to ask, so talk to us about the standard, I guess, covenants in some of these deals. So are there like trip points where things become problematic and the borrower has to start renegotiating the loan or like returning stuff to the lenders?",
+      "zh": "正是我想问的。跟我们讲讲这些交易里标准的契约条款吧。有没有那种触发点，到了那里事情就变麻烦、借款人就得开始跟放贷人重新谈判，或者把东西退还给放贷人？"
+    },
+    {
+      "i": 107,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "28:34",
+      "en": "Yeah, in the middle market, it's a lot less about covenants. Well, the covenants that matter the most are your lean on the hardware, the ability to access this, a tripartite agreement with the data center as well to be able to re-let the contract. But if there's a default, there's a default. And the default might come from- And.",
+      "zh": "是的，在中端市场，契约条款没那么重要。好吧，最要紧的条款是你对硬件的留置权、接触到硬件的能力，还有跟数据中心签的三方协议，以便能把合同转租出去。但如果违约了，那就是违约了。违约可能来自——"
+    },
+    {
+      "i": 108,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:48",
+      "en": "What about like an LTV ratio or something like that?",
+      "zh": "LTV比率之类的呢？"
+    },
+    {
+      "i": 109,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "28:50",
+      "en": "Oh, I mean, we're already seeing LTVs come down. We were seeing 80% LTV loans get priced over the summer. I think post-Labor Day, it was more 70%. And now people are asking for 50% to 60%. The other thing that I would say is, and this is where a lot of the more punitive covenants are coming in, A lot of these mid-market neoclouds are coming to credit for emergency sort of rescue and bridge financing. And if you're a lender, you want to be protected. And these are, first of all, I think they're extremely interesting investments, but they're extremely tight covenants. And if there is not a takeout in three to six months, and that is relying on future takeout capital from private credit anyway, lenders will foreclose and seize the equipment.",
+      "zh": "哦，我是说，我们已经看到LTV在下降了。夏天的时候还有80% LTV的贷款在定价。我觉得劳动节之后更多是70%。现在人们开口就是50%到60%。另外我要说的是——很多更具惩罚性的契约条款就是从这里来的——很多中端neocloud是来找信贷要紧急救援和过桥融资的。如果你是放贷人，你想要保护自己。这些投资，首先我觉得极其有意思，但契约条款极紧。如果三到六个月内没有接盘退出——而这本来就指望私募信贷未来的接盘资金——放贷人就会取消抵押品赎回权、没收设备。"
+    },
+    {
+      "i": 110,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:32",
+      "en": "How different, I've been asking this to various friends, how different does the vibes in San Francisco field today than they did, say, two weeks ago.",
+      "zh": "我问过各种朋友：旧金山现在的气氛，跟比如说两周前比，有多不一样？"
+    },
+    {
+      "i": 111,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:40",
+      "en": "It's pre and post Jensen.",
+      "zh": "就是Jensen事件的前和后。"
+    },
+    {
+      "i": 112,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:42",
+      "en": "I think.",
+      "zh": "我觉得是。"
+    },
+    {
+      "i": 113,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:43",
+      "en": "Is this a different world?",
+      "zh": "这是一个不同的世界了吗？"
+    },
+    {
+      "i": 114,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:44",
+      "en": "It's a different world.",
+      "zh": "是一个不同的世界。"
+    },
+    {
+      "i": 115,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:45",
+      "en": "Yeah, talk to us.",
+      "zh": "是啊，讲讲吧。"
+    },
+    {
+      "i": 116,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:46",
+      "en": "It's a different world, and I think it would be a different world regardless of the Jensen situation. The Jensen situation just exacerbates it, for sure. But it's a different world. I talk to a lot of folks who are asking me, why are my neoclouds asking for more and more prepay? I'll just give you an example of how much people value the cash on their balance sheet and their equity. I was showing a deal to someone where you could rent three years worth of B300s at $ 4. 40 per GPU hour, 30% down. Or I'll show it to you, zero prepay, high fives, mid-high fives. They will choose the zero prepay mid-high fives. And it's not that they're arbing themselves. They just care so much about their cost of capital. But that spread, I think.",
+      "zh": "是一个不同的世界，而且我觉得不管有没有Jensen事件，它都会是一个不同的世界。Jensen事件只是肯定加剧了这一点。但这是个不同的世界。很多人问我：为什么我的neocloud要的预付款越来越高？我就给你举个例子，说明人们多看重自己资产负债表上的现金和股权。我在给一个人展示一笔交易：你可以按每GPU小时4.40美元租三年期的B300、付30%订金；或者我展示另一种：零预付、利率中高十几个点。他们会选零预付、中高十几。这不是说他们在给自己做套利。他们只是太在意自己的资本成本了。而那个价差，我觉得。"
+    },
+    {
+      "i": 117,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:26",
+      "en": "Is going to continue to widen.",
+      "zh": "还会继续拉大。"
+    },
+    {
+      "i": 118,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:28",
+      "en": "And holding on to capital. Yes, 100%. And having it on their real issue. And the other thing about that is, if you're one of these companies... How do you grow faster? You procure more compute. How do you procure more compute now and then go back to the VCs and raise even more money? You get more compute contracts signed. So the more of these lower prepay contracts that you can sign, even if it's higher TCV and you're signing way more take and pay agreements than the cash on your balance sheet, the more you can then go to the VCs because your revenue is going up and to the right because of all this compute that you've been purchasing. So to your point about VC equity being the true variable to watch.",
+      "zh": "留住资本，是的，百分之百，把它留在自己手里才是现实问题。另一件事是，如果你是这些公司之一，你怎么增长得更快？你采购更多算力。怎么现在采购更多算力、然后回头找VC募更多的钱？你签下更多算力合同。所以你能签下的低预付合同越多——哪怕总合同价值（TCV）更高、你签的照付协议远超你资产负债表上的现金——你就越能去找VC，因为你的收入在向右上方增长，全是靠你买的这些算力。所以你说VC股权才是真正要盯的变量，这话没错。"
+    },
+    {
+      "i": 119,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:59",
+      "en": "I was thinking so much of this seems to be like a cultural misunderstanding between Silicon Valley, which cares about charts going straight up into the right and the credit market, which cares about convexity and charts that are like sloping and going downwards.",
+      "zh": "我一直在想，这里面很多东西看起来像是硅谷和信贷市场之间的文化误解：硅谷在乎的是图表笔直向右上方走，信贷市场在乎的是凸性、是那种向下倾斜的曲线。"
+    },
+    {
+      "i": 120,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "31:12",
+      "en": "Yeah, no, I could not agree more. And I think as people and you open this by asking about. how people in Silicon Valley, how much do they know or care about credit? For me, as someone who was in high-yield credit for years, this is like the Super Bowl. Nobody cared about high-yield credit for the longest time.",
+      "zh": "是啊，我不能再同意了。我想你们开场就问：硅谷的人对信贷了解多少、在乎多少。对我这样一个做了多年高收益信贷的人来说，现在就像超级碗（Super Bowl）。曾经有很长时间没人在意高收益信贷。"
+    },
+    {
+      "i": 121,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:26",
+      "en": "Happy for you.",
+      "zh": "真为你高兴。"
+    },
+    {
+      "i": 122,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "31:27",
+      "en": "Everybody cares right now. But no, I mean, I think you're exactly right. There's this mismatch and there's this frustration of this idea of credit markets and the lack of financing are killing startups and innovation in this country. And I think if you're sort of in Silicon Valley, you should be thinking to yourself, okay, we're Capital markets have been so generous to us. It's very natural for them to maybe take a step back. We should focus on proving that equity funded compute can be revenue funded compute. And we should also be investing in the financial infrastructure to make this asset class financeable. Because like I said earlier, if AI truly is as revolutionary as we all think it is, and I do believe it is, the proof will be in the pudding. These companies will perform. And when they're performing and we've underwritten stronger neocloud operators, the financial infrastructure that you should be investing in now will be there waiting to finance the rest of the build out.",
+      "zh": "现在人人都在意。但不，我是说，我觉得你说得完全对。存在这种错配，也存在这种挫败感——觉得信贷市场和融资的缺乏正在扼杀这个国家的初创公司和创新。我觉得如果你站在硅谷的角度，应该对自己说：好吧，资本市场对我们已经如此慷慨。它们退后一步是很自然的。我们应该专注于证明，股权融资的算力能变成收入融资的算力。我们也应该投资金融基础设施，让这个资产类别变得可融资。因为就像我之前说的，如果AI真的像我们所有人认为的那样具有革命性——我也确实相信是——事实会证明一切。这些公司会拿出业绩。而当它们表现出色、我们又承销了更强的neocloud运营商时，你现在就该投资的那些金融基础设施，将等在那里，为建设的其余部分提供融资。"
+    },
+    {
+      "i": 123,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "32:15",
+      "en": "Just final thing for me, but the big story, everyone, you know, there've been a million charts of like NVIDIA, central bank of AI. And I'm sure some of that's true, but the key thing I'm taking away from this conversation is it's really about VCs and the scale of those checks and the scale of the LP checks that come into VCs and the speed with which, I don't know, your cursors, et cetera, are going from $ 0 companies to deca centibillion companies and how much that's just pushing cash up into these GPU prices.",
+      "zh": "对我来说最后一点。大家都知道的头条故事——有过无数张“NVIDIA是AI的央行”的图。我相信其中有些是对的，但我从这场对话里得到的关键点是：这真的关乎VC、关乎那些支票的规模、LP打给VC的支票规模，以及那些公司——比如Cursor之类——从0美元公司变成千亿、万亿美元级公司的速度，以及这一切把多少现金推进了GPU价格。"
+    },
+    {
+      "i": 124,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:47",
+      "en": "Yeah. And I think if you're sitting there in the VC world, the way to get around this is These companies need to produce and make the economy more productive, like you said, and converting this into productivity that's driven by revenue and signing more enterprises as your customers rather than just more AI app companies. That's how you get around that.",
+      "zh": "是的。我觉得如果你坐在VC的世界里，破解之道就是：这些公司需要拿出产出、让经济更有生产率——就像你说的——把这些转化成由收入驱动的生产率，签更多企业客户，而不只是更多AI应用公司。这才是破解之道。"
+    },
+    {
+      "i": 125,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:06",
+      "en": "All right, Stanley, thank you so much for coming on the podcast. That was fantastic.",
+      "zh": "好了，Stanley，非常感谢你来上这个播客。太精彩了。"
+    },
+    {
+      "i": 126,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:10",
+      "en": "Yeah, great.",
+      "zh": "好，很棒。"
+    },
+    {
+      "i": 127,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:27",
+      "en": "So, Tracy, we just wrapped up our conversation on the GPU question specifically. But, of course, there are lots of questions.",
+      "zh": "好了，Tracy，我们刚结束了专门关于GPU问题的对话。但当然，还有很多问题。"
+    },
+    {
+      "i": 128,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:34",
+      "en": "That people have about the math all around.",
+      "zh": "人们围绕这一切的算术还有很多疑问。"
+    },
+    {
+      "i": 129,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:37",
+      "en": "And all of these still very high valuations, particularly for a lot of the private, soon to be public, depending on the timing, could very likely to be at least one of them public today.",
+      "zh": "还有所有这些仍然非常高的估值，特别是对很多私营公司来说——它们即将上市，取决于时机，很可能至少其中一家今天就上市了。"
+    },
+    {
+      "i": 130,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:48",
+      "en": "As we're recording, I mean, the expectation is that Anthropic gets to $ 1.",
+      "zh": "在我们录制的当下，预期是Anthropic会达到1."
+    },
+    {
+      "i": 131,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:51",
+      "en": "4 trillion.",
+      "zh": "4万亿美元。"
+    },
+    {
+      "i": 132,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:52",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "i": 133,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:52",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 134,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:54",
+      "en": "Which is, once you get into trillions, it's like numbers that I can't even conceptualize.",
+      "zh": "就是说，一旦到了万亿级别，这种数字我甚至都无法想象。"
+    },
+    {
+      "i": 135,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:59",
+      "en": "And it's like one point, like, you know, one point they were talking about two trillion, et cetera. But anyway, we're.",
+      "zh": "而且有一度——你知道的——有一度他们在谈论2万亿美元之类。不过总之，我们。"
+    },
+    {
+      "i": 136,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:04",
+      "en": "Recording this November 18th, but we expect that this comes out, that it will be Anthropic Trading Day. And the question is, for many of these companies, just.",
+      "zh": "是在11月18日录制的，但我们预计这期节目发布时，那将是Anthropic的交易日。而问题在于，对其中很多公司来说，就是——"
+    },
+    {
+      "i": 137,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:14",
+      "en": "Like, do these numbers, do they make any sense?",
+      "zh": "这些数字到底讲不讲得通？"
+    },
+    {
+      "i": 138,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:16",
+      "en": "Do they add up?",
+      "zh": "它们对得上账吗？"
+    },
+    {
+      "i": 139,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:17",
+      "en": "And do they add up?",
+      "zh": "它们到底对不对得上账？"
+    },
+    {
+      "i": 140,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:18",
+      "en": "And, you know, you've seen these things, like the owners of the data centers have to collect like 10% of, U.S. GDP by the year 2030 and revenue for something like that? Are there any shot at this? I'm very excited to say we really do have the perfect guest, someone who has been writing about this and talking about this and investing in this world, investing in.",
+      "zh": "而且，你知道，你见过这类说法，比如数据中心的所有者到2030年得收走相当于美国GDP 10%的收入之类的？这有任何可能实现吗？我非常高兴地说，我们真的请到了完美嘉宾——一位一直在书写这个话题、谈论这个话题，并在这个世界投资的人，投资于。"
+    },
+    {
+      "i": 141,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:36",
+      "en": "The tech world for a very, very long time.",
+      "zh": "科技世界，已经非常非常长的时间了。"
+    },
+    {
+      "i": 142,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:38",
+      "en": "Too long.",
+      "zh": "长得有点过头了。"
+    },
+    {
+      "i": 143,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:40",
+      "en": "Someone who himself has some serious questions.",
+      "zh": "一位自己就有一些严肃疑问的人。"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:42",
+      "en": "He gave himself away already.",
+      "zh": "他已经自己暴露了。"
+    },
+    {
+      "i": 145,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:43",
+      "en": "Yeah, that's right.",
+      "zh": "对，没错。"
+    },
+    {
+      "i": 146,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:44",
+      "en": "Someone we've known for a very long time. Someone who himself has some questions about the math on this. We're going to be speaking, of course, to Paul Kudrowski, partner at SK Ventures. a fellow at the Oxford Mann Institute of Quantitative Finance and AI.",
+      "zh": "一位我们认识很久的老朋友。一位自己就对这套算术有疑问的人。我们将要对话的，当然是Paul Kudrowski，SK Ventures的合伙人，Oxford Mann Institute of Quantitative Finance and AI的研究员。"
+    },
+    {
+      "i": 147,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:57",
+      "en": "Paul, thank you so much.",
+      "zh": "Paul，非常感谢你来。"
+    },
+    {
+      "i": 148,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:58",
+      "en": "Let's actually start kind of like on the conversation we just had. We see these numbers for like B100, H100, H200 index. They're all going up and to the right. NVIDIA actually said on its conference call, well, with token prices going down, people are more excited to spend more on GPUs.",
+      "zh": "我们就从刚才那场对话接着聊起吧。我们看到B100、H100、H200指数的这些数字，全都在向右上方走。NVIDIA其实在财报电话会上说了，嗯，随着token价格下降，人们更愿意在GPU上花更多钱。"
+    },
+    {
+      "i": 149,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:17",
+      "en": "I don't know if it makes strictly any sense. What's your take when you see these numbers going up? That seems bullish.",
+      "zh": "我不知道这严格来说讲不讲得通。你看到这些数字上涨时怎么看？那看起来很看涨。"
+    },
+    {
+      "i": 150,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:24",
+      "en": "Why is it?",
+      "zh": "为什么看涨？"
+    },
+    {
+      "i": 151,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:25",
+      "en": "Like, that seems like great. There's demand for AI, like more residual value. What do you see when you see these charts?",
+      "zh": "就是说，那看起来很棒啊。AI有需求，残值更高了。你看到这些图的时候看到的是什么？"
+    },
+    {
+      "i": 152,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "35:31",
+      "en": "Same thing. I just think people, and this is the story, has been the story all along on this stuff, is that people confuse number goes up and to the right with the viability of the business and your ability to pay off the underlying financing, right? I mean, these are two very separate issues and people conflate them all the time. That if you say... the likelihood of being able to generate a revenue not at the levels required given hurdle rates, margins, and everything else with respect to the CapEx build-out, people immediately assume you're saying something that you're not, which is you're saying that, by the way, AI doesn't work and you're all idiots. Now, of course, that's not the problem, right? I mean, the issue isn't that it's actually that AI does work, but the underlying math is really difficult, as you alluded to off the top. And so you're forced to kind of seize on all these proxy measures, right? And one of the proxy measures people like the most is, hey, look, the rental prices of GPUs in data centers as proxied by these various indices that we have out there are not only just, they're not only not falling, they're actually going up. But there's a host of reasons why that could be happening. And so it's really, this for me is like the drunk guy looking for his keys in a field, you know, because it's like, well, I'd rather look under the lamppost because it's easier to find it there. But yeah, you lost it in the field. This is an availability bias problem.",
+      "zh": "我看到的是同样的东西。我只是觉得，人们——这也是这件事一直以来的老故事——把数字向右上方走，跟生意本身的可行性、跟你偿还底层融资的能力混为一谈了，对吧？我是说，这是两个完全不同的问题，人们却总是把它们混在一起。如果你说，考虑到资本开支建设所需的门槛收益率、利润率等等，产生足够收入的可能性达不到要求的水平，人们立刻就会假设你在说一些你根本没说的事，也就是：你在说AI不行，你们都是白痴。当然，问题不在这里，对吧？我是说，问题其实不是AI不行，而是AI确实行，但底层的算术非常难——就像你们一开头提到的那样。所以你被迫抓住所有这些替代指标，对吧？而人们最喜欢的替代指标之一就是：嘿，看，数据中心里GPU的租赁价格——用市面上这些不同的指数来衡量——不仅没跌，反而在涨。但这可能有一大堆原因。所以对我来说，这就像那个醉汉在田野里找钥匙的故事，你知道的，因为他宁愿在路灯底下找，那里更容易找到。但是啊，你的钥匙是丢在田野里的。这是一个易得性偏差（availability bias）问题。"
+    },
+    {
+      "i": 153,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:43",
+      "en": "Okay, so which part of the math doesn't exactly work? And by the way, I broadly agree with this. You can have a groundbreaking technology that actually isn't economic at its current valuations, but let's drill in. What exactly is, I guess, the arithmetic that doesn't work?",
+      "zh": "好，那到底是哪部分算术不成立？顺便说一句，我大体同意这个观点。你可以有一项开创性的技术，但它在当前估值下并不经济。但我们来深挖一下。到底算不过来的是哪笔账？"
+    },
+    {
+      "i": 154,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "37:00",
+      "en": "Yeah, so I mean, it's pretty straightforward. I mean, there's been a bunch of different estimates that have gone at it. I've done it. Columbia, some folks at the Columbia Graduate School of Business did it. There's actually, I think it's a Bain study floating around. But we all come back to the same approach, which is to say- Take a number for CapEx over the next, say, by 2030, 2032, in terms of the total spending on building out this sort of data center moment. And then in turn say, what kind of hurdle rate does it have to hit? What kind of gross margins and what kind of margins do we need to have on that? And then say, okay, fine, flip that around. This is all basic, you know, MBA 101 finance and say, okay, what does that imply as a piece of project finance in terms of the revenue required to justify the spend? It wouldn't be any different if I was building a factory It just so happens we're out to $ 10 trillion as opposed to building like a small auto plant or something like that. And so the numbers you come to are really dramatic. You're looking at numbers depending on what you want to play with in terms of margins and hurdles. Something like $ 3 to $ 6 trillion in terms of annual revenues by, say, the 2032 timeframe. If you're one of those hopeful optimists who think it's required that you actually earn a reasonable rate of return. So those are the kinds of numbers you're looking at. And then you try to put that in some kind of context. They're like, well, that's, you know, 18% of global white-collar work, or that's larger than the global software industry. We can all play this game, but the reality is it's just a very large number, and it's not obvious where it's going to come from. And so that's where this discussion starts and often ends.",
+      "zh": "好，我是说，这其实很直白。已经有很多不同的估算在做这件事。我自己做过。Columbia——Columbia商学院的一些人做过。其实我记得还有一份Bain的研究在流传。但我们最后都回到同样的方法，也就是说：先取一个数字，比如到2030年、2032年，建设这一波数据中心总共要花多少资本开支。然后接着问，它必须达到什么样的门槛收益率？我们需要什么样的毛利率、什么样的利润率？然后说，好吧，把它倒过来。这些都是最基础的MBA 101财务知识，然后问：作为一个项目融资问题，要证明这笔支出合理，需要多少收入？如果我是在建一座工厂，也不会有任何不同，只不过我们说的是10万亿美元，而不是一座小型汽车厂之类的。所以你算出来的数字非常惊人。取决于你想在利润率和门槛收益率上怎么调，大约是到2032年前后每年3到6万亿美元的收入——如果你是那种乐观主义者、认为你确实需要赚到合理回报率的话。所以你要面对的就是这种量级的数字。然后你试着把它放到某种参照系里。他们会说，嗯，那相当于全球白领工作的18%，或者那比全球软件业还大。我们都可以玩这个游戏，但现实是它就是一个非常大的数字，而且它要从哪里来并不明显。所以这场讨论从这里开始，也往往到这里结束。"
+    },
+    {
+      "i": 155,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:27",
+      "en": "It's the total addressable market of, like, everything.",
+      "zh": "这是把“一切”都算成潜在市场规模（TAM）了。"
+    },
+    {
+      "i": 156,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:30",
+      "en": "It's everything.",
+      "zh": "就是一切。"
+    },
+    {
+      "i": 157,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "38:32",
+      "en": "That's right, right, right. I often joke, by the way, that if you're going to play the TAM game, this total available market game, and Goldman was the one who kind of set off the parade of doing this. You might as well just say, let's reduce human down to basic elements. I mean, why stop at like the TAM for white collar labor? We might as well just reduce people down to atomic components and say, okay, here's what the raw value of humans are. Because this is a game.",
+      "zh": "对对对。顺便说一句，我经常开玩笑说，如果你要玩TAM游戏——这个总可及市场游戏——而Goldman算是拉开了这波游行的序幕——你不如干脆说，我们把人类还原成基本元素吧。我是说，为什么止步于白领劳动的TAM呢？我们不如把人还原成原子成分，然后说：好，人类的原材料价值就是这么多。因为这本来就是一场游戏。"
+    },
+    {
+      "i": 158,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:55",
+      "en": "A teardown analysis on humanity.",
+      "zh": "对人类做一次拆解成本分析（teardown analysis）。"
+    },
+    {
+      "i": 159,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:57",
+      "en": "Like a carbon component.",
+      "zh": "比如碳成分值多少钱。"
+    },
+    {
+      "i": 160,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "38:58",
+      "en": "Yeah, a teardown analysis. I don't know why people don't go all the way with this. And so the problem, once you start making this argument, and you guys spend a lot of time in commodities. is once you reprice the corner of a commodity, pick copper as an example. If you reprice 15% of the copper marketplace, I have a news flash for you. You haven't actually repriced 15% of the copper market. You've repriced the whole market because that's how commodities work. So for the underlying assumption is that white collar labor is in some sense a TAM and we're going to reprice a significant fraction of it. What you're really saying is I'm going to reprice all of white collar work. Now you can argue whether or not that's even possible, but the point is the TAMs that people work from make absolutely no sense if you accept the first principle, which is that I'm going to take a significant fraction of that TAM. Well, now you've just repriced the market. It's no longer that large. So now you need to own more of it and so on. So the math breaks down in these ways.",
+      "zh": "是啊，拆解分析。我不明白人们为什么不把这个游戏玩到底。所以问题在于，一旦你开始做这个论证——而你们在大宗商品领域花了很多时间——一旦你给一个商品的某个角落重新定价，拿铜举例。如果你给铜市场的15%重新定价，我告诉你一个消息：你其实并不是只给铜市场的15%重新定价了。你给整个市场都重新定价了，因为大宗商品就是这么运作的。所以，底层假设是白领劳动在某种意义上是一个TAM，而我们要给其中相当大的一部分重新定价。你真正在说的是：我要给所有白领工作重新定价。你可以争论这是否可能，但重点是，如果你接受那个第一原理——也就是我要拿走那个TAM的相当大一部分——那人们所用的TAM就完全讲不通了。因为那样一来你就已经把市场重新定价了。它就不再那么大了。于是你需要占有更多份额，如此循环。算术就是在这些地方崩掉的。"
+    },
+    {
+      "i": 161,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "39:50",
+      "en": "Let's talk about how the revenue could get there. First of all, speaking of copper, it's been actually getting clobbered lately. It's down like 5% today. And if you overlay a chart of like copper futures or miners, it looks like the NASDAQ because it's the commodity.",
+      "zh": "我们来谈谈收入怎么才能达到那个水平。首先，说到铜，它最近其实一直在挨打。今天跌了差不多5%。而且如果你把铜期货或矿业股的走势图叠上去，看起来就像NASDAQ，因为它就是那个。"
+    },
+    {
+      "i": 162,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:03",
+      "en": "If you overlay a chart of semiconductors, it's like perfect.",
+      "zh": "如果你把半导体的走势图叠上去，吻合得堪称完美。"
+    },
+    {
+      "i": 163,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:07",
+      "en": "Yeah, it's like the commodity that's a proxy.",
+      "zh": "是的，它就是那个充当代理指标的大宗商品。"
+    },
+    {
+      "i": 164,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:10",
+      "en": "We did an episode with Alexander Altman at Berkeley, sort of trying to talk through the math. And his basic view was this, that even if companies really adopt AI and math, so they get some sort of ROI, that's limited how much they're going to spend. And also, it's still not clear that any big company has actually found positive ROI from using AI, except maybe in their engineering department.",
+      "zh": "我们做过一期节目，请了Berkeley的Alexander Altman，算是把这套算术过了一遍。他的基本观点是这样的：即便企业真的采用AI、算术也算得过来、他们获得了某种ROI，这也限制了他们愿意花多少钱。而且，目前仍不清楚有任何大公司真的从使用AI中获得了正ROI，也许工程部门除外。"
+    },
+    {
+      "i": 165,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:36",
+      "en": "He just says it's not enough, especially.",
+      "zh": "他就是说这还不够，尤其是。"
+    },
+    {
+      "i": 166,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:39",
+      "en": "if you don't get consumers paying for AI, too. He says, like, to actually get the numbers where they would need to be, you need consumers shelling out. But for now, it looks like most consumers, like, are pretty happy with, like, Gemini summaries and Google search, and that that's just not going to get there the way, like, a paid service where, like, a family is like, we need to be spending $ 200 a month on ChatGPT Pro.",
+      "zh": "如果消费者也不为AI掏钱的话。他说，要让数字真正达到需要的水平，你需要消费者掏钱。但目前看来，大多数消费者对Gemini摘要和Google搜索就相当满意了，所以靠那种付费服务是到不了那一步的——就是那种一个家庭觉得“我们每个月得在ChatGPT Pro上花200美元”的付费服务。"
+    },
+    {
+      "i": 167,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "41:05",
+      "en": "Do you agree with that?",
+      "zh": "你同意这个看法吗？"
+    },
+    {
+      "i": 168,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "41:06",
+      "en": "Oh, totally. I mean, which is never going to happen. So the whole story has to be the enterprise story, right? So I don't even believe that there's any way to get to these kinds of numbers without an enterprise story. And the enterprise story, which is really the anthropic.",
+      "zh": "哦，完全同意。我是说，那种事永远不会发生。所以整个故事必须是企业端的故事，对吧？我甚至不相信，在没有企业故事的情况下，有任何办法能达到这种量级的数字。而企业故事，其实真正是Anthropic的。"
+    },
+    {
+      "i": 169,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "41:17",
+      "en": "Story, right?",
+      "zh": "故事，对吧？"
+    },
+    {
+      "i": 170,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "41:18",
+      "en": "That's the whole bull case for anthropic is that it is the enterprise player. The only way to get there is to assume deep penetration of the enterprise with Anthropic and mass substitution, because there's only two ways you can generate the revenue. You're either substituting for other things we're already doing, or we're complementing it and making them so much more productive that the whole pie grows, right? And what we're seeing in the early days, and you mentioned this earlier, is that the only place we were seeing that substitution productivity effect is in coding. in software engineering. And I think this is incredibly important. And what's one of the tenets of, not the Christopher Nolan tenet, but the other one. One of the tenets of venture capital is that your early customers look nothing like your later customers. If you project a business based on the early adopters of your product, you're making a terrible mistake. So in the case of large language models, the early adopters, the most enthusiastic buyers who were obsessed with being at the frontier of performance, were willing to pay any price, We're token maxing their brains out and vibe coding their way to 10,000 fitness apps. We're coding engineers. We're coders. Yeah.",
+      "zh": "Anthropic的整个看多逻辑，就在于它是企业级玩家。要达到那些数字，唯一的路径就是假设Anthropic对企业市场深度渗透并大规模替代，因为创造收入只有两种方式：要么替代我们已经在做的其他事情，要么是形成互补、让生产率大幅提升，从而把整个蛋糕做大，对吧？而我们在早期阶段看到的——你之前也提到了——我们唯一看到这种替代性生产率效应的地方，就是写代码，就是软件工程。我认为这一点极其重要。风险投资的信条之一——不是Christopher Nolan那个《信条》（Tenet），是另一个含义的信条——是你的早期客户和你后来的客户长得完全不一样。如果你根据产品的早期尝鲜者来推演一门生意，你会犯下可怕的错误。就大语言模型而言，早期尝鲜者、最狂热的买家——那些痴迷于站在性能前沿、愿意付出任何价格的人——把token用到极致、一路vibe coding出上万个健身应用的——是写代码的工程师，是码农。是的。"
+    },
+    {
+      "i": 171,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "42:21",
+      "en": "And Joe.",
+      "zh": "而且，Joe。"
+    },
+    {
+      "i": 172,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "42:23",
+      "en": "Normals look nothing like that, right? We're not at the frontier. Things are good enough. I talk to coders who are baffled that people use Meta's Muse. They're like, don't you realize that's a horrible model? People don't care. It got them a restaurant reservation. So this is the deep problem.",
+      "zh": "普通人跟那完全不是一回事，对吧？我们不在前沿。东西够用了就行。我聊过的那些码农，对人们居然在用Meta的Muse感到不解。他们会说：你们没意识到那是个糟糕透顶的模型吗？但人们不在乎。它帮他们订到了餐厅位子。所以这才是深层问题。"
+    },
+    {
+      "i": 173,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:37",
+      "en": "The Meta's Muse tells me you have two emails that tell you you're going to be there. It's supposed to be somewhere at 3 p.m.",
+      "zh": "Meta的Muse告诉你你有两封邮件、告诉你明天下午3点你要出现在某个地方。"
+    },
+    {
+      "i": 174,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:42",
+      "en": "Tomorrow. That's a totally fine use case.",
+      "zh": "明天。那完全是个说得过去的用例。"
+    },
+    {
+      "i": 175,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:45",
+      "en": "I do not need Fable 5.2 to tell me I have two emails that are like, to tell me that I have two reservations conflicting with each other.",
+      "zh": "我不需要Fable 5.2来告诉我我有两封邮件、告诉我我的两个预订互相冲突了。"
+    },
+    {
+      "i": 176,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "42:52",
+      "en": "Exactly. And so it gets worse, though, because software is really unusual in another way, which is that it has what's called a tight gradient descent. which means that the feedback loop, as you let it work in its own undirected way, whether it's RSI, recursive self-improvement, or it's something more mundane like just improving some old financial code, you can let it loose and do that because there's ground truth, right? The software works or it doesn't. And so it feeds back to itself and it can improve. Now, try doing that with most of white-collar work. I defy you to give a PowerPoint presentation to a model that let it loose for 12 hours and say, I bet what it comes back with is better. It won't be, not because models suck, but because there's no ground truth. Who knows what better means in that context? So if you let models loop recursively on things that don't have ground truth, you get exploding errors. You don't get better product. And this is a deep problem as you transition from coders to normal users, which is exactly what we're facing right now.",
+      "zh": "正是。但事情还会更糟，因为软件在另一个方面非常特殊：它有所谓的紧梯度下降（tight gradient descent）。意思是，那个反馈回路——当你放任模型以自己无指导的方式运作——不管是RSI（递归自我改进，recursive self-improvement），还是更平凡的东西，比如改进某段老旧的金融代码——你可以放任它跑，因为存在地面真值（ground truth），对吧？软件要么能跑要么不能跑。它反馈给自己，就能改进。现在你试着对大多数白领工作这么干。我敢说你做不了：把一份PPT交给模型、放任它跑12个小时，然后说“我打赌它交回来的东西更好”。不会更好的。不是因为模型差，而是因为没有地面真值。在那个语境下，谁知道“更好”是什么意思？所以如果你让模型在没有地面真值的东西上递归循环，你会得到不断膨胀的错误，而不是更好的产品。而从码农过渡到普通用户时，这是个深层问题——这正是我们眼下面临的。"
+    },
+    {
+      "i": 177,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:49",
+      "en": "Well, this is something that I've been thinking about even in the context of coding, because people were very excited about AI and its ability to code early on. But now with all the outages that we've seen this week, I mean, like, you know, is that productivity if all you're doing is like creating new bugs that have to be continuously fixed?",
+      "zh": "嗯，这个问题我连在写代码这个语境里都一直在想，因为人们早期对AI的编程能力非常兴奋。但现在看看这一周我们见到的所有宕机——我是说，如果你做的只是不断制造必须持续修复的新bug，那算生产率吗？"
+    },
+    {
+      "i": 178,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:09",
+      "en": "Probably not.",
+      "zh": "多半不算。"
+    },
+    {
+      "i": 179,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "44:10",
+      "en": "I mean, in the numbers, yes. And the numbers are staggering, right? I don't know if you've looked at it, but like the CVs in terms of critical vulnerabilities, In the first three weeks of October, we identified, I'm going to go think of the numbers. It's like 8% of the critical software vulnerabilities ever found, ever found, were discovered in the first three weeks of October. 50% of all the critical software bugs ever found were found in the first half of this year. And it's just accelerating. And so this is a fantastic bonanza for the cybersecurity guys, for Palo Alto, for CrowdStrike, and lots of others. But it's not particularly good for anyone else in terms of producing productivity. And then we get into this problem of, you know, the last few days where it's felt like I maybe should just unplug everything. I'm not even sure anymore whether, like, my toaster's got something going on inside. So this is the problem is we're seeing, again, where the productivity is. And the productivity is with people who are able to use these tools really quickly to find vulnerabilities in other systems. And this is a deep problem. And just on that point, to take it one step further because, you know, this is finance after all. Who actually benefits from that other than like ransomware vendors? Well, who benefits from that are reinsurers. I mean, if you talk to reinsurers, they can basically name their price now. I mean, it's amazing to talk to these guys because you can't price it properly. The risk, because even Anthropic said this in the S1, was you can't price the risk. It may be larger than the global market for insurance, I think, was in their risk section.",
+      "zh": "我是说，从数字上看，算。而那些数字令人震惊，对吧？不知道你们有没有看过，就CVE（严重漏洞）而言——十月份头三周，我们发现的——我得想想确切的数字——大概是有史以来被发现的所有严重软件漏洞的8%，就在十月的头三周被发现了。有史以来所有严重软件bug的50%，是今年上半年发现的。而且还在加速。所以对网络安全公司来说——对Palo Alto、对CrowdStrike以及其他很多公司来说——这是一场大丰收。但就产出生产率而言，对其他人来说不是什么好事。然后还有这几天的问题——感觉我也许应该把所有东西都拔掉电源。我甚至不确定自己的烤面包机里面是不是在搞什么鬼。所以问题在于，我们又一次看到生产率出现在哪里：生产率出现在那些能飞快地用这些工具在其他系统里找漏洞的人身上。这是个深层问题。而且就这一点再往前推一步——毕竟这是金融——除了勒索软件供应商，谁真正从中受益？嗯，从中受益的是再保险公司。我是说，如果你跟再保险公司聊，他们现在基本上可以自己开价。跟这些人聊天很神奇，因为你没法给这种风险正确定价——连Anthropic都在S-1文件里说了，你没法给这种风险定价。我想是在他们的风险章节里：它可能比全球保险市场还大。"
+    },
+    {
+      "i": 180,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:37",
+      "en": "Oh, yeah, that's right.",
+      "zh": "哦，对，没错。"
+    },
+    {
+      "i": 181,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "45:38",
+      "en": "Yeah. Right, right, right. So if you talk to reinsurers like Swiss Re, Munich Re, Chaplin, All of these guys will tell you the same thing as they rub their hands gleefully is we can set any price we want right now. It's a tremendous interest boom time for reinsurers. These are the people who are benefiting, not productivity.",
+      "zh": "是啊。对对对。所以如果你跟Swiss Re、Munich Re、Chaplin这些再保险公司聊，他们全都会一边幸灾乐祸地搓着手一边告诉你同一句话：我们现在想定什么价就定什么价。现在是再保险公司的繁荣好时候。受益的是这些人，而不是生产率。"
+    },
+    {
+      "i": 182,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:54",
+      "en": "Yeah, I find the insurance angles on AI so fascinating and we're going to do more on them for sure.",
+      "zh": "是啊，我觉得AI的保险视角太有意思了，我们肯定还会做更多内容。"
+    },
+    {
+      "i": 183,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:58",
+      "en": "I was thinking, you know, last night there was another outage. And it was some story and it was like, this wasn't a cyber attack. This was race to like patch a bug. And I was like, well, what's the difference? That's actually great for the cyber attackers. They don't even have to try. They can get the shutdowns of the critical systems without lifting a finger. And so functionally, it sort of ends up being the same thing.",
+      "zh": "我在想，昨晚又出了一次宕机。有个报道说，那不是网络攻击，而是抢着修补一个bug。我当时想，这有什么区别？那对网络攻击者其实大有好处。他们甚至不用动手，就能让关键系统关停。所以从实际效果上说，这基本是同一回事。"
+    },
+    {
+      "i": 184,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "46:21",
+      "en": "The funny thing was, not so funny, it's actually horrible, but the intersection of this stuff with NVIDIA is really interesting. Like this morning specifically, there was an NVIDIA, a piece of ransomware, like, I wouldn't say provider isn't the right word, but let's just say a ransomware outfit claims that they have access.",
+      "zh": "有意思的是——其实不好笑，实际上很可怕——这些东西跟NVIDIA的交集非常耐人寻味。特别是今天早上，有个针对NVIDIA的——勒索软件的某个“供应商”这个词不太准确，我们就说某个勒索软件团伙吧——声称他们拿到了访问权限。"
+    },
+    {
+      "i": 185,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:37",
+      "en": "Ransomware as a service.",
+      "zh": "勒索软件即服务（RaaS）。"
+    },
+    {
+      "i": 186,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "46:38",
+      "en": "Yeah, yeah, yeah. RAS. They claim they have access to NVIDIA customer data, including shipment data. So, you know, these things are now intersecting, right? Because this is one of the big stories with respect to transshipment and NVIDIA. Now, all of a sudden, all of these worlds are coming together.",
+      "zh": "对对对。RaaS。他们声称拿到了NVIDIA的客户数据，包括出货数据。所以你看，这些事情现在交汇了，对吧？因为这正是关于转运（transshipment）和NVIDIA的大新闻之一。现在突然之间，所有这些世界都撞到一起了。"
+    },
+    {
+      "i": 187,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "47:10",
+      "en": "We believe that as of the time this recording is coming out, that in a few hours, Anthropic will begin trading. There are some existing publicly traded AI companies, but they're all in China. Their talks have done terrible. Now, the difference is people would say, look, these aren't frontier companies. They don't have a ton of compute actually to serve inference. So that's not a biz. Like they just don't have that many data centers. Yet there's lagging edge. It's true commoditized intelligence at the lagging edge. And so they would say, well, the bull case for Anthropic is it's different. And the bull case is that they can sell a lot of compute at positive unit margins and they're at the frontier. And that they can monetize the frontier to an extent that even a model that's six months behind the frontier can't. And that therefore they're fundamentally different as a business. Give us your read on Anthropic as a business right now.",
+      "zh": "我们相信，在这期节目发布的时候，再过几个小时，Anthropic就会开始交易。已经有一些上市的AI公司，但它们全在中国。它们的股价表现糟糕透顶。当然，区别在于人们会说：看，这些不是前沿公司。它们实际上没有大量算力来做推理。所以那不是个——就是说它们没有那么多数据中心。然而那是在落后边缘。那是落后边缘上真正商品化的智能。所以他们会说，Anthropic的看多逻辑就在于它不一样。看多逻辑是：他们能以正的单位毛利卖出大量算力，他们处在前沿；他们能把前沿变现到一种连落后前沿六个月的模型都做不到的程度；因此作为一门生意，他们有根本的不同。给我们讲讲你现在怎么看Anthropic这门生意。"
+    },
+    {
+      "i": 188,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "48:03",
+      "en": "So my argument all the way along on Anthropic has been the sooner they stop aggressively training models to be at the frontier and focus largely on inference, the faster the unit economics get better. And I think, you know, I joked for a while that The first frontier model company to stop training models is the winner. And I was doing a presentation the other day on this, and I was talking about it and showing that in the last 18 months or 24 months, Anthropic has actually shipped more vertical products than updates to its models.",
+      "zh": "我对Anthropic的论点从头到尾都是：它越早停止为站上前沿而激进地训练模型、把重心主要放到推理上，单位经济就改善得越快。我记得有一阵我开玩笑说，第一家停止训练模型的前沿模型公司就是赢家。前几天我在做一个关于这个的演讲，我讲到并展示了：在过去18个月或者说24个月里，Anthropic实际上推出的垂直产品比模型更新还要多。"
+    },
+    {
+      "i": 189,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "48:27",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 190,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "48:28",
+      "en": "Which has largely been missed by people, which is really interesting, right? Because that speaks to exactly what I'm describing. They're not backing away entirely from training models, but they're moving really quickly up market and saying, We need to be, so they're launching in legal, they're launching in finance, they're launching in healthcare. So they've launched more vertical apps than they have updates to their models. At the same time, you know, the Epic Capabilities Index and others shows this kind of flatlining. So that's the future, right? But then the deep tension becomes, now I'm competing directly with the people who also give me distribution, right? We saw this with Anthropic Launching Office products. Well, they sell almost 48% through Microsoft Marketplace. And through marketplaces like Microsoft. And so now you're competing with your investors. And so now you get into this problem of, well, why am I even distributing your products at all? Because you're actually competing directly with me. And so then, of course, you're forced to take the next step. step, which Anthropic actually hinted at in the S1, and which goes to your question about the future unit economics. They said, we're going to have to move away from being so reliant on cloud rentals and distribution through these channels. They didn't say why, but we know why. It's because they're competing with their own suppliers. So they're going to have to be directly responsible for more data center construction. So that's kind of– the S1 was really sort of an anthropic 1.0 and they're already telling you that because we're launching more apps and we're moving away from pure reliance on frontier models that we have to move up market, which has direct implications for the CapEx build-out and for what their future obligations look like, which look more like $ 800 billion than the commitments that they had, which were purely lease-based.",
+      "zh": "这一点基本被大家忽略了，非常有意思，对吧？因为这恰恰印证了我说的东西。他们并没有完全放弃训练模型，但他们在非常快地向企业级市场上移，在说：我们必须进军——所以他们在法律领域发产品、在金融领域发产品、在医疗健康领域发产品。他们发布的垂直应用比模型更新还多。与此同时，Epoch Capabilities Index之类的指数显示出一种走平。所以那就是未来，对吧？但接着深层的张力就出现了：现在我在跟那些同时也给我提供分发渠道的人直接竞争，对吧？我们在Anthropic发布Office产品时看到了这一点。嗯，他们将近48%的销售是通过Microsoft Marketplace完成的。是通过像Microsoft这样的应用市场。所以现在你在跟自己的投资者竞争。于是你就陷入这个问题：好吧，那我为什么还要分发你的产品？因为你实际上在跟我直接竞争。所以接下来你被迫迈出下一步——Anthropic其实在S-1文件里就暗示了这一点，这也回应了你关于未来单位经济的问题。他们说，我们将不得不摆脱对云租赁和通过这些渠道分发的过度依赖。他们没说为什么，但我们知道为什么：因为他们在跟自己的供应商竞争。所以他们将不得不直接承担更多数据中心建设。所以那份S-1真的很像是Anthropic 1.0，他们已经在告诉你：因为我们要发布更多应用、因为我们要摆脱对前沿模型的纯粹依赖，我们必须向企业级市场上移——这对资本开支建设、对他们未来的义务形态有直接影响。那些义务看起来更像是8,000亿美元，而不是他们之前那些纯粹基于租赁的承诺。"
+    },
+    {
+      "i": 191,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:04",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 192,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:04",
+      "en": "We hear about IPOs being oversubscribed all the time. What does that actually mean?",
+      "zh": "我们总是听说IPO被超额认购。那到底意味着什么？"
+    },
+    {
+      "i": 193,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "50:07",
+      "en": "It means that underwriters and bankers are doing their job in terms of marketing. It's complete nonsense. Oversubscription doesn't mean anything because it's a non-binding commitment from institutional investors saying, in a perfect world, here's how much stock I would buy. I know I won't get that, so I'll name a giant number, and I know I'll just get a fraction of that. And so bankers then turn around, leak that, and say, oh, look, there's so much demand for this IPO, it's five or six times oversubscribed. It's complete nonsense. At the peak of the Chinese bubble— This summer, some of the IPOs were 8,000 times oversubscribed and then fell by 50%. It means nothing. It's unbelievable to me that the media parents it because you are literally carrying water for underwriters. You should get commission.",
+      "zh": "那意味着承销商和银行家在营销方面尽了他们的职责。这完全是胡说八道。超额认购什么都不说明，因为那是机构投资者的一份无约束力的承诺，说的是：在一个理想世界里，我会买这么多股票。我知道我拿不到那么多，所以我会报一个巨大的数字，而我知道我最后只会拿到其中一小部分。然后银行家转身把这个数字泄露出去，说：哦，看，这个IPO需求多旺盛，超额认购了五倍六倍。这毫无意义。在中国泡沫的顶峰——今年夏天，有些IPO超额认购了8,000倍，然后跌了50%。它什么都说明不了。媒体照单全收，这在我看来难以置信，因为你们实际上就是在替承销商抬轿子。你们应该去拿佣金。"
+    },
+    {
+      "i": 194,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:45",
+      "en": "I tweeted about that. I'm going to go ask for commission. I shouldn't have done that.",
+      "zh": "我发过相关的推文。我要去要佣金了。我不该发那条推的。"
+    },
+    {
+      "i": 195,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:48",
+      "en": "It's the same with allocations in the bond market.",
+      "zh": "债券市场里的额度分配也是同一回事。"
+    },
+    {
+      "i": 196,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "50:50",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "i": 197,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:51",
+      "en": "Can I just broaden this out a bit more? So with the AI unwind that we've seen recently, or like some of the weakness in the AI trade, one of the arguments you hear from the bulls is, oh, this is, A healthy market correction, the old cliche. And we're starting to see some differentiation between neoclouds, for instance. I was looking at pricing of some data center loans, and 2025 data center loans are seriously underperforming 2026. And the argument there is that, well, underwriting started getting better in 2026. So people are starting to differentiate within the market. What's your response to that particular argument? And also, actually, I should just add the other argument is with the midterms and a potential data center construction slowdown, that compute could become even more valuable. So people who already have it might be in a better place than they were, you know, three or four weeks ago.",
+      "zh": "我能把这个话题拓宽一点吗？最近这波AI回调，或者说AI交易的疲软，你从多头那里听到的论据之一是：哦，这是一次健康的市场修正——老掉牙的说法。而且我们开始看到比如neocloud之间出现分化。我在看一些数据中心贷款的定价，2025年的数据中心贷款明显跑输2026年的。那边的论据是：嗯，2026年开始承销标准变好了。所以人们开始在市场内部做区分。你对这个特定论据怎么回应？另外，其实我还应该补充：另一个论据是，随着中期选举和数据中心建设可能放缓，算力可能变得更值钱。所以已经拥有算力的人，处境可能比三四周前更好。"
+    },
+    {
+      "i": 198,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "51:44",
+      "en": "That last one in particular, I really struggle with. This is one of the most cynical arguments out there that good news is good news and bad news is good news. There's like a meme about a large hairy investor who I won't name, who's sort of standing their way at the apocalypse and saying, you know what, this is also good for us. And this is the problem, right? That once you start playing this game of finding reasons why both tight supply and wildly abundant supply are good for you, what you have there is theology. You don't actually have an argument anymore. You just have a belief and all data supports it. And so this is the problem with that sort of, That sort of position. And I think you have to engage directly with the problem, which is, Tracy, as you were saying, an increasing fraction of the pre-2026 loan book out there is trading at at least mildly impaired levels. And that's happening just as Congress says that there's a sort of a know-your-customer initiative working its way through, which is already showing up. There was a story this morning, I think it was on Bloomberg. in loan T's and C's with respect to you need to know who your customer is on this stuff. And it's not just loans that are being issued in the U.S., but loans in Southeast Asia, which is really unusual. We're essentially seeing U.S. know your customer T's and C's showing up in loans originating outside the U.S. Well, think that through. What's the impact of that? I don't want any part of those loans because I can't really know in a cloud world my customer in any complete sense. So what's that going to mean? That's going to mean that loans become harder to get, more expensive, and spreads go out. And that's obviously really bad for neocloud providers.",
+      "zh": "特别是最后那个，我真的很难接受。这是市面上最犬儒的论据之一：好消息是好消息，坏消息也是好消息。有个梗图，画的是一位我不点名的体型硕大、毛发旺盛的投资者，基本上在末日里开辟自己的路，还说：你知道吗，这对我们也是好事。这就是问题所在，对吧？一旦你开始玩这种游戏——给供给紧张找理由说对你好、给供给极度充裕也找理由说对你好——那你手里握着的就是神学。你实际上已经没有论点了。你只剩下一种信仰，而且所有数据都在支持它。所以那种立场的问题就在这里。我认为你必须直面问题本身，也就是Tracy你刚才说的：市面上2026年之前的存量贷款中，越来越大的一部分正以至少轻度受损的水平交易。而这恰好发生在国会说有一项“了解你的客户”（know-your-customer）举措正在推进的时候——它已经显现出来了。今天早上有个报道，我想是在Bloomberg上，说贷款的条款与条件里出现了“你需要了解你的客户”的要求。而且不只是在美国发放的贷款，还有东南亚的贷款，这非常不寻常。我们实际上看到美国式的KYC条款出现在美国以外发起的贷款里。好，把这个想透。那会有什么影响？那些贷款我一点都不想碰，因为在云的世界里，我没法以任何完整的意义了解我的客户。那会意味着什么？意味着贷款会变得更难拿到、更贵，利差会走阔。这对neocloud提供商显然非常不利。"
+    },
+    {
+      "i": 199,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "53:10",
+      "en": "Can you talk a little bit more about VC world? Now, I know you're SK Ventures, you're more seed stage, so this doesn't apply to you. But one of the things that we've seen in VC world is just huge checks, huge valuations, huge growing. A company like Cursor, for example- The company's been around like three years total, something like that. They've raised, maybe like they've raised close to $ 5 billion, and then they sold to SpaceX at $ 60 billion, et cetera. These are just unbelievable numbers in a short period of time for startups. How much of, and again, maybe this goes to the GPU chart, how much is just they're like so much, like everyone's writing big checks. They're writing big checks to the LPs. They're writing big checks to the portfolio companies. The portfolio companies are writing big checks to compute providers, et cetera. And that it's just like cramming down big checks all the way down, flattering that top line numbers across the board.",
+      "zh": "能多谈谈VC世界吗？我知道你在SK Ventures，更偏种子期，所以这不直接适用于你。但我们在VC世界看到的现象之一就是巨额支票、巨额估值、巨额增长。比如像Cursor这样的公司——这家公司总共也就成立了三年左右。他们融了——可能融了接近50亿美元——然后以600亿美元的价格卖给了SpaceX，等等。对初创公司来说，这些数字在这么短的时间里简直难以置信。这其中有多少——也许这又回到那张GPU图——有多少只是因为大家都在开巨额支票：LP给VC开巨额支票，VC给组合公司开巨额支票，组合公司给算力提供商开巨额支票，等等。就是把巨额支票层层往下塞，把全线所有公司的收入数字都吹得好看。"
+    },
+    {
+      "i": 200,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "54:14",
+      "en": "No, no, it's totally true. And ramp data shows it, right? If you look at the ramp data, one of the more popular sources of data on spend, the largest spenders on a per capita basis are uniformly venture-backed companies. Something like 80% of spend in terms of the leaders, in terms of per-employee spending, are all venture-backed. So you're seeing this phenomenon in action as that venture money in turn becomes spend that in turn goes directly spending on frontier models, which are obviously the most expensive and highest margin models on an inference token basis at those companies. And so, but this is a game though, right? Because you're seeing exactly what happens when it doesn't pay out. Cursor is a sort of a larger scale example, but there are myriad other ones where these sorts of adventures in token maxing aren't turning into products that anyone cares about. And there's great data from the National Bureau of Economic Research on this showing this dramatic spike in the number of apps being produced but a complete collapse in the number of ratings per app. So you have this disconnect, right? We have, in a sense, slop showing up everywhere, but some of it's got incredible capital backing behind it, which probably is going to have to be largely written off because there's no value being created. And that's the deep problem.",
+      "zh": "不不，这完全是真的。Ramp数据就说明了这一点，对吧？如果你看Ramp数据——关于支出最流行的数据源之一——人均支出最大的支出者清一色是风投支持的公司。在人均支出领先者中，大约80%都是风投支持的。所以你看到这个现象在现实中上演：风投的钱变成支出，支出又直接变成对前沿模型的消费——按推理token计，前沿模型显然是那些公司最贵、利润率最高的模型。但这是一场游戏，对吧？因为你看到的正是它不产生回报时的样子。Cursor是一个规模较大的例子，但还有无数其他例子，这类疯狂堆token的冒险并没有变成任何人在乎的产品。美国国家经济研究局（NBER）有很棒的数据表明这一点：应用的产出数量急剧飙升，但每个应用的评分数量却彻底崩塌。所以你有这种脱节，对吧？某种意义上，垃圾内容（slop）无处不在，但其中一些背后有惊人的资本支持，而这些资本很可能将不得不大面积减记，因为没有价值被创造出来。这就是深层问题。"
+    },
+    {
+      "i": 201,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "55:22",
+      "en": "All this investing, Tracy, it's all going great, except for the fact that there's no productivity gains, no value, and a lot of cyber attacks.",
+      "zh": "所有这些投资，Tracy，全都进展顺利——除了没有生产率提升、没有价值、还有大量网络攻击这些事实之外。"
+    },
+    {
+      "i": 202,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:31",
+      "en": "But other than that, it's all going great.",
+      "zh": "但除此之外，一切都好得很。"
+    },
+    {
+      "i": 203,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "55:33",
+      "en": "Everything's fine.",
+      "zh": "一切都好。"
+    },
+    {
+      "i": 204,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:35",
+      "en": "Actually, this reminds me. So one of the reasons CapEx expenditure on AI has gotten so huge is because it's all couched in these existential terms.",
+      "zh": "其实这让我想起来。AI上的资本支出之所以变得如此巨大，原因之一就是它全都被包装在这种关乎存亡的措辞里。"
+    },
+    {
+      "i": 205,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "55:43",
+      "en": "Oh, yeah.",
+      "zh": "哦，是的。"
+    },
+    {
+      "i": 206,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:43",
+      "en": "So, you know, the hyperscalers have to spend loads of money because whoever gets to the frontier first wins everything.",
+      "zh": "所以，你知道，hyperscaler必须砸大钱，因为谁先到达前沿谁就赢得一切。"
+    },
+    {
+      "i": 207,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:51",
+      "en": "The U.S.",
+      "zh": "美国。"
+    },
+    {
+      "i": 208,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:51",
+      "en": "Government has to support this industry because we're in a life or death race with China technologically.",
+      "zh": "政府必须扶持这个行业，因为在技术上我们与中国进行的是一场生死竞赛。"
+    },
+    {
+      "i": 209,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "55:58",
+      "en": "Uh-huh.",
+      "zh": "嗯哼。"
+    },
+    {
+      "i": 210,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:59",
+      "en": "And so you have this like ever upwards impulse on expenditure. I'm thinking how to ask this question, but can you maybe clarify where you see the Trump administration in terms of its support for AI now? Because on the one hand, with the NVIDIA scandal, it seems like they might have been turning a blind eye to China sales, but post the midterms and with all the headlines. We now have China hawks in the ascendancy.",
+      "zh": "于是你就有了这种支出永远向上的冲动。我在琢磨怎么问这个问题，但也许你能澄清一下：你现在怎么看Trump政府在支持AI方面的立场？因为一方面，出了NVIDIA丑闻，他们此前似乎可能对对华销售睁一只眼闭一只眼，但中期选举之后、加上所有这些头条新闻，现在对华强硬派占了上风。"
+    },
+    {
+      "i": 211,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:25",
+      "en": "What does this.",
+      "zh": "这对资本支出。"
+    },
+    {
+      "i": 212,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:25",
+      "en": "Actually do for CapEx, for government sanctioned CapEx expenditure, which I know you've been writing a lot about?",
+      "zh": "对政府认可的资本支出实际上意味着什么？我知道你一直在大量写这个话题。"
+    },
+    {
+      "i": 213,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "56:32",
+      "en": "Yeah, so I've argued that Essentially, we're running a private sector stimulus program aided and abetted by the federal government, right? Among the largest stimulus programs in the history of the country. And it's being done by the private sector as, I suppose, goaded and aided and abetted by policy. So you can look at policy in a host of different ways. There's been a series of executive orders, over a dozen now, that have all in one way or the other made it much easier to build data centers, to connect to the grid. Or, for example, to work around EPA rules with respect to sulfur dioxide emissions. I mean, there's a host of things that have come from the federal government, all of which uniformly push this whole moment further. And I used to think that it was all somewhat, I don't know, like almost naive that they didn't really realize what was going on. But subsequent reports in the context of this NVIDIA episode have made it really clear that The White House not only knows it, that they're terrified of ending it, but they've realized that one of the biggest things pushing capital markets forward and building people's 401ks, as the White House likes to talk about, has been AI CapEx, which is something that I thought for a long time, they didn't actually know it and were doing it by accident. No, it's totally on purpose. And so this is the deep tension is they actually do know and they are running by proxy this private sector stimulus program and it's having all of these consequences, but in turn, you know, something like 50% of the gains in the last four years have been Mag7 related, blah, blah, blah, blah, blah. So, you know, this is the deep tension in all of this. And so now, post-midterms, all of that begins to change, right? I mean, you can pick your favorite data point. Mine is that If Texas were a sovereign, which I'm sure we could end the sentence right there.",
+      "zh": "好，我一直论证的是：本质上，我们在运行一个由私营部门执行的刺激计划，得到联邦政府的协助和教唆，对吧？这是美国历史上规模最大的刺激计划之一。它由私营部门执行，我猜是被政策驱使着、协助着、教唆着。你可以从很多不同角度来看政策。已经出台了一系列行政命令——现在超过十几个——它们都以这样或那样的方式，让建造数据中心、接入电网变得容易得多；或者，比如绕过EPA关于二氧化硫排放的规定。我是说，联邦政府出台了一大堆东西，全都在一致地把这整波浪潮往前推。我以前曾以为这一切多少有点——我不知道——近乎天真，以为他们并没有真正意识到正在发生什么。但随后在NVIDIA事件的背景下出现的报道，非常清楚地表明：白宫不仅知道这一切、不仅害怕结束它，而且他们已经意识到，推动资本市场向前、推动人们401k账户增长的最大因素之一——白宫就喜欢谈这个——正是AI资本开支。这件事我曾长期以为他们并不真的知道、是误打误撞做出来的。不，这完全是故意的。所以这就是深层的紧张所在：他们确实知道，他们正在通过代理运行这个私营部门的刺激计划，它正在产生所有这些后果，但反过来，过去四年市场涨幅中大约50%都跟Mag7有关，等等等等。所以这就是这一切的深层张力。而现在，中期选举之后，所有这一切开始改变，对吧？我是说，你可以挑你最喜欢的数据点。我的是：如果Texas是一个主权国家——我确信讲到这儿我们都可以停下了。"
+    },
+    {
+      "i": 214,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:08",
+      "en": "Some people would like that.",
+      "zh": "有些人会很乐意。"
+    },
+    {
+      "i": 215,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "58:09",
+      "en": "Many Texans would like that.",
+      "zh": "很多德州人会很乐意。"
+    },
+    {
+      "i": 216,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "58:10",
+      "en": "Yeah, let's just stop right there. They would actually be the third largest builder in terms of spending of data centers in the world behind the U.S. without Texas. Then you have China. Then you have Texas.",
+      "zh": "是啊，我们就停在这儿吧。Texas实际上会成为全球数据中心建设支出第三大的“建设者”，排在美国（不含Texas）之后。然后是中国。然后是Texas。"
+    },
+    {
+      "i": 217,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "58:23",
+      "en": "Wow.",
+      "zh": "哇。"
+    },
+    {
+      "i": 218,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "58:23",
+      "en": "It's staggering, right? And yet, so this is the third largest pseudo-sovereign worldwide in terms of AI data center construction. But we have a go slow governor-elect coming in that even slowing it down is material in terms of the impact. So this is just one example, but it's across the board. But just that's the most striking one to me was that that change goes directly to the heart of this de facto policy the administration is running that's kind of this private sector stimulus program. It's policy-aided both at the state level but at the federal level. So it all changes from here.",
+      "zh": "这很惊人，对吧？然而——所以它是全球AI数据中心建设方面第三大的伪主权实体。但我们迎来了一位主张放慢脚步的新任州长，即便只是放慢，从影响上看也是实质性的。这只是一个例子，但它是全方位的。不过对我来说最惊人的就是这一个：那种变化直接触及了这届政府正在推行的这项事实上的政策的核心——也就是这个私营部门的刺激计划。它在州一级和联邦一级都得到政策的助力。所以一切都会从这里开始改变。"
+    },
+    {
+      "i": 219,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:54",
+      "en": "There was a really great Deutsche Bank note out earlier this week where they talked about how a lot of the compute spending basically gets recycled into U.S. stocks in the same way that petrodollars used to go into U.S.",
+      "zh": "本周早些时候Deutsche Bank发了一份非常棒的报告，谈到算力支出中有很多基本上被回收进了美国股市，就像当年石油美元曾经流入美国。"
+    },
+    {
+      "i": 220,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "59:08",
+      "en": "Treasuries. Well, global trading. semiconductors is actually now larger than oil and gas.",
+      "zh": "国债一样。顺便说，全球半导体贸易现在实际上已经比石油和天然气还大了。"
+    },
+    {
+      "i": 221,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "59:12",
+      "en": "It's crazy.",
+      "zh": "太疯狂了。"
+    },
+    {
+      "i": 222,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "59:13",
+      "en": "People don't realize the scale of all of this to the point that that recycling is now fundamental to what's happening in capital markets. Yeah, totally.",
+      "zh": "人们没有意识到这一切的规模，以至于那种回收现在对资本市场正在发生的事已经至关重要。是的，完全同意。"
+    },
+    {
+      "i": 223,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "59:22",
+      "en": "You know, you obviously kept your head on your shoulder throughout this cycle, which is admirable. But I feel like in the wake of the Jensen scandal, the phrase that I keep coming back to is like, the cold light of morning. You know, you party all night and you have fun and stuff like that.",
+      "zh": "你知道，你显然在整个周期里都保住了自己脑袋没发热，这令人钦佩。但我觉得在Jensen丑闻之后，我反复想到的一句话是“清晨的冷光”。你知道的，你通宵派对、玩得很开心之类的。"
+    },
+    {
+      "i": 224,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:37",
+      "en": "You literally party all night.",
+      "zh": "你真的是通宵派对来着。"
+    },
+    {
+      "i": 225,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "59:39",
+      "en": "Yeah, and then you wake up one morning and it's like it's 7 a.m.",
+      "zh": "是啊，然后某天早上你一觉醒来，才早上7点。"
+    },
+    {
+      "i": 226,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "59:42",
+      "en": "And you're like, oh, you're putting your hands over your eyes like, oh, my last night was terrible.",
+      "zh": "你把手捂住眼睛，心想：天哪，我昨晚糟糕透了。"
+    },
+    {
+      "i": 227,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:47",
+      "en": "That's what it kind of feels like.",
+      "zh": "现在差不多就是这种感觉。"
+    },
+    {
+      "i": 228,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "59:49",
+      "en": "And I'm curious from like the VCs that you talk to, et cetera, is this cold light of morning vibe a real thing?",
+      "zh": "我很好奇，从你接触的那些VC来看，这种“清晨冷光”的氛围是真的吗？"
+    },
+    {
+      "i": 229,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "59:57",
+      "en": "No, they're like jilted boyfriends. They all want their girlfriend to come back.",
+      "zh": "不是，他们像是被甩了的男朋友。他们都想让女朋友回来。"
+    },
+    {
+      "i": 230,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:01",
+      "en": "Bring it back.",
+      "zh": "把她带回来。"
+    },
+    {
+      "i": 231,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "60:02",
+      "en": "Let's go back to last night. Yeah, yeah, yeah. I was joking to someone the other day that they should start sending out like Indigo Girls mixtapes. Maybe it'll all work out for them because it's just so obvious that people have a really emotional reaction to what's happening. And there's all kinds of great work on this in the finance literature about superstar CEOs and the consequences and how they earn outsized pay packages. But in the venture industry, it's, you know, Steve Jobs in black sweaters and it's never stopped being that way. It just keeps looping round and round. And so they see it through that lens. And it's uniform the case that, you know, if Jensen would just come back, everything will be fine. And, you know, and we'll also send him a mixtape with Indigo Girls.",
+      "zh": "“让我们回到昨晚吧。”是啊是啊是啊。我前几天还跟人开玩笑，说他们该开始寄Indigo Girls的混音带了。也许一切就能成，因为很明显，人们对正在发生的事有一种非常情绪化的反应。金融文献里有很多关于超级明星CEO及其后果、他们如何拿到超高薪酬包的精彩研究。而在风险投资行业，这就是穿着黑毛衣的Steve Jobs，而且从来没变过。它只是一遍遍地循环。所以他们透过那个镜头看事情。而且情况千篇一律：只要Jensen回来，一切都会好起来。对了，我们还会给他寄一盘Indigo Girls的混音带。"
+    },
+    {
+      "i": 232,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:42",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "i": 233,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:42",
+      "en": "You know, I've been reading some of the message boards on Reddit, like the NVIDIA subreddit, and the.",
+      "zh": "我一直在看Reddit上的一些讨论区，比如NVIDIA的subreddit，那个。"
+    },
+    {
+      "i": 234,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:47",
+      "en": "Cope is high. Yeah, they really do. They really do.",
+      "zh": "自我安慰的程度很高。是的，他们真的在。他们真的在。"
+    },
+    {
+      "i": 235,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:51",
+      "en": "Actually, on that note, I would love to get your take on this. So we hear a lot of people describe NVIDIA as the central bank of AI in one way or another.",
+      "zh": "其实说到这个，我很想听听你的看法。我们听到很多人以各种方式把NVIDIA描述为“AI的央行”。"
+    },
+    {
+      "i": 236,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:01",
+      "en": "Because you're so.",
+      "zh": "因为你非常。"
+    },
+    {
+      "i": 237,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:01",
+      "en": "Good at going through the technical details in a very compelling way, can you just go through, like, What exactly does that mean? And then what is your outlook for what happens now to all that NVIDIA financing?",
+      "zh": "擅长把技术细节讲得引人入胜，你能不能讲讲，那到底是什么意思？然后，对现在所有这些NVIDIA融资接下来会怎样，你的展望是什么？"
+    },
+    {
+      "i": 238,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "61:14",
+      "en": "Yeah, so the way to think of it, and I've been guilty of using that metaphor forever, and the way to think about it is that in a sense, NVIDIA gets to print money. And the way it gets to print money is by... using its own balance sheet to create money on the other side, much like the Federal Reserve does. And it allows the banks, in each case these companies to whom it extends credit, to essentially create money from nothing, often on no payment terms, who in turn spin around and buy things back from NVIDIA, often on delayed payment terms. And that continues to recycle because that attracts venture capital and that attracts more building of neoclouds. And so it goes round and round and round, not just because it's one for one, because it's highly levered. It's a fractional banking system. Circular financing is inherently a fractional banking system, very much like what we see in the shadow banking system in the United States and then in private credit 18 months ago. And now with a single entity doing it, the fractional reserve banking system of 2026 was Nvidia. It was no longer anybody else. And so what they were doing was essentially this, was creating money through the circularity of these deposits that in turn generated all of this incremental spend. And so what we know about fractional banking systems is when they begin to go in reverse, they don't go in reverse linearly either. They go in reverse geometrically because all of that pulls back to the core. And you saw some of that alluded to last night, or two nights ago, depending on our temporal loop here, in the NVIDIA conference call when Colette, the new acting CEO, was talking about how the impact on neoclouds. And she said two things that I thought were really important. One was that we're still huge supporters of neocloud. And by the way, we're going to be much more discerning. As soon as you start becoming more discerning about neocloud, that leaves you with basically no neoclouds. So, you know, being more discerning about neoclouds leaves no neoclouds. And so this is the problem. And that's the fractional banking system going in reverse.",
+      "zh": "好，可以这么想——我自己也一直在用那个比喻，用了很久——可以这么理解：某种意义上，NVIDIA能印钞。它印钞的方式是：用自己的资产负债表，在另一边创造货币，就像美联储做的那样。它让银行——在这里是它给予信贷的那些公司——基本上能够凭空创造货币，而且往往没有任何付款条款；这些公司再转过身来从NVIDIA买东西，往往还是延迟付款条款。这个循环不断重复，因为它吸引了风险资本，吸引了更多neocloud的建设。它就这样一圈一圈地转，而且不只是一比一的转，因为它是高度杠杆化的。这是一个部分准备金银行体系。循环融资本质上就是部分准备金银行体系，非常像我们在美国影子银行体系里看到的，以及18个月前的私募信贷。而现在，做这件事的是单一实体：2026年的部分准备金银行体系就是NVIDIA。不再是任何其他人。他们所做的本质上就是这个：通过这些存款的循环性创造货币，进而催生了所有这些增量支出。而关于部分准备金银行体系，我们知道的是：当它们开始逆转时，逆转也不是线性的。它们是几何式逆转的，因为所有东西都向核心收缩。昨晚——或者前天晚上，取决于我们的时间循环——你在NVIDIA的电话会上听到了一些暗示：新任代理CEO Colette谈到对neocloud的影响。她说了两件我觉得非常重要的事。一是：我们仍然是neocloud的坚定支持者；顺便说，我们将会挑剔得多。而一旦你开始对neocloud变得挑剔，你基本上就没有neocloud可用了。所以你看，对neocloud更挑剔，等于没有neocloud。这就是问题所在。这就是部分准备金银行体系在逆转。"
+    },
+    {
+      "i": 239,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:01",
+      "en": "There was also a line in there. And our guest from this weekend, Stacey Rasgan, was on that call. There was a line in the call.",
+      "zh": "电话会上还有另一段。我们这周末的嘉宾Stacy Rasgon也在那个电话会上。会上有一段话——"
+    },
+    {
+      "i": 240,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:06",
+      "en": "He asked the question.",
+      "zh": "是他问的那个问题。"
+    },
+    {
+      "i": 241,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:07",
+      "en": "He asked the question, which was like something like NVIDIA had said either in the statement or in the prepared text about like, well, you know, the cash doesn't go to the cloud until they like really break ground and get working. Is this a new policy or is this an old policy that you're telling us now?",
+      "zh": "是他问的那个问题，大概是这样的：NVIDIA在声明或准备好的讲稿里说过，嗯，现金要等到云厂商真正破土动工、开始干活之后才给。这是新政策，还是一直如此、只是现在才告诉我们的老政策？"
+    },
+    {
+      "i": 242,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:23",
+      "en": "And they're like, no, no, no, no.",
+      "zh": "他们的回答是：不不不不。"
+    },
+    {
+      "i": 243,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:24",
+      "en": "We've always been doing it this way. But we really want to let you know now.",
+      "zh": "我们一直都是这么做的。但现在真的想让你们知道。"
+    },
+    {
+      "i": 244,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:28",
+      "en": "That, like, it's really important for us to communicate with you that we don't just give them the cash before we can take it.",
+      "zh": "对我们来说，跟你们沟通这一点真的很重要：在我们能把钱拿回来之前，我们不会白给他们现金。"
+    },
+    {
+      "i": 245,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:33",
+      "en": "I got one last question. You sort of alluded to this.",
+      "zh": "我还有最后一个问题。你其实已经提到过这一点。"
+    },
+    {
+      "i": 246,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:35",
+      "en": "There is this.",
+      "zh": "市面上有这样一个。"
+    },
+    {
+      "i": 247,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:36",
+      "en": "Idea out there that anthropic and maybe open AI will not always be in the token selling game and that the future perhaps for these companies will be to use primo intelligence to enter into all these other kind of verticals. Health is an obvious category where it may be, law, etc., And that that's where the money will be made.",
+      "zh": "观点：Anthropic——可能还有OpenAI——不会永远待在卖token这门生意里；这些公司的未来也许是用顶级智能进入其他各种垂直领域。医疗是一个显而易见的类别，也许还有法律等等。而钱将会在那里赚到。"
+    },
+    {
+      "i": 248,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:57",
+      "en": "As an investor, and as.",
+      "zh": "作为一名投资者，也作为。"
+    },
+    {
+      "i": 249,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:59",
+      "en": "Someone who speaks to investors, what is the thinking now about buying companies?",
+      "zh": "一位与投资者对话的人，你现在对买公司这件事是怎么想的？"
+    },
+    {
+      "i": 250,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "64:05",
+      "en": "You know, there's this meme.",
+      "zh": "你知道，有个梗。"
+    },
+    {
+      "i": 251,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "64:06",
+      "en": "Gavin Baker said this on a podcast. He said, well, Dario thinks there's only going to be one company left in the world, and it'll be Anthropic.",
+      "zh": "Gavin Baker在一个播客里说过。他说，嗯，Dario认为世界上最后只会剩下一家公司，那就是Anthropic。"
+    },
+    {
+      "i": 252,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "64:13",
+      "en": "And it'll be Anthropic and the U.S. government.",
+      "zh": "而且会是Anthropic加上美国政府。"
+    },
+    {
+      "i": 253,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "64:15",
+      "en": "And I'm just curious— That seems far-fetched, but it does not seem far-fetched that Anthropic is going to get into more verticals directly. So I'm curious from your perspective how that affects your thinking when you're writing checks, this possibility that you might just be competing with products from the major frontier labs.",
+      "zh": "我只是好奇——这听起来很离谱，但Anthropic将直接进军更多垂直领域，这一点并不显得离谱。所以我很好奇，从你的角度，当你开支票的时候，这种可能性——你可能就是在跟主要前沿实验室的产品竞争——如何影响你的思考？"
+    },
+    {
+      "i": 254,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "64:34",
+      "en": "No, it's 100% the problem right now is that you– it's like– The analogy I make is it's like the dark days of Microsoft, whenever Microsoft, if it saw you selling something on its platform and thought that seems to be generating decent revenues, it would build one itself and then integrate it into the operating system. It famously threatened to shut off Netscape's oxygen supply because it was going to launch Internet Explorer back in the day. This is that same phenomenon at a vastly larger scale. The problem, of course, is that... Anthropic is only as good as the data it gets as it enters these verticals. And what's happened is it's much like In Dr. Strangelove, don't tell people about the bomb before you build the bomb because the problem is now they've told people that we want to be in your vertical. And so as I talk to people more and more, there is this new reticence to share all of this data with Anthropic or even to partner in as many ways because of this fear that they're climbing up the boat like in Jaws or whatever and they're going to eat everything as they go up it. They can't do this whole clock. They have to have everybody's data.",
+      "zh": "不，这百分之百是问题所在。现在的局面是——你——这就像——我用的类比是：这就像Microsoft的黑暗岁月——当年Microsoft如果看到你在它的平台上卖什么东西、觉得那好像能产生不错的收入，它就会自己做一个，然后把它整合进操作系统。它曾扬言要切断Netscape的氧气供应，因为它当年要推出Internet Explorer。这是同样的现象，只是规模大得多。当然，问题在于：Anthropic进入这些垂直领域时，它的上限就是它能拿到的数据。而发生的事情是——很像《奇爱博士》（Dr. Strangelove）里的逻辑——别在造出炸弹之前就告诉人们炸弹的事。因为问题是，现在他们已经告诉别人：我们想进你的垂直领域。所以随着我与越来越多的人交谈，出现了一种新的保留态度：不愿与Anthropic分享所有这些数据的保留态度，甚至不愿以那么多方式合作，因为他们担心它在像《大白鲨》（Jaws）里那样顺着船往上爬，边爬边把一切吃掉。他们没法自己搞定这整件事。他们必须拿到所有人的数据。"
+    },
+    {
+      "i": 255,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "65:36",
+      "en": "A lot of anxiety there.",
+      "zh": "那里有很多焦虑。"
+    },
+    {
+      "i": 256,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "65:38",
+      "en": "Paul Kudrowski, so great to catch up with you again. We'll be watching today. It's Wednesday, but on the day this comes out, we'll be watching. We're finally going to have one out there. Really appreciate you coming on Outlaw.",
+      "zh": "Paul Kudrowski，非常高兴再次跟你叙旧。我们会盯着今天的。今天是周三，但在这期节目发布的那天，我们会盯着看的。终于要有一家上市了。非常感谢你来上Odd Lots。"
+    },
+    {
+      "i": 257,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "65:51",
+      "en": "Cool, guys. Talk to you. Have a good one.",
+      "zh": "好的，各位。回头聊。祝顺利。"
+    },
+    {
+      "i": 258,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "66:05",
+      "en": "That was fun. It's such an exciting week. There's so much news. I'm really excited to see where Anthropic trades.",
+      "zh": "那很有意思。这是激动人心的一周。新闻太多了。我真想看看Anthropic会交易到什么价位。"
+    },
+    {
+      "i": 259,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "66:11",
+      "en": "Yeah, I mean, well, I guess by the time this comes out, we might have some clues.",
+      "zh": "是啊，我是说，等到节目发布的时候，我们可能已经有一些线索了。"
+    },
+    {
+      "i": 260,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "66:15",
+      "en": "But I do think the credit crunch in AI....",
+      "zh": "但我确实认为AI里的信贷紧缩——"
+    },
+    {
+      "i": 261,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "66:20",
+      "en": "I mean, it is a credit crunch. That's what we're seeing is probably the biggest story out here. If you think of AI as a financing story, then great, Anthropic is raising some equity. But there's a whole bunch of other players out there who are finding it more difficult to raise capital.",
+      "zh": "我是说，这就是一场信贷紧缩。我们正在看到的，可能是眼下最大的新闻。如果你把AI理解为一个融资故事，那好，Anthropic在募一些股权。但外面还有一大堆其他玩家，正发现融资越来越难。"
+    },
+    {
+      "i": 262,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "66:36",
+      "en": "I find this metric of revenue to compute to be very interesting. Look, a lot of these companies are very far from turning capital. profits, let alone gap profits or anything like those. But in the meantime, one metric that we should watch for both the industry as an aggregate versus or any company is how much of their compute is being purchased from equity versus how much is coming from revenue. And we know that the better, you know, the more successful companies like the anthropics of the world are plowing a lot of their revenue back into compute. But that's healthier than if they were, you know, needing to tap the equity market in aggressive ways just to get access to chip.",
+      "zh": "我觉得“收入对算力”这个指标非常有意思。看，很多这些公司离把资本变成利润还差得远，更别说GAAP利润之类的了。但与此同时，有一个指标值得盯住——不管是看行业整体还是任何一家公司——就是他们的算力有多少是用股权买的、有多少来自收入。我们知道，那些更成功的公司，比如Anthropic这些，正在把大量收入重新投入算力。但这比他们需要用激进的方式去敲股权市场的门、只为了拿到芯片要健康得多。"
+    },
+    {
+      "i": 263,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:20",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "i": 264,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:20",
+      "en": "But at some point you need someone to pay for all the compute that they're providing.",
+      "zh": "但到了某个节点，你得有人来为他们提供的所有这些算力买单。"
+    },
+    {
+      "i": 265,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "67:25",
+      "en": "And you need to not, as Paul said, you also somehow need to get off the treadmill where in addition to all your money is going to training for the next model.",
+      "zh": "而且就像Paul说的，你还得设法从那个跑步机上下来——在那个跑步机上，你所有的钱都投进了下一个模型的训练。"
+    },
+    {
+      "i": 266,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "67:35",
+      "en": "Otherwise, where's the cash flow?",
+      "zh": "否则，现金流在哪里？"
+    },
+    {
+      "i": 267,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:37",
+      "en": "That's the real problem. I think like there's no out. in terms of development, right? Especially for the frontier hyperscalers, especially.",
+      "zh": "这才是真正的问题。我觉得在研发上没有出路，对吧？尤其是对前沿的hyperscaler来说，尤其如此。"
+    },
+    {
+      "i": 268,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "67:45",
+      "en": "And this was the conversation that we had last week with Tian Yang earlier this week, which is like it's a race with no finish line. It's a Sisyphean marathon.",
+      "zh": "这正是我们上周——本周早些时候——跟Tian Yang进行的那场对话：这是一场没有终点线的比赛。是一场西西弗斯式的马拉松。"
+    },
+    {
+      "i": 269,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "67:54",
+      "en": "All right.",
+      "zh": "好吧。"
+    },
+    {
+      "i": 270,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:55",
+      "en": "Shall we leave it there?",
+      "zh": "那我们就到这儿？"
+    },
+    {
+      "i": 271,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "67:56",
+      "en": "Let's leave it there.",
+      "zh": "就到这儿吧。"
+    },
+    {
+      "i": 272,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:57",
+      "en": "This has been another episode of the All Thoughts Podcast. I'm Tracy Allaway. You can follow me at Tracy Allaway.",
+      "zh": "这期Odd Lots播客就到这里。我是Tracy Alloway。可以关注我的账号Tracy Alloway。"
+    },
+    {
+      "i": 273,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "68:02",
+      "en": "And I'm Joe Wiesenthal. You can follow me at The Stalwart.",
+      "zh": "我是Joe Weisenthal。可以关注我The Stalwart。"
+    },
+    {
+      "i": 274,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "68:05",
+      "en": "Follow both of our guests, Stanley Lee. He's at StanleyLee21 and Paul Kudrowski at P.",
+      "zh": "也请关注我们的两位嘉宾，Stanley Lee，他的账号是StanleyLee21；以及Paul Kudrowski，账号是P。"
+    },
+    {
+      "i": 275,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "68:11",
+      "en": "Kudrowski.",
+      "zh": "Kudrowski。"
+    },
+    {
+      "i": 276,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "68:12",
+      "en": "Follow our producers, Carmen Rodriguez at Carmen Arman, Dashiell Bennett at Dashbot, Cale Brooks at Cale Brooks, and Kevin Lozano at Kevin Lloyd Lozano. And of course, you can chat about all of these topics 24-7 in our Discord, discord.gg slash oddlots. And for more OddLots content, read our newsletter, which you can find at Bloomberg.com slash OddLots.",
+      "zh": "关注我们的制作人：Carmen Rodriguez，账号Carmen Arman；Dashiell Bennett，账号Dashbot；Cale Brooks，账号Cale Brooks；还有Kevin Lozano，账号Kevin Lozano。当然，你可以全天候在我们的Discord里聊所有这些话题：discord.gg/oddlots。想看更多Odd Lots内容，可以阅读我们的newsletter，在Bloomberg.com/oddlots可以找到。"
+    },
+    {
+      "i": 277,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "68:34",
+      "en": "And if you enjoyed this conversation, if you like it when we dig into AI financing, then please leave us a positive review on your favorite podcast platform. If you're watching on video, then please like or leave a comment or better yet, subscribe.",
+      "zh": "如果你喜欢这期对话，喜欢我们深挖AI融资的话题，请在你常用的播客平台上给我们留一个好评。如果你在看视频版，请点赞、留言，或者最好直接订阅。"
+    },
+    {
+      "i": 278,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "68:48",
+      "en": "And if you're a Bloomberg subscriber, you can listen to all of our episodes absolutely ad-free. Just go on over the Bloomberg channel on Apple Podcasts and follow the instructions there.",
+      "zh": "如果你是Bloomberg的订阅用户，你可以收听我们所有节目的完全无广告版本。只需前往Apple Podcasts上的Bloomberg频道，按照那里的说明操作即可。"
+    },
+    {
+      "i": 279,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "68:58",
+      "en": "Thanks for joining.",
+      "zh": "感谢收听。"
+    },
+    {
+      "i": 280,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "69:21",
+      "en": "Thank you.",
+      "zh": "谢谢。"
+    }
+  ]
+}

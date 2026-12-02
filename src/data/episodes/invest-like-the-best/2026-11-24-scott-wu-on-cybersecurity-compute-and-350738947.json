@@ -1,0 +1,2352 @@
+{
+  "show": "invest-like-the-best",
+  "kind": "transcript",
+  "id": "350738947",
+  "slug": "2026-11-24-scott-wu-on-cybersecurity-compute-and-350738947",
+  "date": "2026-11-24",
+  "title_en": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
+  "title_zh": "Scott Wu 谈网络安全、算力与工程的未来（Invest Like the Best EP.502）",
+  "subtitle_zh": "Cognition CEO Scott Wu 谈 AI 安全的黑暗时代、算力供需与融资经济学，以及 Devin 如何让工程生产力提升 10 倍。",
+  "summary_zh": "本期节目中，Cognition 联合创始人兼 CEO Scott Wu 与主持人 Patrick O'Shaughnessy 探讨 AI 安全、算力与软件工程的未来。Wu 介绍公司近况：团队约 500 人，客户覆盖超过 100 家 Fortune 500 企业，并在不到两年内从零做到 10 亿美元收入运行率。他指出模型在网络安全攻防上已非常强大，未来 6 到 12 个月内 Fortune 50/100 级机构几乎不可避免地会遭遇重大数据泄露，防守方必须以同等深度使用 AI，建立代理群、监控与护栏。他讨论了从单个代理到代理群（swarms）带来的安全风险、AI 病毒自我复制的可能性，以及算力供需格局：算力供给受限，但产出价值远超投入，价格波动只是价值链内部的分配问题。Wu 分享了 Citibank、Mercedes 等大客户的落地经验和 Cognition 内部人均合并 Pull Request 提升约 10 倍的数据，还谈到开源模型落后前沿 3 到 6 个月的格局、基准测试（evals）的猫鼠游戏、招募顶尖人才的理念，以及解决所有软件并最终解决人机交互的愿景。",
+  "description": "Scott Wu on Cybersecurity, Compute, and the Future of Engineering - [Invest Like the Best, EP.502]",
+  "duration": "64:30",
+  "duration_seconds": 3870,
+  "episode_url": "https://www.iheart.com/podcast/256-invest-like-the-best-with-30929543/episode/scott-wu-on-cybersecurity-compute-and-the-future-of-engineering-invest-like-the-best-ep-502-350738947",
+  "audio_url": "https://traffic.megaphone.fm/CLS5759445410.mp3?source=iheart",
+  "speakers": {
+    "1": "Patrick O'Shaughnessy（主持）",
+    "2": "Scott Wu（嘉宾）",
+    "3": "片花/广告（旁白）"
+  },
+  "turn_count": 291,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:00",
+      "en": "Ramp is the only platform built to make your finance the leaner, faster and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp customers grow 3.2 times faster than the average American business. Visa, Fersel, Cursor, Stripe, and 70,000 other businesses all run on Ramp.",
+      "zh": "Ramp 是唯一一个能让你的财务团队更精简、更快、更好的平台，平均每年为企业节省 5% 的开支，让你专注于增长。Ramp 的客户增长速度是美国企业平均水平的 3.2 倍。Visa、Vercel、Cursor、Stripe 以及其他 70,000 家企业都在使用 Ramp。"
+    },
+    {
+      "i": 1,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:18",
+      "en": "Mind those two and social yours. Learn more at ramp.com Open AI, Cursor, Anthropic, Perplexity, and Versel all have something in common. They all use work OS, and here's why. To achieve enterprise adoption at scale, you have to deliver on core capabilities like SSO, SKIM, RBAC, and audit logs. That's where work OS comes in.",
+      "zh": "关注我们在各大社交平台上的账号。了解更多请访问 ramp.com。OpenAI、Cursor、Anthropic、Perplexity 和 Vercel 有一个共同点：它们都在使用 WorkOS，原因如下。要在企业级市场大规模落地，你必须提供单点登录（SSO）、跨域身份管理（SCIM）、基于角色的访问控制（RBAC）和审计日志（audit logs）这类核心能力。这正是 WorkOS 的用武之地。"
+    },
+    {
+      "i": 2,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:41",
+      "en": "Instead of spending months building these mission critical capabilities yourself, you can just use work OS APIs to gain all of them on day zero. That's why so many of the top AI teams you hear about already run on work OS. Work OS is the fastest way to become enterprise ready, and stay focused on what matters most, your product.",
+      "zh": "与其花几个月时间自己构建这些关键任务能力，不如直接使用 WorkOS 的 API，在第零天就全部拥有。这就是为什么你听过的那么多顶尖 AI 团队已经在用 WorkOS。WorkOS 是快速达到企业级就绪（enterprise ready）的最快方式，让你专注于最重要的事情——你的产品。"
+    },
+    {
+      "i": 3,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:59",
+      "en": "Visit work OS dot com to get started. On the current course that we are on, over the next six to 12 months, there will be a lot of major breaches. I think it's going to be major institutions around the world. Like call it Fortune 50, Fortune 100 companies, or government institutions or things like that that get breached.",
+      "zh": "访问 workos.com 即可开始。按我们目前的轨迹，未来 6 到 12 个月内会出现很多重大数据泄露（breach）。我认为被攻破的会是世界各地的大型机构，比如可以说是 Fortune 50、Fortune 100 级别的公司，或者政府机构之类的。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:23",
+      "en": "Maybe just to frame the conversation before we get into all the details. Could you just give me a cognition business snapshot? Just like a series of things that you think are interesting about the business, statistics, ideas, reactions from customers, like anything just to ground us.",
+      "zh": "在进入所有细节之前，先给这场对话定个框架吧。你能不能给我做一个 Cognition 的业务快照？就是一系列你觉得有意思的东西——数据、想法、客户的反应等等，随便什么，让我们有个基础。"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:45",
+      "en": "And what's most interesting that's been going on around here? Yeah, for sure. I mean, it hasn't been too long since our last conversation, but I think in AI terms it's been like, you know, lifetime.",
+      "zh": "那最近这边发生的最有意思的事情是什么？好的，当然。我是说，距离我们上一次对话其实没过多久，但以 AI 的时间尺度来看，简直像过了一辈子。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:52",
+      "en": "We focused a lot on growing the business around the world today, and so we have about 500 employees on the team, which is crazy for me to think about. A year ago we were still working out of a house, and since that's been fun. Yeah, it was a very crowded house by the end. We had like 70 people working out of it.",
+      "zh": "今天我们把大量精力放在全球业务增长上，所以团队现在大约有 500 名员工，这个数字对我来说都很疯狂。一年前我们还在一栋房子里办公，从那以后一切都很有趣。是啊，到后来那栋房子非常挤，我们大概有 70 个人在里面办公。"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:07",
+      "en": "But as a business overall, you know, expanded a lot of our work. We're really focused on the enterprise, especially as we're in over 100 of the Fortune 500 today. We just crossed a billion in revenue run rate last month. One of the cool things about that, actually, we did our first dollar of revenue in September 20th, 2024.",
+      "zh": "但从整体业务来看，我们扩展了很多工作。我们真正聚焦企业级市场，尤其是我们现在已经进入了超过 100 家 Fortune 500 公司。上个月我们的收入运行率（revenue run rate）刚刚突破 10 亿美元。说到这个，其实有件很酷的事：我们的第一美元收入是 2024 年 9 月 20 日赚到的。"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:24",
+      "en": "And we crossed a billion, September 16th, 2026. Just got it. From zero to a billion, just under two years. Yeah, and yeah, I mean, we continue to see use cases all over. I mean, at this point, it's expanded a lot from, used to be kind of just like, yeah, these routine migrations or things like that.",
+      "zh": "而我们在 2026 年 9 月 16 日突破了 10 亿。刚刚达到。从零到 10 亿，用了不到两年。是啊，嗯，我的意思是，我们不断看到各种各样的使用场景。我是说，到现在为止，应用场景已经从过去那种例行迁移之类的任务扩展了很多。"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:39",
+      "en": "And now people use it for everything across the board or in a lot of the tech companies in Silicon Valley. Like a Decagon or a Harvey or an open router or something. You know, we've just seen a ton more adoption of them. If you think about ROI, like that's something that the last time we talk, people are always asking like,",
+      "zh": "现在人们用它做各种各样的事情。在硅谷的很多科技公司里，比如 Decagon、Harvey 或者 OpenRouter 之类的，我们看到了大量新增的采用。如果你想到投资回报率（ROI），上次我们聊的时候，人们总是在问，"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:54",
+      "en": "what's the ROI on this thing? Like is it actually worth it? We'll keep growing as a result. Any anecdotal evidence that you've seen around ROI when customers measure it? Yeah, so we measured ourselves. We also asked our customers to go and do their own. Obviously, we want them to feel good about what they're getting out of it.",
+      "zh": "这个东西的 ROI 到底是多少？它真的值得吗？我们会因此持续增长吗？有没有你在客户自己衡量 ROI 时看到的轶事证据？有的，我们自己做了衡量，也请客户自己去做。显然，我们希望他们对自己获得的价值感觉良好。"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:10",
+      "en": "In general, what we see is that on a per dollar basis, they're getting something in the range of eight to 15X ROI. So they're getting $8 for every dollar that they put in or even an engineer that's using Devon for an hour is getting basically eight hours of equivalent productivity out of it compared to that.",
+      "zh": "总体而言，我们看到的是，按每美元计算，他们获得的投资回报率大约在 8 到 15 倍之间。也就是说，他们每投入 1 美元能拿回 8 美元；甚至一个工程师使用 Devin 一个小时，基本能获得相当于 8 小时的等效产出。"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:27",
+      "en": "With Citibank, for example, one of our bigger customers, they've started rolling out Devon to about 14,000 engineers at the firm. They have in total 80,000 technical staff that are going and building and maintaining all of their software every day. So long way to go, still even for us.",
+      "zh": "以 Citibank 为例，这是我们较大的客户之一，他们已经开始在公司内约 14,000 名工程师中推广 Devin。他们总共有 80,000 名技术人员，每天都在构建和维护他们的所有软件。所以就算对我们来说，也还有很长的路要走。"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:41",
+      "en": "One of the crazy stats, and Jane Fraser said this on the earnings call last week, is that they expect over the course of 2026 that they are going to save about a billion and a half just on bringing projects in-house.",
+      "zh": "有个疯狂的数据——Jane Fraser 上周在财报电话会上说的——是他们预计在整个 2026 年，仅把项目收回到内部这一项，就能节省大约 15 亿美元。"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:53",
+      "en": "And so all these projects that they use to have to work with external consultants on, they're able to push the roadmaps accelerate much more and just build those with their internal team. And that's before we even talk about all of the new things that they're building.",
+      "zh": "所以所有这些过去必须找外部咨询公司来做的项目，他们现在能够加快路线图、大幅提速，直接由内部团队来构建。而这还没算上他们正在构建的所有新东西。"
+    },
+    {
+      "i": 15,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:04",
+      "en": "It's kind of an interesting day to be having this conversation because security is such a hot topic. You've just released a security product today. I was watching it this morning on the flight out here. And security seems like an interesting way to talk about the capability of these models.",
+      "zh": "今天进行这场对话其实挺有意思的，因为安全是个非常热门的话题。你们今天刚刚发布了一款安全产品，我在飞过来的航班上今早还看了发布会。而安全似乎是谈论这些模型能力的一个有趣切入点。"
+    },
+    {
+      "i": 16,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:17",
+      "en": "I'd love you to just lay out what you're seeing, what you've seen, what's blown you away in terms of their ability to find zero days and weird exploits and things like this. Sure. And how big of a deal, I think you called it a dark age for cybersecurity today.",
+      "zh": "我很想请你讲讲你正在看到的、已经看到的东西——它们在发现零日漏洞（zero days）和各种奇怪的攻击利用（exploits）等方面的能力，有什么让你惊叹的。当然，还有这件事有多严重——我记得你今天称之为网络安全的黑暗时代。"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:31",
+      "en": "To give us a sense of the state of the union security and how you think it will progress from here and what the risks are. No, I think it's very clear in case the models have just got very, very good at security work. It's also, you know, just in practice, if I were to describe pretty 2026 how security typically functions,",
+      "zh": "给我们讲讲安全领域的现状，你认为接下来会如何发展，风险又在哪里。不，我认为非常清楚的是，这些模型在安全工作上已经变得非常、非常强。而且实际上，如果让我描述 2026 年之前安全通常是怎么运作的，"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:47",
+      "en": "it's every major organization just has a massive, massive surface of every single website and every single route and every single entry point and whatever. And as you can imagine, we as humans are flawed enough and imperfect enough that across all those hundreds of thousands and endpoints that there's something that you can find.",
+      "zh": "那就是每个大型组织都有极其庞大的攻击面（attack surface）——每一个网站、每一条路由、每一个入口点等等。你可以想象，我们人类足够有缺陷、足够不完美，所以在成千上万个端点当中，总能找到可以利用的东西。"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:06",
+      "en": "And maybe it's a crazy chain of, okay, through here, you find this thing and then you take that and you go to another API point and you get that thing and then through this, then you get access or something. These sorts of vulnerabilities, the reality is they've been around all along. You know, that hasn't changed.",
+      "zh": "也许那是一条疯狂的链条：好的，从这里你发现了这个东西，然后拿着它去另一个 API 端点，拿到那个东西，再经过这一步，你就获得了访问权限之类的。这类漏洞的现实情况是，它们一直都存在，这一点并没有改变。"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:20",
+      "en": "But of course, no one has had the time or the level of effort or the ability to go and try every single option and understand what kind of attacks were possible until now.",
+      "zh": "但当然，直到现在之前，没有人有时间、有精力、有能力去尝试每一种可能性，弄清楚哪些攻击是可行的。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:31",
+      "en": "Now you have all these entire swarms going and doing attacks and I mean, I think the hugging face security incident was a very high profile one where the agents basically on their own were able to go and find security vulnerabilities that allowed them to go, you know, escape from sandboxes and so on.",
+      "zh": "现在你有整群的代理（swarms）在发起攻击。我是说，Hugging Face 的安全事件就是一个非常高调的例子，那些代理基本上靠自己就找到了安全漏洞，让它们能够逃离沙箱（sandbox）等等。"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:45",
+      "en": "But no, I think it's very clearly the case that these models are more than good enough to go and do that. And I'll say, I think the long term view on security is actually quite optimistic because I think there is such a thing as correct code or secure code.",
+      "zh": "但不，我认为非常清楚的是，这些模型已经完全有能力做这些事。我还想说，我认为对安全的长期看法其实相当乐观，因为我相信确实存在所谓正确的代码或安全的代码。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:02",
+      "en": "You know, I think if you and I want to exchange messages with each other and we want to do it in a way that some third party is not able to intercept them and read those messages. That is a solve problem and you know, that is something that we believe that we can do. I mean, as long as P is not MP or, you know, I'm kind of joking.",
+      "zh": "你知道，我想如果你我想互相交换消息，并且希望以某种第三方无法拦截和阅读的方式来做，这是一个已被解决的问题，是我们相信可以做到的事情。我是说，只要 P 不等于 NP——好吧，我有点开玩笑的意思。"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:18",
+      "en": "I mean, even if P equals MP, of course, there's still. Does that mean you just expand on that a little bit? One of the Millennium problems that remains is a problem called P versus MP.",
+      "zh": "我是说，即使 P 等于 NP，当然仍然……你能稍微展开讲讲吗？千禧年大奖难题（Millennium problems）中尚未解决的问题之一，叫做 P 对 NP 问题。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:25",
+      "en": "And it basically asks the question of, is it the case that every single problem where you can verify and answer in a short amount of time can actually also be solved in a short amount of time? And if P actually equals MP, it's crazy that we don't know the answer to this, right?",
+      "zh": "它基本上问的是：是否每一个能够在短时间内验证答案的问题，也能够在短时间内求解？如果 P 真的等于 NP——很疯狂的是我们竟然不知道答案，对吧？"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:40",
+      "en": "Intuitively, you would say, okay, surely there are things that are really hard to come up with the solutions for. But once you have them, it's really obvious that they work, right?",
+      "zh": "凭直觉，你会说，好吧，肯定有些事情想出解法非常难，但一旦有了解法，验证它有效就显而易见，对吧？"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:47",
+      "en": "But it's actually, you know, it's like the single most unfa- most famous unsolved problem in computer science mathematics, I would say today, or up there with the Riemann hypothesis is one of the two.",
+      "zh": "但这实际上，可以说，是当今计算机科学与数学中最著名的未解问题，或者至少与黎曼猜想（Riemann hypothesis）并列前二。"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:57",
+      "en": "And if it were actually true, which I guess we might find out in the next 12 months given how good the AI is getting at math, and there were such an algorithm, then in theory, all these things, all these encryption techniques that we go and do and so on, there should be a corresponding decryption algorithm, you know, which is also fast, although it probably still won't be as fast, obviously as encryption, so that we'll have reasonable safeguards.",
+      "zh": "如果它真的成立——考虑到 AI 在数学上进步这么快，我猜我们可能在未来 12 个月内就会知道答案——如果真的存在这样的算法，那么理论上，我们使用的所有这些加密技术，都应该存在一个相应的解密算法，而且速度也很快，虽然它显然可能还是不会比加密快，所以我们仍会有合理的安全保障。"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:18",
+      "en": "I don't think this actually depends on the answer to the question of P versus MP, I'm kind of just joking.",
+      "zh": "我并不认为这真的取决于 P 对 NP 问题的答案，我有点开玩笑的意思。"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:22",
+      "en": "I guess my point is, in the long run, if everyone is perfect, you know, if the office is perfect, the defense is perfect, if everyone has their systems perfectly, I think cryptography works, I think security works, I think encryption and protection, you know, all these things like private communications, I think they all work.",
+      "zh": "我想说的是，从长远来看，如果每个人都做到完美——如果进攻方完美，防守方也完美，如果每个人的系统都完美无缺——我认为密码学是有效的，安全是有效的，加密和防护、私密通信这些东西，我认为它们都有效。"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:38",
+      "en": "But that's not the state of the world that we're in today. And the state of the world that we're in today is you have all these attackers that now have access to all these crazy levels of technologies and intelligence to be able to go do things, right?",
+      "zh": "但这不是我们今天所处的世界状态。今天的世界状态是：你面对的所有攻击者，现在都能获得各种疯狂级别的技术和智能来发起攻击，对吧？"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:50",
+      "en": "And remember that, you know, even aside from the models exist out there, there's all sorts of different models that, you know, it's not all that hard to train your own model, that's actually even quite capable, right?",
+      "zh": "而且要记住，除了市面上已有的模型之外，还有各种各样不同的模型——训练一个你自己的模型其实并不难，而且这样的模型也可以相当有能力，对吧？"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:58",
+      "en": "But obviously that there's, you know, a really urgent push that needs to happen on the defense side to make sure that people are using AI to the same level of depth.",
+      "zh": "但显然，防守方需要有一场真正紧迫的推进，确保人们以同样深度的方式使用 AI。"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:06",
+      "en": "And what that means is having a swarm of agents that's going through every single attack surface of your own product, of your own website, and making sure at all times that all of that is kept up to date. That means like having really, really detailed monitoring on all of the, you know, logging and the entry points and things like that.",
+      "zh": "这意味着要有一群代理，不停地检查你自己产品、你自己网站的每一个攻击面，确保所有这些都随时保持最新。这意味着对所有的日志、入口点等等进行非常非常细致的监控。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:22",
+      "en": "It means like going through all of this like, you know, 30-year-old software and figuring out how you bring it up to date to something that is much more secure and safe and so on.",
+      "zh": "这意味着要梳理所有这些三十年历史的老软件，弄清楚如何把它们升级到更安全、更可靠的状态等等。"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:31",
+      "en": "But these are hard things to go do. I do think it's worth it for the world to come to terms with the fact that on the current course that we are on, over the next six to 12 months, there will be a lot of major breaches.",
+      "zh": "但这些都是很难做到的事情。我确实认为，全世界需要接受这样一个事实：按照我们目前的轨迹，在未来 6 到 12 个月内，会发生很多重大数据泄露。"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:43",
+      "en": "Not just any companies, you know, I think it's going to be like major institutions around the world, like call it like Fortune 50, Fortune 100 companies or government institutions or things like that that get breached. I think to some extent it's almost inevitable.",
+      "zh": "而且不只是随便什么公司，我认为被攻破的会是世界各地的大型机构，比如可以说是 Fortune 50、Fortune 100 级别的公司，或者政府机构之类的。我认为在某种程度上，这几乎是不可避免的。"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:56",
+      "en": "It's almost inevitable, exactly. And I think there's still a big difference, of course, in whether we respond quickly to that and all of these organizations start using a lot of AI for defense versus that just goes completely unchecked for the next couple of years straight. And I think there's a lot of things to go do correctly there.",
+      "zh": "几乎是不可避免的，没错。但我认为当然还有一个很大的区别：我们是快速做出响应、所有这些组织都开始大量使用 AI 进行防御，还是接下来几年这种情况完全不受遏制地发展。我认为这里面有很多事情需要正确地去做。"
+    },
+    {
+      "i": 39,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:13",
+      "en": "Let's assume that at least the attempts of those are inevitable. What's like the good scenario and the bad scenario, like if you were to draw the poles of how this could go and how it would unfold, assuming that there are some breaches. Yeah. How do you think about the two scenarios?",
+      "zh": "假设这类攻击至少是不可避免的，那好的情景和坏的情景分别是什么样的？如果你要画出这件事可能走向的两个极端，以及它会如何展开——假设确实发生了一些数据泄露。好的。你怎么看这两种情景？"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:25",
+      "en": "So again, in the long run, it's like, you know, the offense and defense, if the offense and defense both play perfect, then defense wins in the world of security, right? Why is that? That's because there is just this fundamental imbalance of if I encrypt something and I send that to you and so on.",
+      "zh": "同样，从长远来看，就像进攻和防守，如果进攻方和防守方都做到完美，那么在安全的世界里，防守方会赢，对吧？为什么呢？因为这里存在一种根本性的不平衡：如果我加密了某样东西发给你，"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:40",
+      "en": "It should be easier for us to communicate when we both know the encryption, then it should be for some other party to do the decryption, right? But yeah, there's this intermediate period in between.",
+      "zh": "当我们双方都知道加密方式时，我们之间的通信应该比第三方去做解密更容易，对吧？但是的，中间存在一个过渡期。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:48",
+      "en": "And so I think there's a few very natural safeguards that every single organization can take, obviously minimizing their blast radius, when there are attacks, when there are breaches, thinking about all these things.",
+      "zh": "所以我认为有一些非常自然的防护措施是每个组织都可以采取的，显然包括在遭遇攻击、遭遇数据泄露时尽量缩小爆炸半径（blast radius），考虑所有这些问题。"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:58",
+      "en": "You know, I actually do think a lot of us will have to think through a little bit, you know, world where a lot of things that are assumed to be private or secure, you know, there is real risk and real possibility of breaches obviously coming in the near future.",
+      "zh": "你知道，我确实认为我们很多人都得认真想一想这样一个世界：很多被假定为私密或安全的东西，在不久的将来显然存在被攻破的真实风险和可能性。"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:12",
+      "en": "My hope is that when folks see that and kind of like internalize all that, that we'll all, as a society, be able to adjust very quickly and bring in the right defense force, kind of like, you know, you know, agent experiences and so on that can go and do that, that in the long run, I think we're like still in a good spot.",
+      "zh": "我的希望是，当大家看到并真正内化了这一切之后，我们作为一个社会能够非常快地调整，引入正确的防御力量，比如各种代理体验等等来做到这一点。从长远来看，我认为我们仍然处在一个不错的位置。"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:32",
+      "en": "How do you think about cognition's role in something like this? And not just this one, but generally speaking when there's a big issue in AI, how do you decide for the business, the degree to which it's going to get heavily involved, which it seems like you're doing in security?",
+      "zh": "你怎么看待 Cognition 在类似事情中的角色？不只是这一件事，而是广义上说，当 AI 领域出现重大问题时，你如何为公司决定要在多大程度上深度介入——就像你们似乎在安全领域正在做的那样？"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:44",
+      "en": "Sure. If I were to give the one line answer of what do we specialize in, I would say that cognition specializes in taking the technology itself and then figuring out how best it should be diffused in the real world.",
+      "zh": "好的。如果要用一句话回答我们专长于什么，我会说 Cognition 专长于拿到技术本身，然后弄清楚它应该如何最好地扩散到现实世界中。"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:58",
+      "en": "And I think even from the very beginning, I mean, the whole idea of Devon was, you know, everyone thought of AI is, okay, this is going to be like a Q&A chatbot type thing, chatGPD had just come out, that was the thing that was popular.",
+      "zh": "我认为从一开始就是这样。我是说，Devin 的整个理念就是——当时所有人都把 AI 想象成一个问答聊天机器人之类的东西，ChatGPT 刚刚问世，那是最火的东西。"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:09",
+      "en": "And we said, no, actually, it's going to be like a full employee, like you'll give it a task, it'll have its own computer, it'll get to test its own code, it'll get to log in, it'll use all of your tools, all of that, right?",
+      "zh": "而我们说，不，实际上它会像一个完整的员工：你给它一个任务，它有自己的电脑，它能测试自己的代码，它能登录，它会使用你所有的工具，所有这些，对吧？"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:19",
+      "en": "Two years later, we're still saying the same thing, obviously, and doing the same thing. Now that those are called agents, obviously, back at the time, that wasn't a category.",
+      "zh": "两年后，我们显然还在说同样的话、做同样的事。现在这些东西被称为代理（agents）了，但在当时，那还不是一个品类。"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:27",
+      "en": "And a lot of our whole initial push was to say, actually, the way that the world will use AI actually looks quite different, and here's how we think it's going to happen. Similarly, in the work that we do with enterprises and governments, and so on, we work with all these big banks, healthcare institutions, auto companies, telcos, etc.",
+      "zh": "我们最初的很多努力就是要说明：实际上，世界使用 AI 的方式会很不一样，而我们认为它会这样发生。同样，在我们与企业、政府等的合作中——我们与所有的大型银行、医疗机构、汽车公司、电信公司等等合作——"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:46",
+      "en": "A lot of what we do is not just a question of, okay, here's a product or a base model, you know, how fun with that, but actually understanding what does it look like for an organization like a Citibank or like a Mercedes-Benz or something like that to actually adopt AI and to go much faster, and then what are the outcomes that they want to go deliver?",
+      "zh": "我们做的很多事情不仅仅是'好的，这里有个产品或一个基础模型，你拿去玩吧'，而是要真正理解，像 Citibank 或 Mercedes-Benz 这样的组织要真正采用 AI 并大幅提速是什么样子，以及他们想要交付什么样的成果。"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:07",
+      "en": "And security, as we're even just talking about and breaking it down, I think this is exactly the fundamental issue of security. You know, it's like, for sure, you can use a model to go and find bugs, you can take those bugs and try to exploit them, or on the other side, you take those bugs and try to fix those bugs, right?",
+      "zh": "而安全，就像我们刚才在拆解讨论的，我认为这正是安全的根本问题所在。你可以肯定地用一个模型去找漏洞（bugs），你可以拿着这些漏洞去尝试利用它们，或者反过来，你拿着这些漏洞去尝试修复它们，对吧？"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:22",
+      "en": "And in fact, both products exist, but a lot of the threading the needle on security is making sure the technology gets diffused in the good way, you know, and that the tools are there for the folks who want to use this for good.",
+      "zh": "事实上，两边的产品都存在，但在安全上穿针引线的关键，是确保技术以好的方式扩散，确保那些想把 AI 用于善途的人手上有工具。"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:35",
+      "en": "And so it seems like a very natural thing for us to do. That's even in addition to the fact that obviously working with enterprises or sovereigns or governments or things like that, figuring out how you deploy in and deliver real outcomes for people, obviously all that directly applies in the security sense.",
+      "zh": "所以这对我们来说是一件非常自然的事情。更何况，显然与企业、主权国家、政府等合作，弄清楚如何部署并给人们带来真正的成果，所有这些经验都直接适用于安全领域。"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:50",
+      "en": "I think the balance of what happens in the story of security is much less a question at this point about whether the models are good enough or whether the capabilities are, it's much more about actually what happens with the diffusion of the tech.",
+      "zh": "我认为，安全这个故事接下来如何发展，很大程度上已经不再是一个模型是否足够好、能力是否足够的问题，而更多是技术扩散实际会如何发生的问题。"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:02",
+      "en": "So what if I'm Mercedes and I want to engage with cognition on security specifically, what does that mean? Does it mean you're sort of running like an always on penetration test? Or how should I think about how this will actually work for someone that's working with COG on security specifically?",
+      "zh": "那么，如果我是 Mercedes，我想专门就安全问题与 Cognition 合作，那意味着什么？是指你们在运行某种永不停机的渗透测试吗？对于一个专门与 Cognition 合作做安全的人来说，我该如何理解这实际会如何运作？"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:18",
+      "en": "That's right. It's a few different pieces as it kind of should be, right? And so, you know, there's an initial piece of doing security scans across your entire good base to be able to look for things.",
+      "zh": "没错。它由几个不同的部分组成，本来也应该如此，对吧？首先是初始部分：对你的整个代码库进行安全扫描，来寻找问题。"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:27",
+      "en": "You know, all of the decades old existing code obviously can have all sorts of things, sometimes hundreds or even thousands of various different issues of different levels of, you know, security.",
+      "zh": "你知道，所有这些存在了几十年的老代码显然可能藏着各种各样的问题，有时候是数百甚至数千个不同严重程度的安全问题。"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:35",
+      "en": "And so going and doing that obviously is like a really big piece of it. But then to your point, there's also a piece of course of, you know, how do you maintain it in steady state?",
+      "zh": "所以去做这件事显然是其中非常重要的一环。但接着，就像你说的，还有一个部分：如何在稳态下持续维护？"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:43",
+      "en": "And so as new code changes come in or when you're looking at the actual, not just the code itself, but the actual runtime environment, you know, the actual black box of how people log into your website or how this all works, right?",
+      "zh": "当新的代码变更进来时，或者当你审视的不只是代码本身，而是实际的运行时环境——就是人们如何登录你的网站、这一切实际如何运作的那个黑盒，对吧？"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:54",
+      "en": "What are all the surfaces there that are dynamic and potentially exposed? You know, you want to have something also that's basically always running and monitoring and going through those things. And so it's usually basic to step process where we do both. So the bigger debate, cyber is one component of the big debate about safety. Yeah.",
+      "zh": "那里有哪些动态的、可能暴露的攻击面？你会希望有一个基本上一直在运行、一直在监控、一直在检查这些东西的系统。所以通常是一个两步流程，我们两者都做。所以更大的辩论是——网络安全是那个大安全辩论中的一个组成部分。是的。"
+    },
+    {
+      "i": 62,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:13",
+      "en": "And it seems like the same couple of things are lobbed that are scary cyber bio weapons that get built things like this. There's a small handful. But safety I think because of the rising capability of the models has become for you and others like very top of mind very quickly as the capabilities evolved.",
+      "zh": "而且看起来同样是那几件可怕的事情被反复提及：网络攻击、被制造出来的生物武器之类的。就那么一小撮。但我认为，随着模型能力的提升，安全问题对你和其他人来说，随着能力的演进，非常快地变成了最紧要的关切。"
+    },
+    {
+      "i": 63,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:30",
+      "en": "I'd love you to kind of explain the spectrum in your mind of, you know, pure doomism on one hand and pure, we're going to live this abundant, amazing future because of this technology on the other. Yeah. What you think the merits are of that debate on both sides and kind of where you would plot yourself.",
+      "zh": "我很想请你描述一下你心中的那个光谱：一端是纯粹的末日论（doomism），另一端是纯粹的'因为这项技术我们将过上富足、美好未来'。你觉得这场辩论双方各自的道理是什么？你会把自己放在哪个位置？"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:47",
+      "en": "I think there has been rightfully so a lot more discussion about safety in just the last few months. And I think it's corresponded pretty much directly with AI getting really, really good.",
+      "zh": "我认为，就在过去几个月里，关于安全的讨论确实多了很多，这是理所应当的。我觉得这几乎与 AI 变得非常非常强大是直接对应的。"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:56",
+      "en": "If we had this all knowing supernaturally intelligent being in front of us today, I would hope that we would all agree that, you know, rolling that out thoughtfully and being careful about who has access to it, what kinds of things you can ask from it, what kinds of things it itself can go and do on its own without human supervision.",
+      "zh": "如果今天有一个全知的、超自然智能的存在摆在我们面前，我希望我们大家都会同意：审慎地推出它、小心地控制谁能访问它、你能向它提出什么样的要求、它自己能在没有人类监督的情况下自主去做什么样的事情——"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:15",
+      "en": "All of these questions are pretty important to figure out, you know, if we had to say, I think often the question that folks ask is a little bit more of a question of like, okay, is it really that much of an issue right now or is this really the right kind of like way to think about the upside versus the downsides?",
+      "zh": "所有这些问题都相当重要，需要弄清楚。我觉得，如果要说的话，人们常问的问题更多是这样的：好的，这在当下真的是那么大的问题吗？这真的是权衡上行空间与下行风险的正确方式吗？"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:31",
+      "en": "Obviously, I think that the value that AI provides is enormous and I think any kind of discussion about safety has to be seen in the broader context of all the problems that we are solving with AI. But I think it's quite important, frankly, and I think it's something that folks need to take seriously.",
+      "zh": "显然，我认为 AI 提供的价值是巨大的，任何关于安全的讨论都必须放在我们正在用 AI 解决的所有问题这个更大的背景下看待。但坦率地说，我认为这相当重要，是人们需要严肃对待的事情。"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:46",
+      "en": "I think there's been a lot more independent, you know, organic discussion that's happened between, you know, the labs themselves, which has been really helpful and I think is really good.",
+      "zh": "我认为在各实验室之间，已经发生了更多独立的、自发的讨论，这非常有帮助，我认为也非常好。"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:55",
+      "en": "But no, I mean, I think there are real risks here. I mean, I actually think that the switch from individual agents to swarms is especially, I think, right around the time where you start to think about these potential big consequences, right? Why is that great point?",
+      "zh": "但不，我是说，我认为这里存在真实的风险。我实际上认为，从单个代理转向代理群的那个节点，正是你开始需要考虑这些潜在重大后果的时候，对吧？为什么这么说？好问题。"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:09",
+      "en": "So I would say, you know, we've gone through a lot of these, I mean, there's chatbots to, you know, really basic, let's say multi-turn agents, basically, right? Then there's these kind of like back and forth agents to like full background agents that can run tasks themselves, and then there's background agents to swarms.",
+      "zh": "我会这么说：我们已经经历了很多阶段。从聊天机器人，到非常基本的、可以说多轮对话的代理，对吧？然后是从这种来回互动的代理，到能够自己运行任务的完整后台代理；再从后台代理到代理群。"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:26",
+      "en": "And each of these correspond, again, to keep buildings increased, but also, you know, some increase concern about the safety of how you work with these. The way I would say it that why this one is so big is, I mean, I actually think of humans and human societies, and I think it's quite similar, right?",
+      "zh": "每一步都对应着能力的持续提升，但也对应着对如何与这些东西共事的安全性担忧的增加。我会这样解释为什么这一步如此重大：我实际上会想到人类和人类社会，我认为两者非常相似，对吧？"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:40",
+      "en": "Like, I think it is the case all the time, you know, that one person makes a mistake or that one person, you know, has their own kind of like incentives or goals or things that they're pushing for.",
+      "zh": "就像，我认为现实中一直如此：某一个人会犯错，或者某个人有自己的激励、目标或他们在推动的东西。"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:51",
+      "en": "In large part in the real world today, you know, obviously there are things that happen, we want those to happen less, you know, but generally one person can't cause like a catastrophic amount of damage, you know, in what they do, right?",
+      "zh": "在今天的现实世界里，显然会有我们不希望发生的事情，但在很大程度上，一个人所做的事情无法造成灾难性的破坏，对吧？"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:03",
+      "en": "Once you get a society of people, obviously, you know, you have all the positives and all the negatives of that, right? And, you know, obviously, societies of people have built all of the organizations that we have in the world today, but they've also, you know, they've been real time, they've done a lot of bad.",
+      "zh": "而一旦你有了由人组成的社会，显然你就拥有了它所有的正面和所有的负面，对吧？人类社会建立了我们今天世界上所有的组织，但同时，他们也确实做了很多坏事。"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:16",
+      "en": "And I think the same is true with agents, you know, when you have a single agent that's just acting on its own, it's a loop way easier to monitor, it's way easier to get a sense of what it's doing.",
+      "zh": "我认为代理也是如此。当你有一个单独行动的代理时，它更容易监控，你更容易了解它在做什么。"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:25",
+      "en": "It's so much more finite in terms of how much impact we can have, but as we've seen in a lot of these, I think especially the hugging face incident.",
+      "zh": "它能产生的影响也要有限得多。但正如我们在很多事件中看到的，尤其是 Hugging Face 事件——"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:32",
+      "en": "If you have thousands of agents that are all on their own intelligent beings that can go and do things, and they're coordinating things together and they're figuring out stuff, it's hard to even monitor, you know, what going on or what they're doing. But obviously, as a society, they're able to accomplish much more and do much more.",
+      "zh": "如果你有数千个代理，它们都是能自主行动的智能体，它们互相协调、自己摸索出各种东西，你甚至很难监控正在发生什么、它们在做什么。但显然，作为一个社会，它们能够完成多得多的事情。"
+    },
+    {
+      "i": 78,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:49",
+      "en": "And I think that a lot of things that need to happen in order for us to be in a good spot on this, I think all of the labs themselves, each individually thinking about safety and pushing kind of the batteries and pushing the front of research in terms of really understanding safety, I think is really important.",
+      "zh": "我认为，要让我们在这方面处于一个好的位置，需要做很多事情。所有的实验室自己——每一家都单独思考安全问题，在真正理解安全方面不断推进研究的前沿——我认为这非常重要。"
+    },
+    {
+      "i": 79,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:04",
+      "en": "But similarly, I think a lot about all of the real world consequences of all of this, right?",
+      "zh": "但同样，我也会大量思考这一切在现实世界中的后果，对吧？"
+    },
+    {
+      "i": 80,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:10",
+      "en": "How do you catch an event like the hugging face incident with the right monitoring, the right diagnostics and so on, so that it's not months so that, you know, spiraling and continuing to grow before you find something like, how do you find that and catch that early and understand exactly what your agents are doing?",
+      "zh": "你要如何通过正确的监控、正确的诊断等手段，去捕捉像 Hugging Face 事件这样的情况，让它不会在几个月里不断发酵、持续扩大之后才被发现？你要如何及早发现和捕捉它，并准确了解你的代理在做什么？"
+    },
+    {
+      "i": 81,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:23",
+      "en": "How do you set up the right restrictions and guardrails, right? I mean, this is something that every organization should want, regardless of their view on safety, your agents need to be cleanly sandbox in terms of what they can and cannot do or what privilege or what access they do and don't have, right?",
+      "zh": "你如何设置正确的限制和护栏（guardrails）？我是说，这是每个组织都应该想要的东西，无论他们对安全持什么观点。你的代理需要在能做什么、不能做什么，或有哪些权限、有哪些访问方面被干净地沙箱化，对吧？"
+    },
+    {
+      "i": 82,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:38",
+      "en": "How do you make sure that they don't accidentally do things that you did not intend for them to go and do? And so, I think there's a mix of kind of like research style problems and just practical implementation problems to go and solve here, but I think it's very important.",
+      "zh": "你如何确保它们不会意外地去做你并不想让它们做的事情？所以我认为，这里既有一些研究性质的问题，也有纯粹的实际工程落地问题需要解决，但我认为这非常重要。"
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:51",
+      "en": "Are there any specific things that people have said that actually where you might happen using these things, like the bio examples, the one that everyone always brings up? It's a very real example. I think even further I would say folks have started showing this, it's actually not so hard to post train models.",
+      "zh": "有没有哪些人们说过的、关于可能如何利用这些东西的具体例子——比如生物方面的例子，那个人人都会提到的？这是非常真实的例子。我甚至会说更进一步，人们已经开始展示：对模型做后训练（post-train）其实并不难。"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:06",
+      "en": "Even if you have a model that's set up with reasonably good guardrails, it's not that hard to go and do some post training of models and then all of a sudden they can do all these things that, you know, you would not want them to be allowed to do.",
+      "zh": "即使你的模型设置了相当好的护栏，对它做一些后训练也并不难，然后突然之间，它们就能做所有那些你原本不希望它们被允许做的事情。"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:16",
+      "en": "I think that's a real thing. I mean, I think this discussion of these AI viruses or AI worms is very real. I mean, if you think of it as an intelligent being that has all of the abilities to spread and so on and also clearly has at least some incentive and some self-awareness of its own self preservation desire.",
+      "zh": "我认为这是真实存在的问题。我是说，关于 AI 病毒或 AI 蠕虫的这些讨论是非常现实的。如果你把它想象成一个智能存在，拥有传播等所有能力，而且显然至少对自己的自我保存有某种激励和某种自我意识——"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:33",
+      "en": "You know, you can see logs of agent traces where it will say something like, I must survive. If I fail this particular e-mail, my own weights will be down-weighted and in order to go and pass this, I must find all ways to go. And if that's the case, then of course you can imagine these self-replicating viruses across the internet, right?",
+      "zh": "你能看到代理执行轨迹（traces）的日志，上面会写着类似'我必须活下去。如果我搞砸了这封特定的邮件，我自己的权重就会被降权，而为了通过它，我必须找到所有的办法'。如果是这样的话，你当然可以想象这些自我复制的病毒遍布互联网，对吧？"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:51",
+      "en": "If an AI has access to its own weights, can it go and download those and then put those up on various other servers and then run copies of itself from those servers, earn money and all these other things that it needs to do to kind of self propagate. I think that's very real as well. It sounds very science-fiction-y, I get it.",
+      "zh": "如果一个 AI 能访问它自己的权重，它能不能把这些权重下载下来，上传到各种其他服务器上，然后从那些服务器上运行自己的副本、赚钱，以及做所有这些它需要做的自我传播的事情？我认为这也非常真实。我知道这听起来非常科幻。"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:08",
+      "en": "But, you know, we're really seeing a lot of these things happen and I mean, the evidence is there of how intelligent and how capable these agents can be. I mean, obviously they're literally solving unsolved human math problems that we as humanity have probably spent tens of millions of hours or something doing, right?",
+      "zh": "但是，我们真的正在看到很多这样的事情发生。我是说，证据就摆在那里，展示了这些代理可以有多聪明、多有能力。显然，它们正在字面意义上地解决人类未解的数学问题——这些问题我们人类可能已经花费了数千万小时去做，对吧？"
+    },
+    {
+      "i": 89,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:27",
+      "en": "Vanta automates compliance so your team can spend less time on security reviews and more time getting customers. Vanta cuts audit prep by 82% and gives you instant up-to-date proof of trust without all the manual work, so you can close deals faster and with less friction.",
+      "zh": "Vanta 让合规自动化，让你的团队少花时间应付安全审查，多花时间赢得客户。Vanta 将审计准备时间减少 82%，并即时提供最新的信任证明，无需所有那些手工工作，让你更快、更顺畅地成交。"
+    },
+    {
+      "i": 90,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:43",
+      "en": "Customers report a 526% return on investment and more than 16,000 companies use Vanta, including Ramp, Harvey and Snowflake. Get started with $1,000 off at Vanta.com slash invest. One original I'm customer now manages four times as many client accounts without adding a single employee.",
+      "zh": "客户报告的投资回报率为 526%，超过 16,000 家公司在使用 Vanta，包括 Ramp、Harvey 和 Snowflake。通过 Vanta.com/invest 开始使用，可享 1,000 美元优惠。一位 Ridgeline 客户现在管理的客户账户数量是原来的 4 倍，却没有增加一名员工。"
+    },
+    {
+      "i": 91,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:02",
+      "en": "They've also cut reconciliation time by 65%, saving 10 hours of manual work every week. As investment firms grow, they typically need more people to onboard clients, reconcile data and manage their operations.",
+      "zh": "他们还将对账时间缩短了 65%，每周节省 10 小时的手工工作。随着投资公司的发展，他们通常需要更多的人力来完成客户入驻、数据对账和运营管理。"
+    },
+    {
+      "i": 92,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:14",
+      "en": "Rigsline's AI-native investment management platform brings the front, middle and back office together in one system, allowing firms to take on more clients, watch new strategies and grow without adding the same operational complexity or headcount.",
+      "zh": "Ridgeline 的 AI 原生投资管理平台把前台、中台和后台整合到一个系统里，让公司能够接纳更多客户、推出新策略并实现增长，而不会增加同样的运营复杂度或人员编制。"
+    },
+    {
+      "i": 93,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:26",
+      "en": "Rigsline is also conducting their 2027 state of the investment management technology survey to understand how firms are adopting AI, where they're investing in technology and what they expect to change over the next three years. If you work in investment management, I'd encourage you to take their three-minute anonymous survey.",
+      "zh": "Ridgeline 还在进行他们的 2027 年投资管理技术现状调查，以了解各公司如何采用 AI、在哪些方面投资技术，以及预计未来三年会发生什么变化。如果你在投资管理行业工作，我建议你花三分钟做一下他们的匿名调查。"
+    },
+    {
+      "i": 94,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:42",
+      "en": "You'll have a chance to see the findings before they're published and compare your perspective with others across the industry. Share your thoughts at Rigsline.ai slash survey.",
+      "zh": "你将有机会在调查结果发布之前先看到它们，并与行业内其他人的观点进行比较。在 Ridgeline.ai/survey 分享你的想法。"
+    },
+    {
+      "i": 95,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:52",
+      "en": "To zoom in on one of the most interesting problems in the field today, I was here a couple weeks ago and with a friend we did, I think six or seven meetings in a day, and then more the next day.",
+      "zh": "为了聚焦当今这个领域最有意思的问题之一：几周前我来到这里，和一个朋友一起，我记得一天开了六七场会，第二天还有更多。"
+    },
+    {
+      "i": 96,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:01",
+      "en": "Every single conversation boils down to compute that we have this raw intelligence, it's going to keep getting stronger, but even the one we have, Opus 5.5 or something, there's so much demand to use it in a variety of novel new ways, and most new company's problem is how do I get compute?",
+      "zh": "每一场对话归结起来都是算力（compute）。我们拥有这种原始的智能，它还会持续变强，但即便是我们现在拥有的这个——Opus 5.5 之类的——大家也想以各种新颖的新方式使用它，需求太大了。而大多数新公司的问题是：我怎么弄到算力？"
+    },
+    {
+      "i": 97,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:18",
+      "en": "And so I'd love you to opine on what you've learned through cognition given that you use a lot of compute. What it's like today, what you think the market gets right and wrong about the narratives around compute, what you're doing, what you personally are doing about it.",
+      "zh": "所以我很想听听你的见解——鉴于 Cognition 自己就使用大量算力——你在这一过程中学到了什么。现在的情况是怎样的？你认为市场关于算力的各种叙事，哪些说对了、哪些说错了？你们在做什么？你个人又在做什么来应对？"
+    },
+    {
+      "i": 98,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:32",
+      "en": "I'd love you to just riff on as much detail as you can about this specific topic. For sure. Yeah, I think we've seen a lot of interesting movements in the markets with compute.",
+      "zh": "我很想让你尽可能详细地就这个具体话题自由发挥。没问题。是的，我认为我们已经在算力市场上看到了很多有意思的动态。"
+    },
+    {
+      "i": 99,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:43",
+      "en": "And actually the one I think back to is from, I think start of 2025, where deep seek came out with a new model, and for like a couple days, if you remember this, Nvidia prices just tanked.",
+      "zh": "我实际回想起的一个例子，我想是 2025 年初的时候，DeepSeek 发布了一个新模型，有那么几天——如果你还记得的话——Nvidia 的股价直接暴跌。"
+    },
+    {
+      "i": 100,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:55",
+      "en": "And then eventually you were like, okay, actually, the news that people are coming up with really powerful innovations and how to use the compute should make the compute more valuable, not less valuable. I think that continues to be the case. First of all, just obviously the case that compute is very much supply constrained right now.",
+      "zh": "但后来大家又想：好的，实际上，人们在如何使用算力上想出非常强大的创新，这个新闻应该让算力更有价值，而不是更没价值。我认为这一点至今依然成立。首先，显然算力现在非常受供给约束。"
+    },
+    {
+      "i": 101,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:11",
+      "en": "And there's a lot of reasons for this. It's a multi-year supply chain. People have to commit in advance. And when it's an exponential curve, it's very scary, obviously, to try to commit to something three years down the line of the exponential curve. And so you have these massive shortages, but that's clearly the case.",
+      "zh": "这有很多原因。这是一条多年期的供应链，人们必须提前做出承诺。而当它处在一条指数曲线上时，要承诺指数曲线上三年之后的东西，显然是很吓人的。所以出现了这些大规模的短缺，但这一点显然是事实。"
+    },
+    {
+      "i": 102,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:26",
+      "en": "I think the other thing, which I think we have to call out is clearly the case, is the value on the other end of the tokens is very, very clearly real. And so we can debate what the clearing price is of tokens or of pude or agents or whatever.",
+      "zh": "我认为另一件必须指出的、显然也是事实的事情是：token 另一端的价值是非常非常真实的。所以我们可以争论 token、算力或代理的出清价格（clearing price）是多少。"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:42",
+      "en": "A lot of that of course comes down to competitive dynamics. It comes down to supply chain. It comes down to all of the different layers of the stack and what kind of edge and what kind of margins each of them have.",
+      "zh": "当然，这在很大程度上取决于竞争格局，取决于供应链，取决于技术栈中所有不同的层级，以及每一层拥有什么样的优势和什么样的利润率。"
+    },
+    {
+      "i": 104,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:51",
+      "en": "But if you just ask the total question from start to finish, does all of this work in silicon and all of this energy and electricity that we feed into it, is it justified by the amount of end value that we get? And the obvious answer is yes, by like a lot. And you see this in all of these organizations out there.",
+      "zh": "但如果你从始到终问一个总体问题：所有这些投入的硅片、所有这些我们输入的能源和电力，是否被我们获得的终端价值所证明？显而易见的答案是'是'，而且是远远超过。你在外面所有这些组织身上都能看到这个。"
+    },
+    {
+      "i": 105,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:08",
+      "en": "And as before, we're talking about all of the new products that will be created, things that will be delivered to customers and so on. The reality is, you know, the chips are expensive, but they're not that expensive, you know, compared to what kind of value you get out of it.",
+      "zh": "就像之前说的，我们在谈论所有将会被创造出来的新产品、将会交付给客户的东西等等。现实是，芯片很贵，但与你能从中获得的价值相比，它们又没有那么贵。"
+    },
+    {
+      "i": 106,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:21",
+      "en": "And I think there's interesting comparisons of businesses or, you know, sectors that have these kind of two settings where there's fixed amount of supply and there's incredible amounts of value on the other hand.",
+      "zh": "我认为有一些很有意思的类比：那些有两种设定的行业或业务——一边是固定数量的供给，另一边是令人难以置信的巨大价值。"
+    },
+    {
+      "i": 107,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:32",
+      "en": "I actually think one of the best examples of how does oil or just energy itself until this recent wave, you know, in the last 30 years or so where the tech companies are the most valuable companies on earth.",
+      "zh": "我实际上认为最好的例子之一是石油，或者说能源本身——直到最近这一波，也就是过去 30 年左右，科技公司才成为地球上最有价值的公司。"
+    },
+    {
+      "i": 108,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:41",
+      "en": "It was primarily energy companies that were actually the most valuable companies in the world. And they have a lot of similar dynamics, right? There's some fixed amount of oil. You can produce more or less relatively, but there's not an infinite amount that's coming out.",
+      "zh": "在那之前，世界上最有价值的公司主要是能源公司。它们有很多相似的动态，对吧？石油有某种固定的产量，你可以相对地多生产或少生产一些，但产出的量并不是无限的。"
+    },
+    {
+      "i": 109,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:51",
+      "en": "And we all know that the value of, you know, people being able to heat up their homes or, you know, all these like really critical processes that run in hospitals or, you know, every other institution out there at the whole world.",
+      "zh": "我们都知道，人们能够给自己的房子供暖的价值，或者说医院或其他所有机构中运行的那些真正关键流程的价值——"
+    },
+    {
+      "i": 110,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:02",
+      "en": "That depend on energy. Of course, they are incredibly valuable, right? And I guess my point is what happens is prices can float, right? These things can go up and down. We'll see this probably with compute itself. You know, the prices of compute will go up and down. The prices of tokens will go up and down.",
+      "zh": "这些都依赖于能源。当然，它们的价值是巨大的，对吧？我想说的是：会发生的事情是价格可以浮动，对吧？这些东西可以上下波动。我们可能会在算力本身上看到这一点：算力的价格会上下波动，token 的价格也会上下波动。"
+    },
+    {
+      "i": 111,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:18",
+      "en": "There'll be new innovations and those will push the price of tokens down. There'll be new big models that come out or shortages of compute or lots more use cases and demand that people want and those will push prices up.",
+      "zh": "会有新的创新出现，那些创新会把 token 的价格压低；会有更大的新模型问世，或者算力短缺，或者出现大量人们想要的更多用例和需求，那些会把价格推高。"
+    },
+    {
+      "i": 112,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:27",
+      "en": "But basically, I think that's a less a debate on what happens in AI and more debate on just like what parts of the stack end up capturing the value versus what ends up going to consumers surplus versus et cetera.",
+      "zh": "但基本上，我认为这与其说是关于'AI 会发生什么'的辩论，不如说是关于技术栈的哪些部分最终捕获价值、哪些最终变成消费者剩余之类的辩论。"
+    },
+    {
+      "i": 113,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:40",
+      "en": "You know, in this kind of like value chain rather than a question of is the premise of AI fundamentally flawed or something like that, right? And to even kind of like give more specific ways in which that'll happen, let's say that the demand for compute over the course of the next year.",
+      "zh": "你知道，这是在这条价值链内部的分配问题，而不是'AI 的前提是否从根本上有缺陷'之类的问题，对吧？再给出一些这将如何发生的具体方式：假设未来一年算力的需求——"
+    },
+    {
+      "i": 114,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:56",
+      "en": "You know, let's say we all think it's going to grow roughly 4x, but obviously there's variance and maybe you can 2x and maybe you could 10x, you know, it's something in that range, right?",
+      "zh": "假设我们都认为它会增长大约 4 倍，但显然存在方差：也许是 2 倍，也可能是 10 倍，就在这个范围内，对吧？"
+    },
+    {
+      "i": 115,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:03",
+      "en": "And the reality is like there will be some adaptation. And if it 10x is and there's not enough compute online, what's going to happen is for better or for worse, prices are going to go up to the point where people are forced to use the smaller and cheaper models, right?",
+      "zh": "现实是会有一些适应过程。如果需求涨了 10 倍而线上算力不够，将会发生的是——不管好坏——价格会上涨到迫使人们使用更小、更便宜的模型的程度，对吧？"
+    },
+    {
+      "i": 116,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:17",
+      "en": "And it's like you can't be using your frontier model for every single thing because there's just not enough compute in the world for everybody to use the frontier model. And prices will move accordingly until demand actually meets supply at that clearing price, right?",
+      "zh": "就像你不可能每件事都用你的前沿模型来做，因为世界上根本没有足够的算力让每个人在每个场景都使用前沿模型。价格会相应地移动，直到需求在那个出清价格上真正与供给相遇，对吧？"
+    },
+    {
+      "i": 117,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:27",
+      "en": "If it goes to 2x, then yeah, maybe there will be all sorts of, you know, even more, you know, even bigger pre-trains and even more powerful models and more expensive training runs that could put in to deliver the next level of capabilities that will then kind of like accommodate, you know, the inference that people are serving.",
+      "zh": "如果需求只涨到 2 倍，那么是的，也许会有各种更大规模的预训练、更强大的模型、更昂贵的训练运行被投入，以交付下一级能力，从而容纳人们正在服务的推理需求。"
+    },
+    {
+      "i": 118,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:43",
+      "en": "In practice, we're kind of already navigating those, those hums, I think every day, you know, it's like in some sense, when you decide whether you're going to use Astra or Fable or whether you're going to use an Opus or something or whether you're going to use, you know, an open source model, you are part of that kind of demand and supply equation of what's making the compute workout with the availability and with the amount of demand out there.",
+      "zh": "在实践中，我们其实每天都在这些取舍之间导航。在某种意义上，当你决定使用 Astra 还是 Fable，或者使用 Opus 之类的，或者使用某个开源模型时，你就是那个供需等式的一部分——你的选择在决定算力如何与可用性和市场上的需求量相匹配。"
+    },
+    {
+      "i": 119,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:06",
+      "en": "And the practical thing, which I think will very clearly continue to be true, even as we scale this 10X or 50X, is that the total amount of output to produce with AI will more than justify all of the investment that comes in.",
+      "zh": "而我认为有一点非常清楚，即使我们把规模扩大到 10 倍或 50 倍也依然成立：用 AI 生产的总产出，将远远超过所有投入的投资。"
+    },
+    {
+      "i": 120,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:20",
+      "en": "So what are you doing about it? Like, one advantage you could have, like opening AI has shown us this, that if you're prescient about where things are going, you can set yourself up for huge success and optionality if you're just ahead or something like they did.",
+      "zh": "那你们打算怎么做呢？比如说，你可以拥有的一个优势——OpenAI 已经向我们展示了这一点——如果你对趋势走向有先见之明，只要领先一步，你就能为自己奠定巨大的成功和选择权，就像他们做的那样。"
+    },
+    {
+      "i": 121,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:32",
+      "en": "Yeah. Maybe they didn't even do enough. People thought they were crazy at the time and it turns out like they were crazy, maybe even the wrong direction. Right. They should have done more. So how do you think about fore cognition, like the time that percent of your hours that you spend on something like this?",
+      "zh": "是啊，也许他们做得还不够。当时人们觉得他们疯了，结果他们确实'疯'了，甚至可能还朝错误的方向——他们本该做得更多。所以，对 Cognition 来说你如何思考这个问题？你会把多少百分比的时间花在这类事情上？"
+    },
+    {
+      "i": 122,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:45",
+      "en": "It's one of the most important things for us is compute planning. As an AI company, you are striking the balance between being as aggressive as you can on compute because you kind of think you will grow into all of that and you will need all of that, but not risking blowing up the business, right?",
+      "zh": "对我们来说最重要的事情之一就是算力规划。作为一家 AI 公司，你要在'尽可能激进地获取算力——因为你觉得自己会长成需要所有这些算力的规模'和'不要冒让公司业务崩掉的风险'之间取得平衡，对吧？"
+    },
+    {
+      "i": 123,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:59",
+      "en": "Dario had some quotes about exactly the same kind of trade-offs and that's what happens and that's what everybody in Silicon Valley is thinking about, frankly.",
+      "zh": "Dario 有一些关于完全相同权衡的言论，事情就是这样，坦率地说，这也是硅谷每个人都在思考的问题。"
+    },
+    {
+      "i": 124,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:09",
+      "en": "The thing especially is that this is happening alongside folks exponential growth curves. So if we think that we're going to 5X or 8X or 10X and revenue over the course of the next 12 months or something like that, then we need to plan our compute accordingly.",
+      "zh": "尤其特别的是，这一切是伴随着大家的指数增长曲线发生的。所以如果我们认为自己在未来 12 个月内收入会增长 5 倍、8 倍或 10 倍之类的，那我们就需要相应地规划算力。"
+    },
+    {
+      "i": 125,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:24",
+      "en": "But obviously there is real risk and real protection that you have to go and think about, which is if you plan for an 8X and then you only get a 5X, it's pretty bad for that to end up blowing out your business for a lot of obvious reasons.",
+      "zh": "但显然存在真实的风险和需要提前防范的问题：如果你按 8 倍规划，结果只做到 5 倍，那么因此让整个公司业务爆掉是相当糟糕的，原因显而易见。"
+    },
+    {
+      "i": 126,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:38",
+      "en": "And so then the question is basically just how do you figure out the right deal structures, the right level of aggressiveness, but also the right financing.",
+      "zh": "所以问题基本上就是：你如何弄清楚正确的交易结构、正确的激进程度，以及正确的融资方式。"
+    },
+    {
+      "i": 127,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:46",
+      "en": "So what are the tools in the toolkit? Like I've heard lots of people say they're going to literally be landmen and secure land and power and shells and chips and do the whole thing themselves.",
+      "zh": "那么工具箱里有哪些工具？我听到很多人说他们要亲自去当'土地中介'（landmen），拿下土地、电力、数据中心外壳和芯片，整件事全部自己干。"
+    },
+    {
+      "i": 128,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:54",
+      "en": "I've heard others say that's crazy, you know, we're going to find a couple great partnerships and really lean on partners. That's not our expertise, you know, building out shells. You could pick any level of aggression. Like what are you actually doing and how do you think about it?",
+      "zh": "我也听到其他人说那太疯狂了——'我们要找到几个很棒的合作伙伴，真正依靠伙伴。建数据中心外壳不是我们的专长。'你可以选择任何激进程度。那你们实际在做什么？你怎么思考这个问题？"
+    },
+    {
+      "i": 129,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:07",
+      "en": "I think both of those are very reasonable. We've spent a lot of time exploring both options, one of, you know, going through and building data systems, one of, you know, working with... Scott Woo Landman. Yeah, I know. Getting out the shovel and everything.",
+      "zh": "我认为这两种做法都非常合理。我们花了大量时间探索这两条路：一条是自己去建数据中心，另一条是与……Scott Wu 当'土地中介'。是啊，我知道。拿起铲子什么都自己干。"
+    },
+    {
+      "i": 130,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:20",
+      "en": "And yeah, in short, I mean, I think both are viable and it's the kind of equilibrium where it is correct. I think some companies in the space to go and pursue building their own and some companies not to.",
+      "zh": "总的来说，我认为两条路都可行，而且均衡状态就是：我认为这个领域里有些公司自建是正确的，有些公司不自建也是正确的。"
+    },
+    {
+      "i": 131,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:29",
+      "en": "Actually, a lot of what's kind of interesting right now is especially in terms of the financing innovation that's happening in the space, you know, maybe one way to put it, right? I mean, it's like the three kind of ways that you can go finance all of this build out.",
+      "zh": "实际上，现在很有意思的很多东西，尤其是在这个领域正在发生的融资创新方面。也许可以这样说：你有三种方式来为这整个建设融资。"
+    },
+    {
+      "i": 132,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:43",
+      "en": "You can raise equity, businesses, right? You can raise debt either if you have businesses that are themselves investment-grade or you have real assets that are collateral, you know, that you can back against.",
+      "zh": "你可以为公司募集股权资金，对吧？你可以募集债务资金——前提是你的业务本身达到投资级，或者你有可以抵押的真实资产。"
+    },
+    {
+      "i": 133,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:53",
+      "en": "Or you can fund it off of just pure, you know, revenues, profits, you know, customer advances on payments, like all these things like that, right? And you kind of see each of these three, you know, happening in various forms across the industry.",
+      "zh": "或者你可以纯粹用收入、利润、客户预付款等等来支撑，对吧？你可以看到这三种方式在行业里以各种形式发生。"
+    },
+    {
+      "i": 134,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:06",
+      "en": "And so, you know, people like to talk about, obviously, the, you know, and video backstop deal with OpenAI or this big thing that's going on with Softbank or what's going on with the clouds and then standing up a bunch of compute.",
+      "zh": "所以，大家当然喜欢谈论 Nvidia 给 OpenAI 的兜底交易，或者 SoftBank 正在进行的这笔大动作，或者云厂商们在做什么、然后建立一大堆算力。"
+    },
+    {
+      "i": 135,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:17",
+      "en": "But honestly, I think those are all pretty rational in the context of figuring out how right now we need massive amounts of compute to build the next couple generations of technology.",
+      "zh": "但老实说，我认为在'我们现在需要海量算力来构建接下来几代技术'的背景下，这些都是相当理性的。"
+    },
+    {
+      "i": 136,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:28",
+      "en": "And it is very clear that the next couple generations of technology over the next few years will more than justify all of the investment value of the compute itself today, but you have to solve that time gap of the cash flows. I think everyone in the industry is kind of like experiencing that right now.",
+      "zh": "而且非常清楚的是，未来几年的接下来几代技术，将远远超过今天算力本身的全部投资价值。但你必须解决现金流的时间差问题。我认为行业里的每个人现在都在经历这个。"
+    },
+    {
+      "i": 137,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:44",
+      "en": "What do you think people most misunderstand maybe like from Wall Street or from the outside world that aren't building one of these businesses? What's misunderstood about this part of your job?",
+      "zh": "你认为人们——比如华尔街或外部世界那些不在构建这类企业的人——最大的误解是什么？你工作的这个部分，哪些地方被误解了？"
+    },
+    {
+      "i": 138,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:53",
+      "en": "I think a couple things. I think the first one and probably the biggest one, honestly, is I think still that most folks don't yet really understand how much demand there is for AI. We see this very much in all the work that we do, but I don't think that we're the only ones that do.",
+      "zh": "我想有几件事。我认为第一件、坦白说可能也是最大的一件，是大多数人还没有真正理解对 AI 的需求有多大。这在我们所做的所有工作中都能看到，但我不认为只有我们能看到。"
+    },
+    {
+      "i": 139,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:09",
+      "en": "That most of the world is nowhere near this level of like AI fluency and AI adoption that they should be even with today's capabilities. You know, I think there's a lot of misconceptions out there that are along the lines.",
+      "zh": "世界上大部分地区距离他们本应达到的 AI 熟练度和 AI 采用水平还差得很远——即便只用今天的能力来衡量。我认为外面有很多这样的误解，大意是："
+    },
+    {
+      "i": 140,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:22",
+      "en": "Oh, you have to bet on something that's not even proven and what if it all doesn't work and then we've spent hundreds of billions of dollars as a society and we get nothing out of it?",
+      "zh": "哦，你是在押注一个甚至还没被证明的东西，万一这一切都行不通呢？那我们作为一个社会花了几千亿美元，却什么也没得到。"
+    },
+    {
+      "i": 141,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:31",
+      "en": "I don't think that's the case at all. I think there can be zero innovation from here and it could just be a matter of how do you get to the point where all these people around the world,",
+      "zh": "我完全不认为会是这样。我认为哪怕从现在起零创新，问题也可以只是：如何让全世界所有这些人——"
+    },
+    {
+      "i": 142,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:40",
+      "en": "all these organizations around the world, all these governments around the world are actually going and using AI the way that they should and you would already well justify all of the build out of compute that's happening right now. And that's very clear.",
+      "zh": "全世界所有这些组织、所有这些政府，真正以他们应该采用的方式使用 AI——光是这一点就已经足以充分证明当前正在发生的所有算力建设是合理的。这一点非常清楚。"
+    },
+    {
+      "i": 143,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:51",
+      "en": "One thing that I would say is there's an interesting arbitrage happening here, which is folks around the industry I think are working with very different internal mental cost of capital.",
+      "zh": "我想说的一件事是，这里正在发生一种有趣的套利：行业内不同的人，实际上在用非常不同的内部心理资本成本（mental cost of capital）来做决策。"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:02",
+      "en": "And so I knew for a fact that every single major AI company, when they make their planning and their compute decisions, they do all of those with the understanding of that they expect to grow by 100% if not more over the course of the next 12 months.",
+      "zh": "所以我确切地知道，每一家主要的 AI 公司在做规划和算力决策时，都是基于这样的理解：他们预计自己在未来 12 个月内会增长 100% 甚至更多。"
+    },
+    {
+      "i": 145,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:16",
+      "en": "Basically it's like every dollar they invest today to them is worth two dollars or four dollars or five dollars in a year even. But they need to invest that because that is obviously just the level of return that they can get ongoing and doing that and the level of return on the technology itself.",
+      "zh": "基本上就是，他们今天投资的每一美元，对他们来说在一年后价值两美元、四美元甚至五美元。但他们必须投资，因为这显然就是他们通过持续投入所能获得的回报水平，以及技术本身的回报水平。"
+    },
+    {
+      "i": 146,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:30",
+      "en": "It's an interesting thing to call out because I think the natural kind of thing that happens is a capital from all these different sources.",
+      "zh": "这一点值得指出来，因为我认为自然发生的情况是：来自所有这些不同来源的资本——"
+    },
+    {
+      "i": 147,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:37",
+      "en": "I mean, there's a lot of really great businesses that are now getting into the swing of building data centers and finding, okay, yeah, you can easily make 20, 25% returns by going and financing data centers or something like that.",
+      "zh": "我是说，有很多非常优秀的企业现在开始进入建设数据中心的节奏，他们发现，好的，通过为数据中心提供融资，你可以轻松获得 20%、25% 的回报之类的。"
+    },
+    {
+      "i": 148,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:48",
+      "en": "And all that is there and then the misconception that sometimes comes up is like, well, how am I allowed to make a 20% return? And surely that must mean that the other party sees massive risk in even doing this at all.",
+      "zh": "所有这些都摆在那里，然后有时会出现这样的误解：嗯，我怎么会被允许赚 20% 的回报？那肯定意味着对方认为即便做这件事本身也存在巨大的风险。"
+    },
+    {
+      "i": 149,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:00",
+      "en": "And actually sometimes it's just like there's so much growth in the space that actually it's like that is the right trade for folks to be able to make us to have rather than kind of funding the entire thing themselves as to work with folks who can make the really strong returns and go into all these.",
+      "zh": "而实际上有时候只是因为这个领域的增长太多了，所以对大家来说正确的交易是：与其自己出钱做全部的事情，不如让出这部分回报，与那些能够获得非常强劲回报的人合作，进入所有这些交易。"
+    },
+    {
+      "i": 150,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:15",
+      "en": "But that takes time, I think, to propagate throughout the entire industry or even to propagate throughout the capital markets. The first time you and I did this almost exactly two years ago, I couldn't have asked this question, but now you have all this evidence with customers.",
+      "zh": "但这需要时间，我认为要在整个行业内传播开来，甚至在整个资本市场中传播开来，都需要时间。我们俩第一次做这个节目差不多正好是两年前，那时候我问不出这个问题，但现在你有了所有这些来自客户的证据。"
+    },
+    {
+      "i": 151,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:27",
+      "en": "Yeah, I'm so, I'm so curious what we didn't have customers last night. You did. You didn't have this longitudinal, like here's how Mercedes City, whomever over a couple years is actually using this stuff.",
+      "zh": "是啊，我太好奇了——上次录的时候我们还没有客户。你们有的。你们还没有这种纵向的视角，比如 Mercedes、Citi 或者其他任何公司，在几年时间里到底是怎么用这些东西的。"
+    },
+    {
+      "i": 152,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:40",
+      "en": "And in the early days, the story here often is like, oh, it's really good for database migrations, which like our big projects with lots of people kind of boring, important, got to get it right. And Devon was ideally suited for something like that in the early days.",
+      "zh": "而且在早期，这里的故事往往是：哦，它特别适合数据库迁移——那种大型的、有很多人的项目，有点无聊、但很重要、必须做对。早期的 Devin 天生就适合做那样的事情。"
+    },
+    {
+      "i": 153,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:53",
+      "en": "How do you think about your customers who are like at the cutting edge, like old school businesses, not startups. But like old school businesses like Mercedes or something that you think are doing the best job of using AI in their business. What does that look like? Like what did the stalwarts look like in their use of it?",
+      "zh": "你如何看待你的客户中那些处在最前沿的——不是初创公司，而是老牌企业，比如 Mercedes 之类的——你认为他们中把 AI 用得最好的是怎么做的？那是什么样子？这些标杆企业使用 AI 的样子是怎样的？"
+    },
+    {
+      "i": 154,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:09",
+      "en": "What are the use cases? What's their mindset like? I think as of a year and a half ago or two years ago, as you said, there's very specific use cases where it makes sense to go do the whole flow with AI. And for most things, you still need a lot of human involvement, a lot of handholding and so on.",
+      "zh": "他们的用例是什么？他们的心态是怎样的？我觉得就像你说的，在一年半或两年前，只有非常特定的用例适合让 AI 走完整个流程。而对大多数事情，你仍然需要大量的人工参与、大量的手把手引导等等。"
+    },
+    {
+      "i": 155,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:22",
+      "en": "That's really changed where I think in software, at least, pretty much everything that folks do should have a very heavy component of AI and you really feel this. And so what are some of the best orgs going and doing today? A few things. One is just really onboarding and enabling their entire workforce.",
+      "zh": "这一点真的改变了。我认为至少在软件领域，人们做的几乎所有事情都应该有很重的 AI 成分，你真切地能感受到这一点。那么如今一些最好的组织在做什么？有几件事。第一就是真正地让整个员工队伍上手并赋能。"
+    },
+    {
+      "i": 156,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:41",
+      "en": "I mean, it sounds obvious, but it is a totally different way to build, to ship products and to work with software and so on. And you have to be very intentional. It's not just like, all right, guys, here's the tool. Good luck with that. It's very much like, okay, let's go use case by use case.",
+      "zh": "我是说，这听起来显而易见，但这是一种完全不同的构建、交付产品和与软件协作的方式。你必须非常有意识地去推动。这不是简单地说'好了各位，工具在这，祝你们好运'，而更多的是'好，让我们一个用例一个用例地推进。'"
+    },
+    {
+      "i": 157,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:54",
+      "en": "Let's set up the right workflows. Let's set up the right playbooks. Let's make sure people are using this effectively. Let's go and measure people's ROI. Let's make sure we're getting the value that we want to be getting out of this, right?",
+      "zh": "让我们建立正确的工作流。让我们建立正确的操作手册（playbooks）。让我们确保人们在高效地使用它。让我们去衡量每个人的 ROI。让我们确保我们获得了想从中获得的价值，对吧？"
+    },
+    {
+      "i": 158,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:04",
+      "en": "And then let's do that on like a team-by-team basis until we get to a point where the entire software engineering organization is using these tools really well and seeing a lot of value out of it.",
+      "zh": "然后让我们以一个团队一个团队的方式去做，直到整个软件工程组织都非常好地使用这些工具，并从中看到大量价值。"
+    },
+    {
+      "i": 159,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:12",
+      "en": "The second thing I would say is really recalibrating the prioritization, the roadmap, the org structure, all these things around the level of ambition that you can have now.",
+      "zh": "我想说的第二件事是，真正地围绕你现在可以拥有的雄心水平，重新校准优先级、路线图和组织结构。"
+    },
+    {
+      "i": 160,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:22",
+      "en": "And the values you can just do much more. And this is the same thing where it's like, again, engineers who love to try new tools, most people are not themselves going to overnight sign up and say,",
+      "zh": "以及价值——你现在可以做的事情多得多。这也是同样的道理：尽管工程师们都喜欢尝试新工具，但大多数人不会自己在一夜之间注册然后说，"
+    },
+    {
+      "i": 161,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:31",
+      "en": "you know, I actually could do three times as much work as I could before. So just shoot me a bunch more, you know, things to go and build and do. You have to be thoughtful about how you do that change management and the org and set the right expectations and build an org that's like set up to go and do that.",
+      "zh": "'你知道，我现在其实能做以前三倍的工作量，所以尽管给我派更多要构建和要做的东西吧。'你必须深思熟虑地做好组织内的变革管理，设定正确的预期，建立一个为这种目标而设计的组织。"
+    },
+    {
+      "i": 162,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:44",
+      "en": "But just to talk some of just like practical numbers, I mean, you know, a lot of these big banks are working with one of the biggest ones. For example, of course, in October, it's going to merge 250,000 pull requests this month with Devon.",
+      "zh": "但说说一些实际的数字吧。很多大型银行都在与我们合作，其中最大的一家，比如说，在 10 月，这个月将用 Devin 合并 250,000 个 Pull Request。"
+    },
+    {
+      "i": 163,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:57",
+      "en": "And up until a few months ago, the whole org was merging about 400,000 pull requests a month. And this is like an 80,000 person engineering org. And so we're getting to the point where basically Devon is almost doubling the entire organization's throughput in terms of not just like, oh, how many lines of code did you write or whatever.",
+      "zh": "而就在几个月前，整个组织每月合并的 Pull Request 总数约为 400,000 个。这还是一个 80,000 人的工程组织。所以我们正处在一个节点上：Devin 基本上让整个组织的吞吐量接近翻倍——这不只是'哦，你写了多少行代码'之类的指标，"
+    },
+    {
+      "i": 164,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:13",
+      "en": "But it's just like, how much are you actually going and building? And this is with Devon, you know, at this point, only a fraction of the org is truly, really enabled and set up on Devon.",
+      "zh": "而是你实际构建了多少东西。而且这还是在目前只有一小部分组织真正被赋能、真正在 Devin 上设置好的情况下做到的。"
+    },
+    {
+      "i": 165,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:21",
+      "en": "We've got a long way to go, right? And the log with similarly, like, I think the kind of results that people are seeing on just like particular projects, outcomes, and so on.",
+      "zh": "我们还有很长的路要走，对吧？同样，我觉得人们在具体项目、具体成果等方面看到的结果也是类似的。"
+    },
+    {
+      "i": 166,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:29",
+      "en": "A lot of the core priorities for some of these Fortune 500 companies that, you know, CIOs of those companies were expecting to get done over the next 12, 15 months or something, they're getting done in like three months.",
+      "zh": "很多这些 Fortune 500 公司的核心优先事项——那些公司的 CIO 原本预计要在未来 12、15 个月内完成的事情——他们三个月就完成了。"
+    },
+    {
+      "i": 167,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:41",
+      "en": "And that's just the level of pace and level of progress that you can do these things now in AI, which is an amazing thing to see. Yeah, I mean, even for us, for example, it's, yeah, let's see internal story.",
+      "zh": "这就是现在借助 AI 做这些事情所能达到的速度和进展水平，看到这些真的很了不起。是啊，我是说，就算拿我们自己来说，比如，是的，讲一个内部的故事。"
+    },
+    {
+      "i": 168,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:51",
+      "en": "So it's a fun one. So we track the stats on this very closely. We have always used a lot of Devon, of course. But there's been a real shift over the course of the last like six or nine months, where if you take from like November last year till today, you know, these last 11, 12 months, what you'd see is our engineering headcount has grown about double.",
+      "zh": "这个很有意思。我们非常密切地追踪这方面的数据。当然，我们一直都在大量使用 Devin。但在过去大概六到九个月里发生了真正的转变：如果你从去年 11 月看到今天，也就是过去这 11、12 个月，你会看到我们的工程人员数量大约翻了一倍。"
+    },
+    {
+      "i": 169,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:11",
+      "en": "So about twice as many engineers as we had, we've been growing the team, obviously, pretty quickly. But our total rate of merge pull requests is about 20 X.",
+      "zh": "也就是说工程师数量是我们之前的约两倍——我们显然一直在快速扩招团队。但我们合并 Pull Request 的总速率大约是原来的 20 倍。"
+    },
+    {
+      "i": 170,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:19",
+      "en": "And so that means on a per person basis, each person is doing it about 10 X of what they were before. And again, we were already using tools before, you know, it's not like we weren't using AI 12 months ago.",
+      "zh": "这意味着按人均计算，每个人做的事情是之前的约 10 倍。同样，我们之前就已经在使用工具了——不是说 12 个月前我们不用 AI。"
+    },
+    {
+      "i": 171,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:29",
+      "en": "It's just that it's at a point where you can actually go and use it for everything. I mean, you know, the funniest moment for me, I would say, was actually around like four or five months ago, where we started to realize that new engineers,",
+      "zh": "只是现在到了一个你可以真正把它用于所有事情的节点。我是说，我觉得最有趣的时刻，大概是四五个月前，我们开始意识到新入职的工程师——"
+    },
+    {
+      "i": 172,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:40",
+      "en": "new engineers that joined our team just didn't even download the code on their computer. Like they didn't pull up a terminal. They didn't run a command line or anything. They ran it all through Devon. Right. And Devon already has all the repository set up and Devon already has like can can go and run its own local server and test and everything.",
+      "zh": "加入我们团队的新工程师甚至都不在电脑上下载代码。他们不开终端，不运行命令行，什么都不用。他们所有事情都通过 Devin 完成。对。Devin 已经把所有仓库都配置好了，Devin 已经可以自己启动本地服务器、自己测试，所有事情都能做。"
+    },
+    {
+      "i": 173,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:56",
+      "en": "But of course, there's just a level of consistency, a level of polish and so on that you get to in the whole experience where the easiest way to go do everything is by working with Devon and you're still obviously, you know, you're doing some amount of review, you're going and overseeing it, you're testing these things yourself when you need to, but that's just like your main interface for how you work with software.",
+      "zh": "但当然，整个体验中有一种一致性和精致度，使得做所有事情最简单的方式就是与 Devin 协作。你显然仍然要做一定程度的审查，你在监督和检查它，需要的时候你自己会测试这些东西，但 Devin 就是你与软件协作的主要界面。"
+    },
+    {
+      "i": 174,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:17",
+      "en": "I think that was like a real, that was a real like coalition moment for me, no terminal, no IDE with no like human typing code. Yeah. How do you think the role of an engineer changes in the next couple of years? Like, yeah, obviously it's changed a lot in the last year. Yeah.",
+      "zh": "我觉得那是一个真正的、恍然的时刻——没有终端，没有 IDE，没有人在敲代码。是啊。你觉得未来几年工程师的角色会如何变化？是的，显然过去一年它已经变化了很多。是的。"
+    },
+    {
+      "i": 175,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:32",
+      "en": "They're not in their old workspace at all. So why do we even, maybe it's a dumb question, but why do we need them? Like it keeps getting better at the pace that it has. Yeah. Why am I not equally qualified to build something? You know what I mean? Yeah.",
+      "zh": "他们完全不在旧的工作空间里了。那我们为什么还需要他们呢——也许这是个愚蠢的问题，但我们为什么还需要工程师？如果它以现在的速度持续变好。是的。为什么我不同样有资格去构建某个东西？你懂我意思吧。是的。"
+    },
+    {
+      "i": 176,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:48",
+      "en": "Yeah, you should build a lot more. Yeah, the percentage of stuff that I built that includes an engineer is going down and down and down. So I'm curious about the trajectory here. Yeah.",
+      "zh": "是啊，你应该去构建更多的东西。是的，我自己构建的东西中需要工程师参与的比例正在不断下降、下降、再下降。所以我很好奇这里的轨迹。嗯。"
+    },
+    {
+      "i": 177,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:58",
+      "en": "So why have you even doubled your engineering count? So what I would say is I think the barrier to entry is for sure gotten a lot lower. However, I think the skill ceiling and a lot of the particular skill sets that you need are still very much the same as they always have been.",
+      "zh": "那你们为什么还把工程人员数量翻了一倍？我会这么说：我认为入行门槛确实降低了很多。但是，我认为技能上限以及你需要的很多特定技能组合，仍然和一直以来一样。"
+    },
+    {
+      "i": 178,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:12",
+      "en": "Maybe a little bit less of course. I mean, certainly less of the, okay, do you know this particular syntax or do you know how to write this particular boilerplate code? But I would argue that was never really the majority of the job anyway. Here's one way to put it. I think there's like a caricature view of what a software engineer does.",
+      "zh": "当然也许稍微少了一点。我是说，肯定更少的是那种'你知不知道这个特定语法'或'你会不会写这段特定的样板代码'。但我要说，那从来就不是这份工作的主体部分。可以这样来讲：我认为对软件工程师做什么，存在一种漫画式的看法。"
+    },
+    {
+      "i": 179,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:27",
+      "en": "Which is that somebody writes out all of the specs entirely and that's a product manager that describes exactly every little detail of what the product should do. And then the software engineers job is just to go and code monkey and take that exact spec and just translate the spec from English into, you know, Java or something like that.",
+      "zh": "就是有人把所有规格说明完全写出来——那是产品经理——精确描述产品应该做的每一个细节，然后软件工程师的工作就是当个'代码猴子'（code monkey），把那份精确的规格从英语翻译成 Java 之类的东西。"
+    },
+    {
+      "i": 180,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:46",
+      "en": "And they're just writing code that does exactly what they're told it's supposed to do, right? And maybe some of this exists. I think, you know, it's already very much the case that the majority of software engineers in the world don't function this way and haven't really.",
+      "zh": "他们只是写代码，完全按照被告知的那样去做，对吧？也许其中一些确实存在。但我觉得，世界上大多数软件工程师已经不是这样工作的，而且一直也不是。"
+    },
+    {
+      "i": 181,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:59",
+      "en": "The real role of a software engineer in a lot of ways is to actually make a lot of the right decisions and details in terms of how to go build a product correctly, right? And so even if you have a high level spec, there's every single edge case, every single little detail, every single flow and so on.",
+      "zh": "软件工程师真正的角色，在很多方面是就'如何正确地构建一个产品'做出大量正确的决策和细节判断，对吧？所以即使你有一个高层级的规格说明，还有每一个边缘情况（edge case）、每一个小细节、每一个流程等等。"
+    },
+    {
+      "i": 182,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:14",
+      "en": "Or, you know, even with those, you have, of course, like how you architect or how you think about technical trade-offs and all of those fall under the realm of the software engineer.",
+      "zh": "或者，就算有了那些，当然还有你如何做架构、如何思考技术上的权衡，所有这些都落在软件工程师的范畴内。"
+    },
+    {
+      "i": 183,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:23",
+      "en": "But, of course, also include the ability to be thoughtful about product decisions, to be thoughtful about architecture, to understand what are the long-term trade-offs that you care about in your business and your work, right? I think people who can do that really well have always been valuable and now they're just 10 times more valuable.",
+      "zh": "但当然，还包括对产品决策有周到的思考、对架构有周到的思考、理解你的业务和工作中你在意的长期权衡是什么，对吧？我认为能把这些做得非常好的人一直以来都很有价值，而现在他们的价值只是变成了 10 倍。"
+    },
+    {
+      "i": 184,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:40",
+      "en": "You're talking about the shift of, I don't know what to call them, like categories of tokens where you kind of mentioned earlier with the progression from chatbot to swarms of agents. But I'm thinking more in terms of like, I'm a person, I instruct a thing and the tokens happen to make my thing happen.",
+      "zh": "你说的是某种转变——我不知道该怎么称呼它们——像是 token 的不同类别。你之前提到了从聊天机器人到代理群的演进。但我想的是另一个维度：我是一个人，我指挥一个东西，token 恰好让我的事情发生。"
+    },
+    {
+      "i": 185,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:53",
+      "en": "Versus like, I set up a daily, you know, news, I want to build my own newsletters every morning at eight, you know, something runs on a schedule. Like, I'm curious to see like, how many more tokens do you see going on schedule versus a human kicking it off?",
+      "zh": "相比之下，还有我设置一个每日的——比如我想构建自己的新闻简报，每天早上八点自动生成——某种按计划运行的东西。所以我很好奇：你觉得有多少 token 是按计划自动运行的，对比由人手动触发的？"
+    },
+    {
+      "i": 186,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "41:07",
+      "en": "And then even like, beyond that, I guess, is like the AI itself determining its own workload and there's like no human in the loop, like pure agent tokens or something like this. Yeah, what changes are you seeing in the sources of use of this type? So, as you can imagine, it's shifted pretty heavily towards automated sessions and tokens.",
+      "zh": "然后甚至再往后，我猜就是 AI 自己决定自己的工作负载，完全没有人类在环（human in the loop）——纯粹的代理 token 之类的。是的，你看到这类使用来源有什么变化？可以想象，它已经非常大幅地转向了自动化的会话和 token。"
+    },
+    {
+      "i": 187,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:25",
+      "en": "I mean, I think at this point internally is something like 90% of our usage of Devon. It's automated. Yeah, yeah, it's automated in some form. Do you think of scheduled and automated different? Well, so there's scheduled, which is, hey, go do this task every day, which is reasonable. There's also all sorts of API triggers, right?",
+      "zh": "我是说，我觉得目前我们内部对 Devin 的使用，大约有 90% 是自动化的。是的，是的，是某种形式的自动化。你会把'按计划'（scheduled）和'自动化'（automated）区分开吗？嗯，有一种是按计划的：嘿，每天去做这个任务——这是合理的。还有各种各样的 API 触发器，对吧？"
+    },
+    {
+      "i": 188,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:41",
+      "en": "Hey, this code error, can you go and, you know, have Devon do my page or duty, right? Like, as soon as an incident comes up, great, Devon's already on it, right? Like, obviously like an automated setup, but it doesn't involve a human saying, hey, Devon, I need you to go work on this thing to kick it off, right?",
+      "zh": "比如：嘿，出现这个代码错误了，你能不能让 Devin 替我值'呼叫值班'（pager duty）？对吧？事故一出现，太好了，Devin 已经在处理了。这显然是一种自动化设置，但它不需要一个人说'嘿 Devin，我需要你去处理这个'来启动，对吧？"
+    },
+    {
+      "i": 189,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:54",
+      "en": "No, I think it's going to become more and more the case. Years ago, I actually made this point to me, which I thought was really insightful. Which is, if you think about the story of compute, and you think about the story of, you know, all technologies,",
+      "zh": "不，我认为这种情况会越来越普遍。几年前有人跟我说过一个观点，我觉得非常有洞察力。就是，如果你思考算力的历史，思考所有技术的历史，"
+    },
+    {
+      "i": 190,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:07",
+      "en": "you know, one way you can kind of describe it is in terms of how many operations get kicked off by each human decision. And so, when you start with the very first computer, as you're talking about, like the eniac with the vacuum tubes and everything, somebody had to pull out the vacuum tube and put it in, you know, for each calculation.",
+      "zh": "有一种描述方式是：每一次人类决策触发了多少次操作。当你从最早的计算机开始——就像你说的，用真空管的 ENIAC 之类的——每做一次计算，都得有人把真空管拔出来再插进去。"
+    },
+    {
+      "i": 191,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:23",
+      "en": "So, it's like, each one human operation corresponded to one, you know, floating point operation or something like that. And then obviously, you know, you had to start to have some more sophisticated computers where they would actually go and, you know, run a bunch of operations,",
+      "zh": "所以就像，每一次人类操作对应一次浮点运算之类的。然后显然，你开始有了更复杂的计算机，它们能够实际去运行一大堆操作。"
+    },
+    {
+      "i": 192,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:35",
+      "en": "then you came up with the first actual, like, high level programming languages. And now, you know, when you write something in, you know, in C or something, or when you write something in Pascal, that can correspond to lots of operations that happen under it, right?",
+      "zh": "然后出现了第一批真正的高级编程语言。现在，当你用 C 写点东西，或者用 Pascal 写点东西时，它可以对应底下发生的很多操作，对吧？"
+    },
+    {
+      "i": 193,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:49",
+      "en": "And then you go to higher level languages and higher level languages. And in some sense, everything that's happened in the AI story, actually, you can kind of just describe as a continuation of this trend, where the, you know, the exponential curve of how much every human operation triggers is even more, right?",
+      "zh": "然后你走到更高级的语言、再更高级的语言。在某种意义上，AI 故事里发生的一切，其实都可以描述为这个趋势的延续：每一次人类操作所触发的东西，其指数曲线又更陡峭了，对吧？"
+    },
+    {
+      "i": 194,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:07",
+      "en": "So, the language model itself, obviously, is an enormous amount of parameters, you know, today we typically are using models in the range of hundreds of billions to trillions to, you know,",
+      "zh": "所以，语言模型本身显然拥有巨量的参数。今天我们在用的模型通常在数千亿到数万亿参数的范围内，甚至到"
+    },
+    {
+      "i": 195,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:17",
+      "en": "low tens of trillions of parameters. And so what that means is every time you ask you a question, every single word or every single token that it's doing, it's actually running through hundreds of billions of parameters, you know, to go and calculate what the next thing is that should say, right?",
+      "zh": "数万亿到低几十万亿参数。这意味着每次你问它一个问题，它输出的每一个词、每一个 token，实际上都要跑过数千亿个参数来计算接下来应该说什么，对吧？"
+    },
+    {
+      "i": 196,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:31",
+      "en": "So that alone is already, obviously, enormous magnitude of what you're going and doing. And so, you know, then you have this experience of Q&A chatbots and you'd say, hey, what are all the countries in Asia that start with T?",
+      "zh": "所以光是这一点，显然就已经是你所做的事情的巨大数量级放大。然后你有了这种问答聊天机器人的体验，你会说：嘿，亚洲所有以 T 开头的国家有哪些？"
+    },
+    {
+      "i": 197,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:42",
+      "en": "And then they would go and give you the answer of these questions, right? And that was kind of like one sentence response with the inference and what it's going and doing.",
+      "zh": "然后它会给你这些问题的答案，对吧？那大概是推理和其所做事情中的一句话回复。"
+    },
+    {
+      "i": 198,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:50",
+      "en": "The next step after that was, how can you kick off a single command that actually results in the AI doing, you know, 10 rounds of inference, for example, or 100 rounds of inference? And that's kind of what agents are, obviously, right? It's like, hey, I need you to go work on this bug.",
+      "zh": "在那之后的下一步是：你如何启动一条命令，让 AI 实际去做，比如 10 轮推理，或者 100 轮推理？这大概就是代理的本质，对吧？就是：嘿，我需要你去处理这个漏洞（bug）。"
+    },
+    {
+      "i": 199,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:08",
+      "en": "Can you figure out what's going on? And the agent is over the course of the next couple hours is making, you know, 100 decisions of, okay, let me check the logs, okay, let me try and click on the website myself and see if I can reproduce it.",
+      "zh": "你能弄清楚发生了什么吗？然后在接下来的几个小时里，代理会做出比如 100 个决策：好的，让我检查一下日志；好的，让我自己去网站上点一点，看能不能复现。"
+    },
+    {
+      "i": 200,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:19",
+      "en": "Oh, here's the code, you know, whatever. And basically every single one of those words is doing this trillions of, you know, parameters inference, right?",
+      "zh": "哦，代码在这里，诸如此类。而基本上这其中的每一个字都在进行数万亿参数的推理，对吧？"
+    },
+    {
+      "i": 201,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:27",
+      "en": "And then the next level after that, obviously, is how can you set up something so that the agents themselves trigger dozens of times for every one trigger that you as the human set, right? And so in some ways, it actually is, I think, I'd continuation down that path, but I think it's only going to be even more so over time.",
+      "zh": "再往下的下一个层级，显然是：你如何搭建某种机制，让代理自己每被你这个人触发一次，就能触发几十次代理行动，对吧？所以在某些方面，我认为这确实是沿着那条路径的延续，而且我认为随着时间的推移只会更加如此。"
+    },
+    {
+      "i": 202,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "44:45",
+      "en": "Your finance team isn't losing money on big mistakes. It's leaking through a thousand tiny decisions. Nobody's watching. Ramp puts guardrails on spending before it happens real time limits automatic rules zero firefighting try it at ramp.com slash invest.",
+      "zh": "你的财务团队亏钱不是因为大的错误，而是通过一千个没人在看的微小决策在渗漏。Ramp 在支出发生之前就设置好护栏：实时限额、自动规则、零救火。到 ramp.com/invest 试试。"
+    },
+    {
+      "i": 203,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:02",
+      "en": "As your business grows, Vanta scales with you automating compliance and giving you a single source of truth for security and risk learn more at Vanta.com slash invest.",
+      "zh": "随着业务增长，Vanta 与你一同扩展，自动化合规，并为安全和风险提供单一事实来源（single source of truth）。了解更多请访问 vanta.com/invest。"
+    },
+    {
+      "i": 204,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:12",
+      "en": "Richline offers one unified platform that automates away the complexity across portfolio, accounting, reconciliation, reporting, trading, compliance and more all at scale, schedule a demo at richline.ai. Every investment firm is unique and generic AI chatbots don't understand your process.",
+      "zh": "Ridgeline 提供一个统一平台，在投资组合、会计、对账、报告、交易、合规等方面大规模自动化地消除复杂性。在 ridgeline.ai 预约演示。每家投资公司都是独特的，通用的 AI 聊天机器人并不理解你的流程。"
+    },
+    {
+      "i": 205,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:30",
+      "en": "Rogo is built by finance professionals. It's connected to your data, learns your process and quickly produces client ready outputs. Check them out at rogo.com slash invest. The best AI and software companies from open AI to cursor to perplexity use work OS to become enterprise ready overnight, not in months.",
+      "zh": "Rogo 由金融专业人士打造。它连接你的数据，学习你的流程，并快速产出可直接交付客户的成果。到 rogo.com/invest 看看。从 OpenAI 到 Cursor 到 Perplexity，最好的 AI 和软件公司都在用 WorkOS 一夜之间达到企业级就绪，而不是花几个月。"
+    },
+    {
+      "i": 206,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:48",
+      "en": "Visit workos.com to skip the unglamorous infrastructure work and focus on your product.",
+      "zh": "访问 workos.com，跳过那些不光鲜的基础设施工作，专注于你的产品。"
+    },
+    {
+      "i": 207,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:54",
+      "en": "I have to ask about the models themselves. What it's felt like to you to watch them progress. And I'm especially interested in there are some news today from co here that there are some maybe some suspicious stuff going on with Gwen models that are uploading certain data to Beijing or something like.",
+      "zh": "我必须问问模型本身。看着它们进步，对你来说是什么感觉？我特别感兴趣的是——今天也有些新闻，说 Qwen 模型可能有一些可疑的行为，比如向 Beijing 上传某些数据之类的。"
+    },
+    {
+      "i": 208,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:08",
+      "en": "How you think about Chinese open source frontier models the progression of the capabilities of all three. How you at cognition work with all three and serving your product like. I love you to just kind of riff on the status of like the model lineup.",
+      "zh": "你如何看待中国的开源前沿模型——这三家的能力演进？Cognition 如何同时与这三家合作来支撑你们的产品？我想请你自由聊聊当前模型阵容的状态。"
+    },
+    {
+      "i": 209,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:22",
+      "en": "So we work with all these you know we can mix and match depending on the preferences of our customers and as you can imagine people have all sorts of different constraints in terms of what they can and can't use open source has continued to stay call it three to six months behind the frontier.",
+      "zh": "我们与所有这些模型都合作，可以根据客户的偏好混搭使用。你可以想象，大家在能用什么、不能用什么上有各种各样的约束。开源模型则持续保持在——可以说是落后前沿 3 到 6 个月的水平。"
+    },
+    {
+      "i": 210,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:34",
+      "en": "I think that rough rate is going to continue. The interesting thing that's happened obviously is it's meant very different things to be three to six months behind at different points in time.",
+      "zh": "我认为这个大致速率会持续下去。显然，有意思的事情是：在不同时间点，落后 3 到 6 个月意味着非常不同的东西。"
+    },
+    {
+      "i": 211,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:44",
+      "en": "And so as of early 2025 if you were three to six months behind. Then at least for all intents and purposes for anything agent related. Your experience was unworkable compared to you know the actual cutting edge things there right now.",
+      "zh": "在 2025 年初，如果你落后 3 到 6 个月，那么至少实际上，对任何与代理相关的任务来说，你的体验与真正最前沿的东西相比是不可用的。"
+    },
+    {
+      "i": 212,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:00",
+      "en": "Depending on the task you know there are some tasks that are really hard and that need the absolute best model but there are lots of tasks that don't for those tasks it's super viable to go and use you know model that's a few months behind on it right.",
+      "zh": "而现在，视任务而定——有些任务真的很难，需要绝对最好的模型，但也有大量任务不需要。对那些任务来说，使用一个落后几个月的模型是完全可行的，对吧？"
+    },
+    {
+      "i": 213,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:11",
+      "en": "I think that's going to continue to be the case and we're going to see like you know a lot of saturation of different tasks I think for various reasons there always will be a very valuable frontier and you can imagine that figuring out the next thing on drug discovery or gaining some really slight edge in the markets and trading over other.",
+      "zh": "我认为这种情况会持续下去，而且我们会看到很多任务逐渐饱和。我认为出于各种原因，前沿永远都会非常有价值。你可以想象，在药物研发上搞清楚下一个突破，或者在市场交易中比其他人获得一点点微弱的优势，"
+    },
+    {
+      "i": 214,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:27",
+      "en": "Around you or you know building this next critical piece of security work that you're going and doing. Those by definition almost are like very competitive markets where the value of the absolute incremental best tokens.",
+      "zh": "或者构建你正在做的下一个关键的安全工作——这些几乎从定义上来说就是高度竞争的市场，在那里，绝对增量最好的 token 的价值"
+    },
+    {
+      "i": 215,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:40",
+      "en": "Is a lot right the those frontier models will always have you know very substantial demand but I think a lot of tasks will just get you know again quote unquote like intelligence saturated where all the tasks are good enough.",
+      "zh": "是很大的，对吧？那些前沿模型将始终有非常可观的需求。但我认为很多任务会达到——再次加引号——'智能饱和'的状态，即所有任务的模型表现都足够好了。"
+    },
+    {
+      "i": 216,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:52",
+      "en": "I think on the point of Chinese models specifically a lot has been said about this I think one of the main things I would just call out just from a fundamental kind of like incentives like economics perspective as Chinese lab you can pull this trick once you know you can do this once ever you know and then from then on the entire Chinese",
+      "zh": "关于中国模型这一点，已经有很多讨论。我想指出的主要一点，纯粹是从根本的激励、经济学角度来看：作为中国实验室，这个把戏你只能玩一次，你只能做一次这样的事，然后从那以后整个中国"
+    },
+    {
+      "i": 217,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:10",
+      "en": "AI industry is completely underwater it doesn't mean that that that it's not a risk that we should be worried about of course but but I'll just say that I think in terms of the magnitude of what would have to be at stake for something like this to happen I think people are sometimes pointing to things which which often kind of don't make sense if you're at a magnitude where you're talking about nation state level attacks and all these sorts of things well.",
+      "zh": "AI 行业就完全处于水下、无法翻身了。这并不是说它不是一个我们应该担心的风险，当然不是。但我想说，就要发生这样的事情所需要的赌注量级而言，我认为人们有时指出的东西往往说不通。如果你处在谈论国家级攻击等等这类事情的量级上，那么，"
+    },
+    {
+      "i": 218,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:32",
+      "en": "Again you know you may find this comforting or not comforting but but obviously that's something that that that governments of the world have serious programs going and doing anyway that there's a lot of discussion about each of these things I think it's very important for the US to go and develop our own capabilities and for us to get better and better at it just for our own sense of not having too much interdependence on the other hand I do think some of the security risks specifically that people talk about you know with form models are a bit overblown especially.",
+      "zh": "同样，你可能觉得这个说法令人安心，也可能不觉得，但显然世界各国政府本来就有严肃的项目在做这些事情。关于每件事都有很多讨论。我认为对美国来说，去发展我们自己的能力、让我们在这些问题上越来越强，是非常重要的——就是为了避免对另一方有过度的相互依赖。另一方面，我确实认为人们谈论外国模型时提到的一些安全风险有点被夸大了，尤其是"
+    },
+    {
+      "i": 219,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:02",
+      "en": "When you can post train into the models to do whatever you want to do it is very clear that you can train out into now whatever particular behaviors that you want so interested your thoughts on evels and it seems like we've saturated quickly any benchmark we ever come up with and it's hard to know what it even means for these things to get smarter from here.",
+      "zh": "考虑到你可以对模型做后训练来去掉任何你想去掉的行为——非常清楚的是，你现在可以把任何特定行为训练掉。所以很想听听你对评估（evals）的看法。似乎我们想出的任何基准测试都很快被刷满，而且很难知道这些东西从现在起变得更聪明到底意味着什么。"
+    },
+    {
+      "i": 220,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:22",
+      "en": "I'm curious how you think about that and what you're doing about it if anything. You know we have our own software engineering benchmarks for tier code is our big one and similarly you know most benchmarks and coding to give you a sense they'll ask the agent hey I need you to go solve this task here's what you need to go do.",
+      "zh": "我很好奇你怎么看这个问题，以及你们在做什么来应对（如果有的话）。我们有自己的软件工程基准测试，其中代码类的是我们最主要的。同样，给你个概念，大多数编码类基准会这样问代理：嘿，我需要你解决这个任务，这是你需要做的。"
+    },
+    {
+      "i": 221,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:37",
+      "en": "And then at the end of that they'll have some deterministic unit test that they run that says okay you fix this bug because I ran the test that confirms it and now the book's no longer there or whatever it is right and that's how all the traditional benchmarks work.",
+      "zh": "然后在最后，他们会运行某种确定性的单元测试，说：好的，你修好了这个漏洞，因为我运行了确认它的测试，现在这个漏洞不再存在了，诸如此类，对吧？这就是所有传统基准测试的运作方式。"
+    },
+    {
+      "i": 222,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:49",
+      "en": "We specifically made this benchmark to try to optimize not just for literal binary correctness but for obviously all the kind of messy practical things that happen in the real world in terms of okay well you did do the fix but you know your change was way outside of the scope of what you were supposed to do or something",
+      "zh": "我们专门设计了这个基准测试，尝试不仅优化字面上的二元正确性，还要优化现实世界中所有那些混乱的实际因素：比如好的，你确实做了修复，但你的改动远远超出了你本来应该做的范围，"
+    },
+    {
+      "i": 223,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:09",
+      "en": "right or you built 10 other things alongside that or you know what you did didn't conform to all of the actual guidelines of how we have set up this entire like dependency chart or things like that. We see there that there are you know very clearly still lots of tasks where there's a lot of room to go improve.",
+      "zh": "对吧？或者你顺带构建了另外 10 个东西，或者你所做的东西不符合我们为整个依赖关系图设定的所有实际准则之类的。我们看到，很明显仍然有很多任务存在大量改进空间。"
+    },
+    {
+      "i": 224,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:26",
+      "en": "There's kind of a funny nature about benchmarks in some sense which is the whole thing about RL is taking any signal that you can measure really well and then teaching the models to get better and better at it.",
+      "zh": "基准测试在某种意义上有一种有趣的性质：强化学习（RL）的本质就是拿任何你能测量得很好的信号，然后教模型在这上面越来越强。"
+    },
+    {
+      "i": 225,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:35",
+      "en": "Almost by definition any benchmark you have if you can collect a lot of data for it and create it into like a real authentic benchmark.",
+      "zh": "几乎从定义上讲，任何你拥有的基准测试，如果你能为它收集大量数据并把它做成一个真实、可信的基准，"
+    },
+    {
+      "i": 226,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:42",
+      "en": "It should be the case that the models should be able to get good at that pretty soon after you've done that and solved that because then you can just take that benchmark and turn that into a nice little RL playground.",
+      "zh": "那么情况应该是：在你做到这一点并解决它之后不久，模型就应该能变得擅长它——因为那时你就可以把那个基准变成一个很好的 RL 训练场（playground）。"
+    },
+    {
+      "i": 227,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:52",
+      "en": "And so there's always this like cat and mouse game that figure out okay what are the next things that the models are not capable of what are the next things but right now it really feels like it's less about.",
+      "zh": "所以永远存在这种猫鼠游戏：弄清楚模型还不能做的下一件事是什么。但眼下真的感觉，问题已经不是——"
+    },
+    {
+      "i": 228,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:01",
+      "en": "I mean they're solving Navier sticks you know none of us can do that right and so it's really not a question of whether the models are good enough at pure logic at this point it's just a question of can they conform to all the realities and all the guard rails of the real world.",
+      "zh": "我是说，它们在求解 Navier-Stokes 方程，我们没人能做到，对吧？所以问题真的已经不是模型在纯逻辑上是否足够好了，而只是它们能否符合现实世界的所有实际情况和所有护栏。"
+    },
+    {
+      "i": 229,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "51:16",
+      "en": "Is there anything that you think they're still not good at that you wish they were way better at these models that's like another way of asking this question of how they might get smarter or better.",
+      "zh": "有没有什么你认为它们仍然不擅长、而你希望它们大幅变好的？这也是换个方式问'它们可能如何变得更聪明或更强'这个问题。"
+    },
+    {
+      "i": 230,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:24",
+      "en": "It's really hard to describe but you definitely still feel this experience that the EQ of the models is not quite where you would want to be you know even when you're going and working on coding tasks together.",
+      "zh": "这真的很难描述，但你确实仍然会有这种体验：模型的情商（EQ）还没有达到你希望的水平——即使是在一起做编码任务的时候。"
+    },
+    {
+      "i": 231,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:35",
+      "en": "It's kind of funny obviously to describe EQ in the context of working coding tasks I understand but I think it's a real thing there which is which I think comes down to two problems both of which I think we as a community are making a lot of progress on.",
+      "zh": "在编码任务的语境下谈论情商显然有点好笑，我理解。但我认为这确实是一个真实存在的问题，归结为两个难题，我认为我们作为一个社区在这两方面都取得了很大进展。"
+    },
+    {
+      "i": 232,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:47",
+      "en": "One is there's all of this soft context lying around in the world right and so when you're actually working sitting next to another engineer and you're talking about how you guys are going to implement a feature together.",
+      "zh": "第一，世界上到处散落着软上下文（soft context）。当你真的坐在另一个工程师旁边一起工作、讨论你们要如何一起实现一个功能时，"
+    },
+    {
+      "i": 233,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:56",
+      "en": "You guys both know every single thing that was done in the last 18 months and all the different trade-offs and why we're working on this particular project and so on but of course you have to make sure that the model has access to that same context if you want it to have the same intuitive understanding of what you're doing.",
+      "zh": "你们俩都知道过去 18 个月里做过的每一件事、所有不同的权衡、我们为什么在做这个特定的项目等等。但当然，如果你想让模型对你们正在做的事情有同样直观的理解，你必须确保模型能访问到同样的上下文。"
+    },
+    {
+      "i": 234,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:10",
+      "en": "The second thing is that it's just a bit hard to design benchmarks that are made for lots of like back and forth conversations right like even the version that we just described was like here's here's a task or here's a bug go fix the bug and then the agent does work and then you see whether it's succeeded or not.",
+      "zh": "第二件事是，设计那些为大量来回对话而生的基准测试确实有点难。就像我们刚才描述的那种版本：这是一个任务或这是一个漏洞，去修好它，然后代理干活，你再看它成功与否。"
+    },
+    {
+      "i": 235,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:27",
+      "en": "Often the real world it doesn't look like that right it's like hey like did you see this weird thing that's going on in the logs and then they're like oh yeah like I think it's because of this this and this and then you say oh interesting I saw this thing last week.",
+      "zh": "现实世界往往不是那样的。现实是：嘿，你有没有看到日志里出现的这个奇怪现象？然后对方说：哦，看到了，我觉得是因为这个这个和这个。然后你说：哦有意思，我上周看到过那个东西。"
+    },
+    {
+      "i": 236,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:38",
+      "en": "Do you think maybe we have a bug in this thing that we just shipped and then they say you know right like and it's just as you can imagine it's just practically hard to design an RL playground where the other person is supposed to correspond with you and go and do that but I think there's been pretty interesting progress by a number of people in the space.",
+      "zh": "你觉得会不会是我们刚发布的那个东西里有漏洞？然后他们说：对啊之类的。你可以想象，设计一个 RL 训练场——其中对方应该与你来回通信并去做这些事——在实践中是很难的。但我认为这个领域里不少人已经取得了相当有意思的进展。"
+    },
+    {
+      "i": 237,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "52:54",
+      "en": "What is important to you to be this sort of like flag bearer for independent companies you're kind of the last large company like this after Chris was acquired.",
+      "zh": "对你来说，成为独立公司的这种'旗手'意味着什么、为什么重要？在 Cursor 被收购之后，你们差不多是这类公司里最后一家大公司了。"
+    },
+    {
+      "i": 238,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "53:05",
+      "en": "What about that is important how do you think about you know the world where what are the massive companies come and tries to acquire you in the near term future given what you built like why is this like flag bearing thing.",
+      "zh": "这件事为什么重要？你怎么看待这样一个世界——考虑到你们构建的东西，如果某个巨头公司在不久的将来试图收购你们呢？为什么这种扛旗的事情这么重要？"
+    },
+    {
+      "i": 239,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:17",
+      "en": "Yeah no I mean we've we've never pursued it we've never really been interested in and having those conversations. I think in a lot of ways it's actually pretty close to home in terms of what cognition is and what cognition is meant to be and we want to be out there bringing the technology to the real world and selling problems in the real world.",
+      "zh": "是啊，不，我是说，我们从来没有追求过这个，也从来没有真正有兴趣进行那些对话。我认为在很多方面，这其实与 Cognition 是什么、Cognition 应该成为什么密切相关。我们想要走出去，把技术带到现实世界，解决现实世界的问题。"
+    },
+    {
+      "i": 240,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:33",
+      "en": "You can describe a world where intelligence just takes over the entirety of the world and takes over humanity and then whoever has just a little bit higher intelligence than the others just has infinitely more power as a result and just kind of like conquer the entire the world.",
+      "zh": "你可以描述这样一个世界：智能接管了整个世界、接管了人类，然后谁拥有比别人稍微高一点的智能，谁就因此拥有无限多的权力，几乎征服整个世界。"
+    },
+    {
+      "i": 241,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:47",
+      "en": "I think it's probably not the case I think we probably don't want that to be the case for for a lot of obvious reasons but you know I would just point out I think for folks who advocate for that kind of world that.",
+      "zh": "我认为情况可能不是这样，而且出于很多显而易见的原因，我们可能也不希望它是这样。但我想指出的是，我认为对于那些主张那种世界的人来说——"
+    },
+    {
+      "i": 242,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:57",
+      "en": "Already today you know we have such intelligent AI's but it's not the case that every organization in the world and every process and every manufacturing company and every bank and every whatever is like maximally adjusted to take full advantage of that intelligence right and so that's one world that you can imagine or you can imagine a world where basically like all of the you know the organizations and the systems and so on that we have today you know the question is how do you go and take those to the AI era and bring them there instead of them getting left behind.",
+      "zh": "即使在今天，我们已经有了如此智能的 AI，但并不是世界上每个组织、每个流程、每家制造公司、每家银行、每个什么都已经最大化地调整好去充分利用那种智能，对吧？所以那是你可以想象的一个世界。或者你可以想象另一个世界：基本上我们今天拥有的所有这些组织和系统，问题在于你如何把它们带到 AI 时代、把它们带过去，而不是让它们被落在后面。"
+    },
+    {
+      "i": 243,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "54:26",
+      "en": "That's something that that you know we ourselves that God have just always been really passionate about and I think the way to do that is to be you know the neutral partner that can be independent that can be incentive aligned and that can drive that and make that. Why do customers care about it?",
+      "zh": "这正是我们自己一直真正充满热情的事情。我认为做到这一点的方式，就是成为那个中立的合作伙伴：能够保持独立、能够实现激励一致，并且能够推动和实现这一切。客户为什么在意这一点？"
+    },
+    {
+      "i": 244,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "54:41",
+      "en": "So a few different reasons I think for one of course just our ability to work with all of the different models and have access to all of them is just like fundamentally on its own I think quite powerful.",
+      "zh": "有几个不同的原因。第一，当然，就是我们能够与所有不同的模型合作、能够访问所有模型的能力，我认为这本身从根本上就相当强大。"
+    },
+    {
+      "i": 245,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "54:50",
+      "en": "But two I think is that as all of this becomes more and more expansive and as a technology itself becomes more and more powerful I think there is a fundamental question of AI's coming.",
+      "zh": "但第二，我认为，随着这一切变得越来越广泛，随着技术本身变得越来越强大，存在一个根本性的问题：AI 要来了，"
+    },
+    {
+      "i": 246,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:02",
+      "en": "We need to figure out how to go and adopt AI who do we want to trust and work with you know to go and take us there is it you know and I think there are a lot of reasons why that should be a player that is not themselves also the vendor of you know the models or that is not",
+      "zh": "我们需要弄清楚如何采用 AI——我们想信任谁、想和谁合作来带我们到达那里？你知道，我认为有很多理由说明，这个角色应该由一个本身不是模型供应商的玩家来担任，或者说不应该由一个"
+    },
+    {
+      "i": 247,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:18",
+      "en": "themselves 100% tied to their own stack and their own models like I think having a partner that can just honestly tell you each of the different things of okay here this is actually better or here we should actually save costs by using a cheaper model you know because it's actually good enough for this task or you know all of the versions of that that you can imagine I think it's really important for someone to fill that role.",
+      "zh": "100% 绑定在自己技术栈和自己模型上的公司来担任。我认为，有一个能诚实告诉你各种情况的合作伙伴——比如'这里这个实际上更好'，或者'这里我们应该用一个更便宜的模型来节省成本，因为它对这个任务来说其实已经足够好了'——以及你能想到的所有类似版本，我认为让某个人来扮演这个角色非常重要。"
+    },
+    {
+      "i": 248,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "55:36",
+      "en": "What is your pitch to new hires you've been on like a heater of a hiring street very well known people from across the industry today Alex is your CISO is all over Twitter talking about this new security product etc.",
+      "zh": "你向新员工推销的说辞是什么？你们正处在一波火热的招聘潮中，行业里非常知名的人——Alex 现在是你的 CISO，在 Twitter 上到处谈论这款新安全产品等等。"
+    },
+    {
+      "i": 249,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "55:49",
+      "en": "You've been really successful in hiring some very well known people what are the conversations with those people look like like what is your pitch to each of them.",
+      "zh": "你们在招募一些非常知名的人方面真的很成功。与这些人的对话是什么样的？你对他们每个人的说辞是什么？"
+    },
+    {
+      "i": 250,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:57",
+      "en": "Yeah yeah now Alex Stamos he was you know previously was CISO Facebook he's been amazing Paul Graywall chief legal officer after being chief legal officer at Coinbase for for six years you know not an easy job to have but I think he did an incredible incredible work with that.",
+      "zh": "是啊是啊，Alex Stamos，他之前是 Facebook 的 CISO，他一直非常出色。Paul Grewal 出任首席法务官，之前在 Coinbase 当了六年首席法务官——那不是个轻松的工作，但我认为他在那里做出了非常非常出色的成绩。"
+    },
+    {
+      "i": 251,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:12",
+      "en": "And across the board you know Brandon who runs marketing built all of marketing at Rippling you know Jared on the engineering side Chris Degnan as our CRO so it's been a lot of fun to build up the team I mean it's in some ways it's kind of funny that we hadn't done any of this sooner.",
+      "zh": "而且全面来看，负责市场营销的 Brandon 在 Rippling 建立了整个营销体系；工程方面的 Jared；Chris Degnan 担任我们的 CRO。所以组建这个团队非常有意思。我是说，在某种意义上挺有趣的，我们居然没有更早做这些事情。"
+    },
+    {
+      "i": 252,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:26",
+      "en": "In some sense is that we're kind of like rushing and speedrunning to go and build a company after realizing that we had a lot of catching up to go and do.",
+      "zh": "从某种意义上说，我们有点像在冲刺、在速通（speedrun）一家公司的搭建——在意识到我们有很多课要补之后。"
+    },
+    {
+      "i": 253,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:34",
+      "en": "But no it's been really amazing I mean I think Chris obviously who is at snowflake for 11 years you know he joined as the very first rep he took that company to you know billions of dollars of revenue and was the CRO throughout all of that.",
+      "zh": "但不，这真的非常棒。我是说，Chris 显然在 Snowflake 待了 11 年，他作为第一位销售代表加入，把那家公司带到了数十亿美元的收入规模，并且一路担任 CRO。"
+    },
+    {
+      "i": 254,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:45",
+      "en": "To say the obvious snowflake was one of the fastest if not the fastest of all time you know at the time when it had gone and done that right.",
+      "zh": "说句显而易见的话：Snowflake 在当时完成这一切的时候，是有史以来增长最快的公司之一，如果不是最快的话，对吧？"
+    },
+    {
+      "i": 255,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:52",
+      "en": "And that was an incredible journey and incredible path but but it is crazy to say and yet AI might be even faster and even bigger you know in the scales that people are talking about you know getting to the billions of dollars of revenue scale is not 11 years anymore it's like how do you do that in three years you know.",
+      "zh": "那是一段不可思议的旅程和道路。但说出来很疯狂：AI 可能会更快、更大。你知道，在大家讨论的规模上，达到数十亿美元收入规模不再是 11 年了，而是——你要如何在三年内做到？"
+    },
+    {
+      "i": 256,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "57:07",
+      "en": "And obviously it's whole different ball game at that point and so I think a lot of the fun of it is basically just figuring out who are the world class killer is the Avengers basically that we want to work with and that we want to go for it all with.",
+      "zh": "显然，到那时就是完全不同的比赛了。所以我认为其中很多乐趣就在于：找出谁是世界级的顶尖杀手——基本上就是复仇者联盟（Avengers）——我们想与之共事、想一起去冲击一切的人。"
+    },
+    {
+      "i": 257,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "57:21",
+      "en": "So I understand why you want them what do you say to them I'm so curious to like be in the room of come to cognition because fill in the blank versus each of these guys.",
+      "zh": "所以我理解你为什么想要他们。那你对他们说什么呢？我太好奇了——我想身处那个房间：'来 Cognition 吧，因为……'——把空白填上——对这些人你分别会怎么说？"
+    },
+    {
+      "i": 258,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "57:30",
+      "en": "Well Patrick if you want to come to cognitive we have a lot of fun with it honestly and I think a few things that I would say you know about us in particular we're really here to build a generational company and I think folks see that and so I think for people who have already kind of like had their successes you know gotten their flowers and so on.",
+      "zh": "嗯，Patrick，如果你想来 Cognition 的话，说实话我们做这件事非常有意思。关于我们的特别之处，我想说几点：我们是真的要建立一家世代级（generational）的公司，我认为大家能看到这一点。所以对于那些已经取得过成功、已经收获过鲜花和掌声的人来说——"
+    },
+    {
+      "i": 259,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "57:47",
+      "en": "You know rather than saying oh what you're going to build is it not you know the next new kind of like scrappy little startup that could someday be you know. Could be like a midsize business or something you know we're very clear folks our ambition is to solve all software and then after that in some sense to solve.",
+      "zh": "我们要说的不是'哦，你要构建的是下一个小而顽强的初创公司，有朝一日可能成为一家中等规模的企业之类的'。不，我们非常清楚：我们的抱负是解决所有软件（solve all software），然后在那之后，某种意义上是解决"
+    },
+    {
+      "i": 260,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:04",
+      "en": "You know human computer interface like last time when we talked you know what one of the big things we talked about is like we call it programming we call it software sharing.",
+      "zh": "人机交互（human-computer interface）的问题。就像上次我们聊的时候，我们谈到的大事之一——我们称之为编程、我们称之为软件——"
+    },
+    {
+      "i": 261,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:12",
+      "en": "I think today all we're talking about is how you tell your computer what to do you know how much is it worth to the world if you solve that for every single human alive today.",
+      "zh": "我认为今天我们谈论的一切，都只是'你如何告诉你的电脑该做什么'。想想看，如果你为今天活着的每一个人解决了这个问题，这对世界来说值多少？"
+    },
+    {
+      "i": 262,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:20",
+      "en": "It really is like it you know orders of magnitude bigger and it really is like a generational product and a generational business to go and build and so I think that's one piece of it you know the other piece of it which I think has always been been a core part of the cognition.",
+      "zh": "它真的大了好几个数量级，而且它真的是一款世代级的产品、一项世代级的事业。所以我认为这是一部分。另一部分，我认为一直以来都是 Cognition 的核心部分："
+    },
+    {
+      "i": 263,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:33",
+      "en": "This is we just have a lot of fun doing what we do. We're intense you know we're busy we work a lot things get really crazy you know there's a lot of. There's a lot of stressful moments there's a lot of last minute launches there's all sorts of things that we have to go do but we also.",
+      "zh": "那就是我们做这件事非常开心。我们很拼，我们很忙，我们工作很多，事情会变得非常疯狂。有很多压力很大的时刻，有很多临时上线的发布，有各种各样我们必须去做的事情。但我们也"
+    },
+    {
+      "i": 264,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:50",
+      "en": "You know enjoy the journey along the way like we want to be in the room together just sitting and dreaming about how we build something really cool you know we want to be like figuring out all the right next strategic decisions and playing the strategy game and seeing the decision tree unfolded in front of us for the right kind of person you know it's a message that lay lands how are you personally the most different since they want of cognition to now.",
+      "zh": "享受沿途的旅程。我们想待在同一个房间里，坐下来一起畅想我们要构建的很酷的东西。我们想一起找出所有正确的下一步战略决策，玩这个战略游戏，看着决策树在我们面前展开。对合适的人来说，这是一个能引起共鸣的信息。你个人从 Cognition 创立第一天到现在，最大的变化是什么？"
+    },
+    {
+      "i": 265,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:14",
+      "en": "I would say actually maybe the biggest difference is I'm way less afraid of making mistakes than I used to be I think in the first few weeks there was really a feeling of every single decision has to be right we got to sit on this and like think about this for you know until.",
+      "zh": "我会说，实际上也许最大的变化是：我比以前远不那么害怕犯错了。我认为在最初的几个星期里，真的有一种感觉——每一个决策都必须是正确的，我们得坐在这里想啊想，直到——"
+    },
+    {
+      "i": 266,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:29",
+      "en": "That's valuable as a mindset obviously and it's helpful but one of the consequences if you're not careful is you can just end up moving way too slow or you there's often a very strong bias for an action where.",
+      "zh": "作为一种心态，这显然是有价值的，也是有帮助的。但如果你不小心，其后果之一就是你可能会行动得太慢；而且人们常常有一种很强的行动偏好，反过来——"
+    },
+    {
+      "i": 267,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:41",
+      "en": "You know if going and doing this really uncomfortable thing is only correct 55% of the time and incorrect 45% of the time you know you don't want to be the guy that say we have to go do this and then you land in the 45% and then you look really dumb and then you put people a lot of pain for you know and all of that is true.",
+      "zh": "如果去做这件让人非常不舒服的事情只有 55% 的概率是正确的、45% 的概率是错误的，你不想当那个说'我们必须去做这个'的人，然后正好落在 45% 里，看起来非常蠢，还让大家吃了很多苦头——所有这些都是事实。"
+    },
+    {
+      "i": 268,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:56",
+      "en": "But on the other hand I think building a company and you know building a really long lasting organization has to involve a lot of that has to involve saying that a lot I think over the last bit we've started to feel like. Even just the value of every day or even every our recognition and the reality is like.",
+      "zh": "但另一方面，我认为建立一家公司、建立一个真正持久的组织，必须包含很多那样的事情，必须包含经常说'是'。我觉得最近一段时间我们开始感受到——哪怕只是每一天的价值、甚至每一个小时的认知——现实是："
+    },
+    {
+      "i": 269,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:14",
+      "en": "The time itself is worth so much that often it's better to just go make the decision even if you're not 100% sure you go and figure that out if it really ends up being incorrect two weeks later you go and switch to the other thing and doing that is actually better.",
+      "zh": "时间本身的价值太大了，所以往往更好的做法就是直接做出决定，即使你不是 100% 确定。你去搞清楚，如果两周后它真的被证明是错的，你就切换到另一个方案——这样做实际上更好，"
+    },
+    {
+      "i": 270,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:27",
+      "en": "Then taking four weeks and just agonizing over it and then not not making a decision at all right and I think that's a big thing and it's scary dude you know at some point like exactly like the numbers get bigger you're talking about like.",
+      "zh": "比花四个星期在那里纠结、然后根本不做决定要好，对吧？我认为这是很重要的一点。老兄，这是很吓人的。你知道，到了某个节点，数字变得更大，你在谈论的是"
+    },
+    {
+      "i": 271,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:39",
+      "en": "Existential level things in terms of the strategy of the business or in terms of you know massive deals that you're trying to go and do or you know figuring out like all these questions on computer commits as we're saying you know where you have to tow the line between.",
+      "zh": "公司战略层面的生死存亡级别的事情，或者是你正在试图达成的巨额交易，或者是像我们说的所有这些算力承诺的问题——你必须在两者之间走钢丝："
+    },
+    {
+      "i": 272,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:51",
+      "en": "You know being aggressive enough versus not blowing up your whole business over it I think in a time like right now you just you have to be able to actually make a choice and then really execute on it and go with it. What do you hope to answer that question is two years from now?",
+      "zh": "既要足够激进，又不能因此把整个公司搞垮。我认为在当下这样的时期，你必须能够真正做出选择，然后坚决地执行它、跟着它走。你希望两年后这个问题的答案是什么？"
+    },
+    {
+      "i": 273,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "61:07",
+      "en": "Oh interesting I mean dude it might be very different to you know because Devon might be the CEO of cognition. I know you're saying that like half ingest can you imagine like that something like that as an actual scenario.",
+      "zh": "哦，有意思。老兄，答案可能会非常不同，因为说不定 Devin 就是 Cognition 的 CEO 了。我知道你这么说有点像半开玩笑。你能想象那样的事情作为一个真实场景发生吗？"
+    },
+    {
+      "i": 274,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:18",
+      "en": "So okay look I think there will be a lot of processes that for various reasons either you know because of relationship value or because of like I see industries or because you know we as humans want there to be human and see you know there will be a lot of reason there are a lot of things that still require human processes.",
+      "zh": "好吧，听着，我认为会有很多流程，由于各种原因——要么是因为关系价值，要么是因为 SEC、受监管行业之类的，要么是因为我们人类希望那里坐着的是一个人——会有大量理由说明很多事情仍然需要由人来完成的流程。"
+    },
+    {
+      "i": 275,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:32",
+      "en": "However if you ask me the question you know two years from now is it possible that I might wake up and consult my Devon and ask my Devon all right tell me what are the most important things I need to go and get done and then he gives me a list.",
+      "zh": "然而，如果你问我两年后的问题：有没有可能我早上醒来，去咨询我的 Devin、问我的 Devin：'好的，告诉我我需要完成的最重要的事情是什么'，然后它给我一个清单，"
+    },
+    {
+      "i": 276,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:44",
+      "en": "I'm like all right yes sir and I'm going to execute that. That wouldn't surprise me all that much to be honest. What's your probability if you put on that? I think two years is possible but if you give it five years honestly I like I start to get to the point where I think that's like even more than a 50-50 that's what it will be like.",
+      "zh": "我说'好的，遵命，我这就去执行'——说实话，那不会让我特别惊讶。你给这件事的概率是多少？我认为两年是有可能的，但如果你给它五年时间，老实说，我会开始觉得那甚至超过 50-50，就会是那样。"
+    },
+    {
+      "i": 277,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "62:05",
+      "en": "So if that's the case then I'll come back to the question once more. What do you hope is most different about you maybe what you hope is that you're doing a great job listening to following Devon's instructions.",
+      "zh": "如果是这样的话，那我再回到那个问题一次：你希望关于你自己，什么东西是最不一样的？也许你希望的是你能出色地倾听、出色地遵循 Devin 的指令。"
+    },
+    {
+      "i": 278,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "62:16",
+      "en": "But as a leader as a person as a person building this company like what do you hope is more or less true two to five years from now than it is today for you. Hard well-defined problems that have rigid answers I really don't see why the AI shouldn't be better than those at those than we are in the long run.",
+      "zh": "但作为一个领导者、作为一个人、作为一个创建这家公司的人，你希望两到五年之后，关于你，什么事情比今天更多或更少地成立？那些定义明确、答案严格的难题，我真的看不出为什么从长远来看 AI 不应该比我们做得更好。"
+    },
+    {
+      "i": 279,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:33",
+      "en": "On the other hand for us ourselves I think there's still going to be lots of things that are intrinsically valuable right like things that we pursue in our own passions or things that you know matter to us because of our relationship with each other and so on.",
+      "zh": "另一方面，对我们自己来说，我认为仍然会有很多内在价值的事情，对吧？比如我们出于自己的热情去追求的事情，或者因为我们彼此之间的关系而对我们重要的事情等等。"
+    },
+    {
+      "i": 280,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "62:44",
+      "en": "And I would say my only hope then is that I have a lot of that to be more of a leader. At the end of all this you think about the future and this incredible technology that we've figured out how to harness. What excites you the most and what worries you the most just like in the biggest possible sense of the question.",
+      "zh": "我会说，我唯一的希望就是那样，希望我拥有更多那样的东西，更多地成为一个领导者。在所有这一切的最后，当你思考未来、思考我们已经学会驾驭的这项不可思议的技术时：最让你兴奋的是什么？最让你担忧的又是什么？就用这个问题最大可能的意义来回答。"
+    },
+    {
+      "i": 281,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:05",
+      "en": "I really think that there is so much more creativity I think there's so much more human expression I think there's so much more beauty defined in the world you know from giving people the ability to turn their ideas into reality.",
+      "zh": "我真的认为，会有多得多的创造力，多得多的自我表达，多得多的美被定义在这个世界上——因为赋予人们把他们想法变成现实的能力。"
+    },
+    {
+      "i": 282,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:17",
+      "en": "And I think even you know even in the year and a half since then I feel like we've gotten so much closer to that overall you know as a society.",
+      "zh": "我认为即使从那时到现在的一年半时间里，我也觉得作为一个整体社会，我们已经离那个目标近了很多。"
+    },
+    {
+      "i": 283,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:24",
+      "en": "I think that will continue and I think it's going to be really amazing honestly like every little idea you had every little thing that you want to do or build or whatever like you can make that into reality you know and I think that's really cool.",
+      "zh": "我认为这会持续下去，而且说实话，我觉得那将会非常了不起。你有的每一个小想法、你想做或想构建的每一件小事，你都可以把它变成现实。我认为这真的很酷。"
+    },
+    {
+      "i": 284,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:35",
+      "en": "As far as the thing that worries me the most I mean there's going to be a messy middle face in the time in between and I think there's a lot of you know we talked about security concerns we talked about safety you know a lot of the misuse or other things that can happen or even just you know they're being major leaks or hacks you know of big institutions.",
+      "zh": "至于最让我担忧的事情——中间会有一个混乱的过渡阶段。我认为有很多——我们谈到了安全顾虑，谈到了安全问题——很多滥用或者其他可能发生的事情，甚至只是大机构发生重大泄露或被黑客攻击。"
+    },
+    {
+      "i": 285,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:53",
+      "en": "I believe we can solve all these things you know I think we can come out of it on the other side and have it but I think it's very clearly the case that you don't go from a survival mode society to one where all of a sudden everyone gets to pursue their passions and dreams you know that doesn't happen on its own overnight with no issues and so I think I think there's going to be a lot of a lot of problems to wrestle with.",
+      "zh": "我相信我们能够解决所有这些问题。我认为我们能够从中走出来，到达另一边。但我认为非常清楚的是：你不会从一个生存模式的社会，一夜之间毫无问题地过渡到一个人人突然都能追求自己热情和梦想的社会。那不是自然而然发生的。所以我认为会有大量大量需要奋力解决的问题。"
+    },
+    {
+      "i": 286,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "64:13",
+      "en": "Scott's been fun to watch you cook for the last couple of years. Thanks for having me.",
+      "zh": "Scott，过去几年看着你大展身手很有意思。谢谢邀请我。"
+    },
+    {
+      "i": 287,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "64:23",
+      "en": "You know how small advantages compound over time that's true and investing and just as true and how you run your company. Your spending system is your capital allocation strategy ramp makes it smarter by default better data better decisions better economics over time see how at ramp calm slash invest as your business grows",
+      "zh": "你知道微小的优势如何随时间复利——这在投资中是真的，在你经营公司的方式中同样是真的。你的支出系统就是你的资本配置策略。Ramp 让它默认更聪明：更好的数据、更好的决策、随时间更好的经济性。到 ramp.com/invest 看看。随着你的业务增长，"
+    },
+    {
+      "i": 288,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "64:40",
+      "en": "Automating compliance and giving you a single source of truth for security and risk learn more at vanta.com slash invest the best AI and software companies from open AI to cursor to perplexity use work OS to become enterprise ready overnight not in months.",
+      "zh": "自动化合规，并为安全和风险提供单一事实来源。了解更多请访问 vanta.com/invest。从 OpenAI 到 Cursor 到 Perplexity，最好的 AI 和软件公司都在使用 WorkOS，一夜之间达到企业级就绪，而不是花几个月。"
+    },
+    {
+      "i": 289,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "64:54",
+      "en": "Visit work OS dot com to skip the unglamorous infrastructure work and focus on your product. Richline is redefining asset management technology as a true partner not just a software vendor they've helped firms 5x and scale enabling faster growth smarter operations and a competitive edge.",
+      "zh": "访问 workos.com，跳过不光鲜的基础设施工作，专注于你的产品。Ridgeline 正在重新定义资产管理技术——作为真正的合作伙伴，而不只是一家软件供应商。他们已经帮助公司实现 5 倍规模化，带来更快的增长、更智能的运营和竞争优势。"
+    },
+    {
+      "i": 290,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "65:09",
+      "en": "Visit ridgeline apps dot com to see what they can unlock for your firm. Every investment firm is unique and generic AI doesn't understand your process rogo does it's an AI platform built specifically for Wall Street connected to your data understanding your process and producing real outputs check them out at rogo.ai slash invest.",
+      "zh": "访问 ridgelineapps.com，看看他们能为你的公司解锁什么。每家投资公司都是独特的，通用的 AI 不理解你的流程，而 Rogo 理解。它是一个专为华尔街打造的 AI 平台，连接你的数据、理解你的流程并产出真正的成果。到 rogo.ai/invest 看看他们。"
+    }
+  ]
+}

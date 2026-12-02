@@ -1,0 +1,2000 @@
+{
+  "show": "invest-like-the-best",
+  "kind": "transcript",
+  "id": "345987291",
+  "slug": "2026-09-22-gabe-stengel-building-investing-superintelligence-invest-345987291",
+  "date": "2026-09-22",
+  "title_en": "Gabe Stengel - Building Investing Superintelligence - [Invest Like the Best, EP.492]",
+  "title_zh": "Gabe Stengel：打造投资领域的超级智能（Invest Like the Best EP.492）",
+  "subtitle_zh": "Rogo 创始人 Gabe Stengel 谈金融 AI 的最后一公里、数据与模型之争，以及私募市场将如何被重新定价。",
+  "summary_zh": "主持人 Patrick O'Shaughnessy 对话 Rogo 联合创始人兼 CEO Gabe Stengel。Gabe 认为顶尖投资人会花两到五年把 AI 融入自身业务，Rogo 的产品时代与模型迭代紧密绑定，从 o1 pro 到 Opus 4.5 才真正可用。他把核心客户画像定为「交易撮合者」而非公开股票投资人，因为私募市场的协调、标准化与交易仍全靠人做，管道尚未搭建；Rogo 一半接触面在冰山之下，需对接 CRM、组合监控与 LP 信息等系统。他强调可审计性比准确性更重要，智能体的决策血缘必须可追溯，并把「外壳」与基础设施视为比数据和模型更关键的一环。定价上 Rogo 目前按席位收费，属经典企业软件生意，他希望跳过按 token 与按用量，直接走向按结果付费。他预测资本市场工作流将大幅自动化，KKR 判断能否出售被投公司可能只需五分钟而非五个月，并类比 Bloomberg 战略：用一点 AI 敲门、搭全工作流、再提供智能体之间的交易与沟通场所。他还谈到每年重建核心系统、用内部大脑 Shrek 做赋能、A 轮被 40 家机构连续拒绝的低谷，以及人才与资本为何向黑洞型公司聚集。",
+  "description": "Gabe Stengel - Building Investing Superintelligence - [Invest Like the Best, EP.492]",
+  "duration": "64:24",
+  "duration_seconds": 3864,
+  "episode_url": "https://www.iheart.com/podcast/256-invest-like-the-best-with-30929543/episode/gabe-stengel-building-investing-superintelligence-invest-like-the-best-ep-492-345987291",
+  "audio_url": "https://traffic.megaphone.fm/CLS7922860814.mp3?source=iheart",
+  "speakers": {
+    "1": "Patrick O'Shaughnessy（主持）",
+    "2": "Gabe Stengel（嘉宾）",
+    "3": "片花/广告（旁白）"
+  },
+  "turn_count": 247,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "Ramp is the only platform built to make your finance team leaner, faster, and better, saving businesses 5% annually on average so you can stay focused on growth. Ramp just opened for business in the United Kingdom, so if you're running a business in the UK, you can now use Ramp's AI-powered finance platform to manage cards, expenses,",
+      "zh": "Ramp 是唯一一个专为让财务团队更精简、更快、更出色而打造的平台，平均每年为企业节省 5% 的开支，让你能专注于增长。Ramp 刚刚在英国开张营业，所以如果你在英国经营公司，现在就可以用 Ramp 的 AI 驱动财务平台来管理卡片、费用、"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:19",
+      "en": "bills, approvals, and accounting all in one place. I run my business on Ramp and so should you. Learn more at ramp.com slash invest. Rogo is the AI platform purpose-built for financial institutions, serving tens of thousands of bankers and investors at hundreds of leading firms worldwide.",
+      "zh": "账单、审批和记账，全都在一个地方搞定。我自己的公司就是跑在 Ramp 上的，你也应该这样。想了解的可以去 ramp.com/invest。Rogo 是一个专为金融机构打造的 AI 平台，为全球数百家头部机构的数万名银行家和投资人提供服务。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:37",
+      "en": "Rogo's AI agents autonomously execute large chunk of your firm's workflows. They can screen deals, draft sims, run buyer outreach, and do diligence on data rooms, all with full security and compliance handle. Every action feeds Rogo intelligence, the firm's context layer, turning years of deal",
+      "zh": "Rogo 的 AI 智能体（agent）能自主执行你公司工作流程中的一大块内容。它们可以筛选交易、起草 CIM（保密信息备忘录）、做买方外联、对数据室（data room）做尽调，而且全程都有完整的安全与合规保障。每一个动作都会汇入 Rogo intelligence，也就是公司的上下文层，把多年的交易"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:54",
+      "en": "experience into a secure, governed institutional memory that makes each new transaction stronger than the last. To learn more, visit rogo.com slash invest. Open AI, cursor, entry, and versel all have something in common. They all use work OS. To achieve enterprise adoption at scale, you have to deliver on core capabilities like",
+      "zh": "经验变成安全、受治理的机构记忆，让每一笔新交易都比上一笔更强。想了解的可以去 rogo.com/invest。OpenAI、Cursor、Entry 和 Vercel 有一个共同点：它们都在用 WorkOS。想在企业级实现规模化落地，你必须交付一些核心能力，比如"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:14",
+      "en": "SSO, SKIM, RBAC, and audit logs. Instead of spending months building these mission critical capabilities yourself, you can just use work OS APIs to gain all of them on day zero. Visit work OS.com to get started. You and I have talked many times about this basic question that I'll start with over the last couple of years.",
+      "zh": "SSO（单点登录）、SCIM、RBAC（基于角色的访问控制）和审计日志。与其花几个月自己去搭这些关键能力，不如直接用 WorkOS 的 API，第一天就全部拿到。访问 workos.com 就能开始。过去这两年，你和我聊过很多次我要开头问的这个基本问题。"
+    },
+    {
+      "i": 5,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:39",
+      "en": "You are effectively trying to build, investing super intelligence tools to help investors do their job much faster, better, cheaper, easier, higher quality. But it's starting to feel like, wow, we were really eating a lot of the core functions that even a very smart analyst or even portfolio manager was doing a couple years ago.",
+      "zh": "你实际上是在打造投资领域的超级智能（superintelligence）工具，帮投资人把工作做得更快、更好、更便宜、更省力、质量更高。但现在开始有种感觉：哇，我们正在吃掉很多核心职能，而几年前这些活儿还得靠非常聪明的分析师、甚至基金经理来做。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:58",
+      "en": "How do you think about that trajectory as you've seen it and lived it so far and where it's going over the next two years? I think two years is actually easier to reason about than 10 years or 20 years because in two years, the best investors are going to be figuring out how to reinvent their own firms and reinvent themselves.",
+      "zh": "你怎么看这条你已经亲历过、并且未来两年还会继续走下去的轨迹？我觉得两年其实比 10 年、20 年更容易推理，因为在两年这个尺度上，最好的那批投资人会开始琢磨怎么重塑自己的公司、重塑自己。"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:14",
+      "en": "If you look at what happened to market making and quant trading, James Street took 15 years to build the dominant franchise and the world's best investors today are going to spend the next two to five years figuring out how to integrate AI into what they do.",
+      "zh": "如果你看看做市和量化交易领域发生了什么：Jane Street 花了 15 年才建立起统治级的业务，而今天世界上最优秀的投资人，会花未来两到五年时间去搞清楚怎么把 AI 融进自己的业务里。"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:27",
+      "en": "And Dario has the great line about everyone's going to have a data center full of geniuses or a country full of geniuses in the data center. What would Goldman do? What would Millennium do? What would Citadel do if they had a country full of geniuses show up?",
+      "zh": "Dario 有句很妙的话：每个人都会拥有一整个装满天才的数据中心，或者说数据中心里装着一整个国家的天才。那 Goldman 会怎么做？Millennium 会怎么做？Citadel 会怎么做，如果真有一整个国家的天才出现在他们面前？"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:39",
+      "en": "We'll probably take them a while to figure out how to change the way they work, how to take advantage of that, how to integrate it into their system. I think figuring out how to fly AI into the investment life cycle is the biggest challenge over the next five years for every great investor.",
+      "zh": "他们大概得花上一段时间，才能想明白怎么改变工作方式、怎么利用这一点、怎么把它整合进自己的体系。我觉得，搞清楚怎么把 AI 嵌入投资全生命周期，是未来五年每一位顶尖投资人面临的最大挑战。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:53",
+      "en": "There's been many companies on this trajectory where the product was, cognition is very famous for like literally their ads now say, remember Devon? Like it's good now. So lots of now clearly great companies with great products had a stage of an AI business where the product stunk. And now it's excellent.",
+      "zh": "有很多公司都走过这条轨迹，产品一开始很糟。Cognition 就很出名，他们的广告现在直接写着：还记得 Devin 吗？现在它已经很好用了。所以很多如今明显很伟大、产品很棒的公司，在 AI 业务的某个阶段产品都是烂的。而现在它们很出色。"
+    },
+    {
+      "i": 11,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:14",
+      "en": "If you think about the couple increases in capability that we've seen just from the raw models, could you do the same thing for the eras of Rogo and its product? Like you pick how many eras it is. I don't know. I frame it up. But like what it could do at each level up to and including today. Yeah.",
+      "zh": "如果想想我们仅仅从基础模型上看到的这几次能力跃升，你能不能也给 Rogo 和它的产品划分一下时代？分成几个时代你说了算，我不知道，我只是起个头。就是说每个阶段它能做到什么，一直讲到今天。好的。"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:31",
+      "en": "I actually tried starting Rogo two times before we got started. So in high school, I had a friend whose dad was an investment banker who wanted an app for trying to track the basically equity exchange rate of two public companies as they were emerging. And so we tried using really old AI techniques to do that terrible.",
+      "zh": "其实在真正开始之前，我尝试过两次创办 Rogo。高中的时候，我有个朋友的爸爸是投资银行家，他想做一个应用，用来追踪两家上市公司基本上算是「股权汇率」的东西，看它们怎么浮现出来。于是我们试着用非常老的 AI 技术去做，结果很糟糕。"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:49",
+      "en": "And then in college, before GB3 came out, we published a paper on AI assistants for econometrics and financial econometrics. And we tried commercializing at the time and nothing worked at all. And then when we actually started the business, it was when GB3 came out, pre-chat GPT.",
+      "zh": "然后上大学时，在 GPT-3 出来之前，我们发表了一篇关于计量经济学和金融计量经济学 AI 助手的论文。我们当时试着商业化，结果完全行不通。等我们真正开始做这家公司的时候，正好是 GPT-3 发布、ChatGPT 出现之前。"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:04",
+      "en": "And so all the early days of Rogo, it was clear how kind of magical it was. You could demo things that were cool. Nothing worked at all. I would say since things actually started to work, the errors are very tied to the model errors, right? It was 0-1 pro and then probably Opus 45.",
+      "zh": "所以在 Rogo 最早的那些日子里，它有多神奇是很明显的。你能演示一些很酷的东西，但什么都跑不通。我会说，自从它真的开始能用了，这些「时代」的划分基本上就跟模型的迭代绑在一起，对吧？先是 o1 pro，然后大概算是 Opus 4.5。"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:19",
+      "en": "0-1 pro is the first time you got enough reliability where it was a good search tool at the very at least. You could say, help me calculate this financial metric for this business over the last 12 quarters. And it could do it reliably enough where it wasn't so annoying that you would just do it yourself.",
+      "zh": "o1 pro 是第一次让你获得了足够的可靠性，至少算是个不错的搜索工具。你可以说：帮我算一下这家公司过去 12 个季度的这个财务指标。它能做得足够可靠，不至于烦到你宁愿自己上手去做。"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:36",
+      "en": "And then with Opus 45 and the last year and the 2025 end of the beginning of this year, the models just became capable of basically anything at junior investment professional or junior banker was doing as long as you gave it the right instructions and context.",
+      "zh": "然后到了 Opus 4.5，也就是过去这一年、2025 年年末到今年年初这段时间，模型基本上已经能胜任初级投资专业人员或初级银行家在做的任何事情，只要你给它正确的指令和上下文。"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:49",
+      "en": "I mean, I think there was a first mover's disadvantage for a lot of applied AI companies because you thought you knew where the world was going and you wanted to build a product for it, but the models weren't quite there. And so people would try it and go, this is terrible, this is garbage, you have a disadvantage.",
+      "zh": "我的意思是，我觉得很多应用型 AI 公司都存在「先发劣势」（first mover's disadvantage），因为你以为自己知道世界要往哪走，也想为此做一个产品，但模型还没到位。于是人们一试就会说：这太糟了，这就是垃圾——你就处在了劣势。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:04",
+      "en": "For us, we saw that too, but now what we've seen is, well, if you were right about the end state and where the models were going and you were building towards that, when they get there, it's magical. And for me, a great product is all the feedback we get every day. People all day are saying, hey, this is transforming the way I work.",
+      "zh": "对我们来说，我们也经历过那种情况，但现在我们看到的是：如果你对终局和模型走向的判断是对的，而且你一直朝那个方向在搭建，那么等模型真到了那一步，就是魔法时刻。对我来说，一个伟大的产品就是我们每天收到的所有反馈。人们整天都在说：嘿，这正在改变我的工作方式。"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:21",
+      "en": "I'm saving hundreds of hours a month. I am doing things I never could have done before. And so I'm smarter as a result. And I'm able to make better decisions. And it's delightful. And I like using it. And you know, it brings me joy in my day to day because the UX and the attention to",
+      "zh": "我每个月省下几百个小时。我在做以前根本做不到的事情。所以我因此变得更聪明了，也能做出更好的决策。而且它令人愉悦，我喜欢用它。你知道，它给我日常带来快乐，因为它的用户体验（UX）和对"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:37",
+      "en": "detail and the craftsmanship is so obviously built for me and who I am. And so that's been the best part of the product. And you would attribute that to you took seriously all the compliance, regulatory workflow, last mile, hookup stuff, and then the models became good enough and all of a sudden that was super valuable.",
+      "zh": "细节的关注、以及那种工艺感，明显就是为我这样、为我这个人打造的。所以这一直是这个产品最棒的部分。你会把这归因于你认真对待了所有合规、监管工作流、最后一公里对接这些活儿，然后模型变得足够好，突然之间这些东西就非常有价值了。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:56",
+      "en": "Well, there's also small details of understanding how someone within one of these firms works and building for it. I'll give you an example. We make it so easy for a managing director at a bank to email a markup of a deck, which is how they're typically doing these workloads anyway, except sending it to an analyst and",
+      "zh": "嗯，还有一些小细节，就是理解这类机构里的人是怎么工作的，然后照着这个去搭产品。举个例子。我们让银行的一位董事总经理（MD）能非常轻松地用邮件发一份标注过的 PPT——这本来就是他们处理这类工作的常规方式，只不过以前是发给一位分析师，"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:13",
+      "en": "sending it to our AI analyst over email. And then returning that markup in 20 minutes, as opposed to two days. And at the same time alert the junior analyst on the deal, what's happening and show them the full auditability of all the little markups that were made in case they want to win.",
+      "zh": "现在是发邮件给我们的 AI 分析师。然后 20 分钟就把标注结果返回来，而不是两天。同时还会提醒这笔交易上的初级分析师发生了什么，并向他们完整展示所有小改动的可审计记录，以防他们想补充意见。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:27",
+      "en": "And that whole UX, that whole flow just makes it so much easier for this financial professional who is not logged into a computer in 10 years, but does have an iPad where they know how to mark these things up to actually adopt and use AI. And there are these small details of how you build a product that's great for a specific",
+      "zh": "整套用户体验、整套流程，让这样一位金融专业人士——十年没登录过电脑、但手上有台 iPad 而且知道怎么在上面做标注——真正去采纳并使用 AI 变得容易得多。要打造一款对某个特定"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:45",
+      "en": "end user that you only know if you have the kind of spidey sense for what the job is. What is like the bleeding edge of what it can do that impresses you the most or what kinds of jobs. The coolest things that we're working on is taking these innovations like mold book.",
+      "zh": "终端用户真正出色的产品，就靠这些细节，而只有你对这份工作本身有那种「蜘蛛感应」（spidey sense）才能知道。它现在最前沿、最让你印象深刻的能力是什么？或者哪一类工作？我们正在做的最酷的事情，就是把像 Mold Book 这样的创新用起来。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:02",
+      "en": "Imagine if every PM at a hedge fund had 10,000 agents that were just kind of fraternizing talking about ideas, reading through the notes, pontificating, and then at the end of 24 hours of debate just gave you one idea. And the reason you're able to do that is because investors are happy to pay $50,000 for",
+      "zh": "想象一下，如果对冲基金的每位基金经理（PM）都有 10,000 个智能体，它们就在那儿互相串门、讨论想法、通读笔记、高谈阔论，然后在 24 小时的辩论结束时只给你一个想法。你之所以能这么干，是因为投资人愿意为一个"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:19",
+      "en": "one really good idea, whereas there's very few other domains where you can expand that many tokens just for one simple insight. But we're seeing right now those that the models are smarter than anyone I know, anyone I spend time with. And it's plumbing connected to your context, informed about your thesis, tell it the way",
+      "zh": "真正好的想法付 50,000 美元，而其他领域里几乎没有哪个能只为一条简单的洞见就消耗那么多 token。但我们现在看到的是，模型已经比我认识的任何人、我共处过的任何人都更聪明。接下来就是把它接到你的上下文、了解你的投资论点、按你"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:35",
+      "en": "that you work and try and integrate it into what you do. And so building out all the plumbing to actually collect that data, collect that context is what is cutting edge to me. It's always interesting to me for a product like this that you're opinionated about what it should be used to do.",
+      "zh": "工作的方式去整合进你的业务里。所以对我来说，真正前沿的活儿是把所有这些「管道」搭出来，去实际采集那些数据、那些上下文。我一直觉得很有意思的是，像这样的产品，你对它应该被用来做什么是有明确主张的。"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:49",
+      "en": "But in some sense, people can be creative with how they use it. So you get to sort of reveal how people want to use it. If I adopted a God's Eye view of its Monday morning here in New York City, lots of Rover users are probably fired up and using it right now.",
+      "zh": "但某种意义上，人们在使用方式上是可以很有创意的。所以你有机会看到人们到底想怎么用它。如果我站在上帝视角看，现在是纽约这里的周一早上，很多 Rogo 用户大概正干劲十足地在用它。"
+    },
+    {
+      "i": 29,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:02",
+      "en": "If I could somehow see into every instance of the product being used, what would I see? Who are the people? What are the predominant use cases? How varied are they? Give us a sense of how it's been used right now as we record. Even though in so many ways, I think public equities is the best application of AI because",
+      "zh": "如果我能设法看到每一个正在使用这个产品的实例，我会看到什么？都是些什么人？主要的用例是什么？差别有多大？给我们讲讲就在我们录制的此刻，它是怎么被使用的。尽管在很多方面，我觉得公开股票（public equities）才是 AI 最好的应用场景，因为"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:18",
+      "en": "all the data is available. And so it's just about being as smart as possible. That's a very brute force framing. Our early users in ICP and core market is actually what I would describe as deal makers or people that are transacting who are buying companies, selling companies, helping coordinate transactions.",
+      "zh": "所有数据都是公开的。所以就只是比谁更聪明。那是一种非常「暴力计算」式的框架。我们早期的用户、我们的理想客户画像（ICP）和核心市场，其实我会形容成「交易撮合者」（deal makers），也就是那些正在做交易的人——买公司、卖公司、帮忙协调交易的人。"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:36",
+      "en": "And so a lot of what we do is both make people smarter, but actually do the deal making. How do you prepare a data room? How do you unpack a data room? How do you coordinate the call with the third parties to discuss the data room? How do you go through all of the initial steps through closing of a deal?",
+      "zh": "所以我们做的很多事情，一方面是让人变得更聪明，另一方面是真的去做交易本身。你怎么准备一个数据室？你怎么拆解一个数据室？你怎么协调与第三方讨论数据室的电话会？你怎么走完从最初步骤一直到交易交割的全过程？"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:53",
+      "en": "Because if you took a bird's eye view of all the folks using rogo, I mean, it's people who are either on the cell side of a transaction or the buying side of a transaction and are using it to basically prepare all the thoughts and materials to help execute that full deal.",
+      "zh": "因为如果你从鸟瞰视角看所有在用 Rogo 的人，他们要么是交易的卖方，要么是交易的买方，用它来准备所有的思路和材料，帮助执行整笔交易。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:07",
+      "en": "Whether it's putting things into a data room, this is the company's model. This is the PowerPoint that describes their customers. These are the answers to the DDQ questions on what customer concentration is or it's all the agents on the other side of that that are tearing through the data and mapping",
+      "zh": "不管是把东西放进数据室——这是公司的模型，这是描述他们客户的 PPT，这些是关于客户集中度的 DDQ（尽职调查问卷）问题的答案——还是另一边那一堆智能体在飞速啃数据，并且把数据"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:21",
+      "en": "it to the firm's investment philosophy to say, oh, great. You know, is it lower than the concentration risk profile that we would want for this fund, too? And then the components of the system are people access it via all the classic channels you would access an AI tool, email, chatbots, proactive alerts and those kind of things.",
+      "zh": "对应到公司的投资理念上，然后说：哦，很好，它的集中度风险是不是低于我们这只基金所能接受的水平？至于系统的组成部分，人们是通过所有你会想到的经典渠道来访问 AI 工具的：邮件、聊天机器人、主动提醒等等。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:42",
+      "en": "But then rogo is actually in a lot of the behind the scenes systems of these firms. Because when you're working on a deal, it's not just important for the human beings working on it, but you need to update your CRM. You need to update your portfolio monitoring system.",
+      "zh": "但除此之外，Rogo 其实还深入到这些公司的很多后台系统里。因为当你在做一笔交易时，重要的不只是做这笔交易的那些人，你还需要更新你的 CRM（客户关系管理系统），需要更新你的投资组合监控系统。"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:55",
+      "en": "You need to update the way that you distribute information to your LPs after the fact. And so half of our surface area is actually the underneath of the iceberg of interacting with these different systems of record based on what the humans are doing over the course of the deal.",
+      "zh": "你还需要更新事后向你的 LP（有限合伙人）分发信息的方式。所以我们「接触面」的一半，其实是冰山下面那部分——根据人们在交易过程中做的事情，去与这些不同的记录系统（system of record）交互。"
+    },
+    {
+      "i": 37,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:10",
+      "en": "So deal makers today, when do you think you'll be able to give the same answer for junior analysts at a public equity hedge fund or something like this? There's a process to their workflow as well, but it's very, very different. You're right that it's interesting that my first intuition would be public markets are",
+      "zh": "所以今天服务的是交易撮合者，那你觉得什么时候能对公开股票对冲基金的初级分析师给出同样的答案？他们的工作流也有章法，但非常非常不一样。你说得对，有意思的是，我的第一直觉本来会是公开市场才是"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:27",
+      "en": "the best place to do this because there's so much data available. When do you think that transition happens? I think that for our business, we need to have all the requisite domain knowledge of what it takes to be a great public markets investor. I don't know what it takes. I've never done it.",
+      "zh": "做这件事的最佳场所，因为可用的数据太多了。你觉得这个转变什么时候会发生？我觉得对我们这门生意来说，我们需要具备成为优秀公开市场投资人所需的全部领域知识。我不知道那需要什么，我自己从没做过。"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:44",
+      "en": "I haven't spent nearly as much time as I should have with the folks that are graded it. And we need to both hire out that domain expertise and then figure out based on it how to apply the systems that we have built to that market. I have extreme conviction in the fact that the underlying systems and tools and infrastructure",
+      "zh": "我跟那些真正擅长这件事的人相处的时间，远远没有达到我应该花的程度。我们既要把这种领域专业知识招进来，又要在它的基础上想清楚，怎么把我们搭建的系统应用到那个市场。我有极强的信念：我们构建的底层系统、工具和基础设施"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:02",
+      "en": "we have built will be invaluable to that market. But now we need the great chef who can figure out how to piece it together and create that kind of end state product and that last mile delivery for public equities investors. I get pushed a lot by our board to think about expanding the ICP beyond just core banking.",
+      "zh": "对那个市场来说会是无价之宝。但现在我们需要那位大厨，能把这些拼在一起，为公开股票投资人做出那种终局形态的产品和最后一公里的交付。我们董事会经常推着我思考，怎么把理想客户画像扩展到核心银行业务之外。"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:20",
+      "en": "But the reality has been is there's been so much depth and tan in this deal makers vertical. And then for my end state vision of actually being the full infrastructure for private markets where people can transact very effectively, that is far more important to the deal makers.",
+      "zh": "但现实情况是，「交易撮合者」这个垂直领域的深度和 TAM（总可寻址市场）实在太大了。而且对于我的终局愿景——真正成为私募市场的完整基础设施，让人们能非常高效地做交易——这对交易撮合者来说要重要得多。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:36",
+      "en": "Whereas for public equities, all that infrastructure, all those exchanges already exist. And so I'd like to serve them because I want to serve the most sophisticated, smartest users who have inordinate amounts of knowledge on the companies they track in the industries they follow.",
+      "zh": "而对公开股票来说，所有那些基础设施、所有那些交易所都已经存在了。所以我确实想服务他们，因为我想服务那些最老练、最聪明的用户，他们对自己跟踪的公司、自己关注的行业有着超乎寻常的知识量。"
+    },
+    {
+      "i": 43,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:51",
+      "en": "And I'd like to make them even smarter because that sounds super cool. But I can build a huge, huge business just concentrating where I am today. Interesting. So one takeaway from that would be a lot of the opportunity to build an AI business in a vertical is somewhere where there's lots of plumbing that's not yet built. Yes.",
+      "zh": "我想让他们变得更聪明，因为这听起来超酷。但我只需要专注在今天我所在的位置，就能建起一门巨大、巨大的生意。有意思。所以从中能得出一个结论：在某个垂直领域做 AI 生意，很多机会存在于那些「管道」还没被搭起来的地方。是的。"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:08",
+      "en": "So you're applying your talent up of that. Exactly. I mean, part of the reason private markets are so attractive is because it's all done by humans, the coordination, the standardization, looking into things and the actual transacting. Whereas public equities, a lot of it has been automated.",
+      "zh": "所以你是在把这个 TAM 用在这上面。没错。我的意思是，私募市场之所以这么有吸引力，部分原因就是所有事情都靠人来做——协调、标准化、查资料，以及实际的交易执行。而公开股票，很多东西已经自动化了。"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:25",
+      "en": "Based on what you know, what skills do you think investment professionals, broadly speaking, public and private, should think about being or becoming more valuable as time progresses and which skills become, kind of obvious, the skills have become less valuable. What the hell are we going to do?",
+      "zh": "根据你了解的情况，你觉得随着时间推移，广义上的投资专业人士——公开市场和私募市场都算——应该考虑让自己具备或变得更有价值的技能是哪些？又有哪些技能会变得，嗯，很显然，价值变低了？我们到底该怎么办？"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:41",
+      "en": "I think I can do the soup, the nuts, diligence and I see memo and objection handling and all this kind of stuff. That's a big part of a job for at least a junior person in the investing world. So what skills do you think people will still matter a lot in a couple of years?",
+      "zh": "我觉得我能把从头到尾（soup to nuts）的活儿都干了：尽调、IC 备忘录（投资委员会备忘录）、异议处理，还有这类所有事情。对投资圈里至少是初级人员来说，这是工作中很大的一部分。那你觉得几年之后，人们的哪些技能仍然会非常重要？"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:55",
+      "en": "I mean, I want to preface it all with I worked in finance for two years. And so I am a student of these guys just as much as I'm fascinated by the technology and I want to figure out how to use it. But the world's best investors have a way of figuring out what matters and exercising their own judgment across a range of topics.",
+      "zh": "我想先说明一下，我在金融行业只工作过两年。所以我既是这些人的学生，也同样着迷于这项技术，想搞清楚怎么用它。但世界上最优秀的投资人有一种本事，就是能判断出什么才是重要的，并且在一系列话题上运用自己的判断力。"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:13",
+      "en": "And I think jury is still out on whether or not that is something that I can eventually replace when move 37 happened and lease it all saw something I could never see. If that starts to happen in public equities, yeah, it's going to really change what matters.",
+      "zh": "我觉得这一点还没有定论：这种东西最终能不能被替代。当 Move 37 出现、李世石（Lee Sedol）看到了我永远看不到的东西时……如果这种事开始在公开股票市场发生，那没错，它会真正改变什么才是重要的。"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:27",
+      "en": "And if that really changes all of how that works, I mean, I think the core skill set is folks who can go out and gather data and inputs into their model that no one else will have. If you can spend time in the field, if you can speak to experts, if you can develop a relationship",
+      "zh": "如果那真的改变了整套运作方式，我的意思是，我觉得核心技能是那些能走出去、为自己模型收集到别人拿不到的数据和输入的人。如果你能花时间深入一线，如果你能跟专家对话，如果你能建立起一张"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:41",
+      "en": "graph of folks who can inform your model, maybe you're not the one that needs to calculate what your move 37 would be for a great public equities investment, but you can actually feed your model with data that no one else has to. Vanta automates compliance so your team can spend less time on security reviews and more",
+      "zh": "关系网络，让这些人能为你的模型提供信息，那也许你并不需要亲自去算出一次伟大公开股票投资的「Move 37」是什么，但你确实能用别人拿不到的数据去喂养你的模型。Vanta 让合规自动化，这样你的团队就能少花时间在安全审查上，多花"
+    },
+    {
+      "i": 51,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:57",
+      "en": "time getting customers. Vanta cuts audit prep by 82% and gives you instant up-to-date proof of trust without all the manual work so you can close deals faster and with less friction. Customers report a 526% return on investment and more than 16,000 companies use Vanta, including Ramp, Harvey and Snowflake.",
+      "zh": "时间去获客。Vanta 能把审计准备工作减少 82%，并且不用做那些手工活就能即时提供最新的信任证明，让你更快、更少摩擦地成交。客户报告的投资回报率是 526%，有超过 16,000 家公司在使用 Vanta，包括 Ramp、Harvey 和 Snowflake。"
+    },
+    {
+      "i": 52,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:18",
+      "en": "Get started with $1,000 off at Vanta.com slash invest. One Rangeline customer now manages four times as many client accounts without adding a single employee. They've also cut reconciliation time by 65%, saving 10 hours of manual work every week. As investment firms grow, they typically need more people to onboard clients, reconcile",
+      "zh": "去 vanta.com/invest 开始使用，可立减 1,000 美元。一位 Ridgeline 客户现在管理的客户账户数量是原来的四倍，却没有增加一名员工。他们还把对账时间缩短了 65%，每周省下 10 小时的手工工作。随着投资公司成长，他们通常需要更多人手来做客户接入、数据"
+    },
+    {
+      "i": 53,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:38",
+      "en": "data and manage their operations. Rangeline's AI-native investment management platform brings the front, middle and back office together in one system, allowing firms to take on more clients, launch new strategies and grow without adding the same operational complexity or headcount.",
+      "zh": "对账并管理运营。Ridgeline 的 AI 原生（AI-native）投资管理平台把前台、中台和后台整合进同一个系统，让公司能接更多客户、推出新策略、实现增长，而不用同比例增加运营复杂度或人员编制。"
+    },
+    {
+      "i": 54,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:53",
+      "en": "Rangeline is also conducting their 2027 state of the investment management technology survey to understand how firms are adopting AI, where they're investing in technology and what they expect to change over the next three years. If you work in investment management, I'd encourage you to take their three-minute anonymous survey.",
+      "zh": "Ridgeline 还在做他们 2027 年的投资管理技术现状调查，想了解各家公司是怎么采纳 AI 的、在技术上往哪儿投入，以及他们预期未来三年会有什么变化。如果你在投资管理行业工作，我鼓励你去填一下他们那份三分钟的匿名问卷。"
+    },
+    {
+      "i": 55,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:08",
+      "en": "You'll have a chance to see the findings before they're published and compare your perspective with others across the industry. Share your thoughts at ridgeline.ai slash survey. Maybe it's a good time to talk about the assembly line, like if Rogo puts out some really useful output.",
+      "zh": "你将有机会在调查结果发布之前先看到，并且把你自己的看法和行业里其他人做对比。去 ridgeline.ai/survey 分享你的想法吧。也许现在是聊聊「流水线」的好时机：假如 Rogo 产出了某个非常有用的结果，"
+    },
+    {
+      "i": 56,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:25",
+      "en": "I want to learn about each component part of the system that leads to that output. I'm most especially interested in the data that you yourself have and use and buy and build and whatever and how you do that, you think about data, and then how you think about model.",
+      "zh": "我想了解产生这个结果的系统里的每一个组成部分。我特别感兴趣的是你们自己拥有、使用、采购、构建的数据等等，以及你们是怎么做的、你们怎么思考数据，然后又怎么思考模型。"
+    },
+    {
+      "i": 57,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:37",
+      "en": "These are both questions one that I'm curious about your specific business for, but I also think that there will be some business like Rogo built in basically every vertical. I'm curious what can be abstracted to other professional services or other verticals that are interesting as well that will fall to AI progress.",
+      "zh": "这两个问题，一方面我是对你们这家具体公司好奇，但另一方面我也认为，基本上每个垂直领域都会出现某个像 Rogo 一样的公司。我好奇的是，有什么东西可以抽象出来，用到其他专业服务业或者其他同样有意思、同样会被 AI 进展改写的垂直领域上。"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:53",
+      "en": "Talk us through specifically like the data and model piece and how that's evolved over time. The early days of Rogo is this Rube Goldberg contraption where like you had 60 different model calls, a question comes in, you try to say what companies is Patrick asking about. Now what are their tickers?",
+      "zh": "具体给我们讲讲数据和模型这一块，以及它是怎么随时间演化的。Rogo 早期就是一台「鲁布·戈德堡机械」（Rube Goldberg contraption）：一个提问进来，你得做 60 次不同的模型调用，先试着判断 Patrick 问的是哪些公司，然后它们的股票代码是什么。"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:08",
+      "en": "Now how do I feed those tickers into an API called a Bloomberg or fax that are some internal data set? Now it comes back and I need to call a different model to pull it all together. As the models get smarter, you want to be less prescriptive, less of a Rube Goldberg",
+      "zh": "接着我要怎么把这些代码喂给一个叫 Bloomberg 或 FactSet 的 API，或者某个内部数据集？结果回来了，我又得调用另一个模型把所有东西拼起来。随着模型越来越聪明，你会希望少一些硬性规定，少一点那种鲁布·戈德堡"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:21",
+      "en": "machine and just think about what are the simplest, best, highest quality tools and the same way that a few of the world's smartest human beings starting here tomorrow trying to be a great banker and investor. What are the tools that they would need that are not just intrinsic to being smart, right? What are the data tools?",
+      "zh": "式的机器，而是直接去想：什么才是最简单、最好、质量最高的工具。就像假设世界上最聪明的几个人明天就来我们这儿上班，想成为出色的银行家和投资人，他们需要哪些工具——那些不属于「聪明本身」的工具，对吧？有哪些数据工具？"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:36",
+      "en": "What are the ways of going out and gathering information? What are the ways of auditing its own work and then what are the ways of presenting it and pushing it back in the systems that it needs? And so for us, we spend a lot of time thinking through what are all the data inputs that",
+      "zh": "有哪些出去采集信息的方式？有哪些让它审计自己工作的方式？然后有哪些把结果呈现出来、并推回它需要的那些系统里的方式？所以对我们来说，我们花了大量时间去想清楚：一位出色的银行家或投资人要真正干好本职工作，"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:48",
+      "en": "a great banker or a great investor would need to actually do their job. Then we spend a lot of time thinking about great. When you're doing that job, what are all the compliance and regulatory requirements to make sure that if someday some Delaware court judge makes AI inputs and research discoverable,",
+      "zh": "需要哪些数据输入。然后我们又花大量时间去想：好，当你在做这份工作时，都有哪些合规和监管要求，才能保证如果哪天特拉华州（Delaware）的某位法官把 AI 的输入和研究内容列为可开示证据（discoverable），"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:04",
+      "en": "you have actually done it all the right way such that you're not intermingling information because the reality of AI investment judgments and AI banker outputs is that you're going to be able to see the full lineage of how those things are created. And then we spend a lot of time benchmarking these models and creating different e-vows",
+      "zh": "你其实是用完全正确的方式做的，没有把信息混在一起。因为 AI 投资判断和 AI 银行家产出的现实是：你将能看到这些东西是如何被创造出来的完整血缘（lineage）。然后我们花大量时间对这些模型做基准测试，并构建不同的评测集（evals）"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:20",
+      "en": "and data sets so we can always decide what is the most performant, what is the cheapest from a token perspective, what is the lowest latency and route tasks to the appropriate type of models. I'm sure your favorite question is, how do you ultimately compete with Anthropic and",
+      "zh": "和数据集，这样我们随时都能判断出哪个模型性能最强、哪个从 token 角度看最便宜、哪个延迟最低，然后把任务路由到合适类型的模型上。我相信你最爱被问到的问题是：你最终要怎么跟 Anthropic 和"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:33",
+      "en": "OpenAI who view finance as a big, one of the few categories that you see them talking about and thinking about, what can you do in the long run that's counter-positioned against what they can or will do, do you think? I mean, you want to build things that are perpendicular to what they want to build.",
+      "zh": "OpenAI 竞争——他们把金融看作一个很大的、也是你会看到他们在谈论和思考的少数几个品类之一。你觉得长期来看，你能做什么是与他们会做或想做的事情形成「反向定位」（counter-positioned）的？我的意思是，你要做的东西应该和他们想做的东西垂直。"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:48",
+      "en": "And sometimes you might build a chatbot because that helps you go to market faster, but you should know there's a whole bunch of stuff underneath the surface that the labs are never going to build that we need to build for finance or for any other vertical.",
+      "zh": "有时候你可能会做一个聊天机器人，因为那能帮你更快进入市场，但你心里得清楚，水面之下有一大堆东西是那些实验室永远不会去做的，而我们需要为金融行业或者任何其他垂直领域把它们做出来。"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:59",
+      "en": "And when you think about financial services and capital markets, how many businesses are there that generate more than five or ten billion dollars by just going deep into those workflows, into the data sets and how work is done, there's a huge amount of time and spend on top of very messy specific problems.",
+      "zh": "而当你想到金融服务和资本市场，有多少家公司是仅仅通过深入那些工作流、那些数据集、以及工作的实际做法，就创造出超过五十亿或一百亿美元收入的？在非常杂乱的具体问题之上，存在着大量的时间和支出。"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:15",
+      "en": "And all of finance is a collection of different niches with different data sets, different definitions of good, different regulatory requirements. And we can get to five billion dollars in revenue by going deep across those things and creating the systems, the systems of record that help manage them.",
+      "zh": "而整个金融行业就是一堆不同细分领域的集合，各自有不同的数据集、不同的「好」的定义、不同的监管要求。我们可以通过在这些领域里深挖，并创建帮助管理它们的系统、也就是记录系统（system of record），做到五十亿美元的收入。"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:30",
+      "en": "That for Anthropic would kind of be like stopping on the side of the road to pick up a penny because they're on the pathway of trying to go from 100 billion in revenue to a trillion in revenue. And there's so much depth to these systems that actually need to be built beyond just intelligence.",
+      "zh": "这件事对 Anthropic 来说，就好比在路边停下来捡一便士，因为他们正走在从 1,000 亿美元收入迈向 1 万亿美元收入的路上。而这些真正需要被建起来的系统，其深度远远超出「智能」本身。"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:45",
+      "en": "Is there a favorite example of that of some like pain in the ass thing that you've had to wire up last mile things? Yeah, I mean, think about if you are ingesting MNPI because you are working on transactions or you're working on deals that have an effect on the market, the compliance requirements",
+      "zh": "有没有你特别喜欢的例子，某个特别烦人的、你不得不做最后一公里对接的东西？有。我的意思是，想想如果你正在接收 MNPI（重大非公开信息），因为你在做交易、在做会影响市场的单子，那你在"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:00",
+      "en": "you have just in the auditability or what you can flag and how it feeds into the internal systems of an investment firm or a bank so that if you ever get audited or a regulator ever wants to see what you did, do you have all that plumbing in place that is pixel perfect? That's one example.",
+      "zh": "可审计性上、在你能标记什么、以及这些信息如何流入一家投资公司或银行的内部系统上，就有一堆合规要求。这样一来，如果你哪天真被审计了，或者监管机构想看你都做了什么，你有没有把那套管道做到像素级精准地搭好？这是一个例子。"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:15",
+      "en": "Another example is if you actually want to transact, say you are a big public company buying another big public company and you send data back and forth, you actually need some sort of data room, something that is compliant, safe, and secure that coordinates.",
+      "zh": "另一个例子是，如果你真的要完成交易，比如说你是一家大型上市公司，要收购另一家大型上市公司，你们来回传数据，那你确实需要某种数据室——一个合规、安全、可靠的、能协调各方的东西。"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:29",
+      "en": "And ideally it's not just some static kind of drop box folder, but something that's plugged into the way that you do work, your agents, your workflows. And I don't think OpenAir and Throbbing will ever want to build a data room business. If you actually want to be the exchange for all of high finance and all of capital markets,",
+      "zh": "理想情况下，它不只是某个静态的 Dropbox 文件夹，而是接进了你干活的方式、你的智能体、你的工作流。而且我不认为 OpenAI 和 Anthropic 会愿意去做一门数据室的生意。如果你真想成为整个高端金融和整个资本市场的交易所，"
+    },
+    {
+      "i": 74,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:45",
+      "en": "you not just need to own the intelligence, you need to own the transaction venue, the communication venue, the workflows, and all the data inputs that go into it. It's interesting I asked about data and models, but actually it sounds like harness or infrastructure is probably the most important of the three.",
+      "zh": "你就不只需要拥有「智能」，你还得拥有交易场所、沟通场所、工作流，以及所有输入进去的数据。有意思的是，我问的是数据和模型，但听起来「外壳」（harness）或者说基础设施，可能才是三者中最重要的。"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:01",
+      "en": "Think about the fundamental difference between cloud code when it came out and cloud code work versus OpenAI and Chatch Bt. The models were actually fairly similar, but the harness and the way that it was presented from cloud was far better. And it just allowed the models to exercise more of their long running capabilities.",
+      "zh": "想想 Claude Code 刚出来时、以及 Claude Code Work，跟 OpenAI 的 ChatGPT 之间的根本差别。模型其实差不多，但 Claude 那边的外壳和呈现方式要好得多。它就因此让模型能更多地发挥自己长时运行（long running）的能力。"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:20",
+      "en": "And that's why they had a run up in usage and a huge amount of expansion. And it just shows the way that you harness these models is so, so important. And I think people under appreciate that intelligence, the reasons that humans are high agency and can do a lot is not just because we have high raw recall and IQ and knowledge,",
+      "zh": "这也是为什么他们的使用量一路飙升、扩张得非常厉害。这就说明了你「驾驭」这些模型的方式是多么多么重要。而且我觉得人们低估了一点：智能——人类之所以是高能动性（high agency）、能做很多事，不只是因为我们有超高的原始记忆力、智商和知识，"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:38",
+      "en": "but there's all these different microservices in your brand. How do you put knowledge away? How do you retrieve it? How do you trigger things? Emotions are a way to trigger all these different microservices. That's why a great investor might have great judgment is because they have good, spidey",
+      "zh": "而是因为你脑子里有各种各样的「微服务」（microservices）。你怎么把知识存起来？你怎么把它取出来？你怎么触发某些东西？情绪就是一种触发这些微服务的方式。这就是为什么一位伟大的投资人可能拥有卓越的判断力——因为他们有很好的「蜘蛛」"
+    },
+    {
+      "i": 78,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:50",
+      "en": "sense for when they see this sort of thing in the market. It actually triggers the recall from this event that informs a creative decision. All those kind of small microservices are things that need to be built out. But if I force you to become an investor and your only goal is to invest in rogo-like",
+      "zh": "感应：当他们在市场里看到这类事情时，它会真的触发对某个事件的回忆，从而启发一个创造性的决策。所有这类小型微服务，都是需要被一个个搭建出来的东西。但如果我逼着你去当一个投资人，而你唯一的目标就是投资 Rogo 这类"
+    },
+    {
+      "i": 79,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:04",
+      "en": "businesses, like one of these businesses that's, let's say, a vertical application that's wiring up the capabilities of AI to an industry, what features would you look for that would get you the most excited either in the industry or in the founder, builder, and their approach based on what you've learned? A few things.",
+      "zh": "生意——比如说某个垂直应用，把 AI 的能力接到一个行业里——那么根据你学到的东西，你会看重哪些特质，让你最兴奋？不管是行业层面的，还是创始人、构建者以及他们的方法层面的。有几点。"
+    },
+    {
+      "i": 80,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:22",
+      "en": "One is the industry actually does have to have enough complexity and depth in the types of data, the types of systems of record that people use, the types of deployment models, that you can spend a lot of effort solving those problems in order to have a wedge to solve everything else.",
+      "zh": "第一，这个行业确实必须有足够的复杂度和深度——在数据类型上、在人们使用的记录系统类型上、在部署模式的类型上——这样你才能投入大量精力去解决这些问题，从而拿到一个撬动其他一切的切入点（wedge）。"
+    },
+    {
+      "i": 81,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:38",
+      "en": "Because if it's in the industry that anyone can just walk into and sell the basic version of Chatcha B.T. or co-work or co-pilot immediately and you don't have to solve all these weird integrations, you're not going to have enough time to build all those things that are perpendicular to what you're doing.",
+      "zh": "因为如果这个行业是任何人都能直接走进去、马上卖掉基础版 ChatGPT、Cowork 或 Copilot，而你根本不用去解决那些奇怪的集成问题，那你就不会有足够的时间去搭建所有那些与你主业垂直的东西。"
+    },
+    {
+      "i": 82,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:52",
+      "en": "The industry itself needs to be adjacent enough to the core market, so that's one thing. The second thing I would look for is domain expertise from the team and the founders. I don't have unique domain expertise, but I had enough to get started and then I was so curious about finance and money in capital markets.",
+      "zh": "这个行业本身还得跟你的核心市场足够邻近，这是第一点。第二点我会看团队和创始人的领域专业知识。我自己没有独特的领域专业知识，但我有足够启动的量，而且我对金融、对资本市场里的钱特别好奇。"
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:09",
+      "en": "I grew up in New York and I was surrounded by people that all they could think about, all they could talk about was high finance and I was fascinated by it and I wanted to learn about it. I assembled a team that was uniquely passionate about it too and so I have over 100 people",
+      "zh": "我在纽约长大，身边围着的都是那些人——他们满脑子想的、嘴里谈的全是高端金融，我被它迷住了，也想去了解它。我还组建了一支对这件事同样极度热情的团队，所以我手下有超过 100 个人，"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:23",
+      "en": "that have spent time with an investment banks or with an investment firms across the world's best institutions and so we can constantly take the models as they're released and harness them for finance and our job is really to catch the change in the models and figure out how to apply it in these institutions.",
+      "zh": "他们在全球最顶尖机构的投行或投资公司里待过。所以我们能持续地把新发布的模型拿来，驾驭它们服务于金融；我们的工作其实就是捕捉模型的变化，然后想清楚怎么把它应用到这些机构里。"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:39",
+      "en": "The final big thing I would look for is a business that's willing to constantly reinvent the core product and constantly willing to slash it to nothing and I think anyone who their delivery method of their product is not something that they can fully cannibalize",
+      "zh": "最后一点我会看的大事是：这家公司愿不愿意不断重塑核心产品，愿不愿意随时把它砍到归零。我觉得任何人，只要他产品的交付方式不是那种他能够彻底自我蚕食（cannibalize）掉的，"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:55",
+      "en": "quickly like a terminal or like a very specific UX or interface is not going to be agile enough to constantly reinvent every six months when there's a step change. Let's an example of that that you've done like a tear down and rebuild. The story that anecdote I'm most inspired by is Max Leuchin who talks about how to firm",
+      "zh": "比如一个终端机，或者某种非常具体的用户体验或界面，那他就不可能足够敏捷，在每次出现阶跃式变化时都每六个月重塑一次。举一个你们自己做过的推倒重建的例子吧。最激励我的那个故事、那个轶事，来自 Max Levchin，他讲到他们公司"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:13",
+      "en": "they rebuild the fundamental ledger technology every year and they rebuild it for a few reasons. One is it's the most interesting engineering problem and so all the engineers want to work on it. So it's a good way to retain talent to teach engineers about the core fundamental business of a firm.",
+      "zh": "每年都会重建底层的账本（ledger）技术，他们重建有几个原因。第一，这是最有意思的工程问题，所以所有工程师都想做。因此这是留住人才的好办法，也能让工程师了解一家公司最核心、最根本的业务。"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:28",
+      "en": "But then number two, it's a good way to make sure that system doesn't ossify and it's constantly improving and so we do that same exact thing for our harness and the core agentic system. We are constantly looking at it realizing we're not even at a local minima.",
+      "zh": "第二，这是确保那个系统不会僵化、并且在不断改进的好办法。所以我们对我们的外壳和核心智能体系统做的是完全一样的事。我们不断地审视它，意识到我们甚至连局部最小值（local minima）都还没到。"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:41",
+      "en": "It would be impossible if we were at a local minima because the models are changing so quickly and we don't redo the whole thing. What's something that the models currently cannot do that if they could would really change the nature of the product? Compaction.",
+      "zh": "如果说我们真到了局部最小值，那是不可能的，因为模型变化太快了——而且我们并不会把整套东西重做一遍。有什么事情是模型现在还做不到、但如果做到了会真正改变产品性质的？压缩（Compaction）。"
+    },
+    {
+      "i": 90,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:55",
+      "en": "So if you have 100 conversations with a single agent, how does it make sure that actually remembering the right things and compacting its memory into an amount of tokens that it can use every time and it has enough coherence and context on who you are and what you care",
+      "zh": "如果你跟同一个智能体进行了 100 次对话，它要怎么确保自己真的记住了对的东西，并把自己的记忆压缩成每次都能用得下的 token 量，同时对你是什么样的人、你在意"
+    },
+    {
+      "i": 91,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:09",
+      "en": "about to make it feel like it's a true person that you're speaking to that learns more and more about you. That's a hard problem and it compounds exponentially when you think about agents not just as a one-to-one. Right now almost all agents are one-to-one.",
+      "zh": "什么保持足够的连贯性和上下文，让它感觉起来真的是在跟一个活人说话、一个越来越了解你的人。这是个难题，而且当你把智能体不只看成一对一的关系时，它会指数级地叠加。现在几乎所有智能体都是一对一的。"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:22",
+      "en": "You use ChachyBT individually, you use Copa individually, you use Gemini individually. As soon as these are actually things that can sort with a lot of colleagues or in a Slack channel with 100 people have to work across an entire company. Now the compaction problem just scaled exponentially because it's having conversations with 100",
+      "zh": "你是一个人用 ChatGPT，一个人用 Copilot，一个人用 Gemini。可一旦这些东西真的能和很多同事协作，或者在一个有 100 个人的 Slack 频道里、需要横跨整家公司工作，那么压缩问题就会指数级放大，因为它要同时和 100"
+    },
+    {
+      "i": 93,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:39",
+      "en": "different people and needs to be able to coordinate across those things. And so being able to take all of that memory, all those interactions and actually lodge it into the mental model or brain of that agent so that it can be persistent so that it can actually maintain context over the course of a bunch of interactions.",
+      "zh": "个不同的人对话，还得能在这些事情之间做协调。所以要能把所有这些记忆、所有这些交互，真正塞进那个智能体的心智模型或大脑里，让它具备持久性，让它真的能在一连串交互过程中保持上下文。"
+    },
+    {
+      "i": 94,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:54",
+      "en": "That's something that the model is not great at today. What do you think the major kinds of AI software businesses there are? So we've got companies like a cognition or a cursor or something that can grow unbelievably quickly and I'm especially curious for you to compare this like the old classification system for software companies.",
+      "zh": "这是今天的模型还做得不太好的地方。你觉得 AI 软件生意主要有哪几种类型？我们有 Cognition、Cursor 这类能以难以置信的速度增长的公司。我特别想听你把它跟软件公司那套旧的分类体系做个对比。"
+    },
+    {
+      "i": 95,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:10",
+      "en": "I'm curious how people buy Rogo, what kind of category you would put it in. Is it usage-based? Is it seat-based? Is it something else? Like, talk us through how people want to buy this stuff and what the emerging models are for AI software business. We are the classic enterprise software business.",
+      "zh": "我很好奇人们是怎么购买 Rogo 的，你会把它归到哪一类。是按用量付费（usage-based）？按席位付费（seat-based）？还是别的什么？给我们讲讲人们想怎么买这类东西，以及 AI 软件生意正在浮现的模式有哪些。我们就是经典的企业软件生意。"
+    },
+    {
+      "i": 96,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:25",
+      "en": "We price per seat right now because our buyers are used to pricing per seat. They think of us when it's similar category to Bloomberg, to FACSET, to Capital IQ, to pitch book. And so we have to build a very human business. Every time you sign a deal, it requires an AE and a solutions architect of the sales",
+      "zh": "我们现在按席位定价，因为我们的买家习惯了按席位定价。他们把我们看成跟 Bloomberg、FactSet、Capital IQ、PitchBook 类似的品类。所以我们必须做一门非常「靠人」的生意。每签一单，都需要一名 AE（客户执行）和一名解决方案架构师或销售"
+    },
+    {
+      "i": 97,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:44",
+      "en": "engineer going in and shaking a lot of hands, explaining how it works, explaining how to integrate it. You can't sign one deal where the usage just rises 100 fold. I look at how hard it was for anthropic to sell to us, very easy and the amount that",
+      "zh": "工程师进场，握一大堆手，解释它怎么运作、怎么做集成。你不可能签下一单就让用量直接涨 100 倍。我看看 Anthropic 当初要卖给我们有多难——其实非常容易，而且"
+    },
+    {
+      "i": 98,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:58",
+      "en": "we pay them has risen exponentially without a human in the loop because it's a token consumption model. The industries where riding the co-tales of token consumption isn't going to work for enterprise sales. And we're one of those. And so it's actually pretty interesting because we have to build a go-to-market machine",
+      "zh": "我们付给他们的钱已经指数级上涨了，中间完全没有人在环节里，因为那是 token 消费模式。有些行业里，靠搭 token 消费的顺风车对企业销售是行不通的，我们就是其中之一。所以这其实挺有意思，因为我们必须打造一台市场进入（go-to-market）机器，"
+    },
+    {
+      "i": 99,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:13",
+      "en": "five times faster than most enterprise sales organizations ever have to build. And so I do think there's the category that's just typical enterprise sales, but using AI models as a tailwind to build 100 times better products. And then there are the token brokers, the token consumption businesses, where you're selling",
+      "zh": "速度要比大多数企业销售组织曾经需要建的快五倍。所以我确实认为存在一类生意，就是典型的企业销售，但把 AI 模型当作顺风，去做出好 100 倍的产品。然后还有 token 经纪商、token 消费型生意，你在"
+    },
+    {
+      "i": 100,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:29",
+      "en": "in the parts of enterprise where they're used to buying usage-based tools, cursor, factory, cloud code, and others. And so you can go much further commercially with fewer people. What's your prediction for how or if that will change in finance? I think that every business needs to go through two different pricing revolutions.",
+      "zh": "企业里那些习惯购买按用量付费工具的部分销售，比如 Cursor、Factory、Claude Code 等等。所以你能用更少的人在商业上走得更远。你预测这在金融行业会怎么变、或者会不会变？我觉得每家公司都需要经历两场不同的定价革命。"
+    },
+    {
+      "i": 101,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:47",
+      "en": "You need to move to some sort of usage-based and then you need to move to some sort of outcome-based. For me, if I can figure out a way to skip the token-based, skip the usage-based, simplify it for my users and just wait until I can say, hey Patrick, what if I just charge you for every good investment idea I give you?",
+      "zh": "你需要先转向某种按用量付费，然后再转向某种按结果付费（outcome-based）。对我来说，如果我能想办法跳过按 token 付费、跳过按用量付费，为用户简化这件事，然后就一直等到我能说：嘿 Patrick，如果我直接按我给你的每一个好的投资想法收费呢？"
+    },
+    {
+      "i": 102,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:02",
+      "en": "Or what if I charge you for the quarterly report you send to LPs that I can do perfectly? Or what if I charge you for every sim that you create as a banker? I would much rather get there than have to figure out some random way of trying to assign dollars per token.",
+      "zh": "或者如果我按你发给 LP 的那份季度报告收费呢？那份报告我能做得完美无缺。或者如果我按你作为银行家做出的每一份 CIM 收费呢？我宁愿走到那一步，也不愿去琢磨某种随便的方式，试图给每个 token 定个美元价。"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:16",
+      "en": "That is something that we're not going to quite agree on because you're going to spend $100,000 on tokens and say, well, did I get $100,000 of value and I don't really know. But you know what the value is to you of a good investment idea because you can actually see how much money did I earn.",
+      "zh": "那种东西我们是不太可能达成一致的，因为你会在 token 上花掉 100,000 美元，然后说：嗯，我是不是得到了 100,000 美元的价值？我其实不知道。但你知道一个好的投资想法对你来说价值几何，因为你真的能看到自己赚了多少钱。"
+    },
+    {
+      "i": 104,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:28",
+      "en": "Or you know what the value to you is if you can produce a sim if you're a bank because you know what you charge these firms to actually sell the business. Presumably you can't change your seat price on the fly dynamically, at least with the same customer.",
+      "zh": "或者，如果你是一家银行，你知道能产出一份 CIM 对你来说价值多少，因为你清楚你向这些公司收多少钱来真正卖出这项业务。想必你没法动态地随时更改席位价格，至少对同一个客户不行。"
+    },
+    {
+      "i": 105,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:40",
+      "en": "So how do you deal with the problem of like, in some ways, misalignment with the customer for your business where if you do a great job and they use the thing way more, which costs you a lot of money, they become a worse customer. The reality is, is we are 1% of the way into our product roadmap, 99% of the innovation",
+      "zh": "那你怎么处理这个问题：某种意义上你的生意和客户之间存在错位——如果你干得很出色，他们就用得多得多，而这让你花掉很多钱，他们反而变成了更差的客户。现实是，我们在自己的产品路线图上才走了 1%，针对资本市场的创新有 99%"
+    },
+    {
+      "i": 106,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:56",
+      "en": "for capital markets is in front of us. And so what matters is that we're a good partner, we're a good steward of their AI strategy and they want to work with us in the future. It's so interesting to think about the shape of this in the future. But you said you're 1% penetrated into the roadmap.",
+      "zh": "还在我们前面。所以重要的是：我们是一个好伙伴，是他们 AI 战略的好管家，他们未来还愿意和我们合作。想想这件事未来的形态非常有意思。但你说你们在路线图上只渗透了 1%。"
+    },
+    {
+      "i": 107,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:10",
+      "en": "Give us a sense of where you think this is all going from your product perspective, not industry wide. If you have that much of the roadmap ahead of you still describe that to us. Think about the percentage of all capital markets, workflows, investment workflows, investment",
+      "zh": "从你们产品的角度、而不是整个行业的角度，给我们讲讲你觉得这一切会走向哪里。如果还有那么多路线图在你前面，那就给我们描述一下。想想所有资本市场工作流、投资工作流、投资"
+    },
+    {
+      "i": 108,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:24",
+      "en": "banking, jobs that are still completely human rate limited and done by human intermediaries. It's kind of similar to other parts of financial services where 15 years ago, 20 years ago, every mortgage that someone got, you went in, you spoke to a banker at a local branch, it felt like a very human decision.",
+      "zh": "银行业务岗位中，还有多大比例完全是被人的速度所限制、由人类中介来完成的。这跟金融服务的其他部分有点像：15 年前、20 年前，每一笔有人拿到的房贷，你都得走进去，跟当地网点的银行家谈，感觉这是个非常「人」的决定。"
+    },
+    {
+      "i": 109,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:44",
+      "en": "I'm buying a house, I'm taking out a loan, this is important, I need to speak to someone. No one ever thought that you wouldn't want a human in the loop for that. Now 40 to 50% of mortgages are just delivered online by platforms like Rocket Mortgage. I think there's going to be a huge amount of innovation in how companies transact, how",
+      "zh": "我在买房，我在贷款，这很重要，我得跟人说说话。从来没人会认为你在这件事上不想要一个人在环节里。现在 40% 到 50% 的房贷就是由 Rocket Mortgage 这样的平台在线上直接完成的。我觉得在公司如何交易、如何"
+    },
+    {
+      "i": 110,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:01",
+      "en": "companies raise capital, how companies raise debt. I think it'll be easier than it's ever been in 10 or 20 years for someone who's a business owner or someone who works at a company to go online and click a button and try to raise capital the way that someone can go onto Robinhood and click a button by an equity.",
+      "zh": "融资、如何举债这些方面会有大量创新。我认为，对一位企业主或在公司工作的人来说，未来 10 年或 20 年里，上网点一下按钮去试着融资，会变得前所未有地容易——就像有人能上 Robinhood 点一下按钮买一只股票那样。"
+    },
+    {
+      "i": 111,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:17",
+      "en": "I think it'll take five minutes for KKR to figure out can I sell this portfolio company to another sponsor, not five months? I think you're going to be able to price assets in an order of magnitude less time and as a result markets are going to be more transparent, more liquid, more efficient and there's going",
+      "zh": "我觉得 KKR 判断「我能不能把这家被投公司卖给另一家私募机构」会只花五分钟，而不是五个月。我觉得你将能在少一个数量级的时间里给资产定价，结果就是市场会变得更透明、更有流动性、更有效率，而且"
+    },
+    {
+      "i": 112,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:33",
+      "en": "to be a whole bunch more activity. I'm going to focus on the specific future of automated risk pricing for lack of a better simple term. We're three years from now and everything you just said is true where I can raise single the millions of dollars of better equity kind of like filling out an online form and",
+      "zh": "会多出一大堆活动。我要聚焦到一个具体的未来——用一个不太准确但简单的说法，就是「自动化风险定价」。假设三年之后，你刚才说的一切都成真了，我能像填一份在线表格那样融到几百万美元的股权，而"
+    },
+    {
+      "i": 113,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:51",
+      "en": "the thing can just price the risk for me and give me an offer. It's like open door for like every year or something. What do you need to build that you don't already have to enable that sort of capital market future? It's actually a very similar strategy to Bloomberg strategy.",
+      "zh": "这个东西就能直接为我定价风险、给我一份报价。就像 Opendoor 之于每一个……之类的。要实现那种资本市场的未来，你还需要建什么你现在没有的东西？其实这跟 Bloomberg 的战略非常相似。"
+    },
+    {
+      "i": 114,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:04",
+      "en": "Bloomberg strategy was I'm going to omit a lot of details here, but offer a little bit of data again in the door, build all the analytics and workflows on top that someone would need and then provide the exchange and the communication platform where you can actually",
+      "zh": "Bloomberg 的战略是——我这里会省略很多细节——先提供一点点数据作为敲门砖，在上面搭建一个人所需的所有分析和工作流，然后提供那个交易所和沟通平台，让你真的能"
+    },
+    {
+      "i": 115,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:17",
+      "en": "transact in a bunch of asset classes that before it was pretty opaque Bloomberg messenger. For us, it's use a little bit of AI to get in the door, build out the full workflows, go from co-pilot chatbot to full autopilot tool so I can make sure that I am 100% accurate",
+      "zh": "在一堆以前相当不透明的资产类别里做交易，也就是 Bloomberg Messenger。对我们来说，就是用一点 AI 敲开门，搭建完整的工作流，从副驾（co-pilot）聊天机器人走到全自动驾驶（autopilot）工具，这样我就能确保我在"
+    },
+    {
+      "i": 116,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:31",
+      "en": "on your IC memo or on the DVQs that you're doing and then provide the communication channel between counter parties so that if I have agents that can autopilot do the work, I can actually transact for you. And the difference between what I need to build in Bloomberg messenger is I don't need",
+      "zh": "你的 IC 备忘录、或你在做的 DDQ 上做到 100% 准确，然后再提供交易对手之间的沟通渠道。这样一来，如果我有能全自动干活的智能体，我就真的能替你做交易。而我要建的东西跟 Bloomberg Messenger 之间的区别在于，我不需要"
+    },
+    {
+      "i": 117,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:44",
+      "en": "to build the communication channel for humans to transact. I need to build the communication channel for the agents to transact across these businesses across these investment firms. And so if you think about what is the actual infrastructure that needs to get built, I mean,",
+      "zh": "为人类做交易搭建沟通渠道。我需要搭建的是让智能体在这些公司、这些投资机构之间做交易的沟通渠道。所以如果你去想真正需要建起来的基础设施是什么，我是说，"
+    },
+    {
+      "i": 118,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:57",
+      "en": "think about what is the system that would allow a large private equity firm to feel comfortable having an agent negotiate a deal on its behalf. So I'm going to respond with all the third party consultants in the transaction, the people doing the queue of the legal advisors and so on and then actually run an auction process",
+      "zh": "想想那套能让一家大型私募股权公司放心地让一个智能体代表自己去谈交易的系统是什么样的。也就是说，它要去回应交易里所有的第三方顾问、那些做尽调的人、法律顾问等等，然后真的去跑一个拍卖流程，"
+    },
+    {
+      "i": 119,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:14",
+      "en": "where you have a bunch of sponsors providing bits. There's a huge amount of software to be built out. And I think sometimes we talk about that as looking like an exchange for a lot of these asset classes that are not standardized. Tell us a little bit about the customer base today, like how much of it is giant banks",
+      "zh": "让一堆私募机构来提交报价。这里面有海量的软件需要被搭建出来。我觉得有时候我们会把它描述成：对很多这类没有标准化的资产类别来说，它看起来像一个交易所。给我们讲讲今天的客户基础，比如其中有多大比例是巨型银行，"
+    },
+    {
+      "i": 120,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:28",
+      "en": "versus investing firms. It's mostly large banks and that's very simply because that was my background bread I worked as an investment banker for just a handful of years during buy side M&A coverage, which was super interesting. And so we started targeting the banks pretty early on for a few simple reasons.",
+      "zh": "有多大比例是投资机构？主要是大型银行，原因很简单，那就是我的背景。我做过几年投资银行家，负责买方并购（M&A）的客户覆盖，那段经历非常有意思。所以我很早就开始把银行作为目标客户，原因有几个简单的点。"
+    },
+    {
+      "i": 121,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:46",
+      "en": "One is the investment banks are kind of the distribution channel for the rest of finance. A lot of the folks who then end up as great investors started in their first two years as an analyst at Goldman and the TMT program or something of that nature. Two, they have the most seats by far.",
+      "zh": "第一，投行在某种程度上是整个金融业其余部分的分销渠道。很多后来成为出色投资人的人，头两年都是在 Goldman 的 TMT 组或者类似的地方当分析师起步的。第二，他们的席位数遥遥领先。"
+    },
+    {
+      "i": 122,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:00",
+      "en": "And so if you can land a bank like Bank of America, you can actually get in the hands of far, far, far more people than if you land the 10 best single portfolio manager, public equities investors who each only have 10 investors. If I think about a bank America or something, everyone's kind of wondering how deep into",
+      "zh": "所以如果你能拿下一家像 Bank of America 这样的银行，你实际能触达的人会比拿下 10 位最顶尖的单一基金经理、公开股票投资人多得多得多——他们每个人手下只有 10 个投资人。如果我想像 Bank of America 这种，大家多少都在好奇，企业使用 AI"
+    },
+    {
+      "i": 123,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "32:17",
+      "en": "the adoption curve are we for enterprises using AI? You have a bias sample because your customers are using Robo and they're using it a lot. But give us a sense of where you think we are. It seems really hard to pin down a good answer. I would say the majority of firms are seeing a huge amount of individual productivity and",
+      "zh": "的采纳曲线已经走到多深了？你手上是一个有偏的样本，因为你的客户在用 Rogo，而且用得很多。但还是给我们讲讲你觉得我们处在什么位置。这个问题似乎很难给出一个确切答案。我会说，大多数公司都看到了大量的个人生产力提升，"
+    },
+    {
+      "i": 124,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:35",
+      "en": "they're trying to figure out how do we parlay that individual productivity into firm productivity that we can measure. Speak to any individual banker at a bank we're deployed with. They're like, life's great. Oh, they're like, I'm 100 times more efficient than I used to be, right?",
+      "zh": "而他们正在琢磨：我们怎么把这种个人生产力转化成可衡量的公司生产力。你去跟我们已部署的银行里任何一位银行家聊，他们都会说：太棒了。哦，他们会说：我的效率是以前的 100 倍，对吧？"
+    },
+    {
+      "i": 125,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:48",
+      "en": "You'll speak to an MD who will say, Gabe, I sent five pages to a client that before I would have had to go back and forth with an analyst on over three days to create and I made it in 10 minutes myself. And these are bankers who haven't done any sort of analysis in 25 years.",
+      "zh": "你会跟一位 MD 聊，他会说：Gabe，我给客户发了五页东西，以前我得跟一位分析师来回折腾三天才能做出来，而我自己 10 分钟就做完了。而这些银行家已经 25 年没做过任何形式的分析了。"
+    },
+    {
+      "i": 126,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:03",
+      "en": "They haven't actually opened an Excel file in 20 years and they're able to do it themselves. The problem is, where is that flowing through? Are you winning more deals? Are you actually transacting more? Are you servicing a part of the market that you haven't seen?",
+      "zh": "他们其实 20 年没打开过 Excel 文件了，而现在他们能自己搞定。问题在于，这些效率流向哪里了？你赢下更多单子了吗？你真的做了更多交易吗？你在服务你以前没覆盖到的市场部分吗？"
+    },
+    {
+      "i": 127,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:17",
+      "en": "And this is where it becomes not just an individual productivity to a problem, but a firm strategy problem. What's your plan? Do you want to use this thing to cut costs? Do you want to use this thing to enter parts of the market that before didn't make sense to serve?",
+      "zh": "而这就是它不再只是个人生产力问题、而变成公司战略问题的地方。你的计划是什么？你想用这东西来削减成本吗？你想用这东西去进入那些以前不值得服务的市场部分吗？"
+    },
+    {
+      "i": 128,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:29",
+      "en": "You can look at a bank like JP Morgan, JP Morgan just announced that they're going to try and do a lot more M&A work for SMBs for parts of the market that before they didn't think it made sense to go out and serve because the deal fees were probably too small and so you needed too many people to staff them.",
+      "zh": "你可以看看像 JP Morgan 这样的银行。JP Morgan 刚刚宣布，他们要试着为中小企业（SMB）做更多的并购业务，服务那些他们以前觉得不值得去覆盖的市场部分，因为交易费用可能太小，所以你需要太多人手来配置。"
+    },
+    {
+      "i": 129,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:43",
+      "en": "Well, now if you have a banker that can be a deal team of one, well, maybe you can enter parts of the market that before just made no sense. So in some sense, the bottleneck at some point will be the creativity of the customer. You can provision unlimited capability and you're soon going to be just relying on them figuring out the answer.",
+      "zh": "嗯，现在如果你有一位银行家能一个人就是一整个交易团队，那么也许你就能进入那些以前完全没意义的市场部分。所以某种意义上，瓶颈到某个时点就会变成客户的创造力。你可以提供无限的能力，而你很快就会只能指望他们自己想出答案。"
+    },
+    {
+      "i": 130,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:02",
+      "en": "It's them figuring out what they want to do, right? If you had a hundred great investors start here tomorrow working for you, how would you channel that productivity? It would take you a while to figure out what's the structure? Do they all work on different things? How much money do I give each of them? What do we attack?",
+      "zh": "是他们搞清楚自己想做什么，对吧？如果有一百位伟大的投资人明天就来你这儿为你工作，你会怎么疏导这份生产力？你得花一阵子才能想清楚结构是什么。他们各自做不同的事吗？我给每个人多少钱？我们进攻什么？"
+    },
+    {
+      "i": 131,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:16",
+      "en": "Two years ago, the most obvious question in this would have been about accuracy and people to use the word hallucinations, which seems to have dropped out of the conversation. If the camera last time someone said hallucinations to me, or could you teach us about that problem,",
+      "zh": "两年前，这方面最明显的问题会是准确性，而且人们会用「幻觉」（hallucinations）这个词，而这个词似乎已经从对话里消失了。感觉已经很久没有人跟我说「幻觉」这个词了。你能给我们讲讲这个问题吗——"
+    },
+    {
+      "i": 132,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:30",
+      "en": "ensuring accuracy where accuracy matters a lot to the decimal, what's the nature of that these days? It's still super important. I think it's actually more important to be auditable than it is to be accurate and obviously those two things are conflated, but what's really important is that I give you an answer, you know how to use it.",
+      "zh": "在准确性重要到小数点的地方确保准确，如今这个问题的性质是什么？它依然超级重要。我觉得其实「可审计」比「准确」更重要，显然这两件事是纠缠在一起的，但真正重要的是：我给你一个答案，你知道该怎么用它。"
+    },
+    {
+      "i": 133,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:49",
+      "en": "And if it's not accurate and you don't know how to check it and it's hard to see where it came from, you can't use it at all whether it's accurate or not because you don't trust it. If it's accurate most of the time, but even when it's not, it's very easy to see the assumptions that went in where the data was pulled from.",
+      "zh": "如果它不准确，而你不知道怎么去核查它，也很难看出它从哪来的，那不管它准不准你都根本没法用，因为你不信任它。如果它大多数时候准确，但即便不准确的时候，你也能很容易看到用了哪些假设、数据是从哪里拉来的，"
+    },
+    {
+      "i": 134,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:04",
+      "en": "It's still actionable and it still saves you time. And then increasingly, as these things go from co-pilot tools that you're just using for information retrieval to autopilots where you're trusting them, not just to gather them information, but to execute on it, to have agency and actually make an investment",
+      "zh": "那它依然是可执行的，依然能帮你省时间。然后越来越明显的是，当这些东西从你只用来做信息检索的副驾工具，变成你信任它、不只是让它去收集信息、还让它去执行、让它拥有能动性并真正做出投资"
+    },
+    {
+      "i": 135,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:18",
+      "en": "decision or send an email, you need to have the full confidence that if you were to go back in and see why it made a decision, you would be able to understand why because you're going to need to debug it. And the same way that there's going to be individual investors that make horrible decisions",
+      "zh": "决策或者发一封邮件的自动驾驶工具时，你必须完全确信：如果你回头去查它为什么做了某个决定，你是能看懂的，因为你会需要去调试它。就像总会有一些个人投资人做出糟糕透顶的决定，"
+    },
+    {
+      "i": 136,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:31",
+      "en": "and you need to go in and see what went wrong, was there an incorrect data input to someone to lie to them? What was going on? You're going to need to do the same thing with agents and then especially in parts of capital markets that have regulators that look at these things and need to make sure there's no foul play.",
+      "zh": "你得进去看到底哪儿出了问题，是不是有错误的数据输入，是不是有人骗了它？到底发生了什么？对智能体你也得做同样的事。尤其是在资本市场里那些有监管机构盯着这些东西、需要确保没有违规操作的领域。"
+    },
+    {
+      "i": 137,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:45",
+      "en": "If you can't explain why you made a decision and the data went in, that's not going to fly. You were talking before about how you have to sell like a normal enterprise sales organization would. You have to grow or can grow many multiples faster than the fastest growing enterprise SaaS companies of the last era.",
+      "zh": "如果你解释不了自己为什么做了某个决定、以及输入了哪些数据，那是行不通的。你之前谈到你们必须像一家正常的企业销售组织那样去卖东西。你们的增长速度必须、或者说能够比上一个时代增长最快的企业 SaaS 公司快很多倍。"
+    },
+    {
+      "i": 138,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:02",
+      "en": "How do you solve that problem? Like you're really limited by the speed of humans to some degree in enterprise sales. How do you hire enough people fast enough? How do you think about being able to grow at the right rate when you don't have the anthropic cognition, API usage growth? It's so easy for them to grow 10X.",
+      "zh": "你怎么解决这个问题？毕竟在企业销售里，你在某种程度上真的受限于人的速度。你怎么足够快地招到足够多的人？当你没有 Anthropic、Cognition 那种 API 用量增长时，你怎么思考以合适的速度增长？对他们来说增长 10 倍太容易了。"
+    },
+    {
+      "i": 139,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:20",
+      "en": "It's much harder for you. How do you solve that? The core problem we need to solve is how fast can you make a human being productive as a half person, sales person, but anyone else as a marketer, as an SDR, as a post sales person, how quickly can they understand our business and help push us forward and push",
+      "zh": "对你来说就难得多。你怎么解决？我们需要解决的核心问题是：你能多快让一个人变得有生产力——不管是销售人员，还是市场人员、SDR（销售开发代表）、售后人员，他们能多快理解我们的业务、帮我们向前推进、也帮"
+    },
+    {
+      "i": 140,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:37",
+      "en": "customers forward and help our end users and so enablement and training people and constantly retraining people is the fundamental problem that we and I assume other fast growing enterprise startups have to deal with. So do you use AI to build tools? Oh, the internal tools we have are kind of magical.",
+      "zh": "客户向前推进、帮到我们的终端用户。所以「赋能」、培训人、并不断再培训人，就是我们——我猜也是其他快速增长的企业级创业公司——必须应对的根本问题。那你们会用 AI 来做工具吗？哦，我们有的内部工具挺神奇的。"
+    },
+    {
+      "i": 141,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:54",
+      "en": "First off, every internal conversation that happens at Rogo is recorded. When anyone starts, we say, hey, just FYI Patrick, you're always being recorded. It's always being filtered into the company brain. This is not in a kind of big brother situation.",
+      "zh": "首先，Rogo 内部发生的每一场对话都会被录下来。任何人入职时我们都会说：嘿，跟你说一声 Patrick，你随时都在被录音，这些内容一直在被汇入公司大脑。这不是一种「老大哥」式的做法。"
+    },
+    {
+      "i": 142,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:09",
+      "en": "It's just everyone you're going to speak to is going to have granola or some meeting transcription running because they need to use it and they need to have excellent recall and they need to compound the knowledge that they have. And as a result, we just have this huge reservoir of information.",
+      "zh": "只是因为你要交谈的每一个人都会开着 Granola 或者某种会议转写工具，因为他们需要用，他们需要出色的回忆能力，他们需要让自己拥有的知识复利增长。结果就是，我们有了这么一个巨大的信息水库。"
+    },
+    {
+      "i": 143,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:22",
+      "en": "And then we have all of these tools that people can use on top to say, oh, you know what, we're deploying with this sort of public equities firm in this sort of market. Have we ever served this kind of data before or their use cases that might be helpful?",
+      "zh": "然后我们还有一堆工具，人们可以在上面使用，比如说：哦，你知道吗，我们正在一家这样的公开股票公司、在这样的市场里部署。我们以前服务过这类数据吗？或者有没有可能有帮助的用例？"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:32",
+      "en": "And you can pull in the conversation that appear of your have three weeks ago and you'd never even met that person because they're stationed in APAC. Being able to sponge all that information in and then get it out to people when they need it is the core problem of enablement.",
+      "zh": "然后你能把某位同事三周前的一段对话拉出来，而你甚至从没跟那个人见过面，因为他常驻亚太（APAC）。能把所有这些信息吸收进来，然后在人们需要的时候把它交出去，这就是赋能的核心问题。"
+    },
+    {
+      "i": 145,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:44",
+      "en": "So maybe describe the internal brain is how it all is Shrek for some reason because my engineers thought it would be hilarious to call it Shrek. There's a dashboard where you can see the swamp of everything that people are working on at any event time, but it's connected to all of our different systems.",
+      "zh": "那也许可以描述一下这个内部大脑，它是怎么……它叫 Shrek，原因不明，因为我的工程师们觉得把它叫 Shrek 会很好笑。有一个仪表盘，你能看到大家在任何时点正在忙的所有事情的「沼泽」，但它连接着我们所有不同的系统。"
+    },
+    {
+      "i": 146,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:00",
+      "en": "It is very prescriptive about what it knows our company goals are. What are our values? What are the things we wanted to deliver to clients? What are our north star metrics? And so it can shape every answer and deliverable that way. And it's both proactive and reactive.",
+      "zh": "它非常明确地知道我们的公司目标是什么、我们的价值观是什么、我们想交付给客户的东西是什么、我们的北极星指标（north star metrics）是什么。所以它能按这个方式去塑造每一个回答和每一份交付物。而且它既是主动的，也是被动的。"
+    },
+    {
+      "i": 147,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:14",
+      "en": "Some can go in and say, I'm trying to get up to speed on how I should talk about model routing and how I should think about the value prop there for a very large institution and what the savings will be. And it can pull out all that information for you. But it can also say, Hey, Patrick, I see on your calendar on Thursday, you're meeting",
+      "zh": "有人可以进去说：我想快速搞清楚我该怎么谈模型路由，对一家非常大的机构我该怎么思考它的价值主张、能省下多少钱。它就能把所有这些信息给你拉出来。但它也可以说：嘿 Patrick，我看到你日历上周四要跟"
+    },
+    {
+      "i": 148,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:33",
+      "en": "with this sort of private credit firm. Here's all the information you should know, all of the use cases that will resonate. And then all of the types of ROI metrics that firms we've worked with in the past would want to hear. So what's the sales pitch to talent?",
+      "zh": "一家这样的私募信贷公司见面。这是你应该知道的所有信息，所有会引起共鸣的用例，以及我们过去合作过的那些公司会想听到的各类投资回报率（ROI）指标。那么你对人才的销售说辞是什么？"
+    },
+    {
+      "i": 149,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:47",
+      "en": "Let's say there's somebody that, if you landed them tomorrow, would be transformative because they're so high quality or well known or whatever. What is the pitch to them to come work at Rogo versus go somewhere else that's exciting right now? Always depends on the person's motivation. So it's hard to give a generic pitch.",
+      "zh": "假设有这么一个人，如果你明天能把他招进来，那会是变革性的，因为他素质极高或者名气极大，或者别的什么原因。你会怎么跟他说，让他来 Rogo 工作，而不是去现在其他令人兴奋的地方？这永远取决于这个人的动机，所以很难给出一个通用的说辞。"
+    },
+    {
+      "i": 150,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:04",
+      "en": "But my pitch for Rogo today for talent is AI is going to completely transform the world. The place it is going to be the most interesting is applied AI because that's where AI intersects with humanity. And so the companies that dictate how AI intersects with humans and touches humans are going",
+      "zh": "但我今天对人才讲的 Rogo 说辞是：AI 会彻底改变世界。而它最有意思的地方是应用型 AI，因为那是 AI 与人类交汇的地方。所以那些决定 AI 如何与人类交汇、如何触及人类的公司，将会"
+    },
+    {
+      "i": 151,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:20",
+      "en": "to do the most interesting creative engineering and product work in the world. Finance is a domain that is the catalyst for all human progress and innovation and capital allocation is upstream of the financing of every company, every idea, every economy. And so if you can make that more efficient, you can supercharge the world.",
+      "zh": "做出世界上最有趣的创造性工程和产品工作。金融是催化所有人类进步和创新的领域，而资本配置处在每一家公司、每一个想法、每一个经济体融资的上游。所以如果你能让它更高效，你就能给全世界加上涡轮增压。"
+    },
+    {
+      "i": 152,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:40",
+      "en": "To where the category leading player who is the best shot on gold and not just be the $100 billion business to do it, but the $500 billion business that completely transforms capital markets. And there's such a depth and a complexity and an amount of interesting problems that's so exciting.",
+      "zh": "把这个品类里那个领跑者、那个最有希望射门得分的选手做到位，不只是做成一家 1,000 亿美元的公司，而是做成一家 5,000 亿美元的、彻底改变资本市场的公司。这里有如此之深的深度、如此之高的复杂度、如此之多的有趣问题，非常令人兴奋。"
+    },
+    {
+      "i": 153,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "39:54",
+      "en": "And we have a killer group of people that is super smart, hungry, curious and low ego that's going to do it. The fucking pitch. But I've got to invest to say more about this capital markets piece, historically as markets get more efficient and liquid, their positive impact, in my opinion, grows a lot.",
+      "zh": "而且我们有一群极棒的人，超级聪明、饥渴、好奇、自我意识很低，他们会把这件事做成。这说辞真他妈有说服力。但我必须再多问一点资本市场这一块：从历史上看，随着市场变得更有效率、更有流动性，它们的正面影响，在我看来，会大幅增长。"
+    },
+    {
+      "i": 154,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:13",
+      "en": "You can chart this through market history, which isn't that long, three, 400 years of like proper markets. What do you think is possible? Where might this be going and why do you believe that creating more or less friction, I guess, in capital markets can be so powerful?",
+      "zh": "你可以从市场历史里画出这条线，而这段历史并不长，真正算得上成熟市场也就三四百年。你觉得什么是可能的？这可能会走向哪里？以及你为什么相信，在资本市场里制造更多或更少的摩擦能如此有力量？"
+    },
+    {
+      "i": 155,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:30",
+      "en": "You're always at risk of sounding like the billionaire private equity guy saying the private equity is good for the world when you talk about how finance is good for the world. But I like to think about the origins of high finance. And when you think about a business like JP Morgan, some of the origins are J Peer",
+      "zh": "当你谈论金融对世界有多好的时候，你总会有种风险，听起来像个亿万富翁私募股权佬在说私募股权对世界有好处。但我喜欢去想高端金融的起源。当你想到像 JP Morgan 这样的公司，它的部分起源就是 J. Pierpont"
+    },
+    {
+      "i": 156,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:46",
+      "en": "Pot Morgan helping connect European investors with the entrepreneurs in an emerging market, the United States to finance railroads and the infrastructure build out and everything that allowed the US to be a juggernaut economy. And that happened because there were intermediaries who helped connect folks who were risk takers",
+      "zh": "Morgan 帮着把欧洲投资人和一个新兴市场——也就是美国——的企业家连接起来，为铁路和基础设施建设融资，以及所有让美国成为一个经济巨擘的东西。那之所以发生，是因为有一批中介，帮助把那些愿意承担风险的"
+    },
+    {
+      "i": 157,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:05",
+      "en": "and capital allocators with the folks who were entrepreneurial and wanted to innovate. And that was something that had a profoundly great effect on the world. And now think about all the parts of the economy, all the parts of the US domestically, but also internationally that can't happen to capital markets.",
+      "zh": "人和资本配置者，跟那些有企业家精神、想要创新的人连接起来。那件事对世界产生了极其深远的正面影响。现在再想想经济中所有那些部分——美国国内的所有部分，也包括国际上——那些资本市场触及不到的部分。"
+    },
+    {
+      "i": 158,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:22",
+      "en": "Every emerging nation where you would struggle to raise capital, to finance your idea, to raise debt. And then the 300,000 American businesses that couldn't even tell you what Goldman Sachs does. And JP Morgan doesn't have the time to go out and work with them because the business is too small.",
+      "zh": "每一个新兴市场国家，在那里你很难融到资本、很难为你的想法融资、很难借到债。然后还有那 300,000 家美国企业，它们甚至说不清 Goldman Sachs 是干什么的。而 JP Morgan 没有时间出去跟它们合作，因为这些生意太小了。"
+    },
+    {
+      "i": 159,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:38",
+      "en": "If you're able to speed up the rate at which entrepreneurs and company founders and individuals can tap into capital markets, you can accelerate all innovation. What are you learning from your peers that are building companies kind of shaped like yours but in other categories?",
+      "zh": "如果你能加快企业家、公司创始人和个人接入资本市场的速度，你就能加速所有的创新。你从那些和你形状类似、但在其他品类里创业的同辈身上学到了什么？"
+    },
+    {
+      "i": 160,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:55",
+      "en": "I am learning how much aggression it takes to grow this quickly. I am learning how much chewing glass it is on a day-to-day basis and how much conviction you need to have in the long-term tab and SAM to make sure that you don't fuss over all the things that are going completely wrong every single day.",
+      "zh": "我在学，要以这么快的速度增长需要多大的进攻性。我在学，这在日常生活中有多少是在嚼玻璃，以及你需要对长期 TAM 和 SAM（可服务市场）有多强的信念，才能确保你不去为每一天都在彻底出错的那些事情纠结。"
+    },
+    {
+      "i": 161,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:15",
+      "en": "And I'll call someone like Winston at Harvey and Winston's ability to just not worry about the hundred flesh wounds that are inflicted on him at any given time and just think about the kind of end-state goal of where he's going to be three years from now and the only two things that matter to get there is pretty amazing.",
+      "zh": "我会提到 Harvey 的 Winston 这样的人，Winston 有能力完全不去担心随时在他身上留下的一百处皮肉伤，只去想那个终局目标——三年后他会站在哪里，以及要走到那里真正重要的只有两件事。这一点相当了不起。"
+    },
+    {
+      "i": 162,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:34",
+      "en": "What is the glass like and what is the aggression like? What does that mean? I worked during COVID so I didn't even get to see what an office looked like. John, my co-founder, and I used to joke that it's a very expensive business school education because we were just doing everything wrong, did not iron, did not fire, did not amend",
+      "zh": "嚼玻璃是什么感觉？进攻性又是什么感觉？那是什么意思？我是在新冠疫情期间开始工作的，所以我甚至没见过办公室长什么样。我的联合创始人 John 和我以前会开玩笑说，这是一份非常昂贵的商学院教育，因为我们什么都做错了：不敢招人、不敢开人、不敢纠正，"
+    },
+    {
+      "i": 163,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:49",
+      "en": "toward it and I managed and not to give feedback and not to set direction and a lot of the people problems that arise with scaling quickly feel like eating glass to me anyway. And so when people quit, when you have retention issues, when you spend six months recruiting in Canada, they don't join, that's chewing glass.",
+      "zh": "我管理的时候不给反馈、不设定方向。而且很多在快速扩张中出现的人的问题，对我来说反正都像在吃玻璃。所以当有人离职、当你有留人问题、当你花六个月在加拿大招人结果人家不来，那就是嚼玻璃。"
+    },
+    {
+      "i": 164,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:07",
+      "en": "When you spend a bunch of time working on a product that gets completely washed over by the next model that comes out and makes you feel like an idiot for spending all that time and capacity on something that was the wrong call, chewing glass, when you get rejected",
+      "zh": "当你花了大量时间做一个产品，结果被下一个发布出来的模型彻底冲垮，让你觉得自己像个白痴，居然把所有时间和产能都花在了一个错误的判断上——嚼玻璃。当你被"
+    },
+    {
+      "i": 165,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:21",
+      "en": "by 40 investors in a row before you're able to raise capital, chewing glass. And my experience of started building is it's like a roller coaster where you have to feel the extreme highs and feel the extreme lows and I'm a super emotional guy and I try not to let the team feel it but I will feel on top of the world at the high and like",
+      "zh": "40 位投资人连续拒绝、然后才融到钱的时候——嚼玻璃。而我创业建设的体验是，它就像一座过山车，你必须感受极高的顶点，也必须感受极低的谷底。我是个情绪非常强烈的人，我尽量不让团队感觉到，但在高点我会觉得自己站在世界之巅，而在低点会觉得"
+    },
+    {
+      "i": 166,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:40",
+      "en": "everything is cataclysmic at the low. And then if I look back at the journey, the lows get lower, the highs get much higher and I look back three months ago at the low, I was dealing with or the high I was dealing with. I was like, I could do that in my sleep now and I think it's just about modulating those",
+      "zh": "一切都是灾难性的。而如果我回头看这段旅程，低点变得更低，高点变得高得多。我回头看三个月前自己面对的那个低点或那个高点，我会想：现在我闭着眼睛都能应付了。我觉得关键在于调节这些"
+    },
+    {
+      "i": 167,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:55",
+      "en": "things and channeling the emotion to push the business forward but not letting it distract you. What about aggression? Like that seems kind of like a trope. You've interviewed Pat Grady. Pat Grady was at our board meeting on Wednesday and we presented what was an extremely aggressive",
+      "zh": "东西，把情绪疏导成推动业务前进的力量，但不让它分散你的注意力。那进攻性呢？那听起来有点像陈词滥调。你采访过 Pat Grady。Pat Grady 周三参加了我们的董事会会议，我们展示了一份极其激进的"
+    },
+    {
+      "i": 168,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:11",
+      "en": "plan for next year in terms of hiring goals, commercial goals, product goals and one of the reasons I love Pat is because he boils everything down into like two bullet points and it's logically infallible and you know, he's just like premise one, premise two, this is the result.",
+      "zh": "明年计划，涵盖招聘目标、商业目标、产品目标。我喜欢 Pat 的原因之一，就是他能把所有事情浓缩成大概两个要点，而且在逻辑上无懈可击。你知道，他就是：前提一、前提二，这是结论。"
+    },
+    {
+      "i": 169,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:27",
+      "en": "He goes, game, well, if everyone in finance is going to make a buying decision on AI in the next 18 months and they are definitely going to buy something no matter what even if you're not there. And the only thing that matters is that you can blitz the market as quickly as possible to make sure that you are there.",
+      "zh": "他说：Gabe，如果金融行业里的每个人都会在接下来 18 个月里做出关于 AI 的采购决定，而且不管你在不在场他们都肯定会买点什么东西，那么唯一重要的事就是你能尽可能快地闪电占领市场，确保你在场。"
+    },
+    {
+      "i": 170,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:43",
+      "en": "Given that, do you think this plan is aggressive enough or no? The answer was no. And the reason it wasn't aggressive enough is because I was being soft. And I think the reality is you need to be so, so, so aggressive and underwrite all that risk and know the game that you're playing.",
+      "zh": "既然如此，你觉得这个计划够激进吗，还是不够？答案是不够。而它不够激进的原因是我太软了。我觉得现实是，你需要非常、非常、非常激进，把所有那些风险都承保下来，并且清楚自己在玩的是什么游戏。"
+    },
+    {
+      "i": 171,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:58",
+      "en": "And my goal as a venture back business is to increase the tails of the distribution. It's fine if it gets 30% more likelihood that I fail. It's the odds that I become a hundred billion dollar company also increased by 20%. But you actually have to be okay with raising both of those tails at the same time.",
+      "zh": "而我作为一家风险投资支持的公司，目标是把分布的两尾都拉长。如果我失败的概率因此提高了 30%，那没关系，只要我成为一家 1,000 亿美元公司的概率也提高了 20%。但你真的必须能接受同时抬高这两条尾巴。"
+    },
+    {
+      "i": 172,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:15",
+      "en": "Your finance team isn't losing money on big mistakes. It's leaking through a thousand tiny decisions nobody's watching. Ramp puts guardrails on spending before it happens. Real-time limits, automatic rules, zero firefighting. Try it at ramp.com slash invest.",
+      "zh": "你的财务团队并不是在大错误上亏钱，而是在一千个没人盯着的小决定上漏钱。Ramp 在支出发生之前就给它装上护栏。实时额度、自动规则、零救火。去 ramp.com/invest 试试。"
+    },
+    {
+      "i": 173,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:32",
+      "en": "Use your business grows, advance the scales with you, automating compliance and giving you a single source of truth for security and risk. Learn more at vanta.com slash invest. Rageline offers one unified platform that automates the way the complexity across portfolio",
+      "zh": "随着你的业务成长，Vanta 与你一同扩展，让合规自动化，并为安全和风险提供单一事实来源。想了解更多请访问 vanta.com/invest。Ridgeline 提供一个统一平台，把跨投资组合"
+    },
+    {
+      "i": 174,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:46",
+      "en": "accounting, reconciliation, reporting, trading, compliance, and more, all at scale. Schedule a demo at ridgeline.ai. Every investment firm is unique and generic AI chatbots don't understand your process. Who is built by finance professionals? It's connected to your data, learns your process, and quickly produces client-ready outputs.",
+      "zh": "会计、对账、报告、交易、合规等等环节的复杂性统统自动化，而且能规模化。去 ridgeline.ai 预约演示。每家投资公司都是独特的，而通用型 AI 聊天机器人并不理解你的流程。Rogo 是由金融专业人士打造的，它连接你的数据、学习你的流程，并快速产出可直接交给客户的成果。"
+    },
+    {
+      "i": 175,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:06",
+      "en": "Check them out at rogo.com slash invest. The best AI and software companies from open AI to cursor to perplexity use work OS to become enterprise-ready overnight, not in months. Visit work OS dot com to skip the unglamorous infrastructure work and focus on your product. What's the most emotional low that you faced?",
+      "zh": "去 rogo.com/invest 看看他们。从 OpenAI 到 Cursor 再到 Perplexity，最好的 AI 和软件公司都在用 WorkOS，一夜之间而不是花几个月就变得具备企业级能力。访问 workos.com，跳过那些不光鲜的基础设施工作，专注于你的产品。你面对过的最低谷、最情绪化的时刻是什么？"
+    },
+    {
+      "i": 176,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:27",
+      "en": "When we were raising our series A. We didn't have any star investors in our cap table yet, but there was a great investor, David Tish, a box group who was an early pre-seed seed investor who introduced me to a bunch of all-time greats for the series. I thought, wow, I've seen what it does to get a blue chip investor in your cap table,",
+      "zh": "是在我们融 A 轮的时候。当时我们的股权结构表（cap table）里还没有任何明星投资人，但有一位很棒的投资人 David Tisch，来自 BoxGroup，他是我们的早期预种子、种子轮投资人，他把我介绍给了一大堆史上最伟大的机构来融这一轮。我心想，哇，我见过把一家蓝筹投资人放进股权结构表能带来什么，"
+    },
+    {
+      "i": 177,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:49",
+      "en": "what does for recruiting talent, becoming more of a black hole for brand and customers and so on. This is finally the opportunity we're going to have to do that. We've been building for two and a half years. David introduced us to 40 investors and I met with everybody. I met with Sequoia, Cliener, Benchmark everybody and 40 people passed.",
+      "zh": "它对招募人才有什么作用，怎么让你在品牌和客户上越来越像一个黑洞，等等。这终于将是我们的机会了。我们已经搭建了两年半。David 把我们介绍给了 40 位投资人，我跟每一个都见了。我见了 Sequoia、Kleiner、Benchmark，全都见了，然后 40 家都 pass 了。"
+    },
+    {
+      "i": 178,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:08",
+      "en": "It wasn't just like, you've got the email with the deck and it's not exciting. It was like, oh, this is interesting. Let me meet Gabe. I kind of like Gabe. Let me spend an hour with him. Gabe, come to IC. Gabe, let's go to dinner. Gabe, come in for the weekend afterwards. You know what? We're going to pass.",
+      "zh": "不是那种「你收到了带 BP 的邮件，觉得不兴奋」。而是：哦，这挺有意思的。让我见见 Gabe。我有点喜欢 Gabe。让我跟他待一个小时。Gabe，来参加我们的投委会（IC）。Gabe，一起去吃个饭。Gabe，之后再来过个周末。你知道吗？我们还是决定 pass。"
+    },
+    {
+      "i": 179,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:22",
+      "en": "It's so personal because at that stage, it is nothing to do with anything, but you know, right? It's like being broken up with by 40 girlfriends who like every time you fell in love and then every time they said, eh, not for you. That was actually thrive too. At the Series A, Thrive spent so much time with me.",
+      "zh": "这非常个人化，因为在那个阶段，它跟任何别的东西都无关，就是关于你这个人，对吧？就像被 40 个女朋友分手，而每一次你都坠入了爱河，然后每一次她们都说：呃，我们不合适。Thrive 其实也是。在 A 轮，Thrive 跟我花了特别多时间。"
+    },
+    {
+      "i": 180,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:38",
+      "en": "We went to dinner with every events, fell in love with them and the firm because they were awesome and then crushing blow and luckily Keith for boy came basically a month after everyone else had rejected us and Keith was like, Gabe, this isn't a contrarian bet. It's basically just Harvey for finance, why would I do it?",
+      "zh": "我们跟他们每个人都吃了饭，我爱上了他们和这家机构，因为他们太棒了，然后是毁灭性的打击。幸运的是 Keith Rabois 基本上在所有人都拒绝我们之后一个月出现了，Keith 说：Gabe，这不是一笔逆向投资的赌注。它基本上就是金融版的 Harvey，我为什么要做？"
+    },
+    {
+      "i": 181,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:54",
+      "en": "I said, Keith, if it's not contrarian, why did every single one of your friends just say it was a bad idea and not believe in me? Why do you think they didn't believe? For a lot of reasons, I think people underappreciated the TAM and finance, which was silly, but it's",
+      "zh": "我说：Keith，如果它不逆向，为什么你每一个朋友都刚刚说这是个坏主意、都不相信我？你觉得他们为什么不信？原因有很多。我觉得人们低估了金融行业的 TAM，这挺愚蠢的，但这"
+    },
+    {
+      "i": 182,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:06",
+      "en": "partly because I think SF has less intuition for finance because they didn't fund Ion group or Bloomberg or S&P or FACSET or pitch book Morningstar and so on and so there actually haven't been great venture back businesses in this market and so there's no intuition for the kind of contours of the market and how large it is.",
+      "zh": "部分是因为我觉得旧金山（SF）对金融的直觉更弱，因为他们没有投过 ION Group、Bloomberg、S&P、FactSet、PitchBook、Morningstar 等等，所以这个市场里其实一直没有出现过伟大的风险投资支持的生意，因此对这个市场的轮廓和它有多大没有直觉。"
+    },
+    {
+      "i": 183,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:23",
+      "en": "Two is the product was terrible and so every investor said, oh, I work in finance, let me use it. Is it going to transform what I do and they tried it and it was wrong half the time they go, this is never going to work. It's like, guys, you know we're on the exponential.",
+      "zh": "第二，产品当时很糟糕，所以每位投资人都说：哦，我在金融行业工作，让我用用看，它会改变我的工作吗？然后他们试了，发现有一半时间是错的，他们就说：这永远都行不通。我就会说：各位，你们知道我们在指数曲线上。"
+    },
+    {
+      "i": 184,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:36",
+      "en": "It's going to work in six months or 12 months or 18 months or whatever it is, I'm going to figure it out. And the final reason was people didn't think I could figure it out. People didn't have enough data points of watching each you glass and watching me figure out what the next iteration would be.",
+      "zh": "它会在六个月、12 个月、18 个月或者不管多久之后跑得通，我会搞定的。最后一个原因是人们不认为我能搞定。人们没有足够的数据点，去看到我吃玻璃、看到我想清楚下一个迭代版本该是什么。"
+    },
+    {
+      "i": 185,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:51",
+      "en": "What do you think changed after that because now it's a who's who of capital well because I met all these guys very early on and I met them at every single round and so every time I said, hey, we're going to do this and they said, yeah, there's no way. And then every time we would do it.",
+      "zh": "你觉得之后是什么变了？因为现在你的投资人名单是资本界的名人堂。嗯，因为我很早就认识了所有这些家伙，而且每一轮我都跟他们见面。所以每次我说：嘿，我们要做成这件事，他们就说：是啊，不可能。然后每次我们都做成了。"
+    },
+    {
+      "i": 186,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:03",
+      "en": "And by the way, a lot of the times it would manifest in a different way. You would actually lose the key employee you needed or that actually excellent customer that you thought you were going to land totally dissipated. But we kept figuring out what to do and kept navigating the market.",
+      "zh": "顺便说一句，很多时候它是以另一种方式显现出来的。你确实会失去你需要的那位关键员工，或者你以为自己肯定能拿下的那个特别优秀的客户彻底泡汤了。但我们一直去想清楚该做什么，一直在市场里摸索前行。"
+    },
+    {
+      "i": 187,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:17",
+      "en": "And I think when you're investing in a market like today, especially at Applied AI where it's so turbulent, so ambiguous, you need to underwrite the founders being able to be extremely dynamic. Why do you think there aren't more credible financial services competitors? Distribution is really hard to crack.",
+      "zh": "我觉得当你在投资今天这样的市场，尤其是在应用型 AI 这个如此动荡、如此模糊的领域，你需要承保的是创始人能够极度灵活应变。你觉得为什么没有更多可信的金融服务领域竞争对手？分销真的很难攻破。"
+    },
+    {
+      "i": 188,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:35",
+      "en": "I think it's far more people problem on building trust and delivering value and working with these institutions than just an engineering and product problem, but then there's an enormously high engineering and product burden too. The standard to execute to really crack this market, I think is pretty high.",
+      "zh": "我觉得这更多是一个「人」的问题——关于建立信任、交付价值、跟这些机构合作——而不只是工程和产品的问题。但话说回来，工程和产品的负担也极其沉重。我觉得要真正攻破这个市场，执行的标准是相当高的。"
+    },
+    {
+      "i": 189,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:52",
+      "en": "And I was just so lucky that a number of the early people I hired were ex-finance and just killers. And we just hired folks from inner network who worked at Goldman or city or Jeffries or Apollo or Aries or Blackstone. And so we had a team of people who were die hard, ambitious, curious, smart, and then",
+      "zh": "而我非常幸运，我早期招进来的人里有不少是金融出身的，而且都是狠角色。我们就是从自己的人际网络里招人，他们曾在 Goldman、Citi、Jefferies、Apollo、Ares 或 Blackstone 工作过。所以我们有一支死磕、有野心、好奇、聪明的团队，然后"
+    },
+    {
+      "i": 190,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:10",
+      "en": "just good humans, low ego, humble, young enough to be open-minded and to want to eat class too. I'm also really curious how you've dealt with technical talent and what matters in a technical person on your team and how that has evolved. One intuition might be the value of domain expertise from the technical person has gone",
+      "zh": "都是好人，自我意识低、谦逊、足够年轻所以思想开放，而且也愿意吃玻璃。我也很好奇你是怎么处理技术人才这件事的，团队里技术人员身上什么最重要，以及这一点是怎么演变的。有一种直觉可能是：技术人员的领域专业知识价值已经"
+    },
+    {
+      "i": 191,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:29",
+      "en": "up as the ease of execution has changed a lot. You don't need to be super technical to write good code or less so than in the past. So what does the shape of the engineering or technical team look like over time? I'm asking this again because I'm curious about thinking about other companies that want",
+      "zh": "上升了，因为执行的难易程度变化很大。你不需要技术超强才能写出好代码，或者说不像过去那样需要。那么随着时间推移，工程或技术团队的形态是什么样？我之所以再问一遍，是因为我好奇，想把它套到其他想在各自行业里"
+    },
+    {
+      "i": 192,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:44",
+      "en": "to tackle this and whatever their industry might be. So I would say there's definitely problems where domain expertise is increasing in value and product intuition and having more of a GM-like mindset versus an engineer-like mindset is super, super important.",
+      "zh": "攻克这类问题的公司上——不管他们处在什么行业。所以我会说，确实有一些问题上，领域专业知识的价值在上升，而且产品直觉、以及拥有更像总经理（GM）的思维而不是工程师思维，是超级超级重要的。"
+    },
+    {
+      "i": 193,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:59",
+      "en": "There are also parts of our product surface area where it's like you just need raw gray engineering talent because you're scaling things up so aggressively. But if I look at the folks in our team who have been so excellent, a lot of them are former founders.",
+      "zh": "我们产品接触面里也有一些部分，就是你需要原始的、硬核的工程人才，因为你在极其激进地把规模做大。但如果我看我们团队里那些表现得极其出色的人，他们中很多是前创始人。"
+    },
+    {
+      "i": 194,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:11",
+      "en": "Their folks who started businesses, persevered, ate glass, had a lot of product intuition figured out how to channel it, and then the business may be petered out. And to the point you made, there's been a lot of companies trying to tackle financial AI.",
+      "zh": "他们是那种创过业、坚持下来、吃过玻璃、有很多产品直觉、并且想清楚了怎么去疏导这种直觉的人，然后生意可能就慢慢没做起来。而且正如你提到的那一点，一直有很多公司在试着攻克金融 AI。"
+    },
+    {
+      "i": 195,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:26",
+      "en": "There's been a lot of really smart product-minded, engineering-minded domain experts who have tried to tackle financial AI and we've acquired six different fledgling financial AI startups. There's former founders who can be galaxy-brained about the future of the product and navigate",
+      "zh": "有很多非常聪明的、有产品思维和工程思维的领域专家试图攻克金融 AI，而我们已经收购了六家不同的、羽翼未丰的金融 AI 创业公司。有些是前创始人，他们能对产品的未来有星系级别的宏大构想，并能"
+    },
+    {
+      "i": 196,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "51:40",
+      "en": "a course on what the UX should be, but also have engineering chops and so they can constantly make the right decisions. It's super important. You said earlier before we were recording that this is the first time that we have like a major innovator's dilemma in this category. Can you describe what you mean by that? Yeah.",
+      "zh": "为产品体验应该是什么样规划出一条路线，同时又有工程硬实力，所以他们能不断做出正确的决定。这超级重要。你在我们开始录音之前说过，这是这个品类第一次出现类似重大的「创新者的窘境」（innovator's dilemma）。你能描述一下你指的是什么吗？可以。"
+    },
+    {
+      "i": 197,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:55",
+      "en": "Well, I think for a lot of investment firms and a lot of high-finance financial services, the last 10, 20 years have been pretty good. You can make a lot of money being a capital allocator, being an investor. It's a very hard industry to enter. And then especially if you're in private markets, your businesses have some natural momentum",
+      "zh": "嗯，我觉得对很多投资公司和很多高端金融服务机构来说，过去 10 年、20 年过得都挺不错。做一个资本配置者、做一个投资人能赚很多钱。这是一个非常难进入的行业。而且尤其是在私募市场，你的生意有一些天然的动量，"
+    },
+    {
+      "i": 198,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:12",
+      "en": "because when you raise a fund, another fund, another fund, it's hard to mess up the business after that. And I'm sure there's a hundred people who have started funds who know it's 100 times harder than I just described, but to be fair, there hasn't been a moment in a shock",
+      "zh": "因为当你募了一只基金、又一只、又一只，之后你就很难把这生意搞砸了。我确信有一百个募过基金的人知道这比我刚才描述的要难 100 倍，但公平地说，过去并没有出现过那么一个时刻、一次冲击，"
+    },
+    {
+      "i": 199,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:26",
+      "en": "to the market where every investment firm, every bank is saying, oh, wow, I need to completely rethink what I'm doing. And now there's going to be an opportunity for hundreds of AI-native disruptors, AI-native investment firms, AI-native investment banks to attack my business model, and I need to figure out what I'm going to do now.",
+      "zh": "让整个市场的每一家投资公司、每一家银行都在说：哦，哇，我需要彻底重新思考我在做的事。而现在将出现一个机会，让数百家 AI 原生的颠覆者、AI 原生的投资公司、AI 原生的投资银行来攻击我的商业模式，而我需要想清楚我现在该怎么办。"
+    },
+    {
+      "i": 200,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:42",
+      "en": "And there has not been an innovator's dilemma for private equity firms, for hedge funds, for investment banks in a long time. AI-native, what does that term mean to you? What is the definition of that? In some ways, I think it just means willing to constantly reinvent everything you're doing",
+      "zh": "而私募股权公司、对冲基金、投资银行已经很久没有遇到过创新者的窘境了。「AI 原生」（AI-native），这个词对你来说意味着什么？它的定义是什么？在某种意义上，我觉得它就是指愿意不断重塑你正在做的一切，"
+    },
+    {
+      "i": 201,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:00",
+      "en": "and being so AI-pilled that you don't worry about what's possible or what might seem completely far-fetched, but you are just charting a trajectory towards integrating this alien fundamental technology into everything that you do. And it's showing up in every part of the business, and there's no part of the business",
+      "zh": "并且对 AI「服药」到了这种程度：你不去担心什么是可能的、什么看起来完全离谱，而只是在规划一条轨迹，把这种外来的、根本性的技术整合进你做的每一件事里。它会出现在业务的每一个部分，而且业务的任何一个部分"
+    },
+    {
+      "i": 202,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "53:22",
+      "en": "that you hold sacred that is immune to being revolutionized. How do you do that? So you're a leader in a company that's very AI-pilled that want to make sure—do you want to do everything you have said in Rogo? And yet I'm sure there are areas that you're unhappy with the status of how much AI is used to do X, Y, or Z.",
+      "zh": "都不是你认为神圣不可侵犯、能免于被革命的。你怎么做到这一点？你是这家非常「AI 上头」的公司的领导者，想确保——你想在 Rogo 做到你刚才说的这一切吗？但我确信还是有一些领域，你对目前用 AI 做 X、Y、Z 的程度是不满意的。"
+    },
+    {
+      "i": 203,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:37",
+      "en": "How do you do it as a leader? Like how do you make sure that your company keeps doing this as a practice and habit versus like a one-time or something? So I'll give you a very simple thing, which is every month I have a report that gets sent to me that shows me every one of the company, how much are they using the various",
+      "zh": "作为一个领导者你怎么做？你怎么确保公司把这件事当作一种常规和习惯持续下去，而不是搞一次就完了？我给你举一个非常简单的例子：每个月我都会收到一份报告，告诉我公司里的每一个人，他们在多大程度上使用我们"
+    },
+    {
+      "i": 204,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:54",
+      "en": "different AI tools we have, both the ones we've procured, the ones we've built internally, all of these different things, and I have a stack ranking within every division of the top five power users and the bottom five users. And we post that everywhere, and the bottom user in each division gets a printout with",
+      "zh": "各种各样的 AI 工具——既包括我们采购的，也包括我们内部自建的，所有这些不同的东西。而且我在每个部门内部做了一个堆叠排名，列出前五名重度用户和后五名用户。我们把那个到处贴，每个部门最后一名用户会拿到一份打印件，"
+    },
+    {
+      "i": 205,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "54:09",
+      "en": "a DUNS cap and we post it around the office. And it's hilarious, but people know it's coming. And by the way, as we get bigger and fewer people know me and know it's kind of a joke and I'm funny, they're actually terrified. And I hope they're not terrified, and I hope that changes.",
+      "zh": "配上一顶「傻瓜帽」（dunce cap），然后我们把它贴在办公室各处。这非常好笑，但大家都知道它要来。而且顺便说一句，随着我们变得更大、认识我的人变少、知道这算是个玩笑、知道我很好笑的人变少，他们其实是害怕的。我希望他们不要害怕，也希望这一点会改变。"
+    },
+    {
+      "i": 206,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:22",
+      "en": "But it's a strong incentive function to actually make sure you're using these things. If you were to list questions, let's say there's someone sitting down that runs one of these firms that's been a great business, hard fought, but a great business.",
+      "zh": "但它确实是一个很强的激励函数，能真正确保你在用这些东西。如果你要列一份问题清单的话，假设有这么一个人，他经营着这类公司中的一家，那是门很棒的生意，来之不易，但确实是门好生意。"
+    },
+    {
+      "i": 207,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:36",
+      "en": "And these businesses tend to be quite simple from an organizational and technical standpoint. Mostly humans, right? There's not a lot of overhead and lots of these businesses. Maybe they buy a lot of data or something. What questions would you encourage them to ask of themselves, of their business, to",
+      "zh": "而这类生意从组织和技术的角度看往往相当简单。主要就是人，对吧？这类生意里没有太多管理费用开销，也许他们会买很多数据之类的。你会鼓励他们问自己、问自己的公司哪些问题，才能"
+    },
+    {
+      "i": 208,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "54:52",
+      "en": "stand the best chance of navigating this transition effectively? If you knew for sure that right now 90% of your enterprise value is in your people. Your best investors, your best bankers are the people that bring in deals, bring in revenue. And actually, that's what a cruise enterprise value.",
+      "zh": "有最大的机会有效地穿越这场转型？如果你确知此刻你 90% 的企业价值都在你的人身上——你最好的投资人、你最好的银行家，就是那些带来交易、带来收入的人。而且实际上，那才是创造企业价值的东西。"
+    },
+    {
+      "i": 209,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:10",
+      "en": "And in 10 years, the world's best investment firms, best banks, will have 90% of their enterprise value, not in people, but in software and data and systems. What would you start doing? You would start trying to figure out how do you take all of what lives in the latent minds",
+      "zh": "而 10 年之后，世界上最好的投资公司、最好的银行，它们 90% 的企业价值将不在人身上，而在软件、数据和系统里。你会开始做什么？你会开始设法搞清楚：怎么把所有存在于你"
+    },
+    {
+      "i": 210,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:24",
+      "en": "of your best people and putting it into a system that you own and operate autonomously. So that's a big one. The second thing I would think about is unpack every part of the deal life cycle. And in each one, try and chart, where do you think you are invaluable? Or you have data or you have domain expertise that no one else has.",
+      "zh": "最优秀的人潜意识里的东西拿出来，放进一个由你自己拥有并自主运行的系统里。这是一个大问题。第二件我会思考的事，是把交易生命周期的每一个环节拆开。在每一个环节里，试着画出来：你觉得你在哪里是不可替代的？或者你拥有别人没有的数据、别人没有的领域专业知识。"
+    },
+    {
+      "i": 211,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:45",
+      "en": "And then be diligent about saying, okay, do I actually have something that no one else has in this market? And is it a relationship? Is it context that no one else has? Or do I just think I'm smarter and better read on the subject area in the market? In which case, AI is going to obviate that.",
+      "zh": "然后要勤快自问：好，我在这个市场上真的拥有别人没有的东西吗？那是一段关系吗？是别人没有的上下文吗？还是我只是觉得自己在这个主题领域和市场里更聪明、读得更多？如果是后者，AI 会把这一点抹平。"
+    },
+    {
+      "i": 212,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "55:59",
+      "en": "Have you seen anyone be the most cutting-edge exemplar of this attitude in a big firm? Like, is there a favorite example of a person that's just, oh yeah, there's a furie scene of this. The folks that today look the most prescient sounded crazy batch at two years ago.",
+      "zh": "你有没有见过谁在一家大公司里成为这种态度最前沿的典范？有没有你特别喜欢的例子，某个人就是……哦对，这方面是有一些的。今天看起来最有先见之明的那些人，两年前听起来简直疯得离谱。"
+    },
+    {
+      "i": 213,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:16",
+      "en": "They were the guys that came in and said, we need to record every conversation. You're going to be able to pipe in this conversation directly into my company brain and there's going to be a digital clone of me. And then it's going to spit out the game theory on exactly what the investment should look like.",
+      "zh": "他们是那种进来说「我们需要录下每一场对话」的人。你将能把这场对话直接接入我的公司大脑，而且会有一个我的数字克隆体。然后它会吐出博弈论式的答案，告诉你这笔投资究竟应该是什么样。"
+    },
+    {
+      "i": 214,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:30",
+      "en": "And two years ago, everyone listened to those kind of guys and were like, what the heck is Patrick talking about? One example is there's a co-founder of Firmolas, John Montaze, who it was just prescient about where it was going. He wanted digital clones of all their best bankers.",
+      "zh": "而两年前，所有人听这种家伙说话都会想：Patrick 到底在胡说什么？一个例子是 Firmolas 的一位联合创始人 John Montaze，他对事情走向就是有先见之明。他想给他们所有最优秀的银行家做数字克隆体。"
+    },
+    {
+      "i": 215,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:42",
+      "en": "He wanted systems that could basically show up to calls, speak on his behalf, know how he thinks, and then ingest that context. And then he wanted to build a system such that anyone in junior levels of that investment bank could leverage his expertise in context and relationships immediately so that that",
+      "zh": "他想要一套系统，基本上能出现在电话会上、代表他发言、知道他怎么思考，然后吸收那些上下文。然后他想搭建一个系统，让那家投行里任何初级层级的人都能立刻利用他的专业知识、上下文和关系网络，这样一来，那些"
+    },
+    {
+      "i": 216,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:57",
+      "en": "context and that data wasn't just powering his ability to be revenue-generating, but it was powering the ability of every junior in that bank to be revenue-generating. And so there are a number of folks who have their kind of move 37 moment where they realized, wow, this is going to be so much more profound than anyone's expecting.",
+      "zh": "上下文和数据就不只是在支撑他创造收入的能力，而是在支撑那家银行里每一个初级人员创造收入的能力。所以有不少人经历了他们自己的「Move 37」时刻，意识到：哇，这件事会比任何人预期的都深远得多。"
+    },
+    {
+      "i": 217,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "57:14",
+      "en": "What do you feel is the most uncertain about the future of your business? I would say how quickly private markets actually do transform? If you think about why different types of asset classes have increased in transaction volume and have increased in liquidity, often it has to do with standardization because",
+      "zh": "你觉得关于你们业务的未来，最不确定的是什么？我会说是私募市场究竟会以多快的速度真正被改变。如果你想想为什么不同类型的资产类别交易量增加了、流动性提高了，那往往跟标准化有关，因为"
+    },
+    {
+      "i": 218,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "57:33",
+      "en": "it gets easier than to track those assets and trade them. Private markets have been immune to standardization because there's so much unstructured data. AI should fix that. That said, is there going to be a regulatory or a market force that forces some additional",
+      "zh": "追踪和交易那些资产就变容易了。私募市场一直对标准化免疫，因为有太多非结构化数据。AI 应该能解决这个问题。话虽如此，会不会有一种监管力量或市场力量，强制推行某种额外的"
+    },
+    {
+      "i": 219,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "57:46",
+      "en": "standardization that really accelerates the kind of transparency and liquidity you have in private markets? That's a little bit out of my control. The other thing is it's still unclear to me how much alpha will be left in the human relationships. Right. I talk about that microcap M&A.",
+      "zh": "标准化，从而真正加速私募市场的透明度和流动性？这有点超出我的控制范围。另一件事是，我仍然不清楚人际关系里还会剩下多少超额收益（alpha）。对。我说的是微型市值并购。"
+    },
+    {
+      "i": 220,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:03",
+      "en": "It's very hard to imagine that if you're a small business owner and you've been building a business for 20 years and you want to make sure that if you hand that business off to someone else that you trust them that you can shake their hand, that that can be fully automated.",
+      "zh": "很难想象，如果你是一位小企业主，已经花了 20 年打造一门生意，你想确保如果你把这生意交给别人，你是信任他们的、你能跟他们握手——这件事能被完全自动化。"
+    },
+    {
+      "i": 221,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:15",
+      "en": "But for a lot of sponsor on businesses or things like secondaries or private credit or GPLP secondaries, I do think it can be fully automated. But how long it takes for the long tail of all these small businesses, all these medium size businesses that have to deal with generational turnover for them to get comfortable clicking",
+      "zh": "但对很多由私募机构控股的企业，或者像二级交易（secondaries）、私募信贷、GP/LP 二级份额这类东西，我确实认为它可以被完全自动化。但所有这些小企业、所有这些必须处理代际交接的中型企业，这条长尾需要多久才能舒舒服服地"
+    },
+    {
+      "i": 222,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "58:33",
+      "en": "a button to sell their business as opposed to shaking man to someone. That's a little up in there to me. If you had several new young founders here with us and they were curious about how to navigate an interface with private markets investors, what would you teach them, what would",
+      "zh": "点一个按钮卖掉自己的公司，而不是跟某个人握手？这一点对我来说还有点悬而未决。如果有几位年轻的初创创始人和我们一起坐在这里，他们好奇该怎么跟私募市场投资人打交道，你会教他们什么，你会"
+    },
+    {
+      "i": 223,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:47",
+      "en": "you tell them to do to not do my style for fundraising might not be everyone's style. I'm super direct. I'm super transparent about what I'm worried about where I want to go. But then you have to be very strong on that and state. And then I would say it's about reps and relationships and the folks who come out of nowhere and",
+      "zh": "告诉他们做什么、不做什么？我融资的风格未必适合每个人。我超级直接，我对自己在担心什么、想去哪儿超级透明。但那样你就必须在这一点上非常坚定，并且把它讲清楚。然后我会说，这靠的是重复次数和关系，以及那些不知从哪儿冒出来、"
+    },
+    {
+      "i": 224,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:08",
+      "en": "lead the series C or the series D or the folks that I met at the seed and then the A and then the B and the C and they passed every time for all sorts of reasons, but they gather a lot more data on me in the business. Anything that you would encourage feel to not do?",
+      "zh": "领投 C 轮或 D 轮的人；或者是那些我在种子轮就见过、然后 A 轮、B 轮、C 轮都见过的人，他们每一次都因为各种理由 pass 了，但他们在我和这门生意上积累了多得多的数据。有什么你会鼓励创始人不要做的事吗？"
+    },
+    {
+      "i": 225,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:21",
+      "en": "I think there's a lot of the fake it till you make it and you need to have the bravado and the confidence in what you're doing, even if you're not fully confident, I'm a deeply paranoid, deeply insecure, deeply scared person, but you need to put on the face and say that you are confident about where you're going.",
+      "zh": "我觉得这里面有很多「装到你成功为止」（fake it till you make it）的成分，你需要对自己正在做的事有一种虚张声势和信心，即便你并没有完全自信。我是一个极度偏执、极度没有安全感、极度害怕的人，但你必须摆出那副面孔，说你对自己要去的方向很有信心。"
+    },
+    {
+      "i": 226,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:40",
+      "en": "Even in the moments where it's the ebb and flow, it's the ebb and flow. And I think people can misinterpret that sometimes as like they need to pretend they're something they're not. I think that's not true. You need to believe that that 5% likelihood that you can be a hundred billion dollar business",
+      "zh": "即使在那些潮起潮落的时刻——它就是潮起潮落。我觉得人们有时会误解这一点，以为他们需要假装成自己不是的样子。我觉得并非如此。你需要相信那 5% 的可能性——你能成为一家 1,000 亿美元的公司——"
+    },
+    {
+      "i": 227,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:57",
+      "en": "is likely and you don't need to pretend it's a hundred percent likely, but you should be able to delineate with very clear roadmap and strategy how it is possible that you can become a hundred billion dollar business and then have confidence that if those things play out, you will be why you scared and insecure.",
+      "zh": "是有可能的，而你不需要假装它是百分之百可能的。但你应该能用非常清晰的路线图和战略，勾勒出你怎么可能成为一家 1,000 亿美元的公司，然后有信心：如果那些事情按预想发生，你就会做到。为什么要害怕、要没有安全感呢？"
+    },
+    {
+      "i": 228,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:14",
+      "en": "I'm so paranoid about everything that can go wrong every day. It feels like you're on the knife's edge of a thousand things collapsing and I think the reality of this sort of business building is that it's a game of compounding momentum. How do you do every small thing to just race a little bit faster downhill and I'm just",
+      "zh": "我对每天可能出错的所有事情都极度偏执。感觉就像你站在一千件东西同时崩塌的刀刃上。而我觉得这类创业建设的现实是，它是一场动量复利的游戏。你怎么把每一件小事都做好，只为了在下坡时跑得稍微快一点点。而我就"
+    },
+    {
+      "i": 229,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:31",
+      "en": "scared the momentum will stop or you hit a roadblock and then you go off course and then you need to recatalyze momentum and it's so clear to me how hard it is to actually build a machine that gathers momentum. So if there's any stumbling block that holds that velocity, if I wasn't constantly petrified",
+      "zh": "是害怕动量会停下来，或者你会撞上一个路障，然后偏离航线，然后你需要重新催化动量。我非常清楚，要真正造出一台能积累动量的机器有多难。所以如果有任何绊脚石会拖住那个速度，如果我不是持续地被"
+    },
+    {
+      "i": 230,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:47",
+      "en": "of those moments, I wouldn't be doing everything under the sun to prepare for them. What have we missed? What that you've learned about building a company like this in this era where everything feels like a jump ball. It feels like there's going to be a rogo or a Harvey or whatever for every place that",
+      "zh": "那些时刻吓得魂飞魄散，我就不会做尽一切可能去为它们做准备。我们漏掉了什么？在这个一切都像争球的年代，你在打造这样一家公司的过程中学到了什么、而我们没聊到？感觉每一个"
+    },
+    {
+      "i": 231,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "61:01",
+      "en": "there can be, especially where the last mile wiring is hard and it's not just going to be anthropic, it's one company to rule them all or open AI. What else have we missed that you think is really important to the experience so far of building the business?",
+      "zh": "可能存在的地方都会出现一个 Rogo 或一个 Harvey 或者别的什么，尤其是在最后一公里的接线很难的地方，而且不会只是 Anthropic「一家公司统治一切」或者 OpenAI。还有什么我们漏掉的、你认为对到目前为止打造这门生意的经历真的很重要的东西？"
+    },
+    {
+      "i": 232,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:14",
+      "en": "I think that there are going to be businesses that solve all these problems but the businesses that do it are going to become black holes for talent and capital and brand and they're going to be able to siphon in the resources to actually execute because AI is an amazing",
+      "zh": "我觉得会有一批公司解决所有这些问题，但真正做到这件事的公司会成为人才、资本和品牌的黑洞，它们将能够把资源吸进来去真正执行，因为 AI 是一股惊人的"
+    },
+    {
+      "i": 233,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:29",
+      "en": "tailwind but the execution bar is higher than it's ever been to to compete and everyone is getting pulled into the big leagues and is having their welcome to the NFL moment you have to move faster and be stronger and be more resilient agile than you ever expected",
+      "zh": "顺风，但要参与竞争，执行的门槛比以往任何时候都更高，而且每个人都在被拉进大联盟，都在经历自己那个「欢迎来到 NFL」的时刻：你必须比以往任何时候都预想的更快、更强、更有韧性、更敏捷，"
+    },
+    {
+      "i": 234,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:43",
+      "en": "and having the right team is more important than ever and the right team these days is extremely, extremely expensive and so if you can't figure out what is the strategy to become a black hole for talent and capital as quickly as possible, I do think you are far more at risk at being roadkill of a lab or a company that can.",
+      "zh": "而拥有一支对的团队比以往任何时候都更重要，而如今一支对的团队极其极其昂贵。所以如果你想不清楚「尽快成为人才和资本黑洞」的战略是什么，我确实认为你被某家实验室或某家能做到的公司碾死的风险要大得多。"
+    },
+    {
+      "i": 235,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:02",
+      "en": "When I do these always ask my favorite question last, what is the kindest thing that anyone's ever done for you? I've benefited so much by having parents who were enormously kind and generous and selfless but it showed up in such different ways for my mother versus my father and my mother's version of kindness was no matter what I did.",
+      "zh": "我做这些访谈时总是把我最喜欢的问题放在最后：别人为你做过的最善良的事是什么？我从父母那里受益太多，他们极其善良、慷慨、无私，但这在我母亲和我父亲身上表现的方式非常不同。我母亲版本的善良是：不管我做了什么，"
+    },
+    {
+      "i": 236,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:25",
+      "en": "I was amazing and smart and could do no wrong even though growing up that was absolutely not the case but she instilled in me the confidence to believe in myself even when you were in those low trajectories where it felt like everything was going to go sideways. 40 nose and a row.",
+      "zh": "我都是了不起的、聪明的、不可能犯错的——尽管在我成长过程中情况完全不是这样。但她在我心里种下了相信自己的信心，即使是在那些低谷的轨迹里、感觉一切都要崩坏的时候。连续 40 个拒绝。"
+    },
+    {
+      "i": 237,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:41",
+      "en": "40 nose and a row idiot failing out flunking out whatever it is no matter what she acted like I was maybe the smartest person on earth that was irrational but you need some of that irrational confidence that comes from just undying love. My dad was very different my dad if I came home and I had done something wrong would",
+      "zh": "连续 40 个拒绝、白痴、快被退学了，不管是什么，她永远表现得像我也许是地球上最聪明的人。那是不理性的，但你确实需要一些那种来自纯粹不朽的爱的非理性信心。我爸爸非常不同。我爸爸如果我回家而且我做错了什么事，他会"
+    },
+    {
+      "i": 238,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:00",
+      "en": "see thing could barely look at me couldn't understand it right like he was someone who was so disciplined so good had such high standards and so his version of kindness was figuring out how does he understand who I am and why I am failing at this thing and then help me.",
+      "zh": "几乎没法看着我，也无法理解，对吧。他是一个如此自律、如此优秀、标准如此之高的人，所以他版本的善良是想搞清楚：他要怎么理解我是谁、为什么我在这件事上失败了，然后帮我。"
+    },
+    {
+      "i": 239,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:16",
+      "en": "He would sit down and go over every detail with me even though he sometimes just couldn't even understand why I had the opportunities I had and I couldn't take advantage of them and take the time to make me better well staying true to his principles and his standards of excellence and his definitions of good too.",
+      "zh": "他会坐下来跟我把每一个细节都过一遍，尽管有时候他就是无法理解，为什么我拥有我拥有的那些机会却没能利用好它们。他会花时间让我变得更好，同时又始终忠于他自己的原则、他卓越的标准，以及他对「好」的定义。"
+    },
+    {
+      "i": 240,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "63:59",
+      "en": "Patrick O'Shaughnessy is the CEO of Positive Sum. All opinions expressed by Patrick and podcast guests are solely their own opinions and do not reflect the opinion of positive sum. This podcast is for informational purposes only and should not be relied upon as a basis for investment decisions.",
+      "zh": "Patrick O'Shaughnessy 是 Positive Sum 的首席执行官。Patrick 和播客嘉宾表达的所有观点均仅代表他们本人，不代表 Positive Sum 的观点。本播客仅供信息参考，不应作为投资决策的依据。"
+    },
+    {
+      "i": 241,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "64:16",
+      "en": "Clients of positive sum may maintain positions in the securities discussed in this podcast. To learn more visit psum.fc",
+      "zh": "Positive Sum 的客户可能持有本播客中讨论的证券的头寸。欲了解更多信息，请访问 psum.fc。"
+    },
+    {
+      "i": 242,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "64:28",
+      "en": "You know how small advantages compound over time that's true in investing and just as true in how you run your company. Your spending system is your capital allocation strategy. Ramp makes it smarter by default better data better decisions better economics over time.",
+      "zh": "你知道微小的优势会随时间复利累积，这在投资中成立，在你经营公司的方式上同样成立。你的支出系统就是你的资本配置战略。Ramp 让它默认就更聪明：更好的数据、更好的决策、随时间推移更好的经济性。"
+    },
+    {
+      "i": 243,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "64:57",
+      "en": "See how at ramp.com slash invest as your business grows vanta scales with you automating compliance and giving you a single source of truth for security and risk learn more at vanta.com slash invest the best AI and software companies from open AI to cursor to",
+      "zh": "去 ramp.com/invest 看看。随着你的业务成长，Vanta 与你一同扩展，让合规自动化，并为安全和风险提供单一事实来源。想了解更多请访问 vanta.com/invest。从 OpenAI 到 Cursor 再到"
+    },
+    {
+      "i": 244,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "65:11",
+      "en": "perplexity use work OS to become enterprise ready overnight not in months visit work OS dot com to skip the unglamorous infrastructure work and focus on your product. Ridge line is redefining asset management technology as a true partner not just a software vendor.",
+      "zh": "Perplexity，最好的 AI 和软件公司都在用 WorkOS，一夜之间而不是几个月就变得具备企业级能力。访问 workos.com，跳过那些不光鲜的基础设施工作，专注于你的产品。Ridgeline 正在重新定义资产管理技术，它是一个真正的伙伴，而不只是一个软件供应商。"
+    },
+    {
+      "i": 245,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "65:25",
+      "en": "Ramp firms 5x and scale enabling faster growth smarter operations and a competitive edge visit ridge line apps dot com to see what they can unlock for your firm. Every investment firm is unique and generic AI doesn't understand your process rogo does",
+      "zh": "Ridgeline 让客户扩展 5 倍规模，实现更快的增长、更聪明的运营和竞争优势。访问 ridgelineapps.com，看看他们能为你的公司解锁什么。每家投资公司都是独特的，通用型 AI 不理解你的流程，而 Rogo 理解。"
+    },
+    {
+      "i": 246,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "65:39",
+      "en": "it's an AI platform built specifically for wall street connected to your data understanding your process and producing real outputs check them out at rogo.ai slash invest.",
+      "zh": "它是一个专为 Wall Street 打造的 AI 平台，连接你的数据、理解你的流程，并产出真实的成果。去 rogo.ai/invest 看看他们。"
+    }
+  ]
+}

@@ -1,0 +1,681 @@
+{
+  "show": "exchanges",
+  "kind": "transcript",
+  "id": "350754085",
+  "slug": "2026-11-24-what-will-determine-the-durability-of-350754085",
+  "date": "2026-11-24",
+  "title_en": "What Will Determine the Durability of the AI Investment Cycle? ",
+  "title_zh": "什么将决定 AI 投资周期的持久性？",
+  "subtitle_zh": "电力瓶颈、利用率与终端 ROI：Chamath Palihapitiya 与 Eric Sheridan 拆解 AI 资本开支周期还能走多远",
+  "summary_zh": "本期围绕“AI 投资周期还能持续多久”展开。Allison Nathan 先与 Social Capital 创始人兼 CEO Chamath Palihapitiya 对谈：他把自己从 AI 推理芯片公司 Groq 挪到技术栈下游，投向土地、电力与机房外壳，并创办 8090 来验证 AI 能否转化为真实 ROI。他认为 Neocloud 的根本脆弱性在于收入是短期投机性的、义务却长久期且固定，与航空业类似——利用率必须越过临界点才有利润，而全要素生产率（TFP）和上市公司 EPS 里几乎看不到 AI 的贡献，行业还停留在“买 token”而非“买结果”的 1999 年阶段。Eric Sheridan 则指出，他经历的每轮算力周期都会走向对回报的审视，眼下正是幻灭期，但需求信号在增强而非减弱；他测算超大规模云厂商要拿到 15% 以上的投入资本回报率（ROIC），甚至不需要动用 100% 的收入积压。他把可能拖慢主题的三要素归为需求、资本与电力。两人都认为 hyperscalers 资产负债表最干净、最扛得住放缓，风险集中在更外围的融资结构与只握租约的 Neocloud 上。",
+  "description": "What Will Determine the Durability of the AI Investment Cycle? ",
+  "duration": "25:12",
+  "duration_seconds": 1512,
+  "episode_url": "https://www.iheart.com/podcast/256-exchanges-31091953/episode/what-will-determine-the-durability-of-the-ai-investment-cycle-350754085",
+  "audio_url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD3836292455.mp3?source=iheart",
+  "speakers": {
+    "1": "Allison Nathan（主持）",
+    "2": "Chamath Palihapitiya（嘉宾）",
+    "3": "Eric Sheridan（嘉宾）",
+    "4": "片花/免责声明（旁白）"
+  },
+  "turn_count": 82,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "Recent AI-related stresses in equity and credit markets and new regulatory uncertainty following the U.S. midterm elections are raising fresh doubts about the durability of the AI investment cycle. So just how durable is it? What could cause it to inflect and what would a slowdown mean for companies and markets?",
+      "zh": "最近股市和信用市场里与 AI 相关的压力，加上美国中期选举之后新的监管不确定性，让人们开始重新怀疑 AI 投资周期还能撑多久。那它到底有多结实？什么会让它出现拐点？一旦慢下来，对公司和市场又意味着什么？"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:25",
+      "en": "I'm Allison Nathan and this is Goldman Sachs exchanges.",
+      "zh": "我是 Allison Nathan，这里是 Goldman Sachs Exchanges。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:32",
+      "en": "Each month I speak with investors, policy makers, and academics about the most pressing market-moving issues for our top of my report from Goldman Sachs research. For our latest edition, I spoke with Timoth Palaepatia, founder and CEO of Social Capital, and Eric Sheridan, lead U.S. Internet Research Analyst at Goldman Sachs.",
+      "zh": "每个月我都会和投资人士、政策制定者、学者聊当下最紧迫、最能搅动市场的话题，这也是我们 Goldman Sachs 研究《Top of Mind》报告的做法。最新一期里，我采访了 Social Capital 的创始人兼 CEO Chamath Palihapitiya，以及 Goldman Sachs 美国互联网研究主管 Eric Sheridan。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:52",
+      "en": "I started by asking Timoth about an area of the AI ecosystem under substantial pressure, NeoClouds. He explains that their fundamental vulnerability is a business model that ultimately depends on large companies seeing meaningful returns on their AI spend, which is yet to happen.",
+      "zh": "我一开始问 Chamath 的，是 AI 生态里正承受巨大压力的一个环节——Neocloud（新一代 GPU 算力云）。他解释说，它们根本的脆弱之处在于，商业模式最终要依赖大公司从 AI 投入里拿到像样的回报，而这件事到现在还没发生。"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:09",
+      "en": "Timoth, your recent worries about NeoClouds got a lot of attention. So what were you seeing that you think others were missing? What's happening right now for me, Allison, is I'm refining my point of view. Let me give you where my sources of information come from.",
+      "zh": "Chamath，你最近对 Neocloud 的担忧引发了很多关注。你到底看到了什么、而别人漏掉了什么？现在那边到底怎么了？（Chamath）Allison，对我来说眼下的状态是，我正在打磨自己的判断。先说说我的信息来源是怎么来的。"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:23",
+      "en": "So from 2015 to basically a year ago, most of my investment was building this AI chip company, this inference company called GROC. But about a year before, I moved out the stack and down the stack. And the reason was, when I looked at the AI stack in general, the binding constraint was clearly moving to power.",
+      "zh": "从 2015 年一直到差不多一年前，我大部分投资都放在打造一家 AI 芯片公司、一家做推理的公司，叫 Groq。但大约一年前，我从技术栈上游转到了下游。原因是，我看整个 AI 技术栈的时候，真正的约束条件明显已经转移到了电力上。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:43",
+      "en": "And so I spent a lot of time ramping up an investment program in land power and shell. And understanding that whole ecosystem of literally the wildcatters taking powered land converting them to assets. And then at the top, I started this company called 8090 because I wanted to understand the",
+      "zh": "所以我花了很多时间铺开一个围绕土地、电力和机房外壳的投资计划，去理解整个生态——说白了就是一帮像石油勘探散户（wildcatters）一样的人，把通了电的土地变成资产。而在链条顶端，我创办了一家叫 8090 的公司，因为我想搞明白"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:02",
+      "en": "translation of AI into actual ROI, because I wasn't sure that I was seeing it. And I wanted to make sure it was. So all of this comes from those two insights. And the single thing that I noticed is the farthest problem with AI is the change management. And so what happens is you go with these really great broad sweeping ideas and",
+      "zh": "AI 到底怎么转化成真正的投资回报（ROI），因为我不确定自己看到了这种转化，而我想确认它确实存在。所有这些判断都来自这两个切入口。我注意到的第一件事是：AI 最大的短板是变革管理。事情会变成这样——你带着非常宏大、覆盖全公司的方案进去，说"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:22",
+      "en": "productivity is going to triple profitability is going to quadruple. And the lived reality is not that. The lived reality is these projects are really hard to implement. A lot of people in the middle ranks of these companies are slightly skeptical to afraid. And so they push back.",
+      "zh": "生产力要翻三倍，盈利能力要翻四倍。但真实的日子不是这样。现实是这些项目落地极其困难，公司中层有大量的人有点怀疑、甚至害怕，于是他们会抵制。"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:39",
+      "en": "So the diffusion of this stuff is a lot slower than we thought it would be. And then this other thing happens, which is even if you have productivity gains, they get lost in other parts of the value chain. Meaning it's not like the person that saves two hours a day is now doing two hours more things.",
+      "zh": "所以这些东西扩散的速度比我们原先以为的慢得多。然后还有另一件事：就算你确实拿到了生产力提升，这些收益也会在价值链的其他环节被吞掉。也就是说，每天省下两小时的那个人，并不会因此多干两小时的事。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:54",
+      "en": "And so this is why actual factor productivity is not really there. And then as a result, this is why the ROI is not there in terms of the EPS of the reporting companies. I don't know how many companies you've seen, which are like EPS gains are a result of buybacks.",
+      "zh": "这就是为什么真正的全要素生产率（TFP）没有起来。结果就是，从披露报表的公司每股收益（EPS）看，ROI 也不在那里。我不知道你看过多少公司，它们的 EPS 增长其实是靠回购做出来的。"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:09",
+      "en": "I've seen that profitability gains have been because we have pricing power because of inflation. I've seen that. How many companies do you know that have said it's because of AI? It's a relatively small universe. So it's almost nonexistent in my opinion. So that fat pattern was bothering me.",
+      "zh": "我看到的是，盈利改善是因为通胀带来了定价权，这种我见得多了。有哪几家公司说过“是因为 AI”？这个样本相当小，在我看来几乎等于不存在。所以这个规律让我很不安。"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:24",
+      "en": "Then working inside of this company that I started with my co-founder, we've accumulated six gigawatts now of powered assets inside the United States. And the complexity allocin of getting this turned on is mind numbing. Mitterral rights in Texas, environmental studies because there's some cesspool pit on the ground.",
+      "zh": "另外，在我和联合创始人一起创办的这家公司内部做这些事，我们已经在美国境内积累了 6 吉瓦（GW）带电的资产。而要把这些东西真正通电跑起来，复杂程度让人头皮发麻。得克萨斯州的矿业权（mineral rights）、环境评估——就因为地上有那么个污水坑。"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:44",
+      "en": "The concrete pads don't fit. The turbine guys are backlogged. And you put it all together and the lived experience was very concerning to me. And so when I looked at that, what I saw is that there was a lot of promises on the amount of capacity that would be available. And the actual delivery volume was low.",
+      "zh": "混凝土基座尺寸对不上，涡轮机的厂商排单排满了。把所有这些拼在一起，那种切身体验让我非常担忧。所以当我去看这些的时候，我看到的是：关于可用产能的承诺很多，但实际交付量很低。"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:03",
+      "en": "And then the surface area for ROI was even lower still. So this is just connecting these dots. That's where I started to get concerned and just ask the question, well, how is the market going to react to this? And the market had already sniffed this out because that's when the spreads blew out. That's when the CDS blew out.",
+      "zh": "而能产生 ROI 的界面就更低了。这就是把这些点连起来的过程。我就是从那儿开始担心的，然后问了个问题：市场会怎么反应？其实市场早就嗅到了——就是那时信用利差大幅走阔，CDS（信用违约互换）也大幅走阔。"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:20",
+      "en": "To math, why does this mismatch between promise capacity, actual capacity, and ROI matter so much for NeoClouds? NeoClouds are basically like the opposite of a bank. So if you think about a bank, they have short-term assets that they're getting from customers that are depositing money that they could pull in a second.",
+      "zh": "Chamath，为什么“承诺产能—实际产能—ROI”之间的错配对 Neocloud 这么关键？（Chamath）Neocloud 基本上就是银行的反面。你想想银行：它们有短期的资产端，来自储户存进来的钱，人家随时可以取走。"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:39",
+      "en": "So they're basically borrowing short and they're lending while. They're lending in 10, 11-year duration in mortgages and business loans. The NeoClouds are flipping that on its head. Their revenue is very much speculative short-term revenue. But their obligations are long-dated and fixed.",
+      "zh": "所以它们本质上是借短贷长，贷的是 10 到 11 年久期的房贷和经营贷。Neocloud 把这个结构整个倒过来：它们的收入很大程度上是投机性的短期收入，但它们的义务是长久期、固定不变的。"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:53",
+      "en": "The best analogy that I've seen is one that can griff it and then treat Arama Swamy, who's the CEO of Snowflake, made, which is the similarity to the airline industry, which is you're buying these massive fixed assets. You're going into the ABS pool to finance these things. The GPUs using the airline analogy is like the engine.",
+      "zh": "我见过的最好的一种类比，是 Conan Griffitts 和 Sridhar Ramaswamy——Snowflake 的 CEO——提出来的，就是拿航空业作比：你在买巨大的固定资产，你进入 ABS 资产池去给这些东西融资。用航空业的类比，GPU 就像发动机。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:13",
+      "en": "The shell of your plane is like the data center. The seats are what all these companies are buying literally on a per-hour basis. The perishability of the inventory is quite similar. And then you have the folks like us who own the binding constraints, which is you could have a trillion billion planes,",
+      "zh": "飞机机身就像数据中心，座位就是这些公司真真切切按小时在买的东西。库存的易腐性也非常相似。然后还有我们这些握着关键约束条件的人——就算你有上万亿架飞机，"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:30",
+      "en": "but if you don't have airports where your zone land doesn't matter. Similarly, if you don't have the powered land, then actually build the places where you can facilitate these things running. These businesses are non-viable. So when I started to look at all of the flow of funds, the setup is essentially a utilization one,",
+      "zh": "但如果没有机场，土地划不规划都无所谓。同样，如果你没有带电的土地、没有能让这些东西跑起来的场地，这些生意根本不成立。所以当我开始看整个资金流向时，它的设定本质上是一个利用率的游戏，"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:48",
+      "en": "where you have the boundary conditions. I'm not saying it exists right now, but you have the boundary conditions for a utilization mismatch. So in the airline industry, what do we know? We know that planes have to run between 80 and 85% utilized to break even, and the margin and the earnings",
+      "zh": "有边界条件——我不是说现在就存在——但你确实有利用率错配的边界条件。在航空业我们知道什么？我们知道飞机得跑到 80% 到 85% 的利用率才能保本，而利润和盈利"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:05",
+      "en": "happen between 85 and all at 100% theoretical maximum. What we know, equivalently, inside of NeoClouds, is that the utilization ratio is about, call it 70 to 75%, it waves depending on the GPU class and depending on the NeoCloud. But that's roughly it. So you have the upper 25% as where you can actually make money.",
+      "zh": "出现在 85% 一直到理论上限 100% 之间。同样，在 Neocloud 里我们知道的是，利用率大概是 70% 到 75%，会因为 GPU 等级和不同 Neocloud 而波动，但大致就是这个水平。所以最上面那 25% 才是你真正能赚钱的区间。"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:27",
+      "en": "So then you have to think through, okay, what is happening that allows them to make more or less money? Well, number one is you have silicon efficiency, but the problem is you can't take advantage of silicon efficiency necessarily because you have these upgrade cycles. And if you've made long-dated commitments,",
+      "zh": "那接下来就得想清楚：到底是什么在让他们多赚或者少赚？第一是芯片效率，问题是你未必能用上芯片效率的提升，因为你有升级周期。如果你已经做了长久期的承诺——"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:42",
+      "en": "$40, $50 billion packages to buy a certain class of silicon, when that silicon gets upgraded next year, which will automatically happen, because NVIDIA is on a yearly cycle just showing you better and better stuff. You don't necessarily upgrade. You have a six, seven, eight year window where you have to amortize this stuff.",
+      "zh": "签了 400 亿、500 亿美元的采购包去买某个等级的芯片，而明年这批芯片被升级了——这一定会发生，因为 NVIDIA 就是一年一个节奏，不断给你更好的东西——你未必会跟着升级。你有一个六、七、八年的窗口要去摊销这些东西。"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:59",
+      "en": "You also have model efficiency happening. So the big models, which are very expensive, are shrinking in size, but they're performing, has the bigger ones. So now you have better throughput. So all of these factors need to get factored in. So you need demand to basically outstrip all of that",
+      "zh": "同时还有模型效率在起作用。那些很贵的大模型体积在缩小，但性能跟得上更大的模型，所以现在你的吞吐量更好了。所有这些因素都得算进来。所以你需要需求基本上把这一切都盖过去，"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:14",
+      "en": "so that then you can take the next generation of silicon. The bull case for the NeoClouds is that we start to show meaningful ROI in the end customer consumption of AI. And it has to happen in the big companies. So if you see the ROI, all the big companies will spend work. You'll see a bunch of companies move up",
+      "zh": "这样你才用得上下一代芯片。Neocloud 的多头逻辑是：我们在终端客户使用 AI 这件事上开始看到有意义的 ROI，而且必须发生在大公司身上。所以如果 ROI 出来了，所有大公司都会加大投入，你会看到一批公司往上走、"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:35",
+      "en": "and negatively churn into spending tens of millions of dollars. That means a token consumption will go off the charts. That means utilization will go off the charts. Then the NeoClouds print, the hyperscalers print, and Vitya prints, micro and prints, the foundational models of print. So I think the bull cases very obvious.",
+      "zh": "以负流失的方式变成一年花几千万美元的客户。那就意味着 token 消耗量会爆表，利用率也会爆表。然后 Neocloud 开始印钞，超大规模云厂商（hyperscalers）开始印钞，Nvidia 印钞，Microsoft 印钞，基础模型公司也印钞。所以我觉得多头情形很明显。"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:52",
+      "en": "But again, I think it's singularly levered to ROI from the large paying customers. The bear case is actually a lot of the status quo, meaning nothing needs to get much worse. If things just stay where they are and the bulk of the revenue distribution is more concentrated in the hundreds of thousands",
+      "zh": "但说到底，它几乎单点押在大客户带来的 ROI 上。空头情形其实就是大量维持现状，也就是说什么都不用变得更糟。如果事情就停在原地，收入分布的大头还是集中在几十万美元到低几百万美元这个区间，我们知道什么？"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:10",
+      "en": "to low millions of dollars, what do we know? Well, I think we could intuit that right now it's still very much in an experimental bucket of most companies. The status quo is budgets get instantiated, but they don't move from experimentation to far drawn down the fairway. And then in that case, what happens?",
+      "zh": "我想我们可以推断出来：现在对大多数公司来说还非常像是“试验”那一档。现状是预算被立起来了，但没能从试验推进到球道正中。那种情况下会发生什么？"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:29",
+      "en": "You don't have the explosion of token consumption, which means you have utilization that stays in this gray zone of 75% to 85%. And then you have this utilization problem that then catches up because you have a durational mismatch of what you're paying and what you're all in your NeoCloud. So I think this is the whole game.",
+      "zh": "你不会看到 token 消耗的爆发，于是利用率就停在 75% 到 85% 这个灰色地带。然后这个利用率问题会追上来，因为你在 Neocloud 里付出的钱和你锁定进来的东西之间存在久期错配。所以我认为这就是整盘棋。"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:48",
+      "en": "I think in the next 18 months, the single most important thing to probably look at is ROI moves by the end-consuming companies. At least some organizations are now using AI at scale. So why has meaningful ROI yet to emerge even for these firms? There's this weird thing happening where if you graph, for example,",
+      "zh": "我觉得未来 18 个月里，最值得看的一件事大概是终端使用公司的 ROI 变化。（主持人）但至少现在有些组织已经在规模化使用 AI 了。那为什么即便对这些公司来说，像样的 ROI 还没出现？（Chamath）现在有个挺奇怪的现象，比如你把"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:08",
+      "en": "agentic workflows, say inside of 8090, what you see is token consumption going up, and agent loops going off the charts. So there's more agents inside my company doing work by probably order of magnitude than humans. That's going up. But if you ask me, what is your ROI of today versus yesterday? Are you like 1% more profitable?",
+      "zh": "8090 内部的 agentic workflow（智能体工作流）画成图，你会看到 token 消耗在涨，agent 循环多到爆表。所以我公司里在干活的 agent 数量大概比人多一个数量级，这在上行。但如果你问我：今天的 ROI 和昨天比怎么样？你多赚了 1% 吗？"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:29",
+      "en": "I would say probably not, in fact, I'm 1%. Well, that's profitable because I have more agents running more work and it cost me more money and the aggregate, even if the pro-cost token is going down. Now, by the way, this speaks to the other big problem at the absolute end consumer of these tokens,",
+      "zh": "我大概会说，没有，事实上我还低了 1%。不赚钱是因为我有更多 agent 在跑更多任务，花的钱也更多了，即便单个 token 的成本在下降，总量还是更贵。顺便说一句，这也指向了这些 token 最终端消费者的另一个大问题，"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:46",
+      "en": "whether it's a global 2000 company or an individual. Using the internet analogy, we are like in 1999. Why? In 1999, the big behemoths, let's just say like Yahoo, AOL, yeah, the purveyors of the internet. Their main business model was selling cost per 1,000 ads. In 2026, the main purveyors of AI,",
+      "zh": "不管是一家全球 2000 强大公司还是个人。用互联网的类比来说，我们现在就相当于 1999 年。为什么？1999 年，那些巨头，就比如说 Yahoo、AOL，互联网的提供者，它们主要的商业模式是按每千次展示收费（CPM）卖广告。到 2026 年，AI 的主要提供者，"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:06",
+      "en": "their business model is selling cost per million tokens. It's very similar. But three or four years later, why did Google just completely dominate the internet space until the meta came along? Because they transitioned away from cost per 1,000 ads to cost per acquisition or cost per click,",
+      "zh": "它们的商业模式是按每百万 token 收费。非常像。但三四年之后，为什么 Google 能在互联网领域彻底统治，直到 Meta 出现？因为它们从每千次展示收费转向了按获客付费（CPA）或按点击付费（CPC），"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:21",
+      "en": "which is effectively saying we move from buying inventory to buying an outcome. We're sitting here in 2026, still buying millions of tokens. Somebody at scale will go to cost per outcome. And whoever makes that transition will then rationalize and allow business people like me to actually have a model that my finance team could show me",
+      "zh": "本质上就是从买库存变成买结果。我们坐在 2026 年，还在买几百万几百万的 token。一定会有一个成规模的玩家转向按结果付费（cost per outcome）。而谁能完成这个转变，谁就能把账理顺，让像我这样做生意的人拿到一个我的财务团队可以拿来给我看的模型，"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:40",
+      "en": "and say, HMOT, you spent a million dollars this month. But here's what you generated, 1.5 million. Great ROI, keep spending. I can't do that today. So the key question remains the same one we've been talking about for years. Will AI CapEx generate sufficient returns? And even if it does, will these returns become visible",
+      "zh": "跟我说：“Chamath，你这个月花了一百万美元，但你产出了 150 万美元。ROI 很好，继续花。”今天我还做不到这一点。（主持人）所以关键问题还是我们讨论了很多年的那一个：AI 资本开支（CapEx）能产生足够的回报吗？即便能，这些回报会在投资者对 AI 主题失去耐心之前变得可见吗？"
+    },
+    {
+      "i": 37,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:00",
+      "en": "before investors give up on the AI theme? To dig deeper into these questions, I next speak with Goldman Sachs' Eric Sheridan. Eric, the AI theme has dominated markets, as we all know, over the last few years. But the ongoing tech sell-off suggests that the market is increasingly questioning and potentially losing confidence in the theme.",
+      "zh": "为了更深入地探讨这些问题，我接下来和 Goldman Sachs 的 Eric Sheridan 对话。Eric，我们都知道过去几年 AI 主题一直主导着市场，但持续的科技股抛售表明，市场对这一主题越来越质疑，甚至可能在失去信心。"
+    },
+    {
+      "i": 38,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:19",
+      "en": "So are those concerns warranted or overblown? I typically don't try to qualify it as warranted or overblown. I put it in a different category. I would say they're understandable. We've been from the excitement of the product side to the scaling of the investment side, to a natural evolution into calling into question",
+      "zh": "那么这些担忧是有道理的，还是被放大了？（Eric）我一般不把它归到“有道理”或“过度”这两类里，我会把它放到另一个类别。我会说，它们是可以理解的。我们经历了从产品端的兴奋，到投资端的扩张，再自然而然地走向对投资端回报前景的质疑。"
+    },
+    {
+      "i": 39,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:39",
+      "en": "the return profile of the investment side. Any compute cycle I've ever analyzed goes through this process. Historically, there is more scrutiny as you get deeper into the cycle and the investments build in the momentum. And if there's a duration mismatch that emerges between when you have to make the investment",
+      "zh": "我分析过的任何一轮算力周期都会经历这个过程。历史上，越到周期深处、投资越积累了动能，审视就越严格。如果在“你必须什么时候投钱”和“你能多早看到投资回报”之间出现了久期错配，"
+    },
+    {
+      "i": 40,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:59",
+      "en": "versus the visibility as to when you're going to earn a return on the investment, that's what you typically will get some disillusionment that makes its way into a cycle. And I think we're very much in that period. So you don't think this time is different. No, over the better part of the last 12 to 18 months,",
+      "zh": "通常就会有一种幻灭感进入这个周期。我觉得我们现在非常明确地处在这个阶段。（主持人）所以你不认为这次不一样？（Eric）不，在过去这 12 到 18 个月里，"
+    },
+    {
+      "i": 41,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:18",
+      "en": "by my count, we've had three market drawdowns against the AI theme at different points in time that mostly based on my investor conversations come down to visibility into how linear things might be 18 or 24 months from now. That typically is a return conversation and we're squarely in one right now. The dollars have gone up",
+      "zh": "按我的统计，针对 AI 主题的市场回撤已经出现过三次，从我与投资人的交流来看，原因主要归结于：18 或 24 个月后事情能有多线性，这件事的可见度。那通常是一个关于回报的讨论，而我们现在正结结实实地处在其中。金额变大了，"
+    },
+    {
+      "i": 42,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:43",
+      "en": "and the end market definition has gone up and we're further along the cycle, which means the stakes go up and as the stakes go up, the questions rise, Commissioner, it with it. Eric, the timeline for visibility on returns seems to be getting pushed further out with each passing year. So is the market reaching the limits",
+      "zh": "终端市场的定义也变大了，我们在周期里走得更远，这意味着赌注上升；赌注上升，疑问和随之而来的质疑也一起上升。（主持人）Eric，看到回报的时间表似乎一年比一年往后推。那市场是不是已经接近耐心的极限了？"
+    },
+    {
+      "i": 43,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:03",
+      "en": "of its patience at this point? Visibility never seems to be happening as fast as people want but the hyperscaler businesses had materially smaller backlogs of revenue two and three years ago than they do now. And some of these companies have disclosed in public that 50% of their backlogs are gonna become revenue in the next two years.",
+      "zh": "可见度似乎从来都赶不上人们想要的速度，但超大规模云厂商的收入积压（backlog）在两三年前比现在小得多。有些公司已经公开披露，它们 50% 的积压会在未来两年变成收入。"
+    },
+    {
+      "i": 44,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:24",
+      "en": "These things typically happen over five to eight year cycles, cloud computing, mobile computing, just got computing, but typically most people want them to happen in six-month intervals. Investors want real-time capital allocation to a forward compute curve and that's just a very unrealistic expectation.",
+      "zh": "这类事情通常要经历五到八年的周期，云计算、移动计算、网格计算都是如此，但大多数人希望它每六个月就走完一轮。投资人想要对未来的算力曲线做实时资本配置，这个预期非常不现实。"
+    },
+    {
+      "i": 45,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:44",
+      "en": "You have to build ahead of the revenue dollars. It's almost like investors want this to be real-time inventory and that's not the way this works. When you have to build a data center, acquire land, fill it with compute equipment and then light it up and then sell that compute to somebody else.",
+      "zh": "你必须先建、再收到营收。投资人几乎是希望这像实时库存一样，但这不是它的运作方式。你得建数据中心、拿地、装满算力设备、点亮，然后再把算力卖给别的人。"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:03",
+      "en": "In moments of market distress or market drawdowns, it never seems to be happening as fast as people want. But even as revenue backlogs have grown, as you just said, CapEx has exploded, which leaves revenue with an even higher wall decline. So haven't the economics worsened? The stakes have gone up",
+      "zh": "在市场紧张或者回撤的时刻，一切似乎总不如人们希望的那么快。（主持人）但就像你刚才说的，即便收入积压在增长，资本开支也在爆炸式增长，这让营收面前横着更高的一道墙。所以经济性不是变差了吗？"
+    },
+    {
+      "i": 47,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:22",
+      "en": "and there have been some things that we wouldn't have foreseen like hyperinflation around memory pricing or elements of input cost that have tracked higher than we would have thought. That certainly has been an area where we've been surprised. You also have a friction point around monetization on the consumer side",
+      "zh": "赌注变大了，而且出现了一些我们原本预料不到的事情，比如内存（memory）价格的恶性通胀，以及一些投入成本涨得比我们以为的更高。这确实是我们被打了个措手不及的地方。同时你在消费端有变现上的摩擦点，"
+    },
+    {
+      "i": 48,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:42",
+      "en": "and you have a friction point on adoption on the enterprise side. It's a very easy technology for consumers to adopt as long as it is mostly being subsidized. It's a much slower process for adoption on the enterprise side. You have a rank and file employee in most enterprises when you look at survey after survey",
+      "zh": "在企业端有采用上的摩擦点。对消费者来说，这是一项极其容易采用的技术，只要它大部分还在被补贴。企业端的采用要慢得多。你去看一项又一项调查，大多数企业的普通员工"
+    },
+    {
+      "i": 49,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:05",
+      "en": "who are actually very reluctant to adopt AI because they believe they're training their own replacement. But in order to stand up the compute, you have to spend the money. We've done work around return on domestic capital in the sector anchoring around what we would argue would be a bare minimum return of 15% plus.",
+      "zh": "其实非常不愿意采用 AI，因为他们觉得自己在培训自己的替代者。但要把算力立起来，你就得先花钱。我们研究过这个行业的投入资本回报率（ROIC），锚定在我们认为的最低门槛——15% 以上的回报。"
+    },
+    {
+      "i": 50,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:24",
+      "en": "And we believe hyper scalers can very easily achieve a 15% plus return. We've made an assumption about the percentage of the backlog that would have to turn into revenue at a certain earnings margin or operating income margin to generate a certain level of return. And frankly, most people were positively surprised",
+      "zh": "我们认为超大规模云厂商可以很轻松地做到 15% 以上的回报。我们对积压转化为收入的比例做了一个假设：在某个净利润率或营业利润率下，要产生某个水平的回报。坦白说，大多数人都惊喜地发现，"
+    },
+    {
+      "i": 51,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:44",
+      "en": "that you wouldn't even have to approach 100% of revenue backlog, let alone any further growth from there to achieve a 15% return. If I were to take estimates that 50% of their backlogs are going to become revenue with no conservatism as a point blank forecast from companies like AWS and Amazon or Google Cloud and Alphabet,",
+      "zh": "你甚至不需要动用 100% 的收入积压，更别说还要额外的增长，就能实现 15% 的回报。如果我拿 AWS、Amazon 或者 Google Cloud、Alphabet 这些公司不加保守折扣的直白预测——即它们 50% 的积压会变成收入——"
+    },
+    {
+      "i": 52,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:06",
+      "en": "my numbers would be materially higher in their cloud division. So we have some conservatism on the revenue side. And by the way, last earnings period we had Microsoft and Amazon both give very detailed ROIC answers. And you saw both stocks go up, I think, double digits on the back of their earnings results. You had a comment from Alphabet",
+      "zh": "那它们云业务的数字会明显更高。所以我们在收入端是留了一些保守余地的。顺便说，上一个财报季，Microsoft 和 Amazon 都给出了非常详细的 ROIC 说明，然后你会看到两只股票在财报之后都涨了，我想都是两位数的涨幅。Alphabet 有句话"
+    },
+    {
+      "i": 53,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:25",
+      "en": "about return on domestic capital being well above their weighted average cost of capital. You had Amazon giving a view that they could grow 40% or more going forward. Meta reported that they grew in the mid 20s when 12 months ago, I would have told you this quarter they would have grown 12% but instead they're growing in the mid 20s",
+      "zh": "说投入资本回报率远高于它们的加权平均资本成本（WACC）。Amazon 给出了未来能增长 40% 以上的看法。Meta 报告自己是在 20% 中段增长，而 12 个月前我还会告诉你这个季度它们只会增长 12%，但结果它们是 20% 中段的增长，"
+    },
+    {
+      "i": 54,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:44",
+      "en": "because the application of AI and their core business is producing more outcome of dollars for advertisers. These are all pieces of the puzzle to gain increased confidence in return on domestic capital. But I'm not sure everyone is going to earn the same return, right? Again, every compute cycle I've ever covered,",
+      "zh": "因为 AI 用在核心业务里，为广告主带来了更多以美元计的成果。这些都是让人对投入资本回报率建立更强信心的拼图碎片。（主持人）但我不确定所有人都能拿到同样的回报，对吧？我覆盖过的每一轮算力周期，"
+    },
+    {
+      "i": 55,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:03",
+      "en": "there's been winners and losers. So Eric, what do you believe is most likely to precipitate a slowdown in the investment cycle? People want me to answer this question based on stock prices. It is not going to be a stock price-driven decision. The hyperscalers don't operate that way. Their duration to absorb pain in their stock prices",
+      "zh": "都有赢家和输家。（主持人）Eric，你认为最可能引发这轮投资周期放缓的是什么？（Eric）大家都想让我根据股价来回答这个问题。这不会是一个由股价驱动的决定。超大规模云厂商不是这样运作的。它们股价承受痛苦的期限"
+    },
+    {
+      "i": 56,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:23",
+      "en": "is longer than the duration of most investors I talk to day in and day out. This has been true over any number of cycles. I remember at one point when Meta was transitioning to short form video and every investor on the planet was like, he has to throw in the towel. He didn't. And by the way, the stock absolutely exploded",
+      "zh": "比我每天打交道的大多数投资人的期限要长。在任何一轮周期里这都是这样。我记得有一段时间 Meta 转向短视频，全世界的投资人都在说，他必须得认输了。他没有。而且顺便说，当投资人接受了更长周期的视角之后，股价"
+    },
+    {
+      "i": 57,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:42",
+      "en": "to the upside when investors came around to the longer duration view, Denmark had three things would likely for stall or delay this theme from playing out. Demand, access to capital and access to power. We don't believe there's a demand problem, but almost any measure across all the TMT research we can do globally is a firm.",
+      "zh": "出现了惊人的上涨。有三件事可能会阻止或推迟这个主题兑现：需求、获得资本、获得电力。我们不认为存在需求问题，但几乎用我们全球 TMT 研究能做的任何口径衡量，需求都是稳健的。"
+    },
+    {
+      "i": 58,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:03",
+      "en": "The demand signal actually is building in momentum, not losing momentum. But if there's a disruption in the demand curve, you could find yourself in an overbuilt situation and companies would withdraw. A sustained disruption in the allocation of capital behind the build out could irrespective of the demand",
+      "zh": "需求信号实际上是在积累动能，而不是失去动能。但如果需求曲线出现断裂，你可能会发现自己处在过度建设的状态，公司就会撤出。对建设背后的资本配置如果出现持续中断，那么不管需求如何，"
+    },
+    {
+      "i": 59,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:26",
+      "en": "cause supply demand and balance to elongate. And the folks who need the demand to meet their financial obligations become under stress. And supply coming online is an output of can you build land power shell? The problem is you can't scale energy as quickly as you can scale land and shell and silicon.",
+      "zh": "供给、需求和平衡都会被拉长，而那些需要靠需求来履行财务义务的人就会承压。供给上线本身是一个产出问题：你能不能搞定土地、电力、机房？问题在于，能源的扩张速度远不如土地、机房和芯片那么快。"
+    },
+    {
+      "i": 60,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:49",
+      "en": "So you could find yourself short power even though the capital is available and the will to build is there to actually light the compute up. If you start to weaken one of those three parts of the puzzle, either the power's not there, the capital's not there or the demand's not there, we will find ourselves in a more permanent state",
+      "zh": "所以即便资本是现成的、建设的意愿也在，你也可能缺电，算力点不亮。如果你开始削弱这三块拼图中的一块——电力不在、资本不在、或者需求不在——我们就会进入一种更持久的状态，"
+    },
+    {
+      "i": 61,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:11",
+      "en": "as opposed to a trough of disillusionment with the theme. So while Eric is relatively optimistic, he and Timoth both see ways that the investment cycle could stall. I asked them who bears the risk if that happens. Here's what Timoth had to say. NeoClouds have extremely well isolated SPBs, special purpose vehicles,",
+      "zh": "而不只是这个主题的一次幻灭低谷。（主持人）虽然 Eric 相对乐观，但他和 Chamath 都认为投资周期有停摆的可能。我问了他们：如果真发生，风险由谁承担？以下是 Chamath 的回答。（Chamath）Neocloud 有隔离得非常好的 SPV，也就是特殊目的载体，"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:32",
+      "en": "and they're relatively well structured to minimize the risk. So then the question is how would we figure out which NeoClouds are at risk, like once the frontier of risk amongst all of these things, and this is where I've started to do this work purely on curiosity. I went through all the regulatory filings of the hypers",
+      "zh": "结构上也相对完善，能把风险降到最低。那问题就是，我们怎么判断哪些 Neocloud 处在风险之中，也就是所有这些东西里风险的边界在哪儿。这就是我纯粹出于好奇开始做的这项工作：我把所有超大规模云厂商"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:50",
+      "en": "and all the NeoClouds that are public. You can do that, feed them all into AI and ask them to do the following, which is look at all of the published regulatory statements that they've made about buildout capacity, where they are, and then marry that against what their obligations are and how much they've signed in take or pays,",
+      "zh": "以及所有上市 Neocloud 的监管文件都过了一遍。你可以这么做——把它们全喂给 AI，然后让它做下面这件事：把它们关于建设产能和当前进度发布的所有监管声明，与它们的义务、签了多少照付不议（take-or-pay）合同对照起来，"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:08",
+      "en": "and you can net it all out to an understanding of where they are and actually being able to generate the revenue needed to service their obligations and you can stack rank them from who's the most at risk to who's the least at risk. And I just think it's an exercise worth doing and it's quite insightful.",
+      "zh": "全部轧差，你就能理解它们到底处在什么位置、到底能不能产生偿付义务所需的收入，还能从风险最高到最低排出一个顺序。我只是觉得这是件值得一做的功课，而且非常有启发性。"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:25",
+      "en": "The other thing to think about is when you look at the Neo's, if you're just a bunch of leases, you're essentially a middleman, and I think that that complicates your business model even further, you need to have ownership of some of these critical constraints because that will give you leverage.",
+      "zh": "还有一点要想：你看那些 Neocloud，如果你手里只是一堆租约，你本质上就是个中间商，我觉得这让你的商业模式更复杂了。你需要拥有其中一些关键约束条件的所有权，因为那会给你带来议价能力。"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:38",
+      "en": "And if you think about going into 2027 and 2028, to the extent that AI continues to be a political football, and to the extent that folks are using it as a way to protest their basket of issues, and that it slows down data center development, then owning these binding constraints has enormous value.",
+      "zh": "如果你想到 2027 年、2028 年，如果 AI 继续是政治橄榄球，如果有人把它当成抗议自己一揽子诉求的工具，从而拖慢数据中心开发，那么拥有这些硬性约束条件就价值巨大。"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:57",
+      "en": "And so there are these Neo's that are aggressive owners of assets, I think that's a very smart strategy, but then there are others that are just leases. And I think that that's going to be highly problematic because then you have to be absolutely operationally perfect. But the reality is that most SPBs are underpinned",
+      "zh": "所以有些 Neocloud 是在激进地持有资产，我觉得这是非常聪明的策略；但也有些纯粹只是租约，我觉得那会非常麻烦，因为那样你就必须在运营上做到绝对完美。可现实是，大多数 SPV 的底层"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:14",
+      "en": "by an IG wrapper somewhere, and these investment-grade wrappers are essentially guaranteeing some downside protection and some rate of return to the folks that have funded this and financed this. And so all roads go back to the IGs that are the funding source for this CAPEX-Builder, which are the hyperskippers. And what's so interesting,",
+      "zh": "都有某个投资级（IG）主体做包装，这些投资级担保本质上是在给出资和融资的人提供一定的下行保护和一定的回报率。所以所有的路最后都回到这些 IG——它们是这场资本开支建设的资金来源，也就是超大规模云厂商。有意思的是，"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:35",
+      "en": "if you look at that dynamic is the big guys, incredibly have gone from massively casual positives, generally buying back stock, not issuing debt, massively free cash on negative, they are issuing debt, and interestingly now they're issuing equity to finance this thing. So they've made an all-in-bet",
+      "zh": "你看它们的动态：这些巨头已经从极其能产生现金——大量回购股票、不发债、自由现金流极其充沛——变成了自由现金流转负、开始发债，有意思的是现在还在发股票来为这件事融资。所以他们做了一个全押的赌注，赌自己"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:57",
+      "en": "that they can be the backstock of this buildup because they believe the AI bull case. I think they are going to be right. The question is when, and we went through this in the internet, the internet unbelievably was right. All the prognostications about the internet were right. All the productivity gains were right.",
+      "zh": "能成为这轮建设的后盾，因为他们相信 AI 的多头逻辑。我认为他们会是对的。问题只是什么时候。我们在互联网上经历过这个：互联网惊人地被证明是对的，所有关于互联网的预言都是对的，所有的生产率提升都是对的，"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:15",
+      "en": "All the revenue gains were right, but they were wrong about the timing. And we went through a clearing process. For 2002, I lived it. So really 2007, and then there was GFC, we really didn't start finding our footing until 2010-11 as an industry. That's a long time. I think that there's going to be this bump in the road",
+      "zh": "所有的收入增长都是对的，但他们错在时间。我们经历了一次出清过程。2002 年我是亲历者，其实是 2007 年，然后是 GFC（全球金融危机），作为一个行业我们真正站稳脚跟要到 2010 到 2011 年。那是很长时间。我觉得路上总会有这么一个坎，"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:36",
+      "en": "at some point because you're just not going to get this timing right all the time in all scenarios. But the hypers, they're going to be fine. These are incredible businesses with pristine balance sheets. Eric agrees that the hyperscalers remain relatively well positioned to weather a potential slowdown in the AI investment cycle.",
+      "zh": "因为你不可能在所有时间、所有情形下都把时间点对准。但超大规模云厂商不会有事，它们是极好的公司，资产负债表非常干净。（主持人）Eric 也认同，超大规模云厂商相对更有条件抵御 AI 投资周期可能出现的放缓。"
+    },
+    {
+      "i": 73,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:55",
+      "en": "The hyperscalers are not going to end up in a very negative situation. They have strong balance sheets and underlying businesses that generate free cash flow away from the AI theme. I would argue there's a lot more risk when you go further out on the balance sheet dynamic and people that are much more dependent on the AI team playing out",
+      "zh": "超大规模云厂商不会落到很糟糕的境地。它们有强健的资产负债表，还有在 AI 主题之外能源源不断产生自由现金流的底层业务。我认为，当你沿着资产负债表的动态往更外围走，当你面对的是比超大规模云厂商更加依赖 AI 主题兑现"
+    },
+    {
+      "i": 74,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:16",
+      "en": "for a lot of their incremental revenue than the hyperscalers. You could look at the multiples in the market as it tells you that as well. If you look at who trades at single digit, low double digit EPS multiples right now, it's because most institutional investors have absolutely no idea",
+      "zh": "才能贡献大部分增量收入的公司，风险要大得多。你看看市场里的估值倍数也能得到同样的信号。看看现在哪些公司只有个位数、低两位数的市盈率（EPS 倍数），那是因为绝大多数机构投资人完全不知道"
+    },
+    {
+      "i": 75,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:34",
+      "en": "if they're going to grow revenue or it's going to collapse. So I think the market is somewhat stiffed out. Let's leave it there. My thanks to Timoth Palapatia and Eric Sheridan. And thank you for listening to this episode of Goldman Sachs exchanges, which was accorded in October and November, 2026. I'm Allison Nathan.",
+      "zh": "它们的收入是会增长还是会崩塌。所以我觉得市场多少已经僵持在那里了。我们就说到这儿。感谢 Chamath Palihapitiya 和 Eric Sheridan。感谢收听这一集 Goldman Sachs Exchanges，本集录制于 2026 年 10 月和 11 月。我是 Allison Nathan。"
+    },
+    {
+      "i": 76,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:55",
+      "en": "The opinions and views expressed herein are as of the date of publication subject to change without notice and may not necessarily reflect the institutional views of Goldman Sachs or its affiliates. The material provided is intended for informational purposes only and does not constitute investment advice,",
+      "zh": "本文所载意见与观点均截至发表之日，如有更改恕不另行通知，且未必反映 Goldman Sachs 或其关联机构的机构观点。所提供的材料仅供参考，不构成投资建议，"
+    },
+    {
+      "i": 77,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:08",
+      "en": "a recommendation from any Goldman Sachs entity to take any particular action or an offer or solicitation to purchase or sell any securities or financial products. This material may contain forward looking statements. Past performance is not indicative of future results. Neither Goldman Sachs nor any of its affiliates",
+      "zh": "不构成任何 Goldman Sachs 实体采取特定行动的建议，也不构成买卖任何证券或金融产品的要约或招揽。本材料可能包含前瞻性陈述。过往业绩不代表未来结果。Goldman Sachs 及其任何关联机构"
+    },
+    {
+      "i": 78,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:22",
+      "en": "make any representations or warranties expressed or implied as to the accuracy or completeness of the statements or information contained herein and disclaim any liability whatsoever for reliance on such information for any purpose. Each name of a third party organization mentioned is the property of the company",
+      "zh": "对本文所述信息或内容的准确性或完整性不作任何明示或暗示的陈述或保证，并完全免除因任何目的依赖该等信息所产生的任何责任。文中提及的任何第三方组织名称均为其所归属公司的财产，"
+    },
+    {
+      "i": 79,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:35",
+      "en": "to which it relates is used here strictly for informational and identification purposes only and is not used to imply any ownership or license rights between any such company and Goldman Sachs. A transcript is provided for convenience and may differ from the original video or audio content. Goldman Sachs is not responsible",
+      "zh": "此处严格仅作信息与识别之用，并非用以暗示该公司与 Goldman Sachs 之间存在任何所有权或许可关系。提供文字稿仅为方便起见，内容可能与原始视频或音频有所不同。Goldman Sachs 不对"
+    },
+    {
+      "i": 80,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:49",
+      "en": "for any errors in the transcript. This material should not be copied, distributed, published or reproduced in whole or in part or disclosed by any recipient to any other person without the express written consent of Goldman Sachs. Disclosure is applicable to research with respect to issuers. If any, mentioned herein are available",
+      "zh": "文字稿中的任何错误承担责任。未经 Goldman Sachs 明确书面同意，本材料不得被全部或部分复制、分发、出版或重制，也不得由任何接收人向其他任何人披露。适用的披露信息（涉及发行主体的研究，如有）可"
+    },
+    {
+      "i": 81,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "25:03",
+      "en": "through your Goldman Sachs representative or at www.gs.com slash research slash hedge.html. Copyright 2026, Goldman Sachs, all rights reserved.",
+      "zh": "通过你的 Goldman Sachs 代表获取，或访问 www.gs.com/research/hedge.html。Copyright 2026, Goldman Sachs，保留所有权利。"
+    }
+  ]
+}

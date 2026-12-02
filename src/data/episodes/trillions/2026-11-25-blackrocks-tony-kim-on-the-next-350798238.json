@@ -1,0 +1,562 @@
+{
+  "show": "trillions",
+  "kind": "transcript",
+  "id": "350798238",
+  "guid": "ad5759a7-6cf0-4086-9f57-b50c01365675",
+  "slug": "2026-11-25-blackrocks-tony-kim-on-the-next-350798238",
+  "date": "2026-11-25",
+  "title_en": "BlackRock’s Tony Kim on the Next Phase of the AI Trade",
+  "title_zh": "BlackRock 的 Tony Kim 谈 AI 交易的下一阶段",
+  "subtitle_zh": "BlackRock 科技主管 Tony Kim 拆解 AI 交易从算力走向应用层，谈估值、agent 经济与企业重构",
+  "summary_zh": "本集 Bloomberg《Trillions》由 Joel Weber 与 Eric Balchunas 主持，请来 BlackRock 科技板块主管、iShares AI Innovation and Tech Active ETF（代码 BAI）的 Tony Kim。Tony 把 AI 拆成算力与基础设施（电力、芯片、云、超大规模厂商）以及智能与应用两大层，认为过去四年交易的主线是建设算力，而 Anthropic 的 IPO 标志着一家纯应用型公司登场，交易正进入更广扩散的下一阶段。他提出模型能力大约每年提升一个数量级、四年即一万倍，快于实体经济采用的速度，二者差距还在拉大。关于估值，他指出芯片硬件、超大规模云厂商乃至非 AI 板块相对标普 500 都在折价，市场正在为 AI 于 2027 见顶、2028 持平转跌定价，而他本人相信 AI 会贯穿整个十年、眼下被严重低估。访谈还涉及 agent 带来的机器身份安全（如 Okta）、企业将被重构为模型加数据层加 agent、以及 agent 流量未来远超人类流量（机器对人大约 99 比 1）等话题。",
+  "description": "BlackRock’s Tony Kim on the Next Phase of the AI Trade",
+  "duration": "39:27",
+  "duration_seconds": 2367,
+  "episode_url": "https://www.iheart.com/podcast/1308-trillions-30972806/episode/blackrocks-tony-kim-on-the-next-phase-of-the-ai-trade-350798238",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/ee08231b-2e0c-40d0-afa9-ae3c0021f0dc/ad5759a7-6cf0-4086-9f57-b50c01365675/audio.mp3?utm_source=Podcast&in_playlist=ab3c08b0-6606-450f-a60c-ae3c0021f0e6&source=iheart",
+  "speakers": {
+    "1": "Joel Weber（主持）",
+    "2": "Tony Kim（嘉宾）",
+    "3": "Eric Balchunas（主持）",
+    "4": "片花/广告（旁白）"
+  },
+  "turn_count": 67,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:03",
+      "en": "Bloomberg Audio Studios, podcasts, radio, news.",
+      "zh": "Bloomberg Audio Studios，播客、电台、新闻。"
+    },
+    {
+      "i": 1,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:09",
+      "en": "I mean, I don't think there's one agent per person right now. But soon there will be maybe 10 agents or 100 agents per person. And by the way, you know, if today, let's say it's 60-40 machine versus human traffic, in five years, it'll be 99% to one.",
+      "zh": "我是说，我不认为现在人手一个 agent。但很快，每个人名下也许就会有 10 个、甚至 100 个 agent。顺便说一句，假如今天是机器流量对人工流量 60 比 40，那五年后就会变成 99 比 1。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:31",
+      "en": "Welcome to Trillions. I'm Joel Weber.",
+      "zh": "欢迎收听《Trillions》（万亿美元）。我是 Joel Weber。"
+    },
+    {
+      "i": 3,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:33",
+      "en": "And I'm Eric Balchunas.",
+      "zh": "我是 Eric Balchunas。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:34",
+      "en": "Eric, I'm really excited about today's guest.",
+      "zh": "Eric，我对今天的嘉宾特别兴奋。"
+    },
+    {
+      "i": 5,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:36",
+      "en": "His name is Tony Kim.",
+      "zh": "他叫 Tony Kim。"
+    },
+    {
+      "i": 6,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:38",
+      "en": "He's the head of the tech sector at BlackRock. He oversees a fund called the iShares AI Innovation and Tech Active ETF. That ticker is BAI. You and I first started talking about this a couple months ago, and I had never heard of Tony Kim. And then you've started to tell me that he's a really big deal.",
+      "zh": "他是 BlackRock 科技板块的主管，管理着一只叫 iShares AI Innovation and Tech Active ETF 的基金，代码是 BAI。你我大概几个月前就开始聊到这件事，那之前我根本没听说过 Tony Kim，然后你就开始告诉我，说他是个大人物。"
+    },
+    {
+      "i": 7,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:56",
+      "en": "Tell me more.",
+      "zh": "说来听听。"
+    },
+    {
+      "i": 8,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:57",
+      "en": "Yeah, I kind of discovered him through this new tool we made called Blue Horseshoe, which tracks all the active ETFs daily trading. We want to see like what stocks does active like collectively. And as we run this tool and we figured out like the right component of like total flows and impact, we wanted to surface like some interesting names from the mid small cap area. And the first one we tested, the first stock we tested to like, is this like a good idea to see what these active managers hold? was a company called Lasertech Corp in Japan. The ticker is 6920, so very small company. And the owner, the fund that bought it that raised it to the top of the list was BAI. This is the iShares AI ETF. And fast forward, we do it again later and later, and we're testing this tool over and over. And whenever the coolest companies make the top of the list, another one was Okta, some kind of like AI agents doing cybersecurity work. The coolest companies always link back to BAI. And BAI had also gotten bigger than I thought. It was like 13, 14 billion. So when it buys a stock, it gets a lot of weighting in this tool. Anyhow, I just thought, of course, this would be interesting. This person isn't just an active manager. They're active AI. They're out there sorting through all the AI stocks. And I would just be very interested to find out what they're looking for because I know I travel around and read social media. This is the hottest area of the stock market. Like there's Reddit boards dedicated to like, what's the next AI name? And so I'm like, all right, we got to talk to this guy.",
+      "zh": "我是通过我们做的一款叫 Blue Horseshoe 的新工具发现他的，它会每天追踪所有主动型 ETF 的交易。我们想看主动管理人整体都在买哪些股票。我们跑这个工具、把总资金流和影响这些成分的权重调对之后，想从中盘、小盘里挖出一些有意思的标的。我们测试的第一只股票——用来检验“看看这些主动管理人持有什么，是不是个好主意”——是一家日本公司，叫 Lasertech Corp，代码 6920，非常小的一家公司。把它买进来、推上榜首的那只基金就是 BAI，也就是这只 iShares AI ETF。后来我们反复测试这个工具，每次最酷的公司冲上榜首——另一只是 Okta，某种做网络安全工作的 AI agent——最酷的公司总能追溯到 BAI。而且 BAI 的规模也比我想的大，大概有 130 亿、140 亿美元，所以它买一只股票，在这个工具里的权重就很高。总之我就想，这肯定有意思。这人不只是个主动管理人，他是主动做 AI 的，他在那儿把一堆 AI 股票挨个筛。我特别好奇他到底在找什么，因为我知道我到处跑、刷社交媒体，这是股市最热的领域，Reddit 上都有专门的板块讨论“下一个 AI 明星股是谁”。所以我就想，行，我们一定要跟他聊聊。"
+    },
+    {
+      "i": 9,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:29",
+      "en": "All right.",
+      "zh": "好。"
+    },
+    {
+      "i": 10,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:30",
+      "en": "And talk we shall. This time on Trillions, BlackRock's AI Whisperer. Tony, welcome to Trillions.",
+      "zh": "那就一定要聊。这一期《Trillions》，BlackRock 的 AI 低语者。Tony，欢迎来《Trillions》。"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:37",
+      "en": "Thanks for having me.",
+      "zh": "谢谢你们邀请我。"
+    },
+    {
+      "i": 12,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:38",
+      "en": "Okay. Eric, to set you up, do not disappoint. Talk to us about how you build a portfolio and what your process is at BlackRock for BAI.",
+      "zh": "好。Eric，我把你引出来，可别让我们失望——跟我们讲讲你在 BlackRock 是怎么搭建组合、BAI 的流程是怎样的。"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:50",
+      "en": "Yeah, VAI is a specialist sector fund. I run many different strategies. But when 2023, with the explosion in AI, really that was four years ago, we thought that the opportunity set was to have a very dedicated, specialized exposure to AI. One of the things about active we felt very important is, you know, if there's a time of rapid adaptation, dynamic change, you know, we need to be able to hopefully move quickly. This was a brand new sector, and it's changed quite rapidly. And so we decided to build an AI-dedicated portfolio. We got that launched in 2024. So a year after kind of the, you know, it takes time to get this thing, but we did it right as the AI tsunami started. And so what is this? This is a, you know, AI is, you know, now it's becoming everything to not only the tech sector, but you could argue much of the global economy is being driven by AI. But that said, we wanted to break down something to have a very dedicated, concentrated, Exposure to AI. You know, in the first few years, what we do is we map the universe. And then we basically break it down to various layers. AI is several layers. You can say there are two main layers. One is what I call the computing and the infrastructure layer. Call that the physical world. The atoms. The atoms of AI.",
+      "zh": "好，BAI 是一只专注特定板块的基金。我管理很多不同的策略。2023 年 AI 爆发——其实那已经是四年前了——我们当时认为机会在于，对 AI 做一个非常专注、非常专业的敞口。关于主动管理，我们觉得有一件事特别重要：如果处在快速适应、剧烈变化的时期，我们得能够尽量快地行动。这是一个全新的板块，变化相当快，所以我们决定搭建一只专注 AI 的组合，2024 年把它推出了。也就是说，在那波浪潮之后大约一年——你知道，把这东西做起来需要时间——我们正好赶上 AI 海啸启动的时候。那这是什么？AI 如今不只是对整个科技板块意味着一切，你甚至可以说全球经济的很大一部分都在被 AI 驱动。话虽如此，我们还是想拆出一个非常专注、集中的 AI 敞口。头几年我们做的是把整个版图梳理出来，然后拆成不同的层。AI 有好几层，你可以说主要有两层。一层是我所说的计算与基础设施层，称之为物理世界，是原子，是 AI 的原子。"
+    },
+    {
+      "i": 14,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:49",
+      "en": "So chips go in that world? Servers go in that world?",
+      "zh": "所以芯片属于这一层？服务器也属于这一层？"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:52",
+      "en": "You can start with power, chips, cloud, hyperscaler. That entire complex, call that the physical layer, the infrastructure, compute layer. And for the last four years, until this year, you can argue, this has been the predominant driver of it. Because you have to build all of this new infrastructure. And then above that layer, You could say then there's the intelligence, this new layer, the software, and then the services. So call that the electrons or the application layer. And then we then go through these and say, well, where is the puck going? How is AI going to be built out? Who is going to benefit from this? What will have more explosive growth than others? Who wins? Who loses? Where do the margins and value capture go? And so that was, really, that's currently the mandate. This is kind of how we continued to evolve this portfolio. And it's changed. It's changed in these last four years since the beginning of AI. And I think it will continue to change. Because what you thought was two years ago, things are changing rapidly. And so we're trying to adapt to that path. So really, that's what it is. A pure, dedicated exposure to AI that is hopefully trying to adapt to the rate of change of this AI.",
+      "zh": "你可以从电力、芯片、云、超大规模厂商（hyperscaler）开始，整个这一大块，就是物理层、基础设施层、算力层。过去四年一直到今年，你可以说这才是主要的驱动力，因为你得把这一切新基础设施都建起来。而在这层之上，你可以说还有智能这层新东西，就是软件，然后是服务，可以称之为电子，也就是应用层。接着我们逐一看过去，问：球要往哪儿走？AI 会被怎样搭建出来？谁会从中受益？哪些会比其他的增长得更猛？谁赢？谁输？利润和价值捕获会流向哪里？这基本上就是当前的使命，也是我们持续演进这个组合的方式。它变了，在 AI 兴起以来的这四年里一直在变，我想它还会继续变。因为两年前的那些认知，如今变化飞快，我们得跟上那条路径。所以说到底，它就是这样一个对 AI 纯粹、专注的敞口，希望能跟上 AI 本身的变化速度。"
+    },
+    {
+      "i": 16,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:37",
+      "en": "You used the word adapt there. We've all witnessed how quickly this has all moved. Things move even... quicker than you can imagine. A, we've seen NVIDIA and some of the turmoil there on the leadership front. We're basically right around the anthropic IPO here. How far out are you looking and how does your investment thesis evolve with those events?",
+      "zh": "你用了“适应”这个词。我们都见证了这一切推进得有多快，事情甚至比你想象的还要快。我们看到 NVIDIA，以及它在领导层方面的一些动荡。我们基本上正处在 Anthropic IPO 的当口。你们的目光看多远？你们的投资主张又如何随着这些事件演变？"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:05",
+      "en": "I'll say a couple things. First, I'll say the rate of change. The models are changing you can argue, one order of magnitude a year. So if you say roughly 10x improvement in capability, capability can be intelligence, it can be capabilities to do long-duration tasks, other kinds of capabilities. These are the model capabilities. If you're growing 10x a year, in the last four years, that's 10,000x. And then in the next four years, it'll be another 10,000 X. So you will have, that's hard. That is a nonlinear rate of change. And so this is continuing. And so, and now as we enter a kind of another era, the rate of that change might even be accelerating. You hear these things like recursive self-improvement where the AI is able to, build itself. And that rate of change is now even potentially accelerating. Okay, so the capabilities of these models are, this continuously is happening. Now, what I say is the rate of the capabilities of the models are growing faster than the adoption in the real economy. Okay, and so I think that is portending what is to come. In these first four years, however, it was all about building the core infrastructure. We just had to build the compute. And still, we're short of compute. But I think emblematic of what's happened with NVIDIA, what's happening with this anthropic IPO, is I think we're entering a next phase. I think the first phase was all about let's build the compute, let's build the infrastructure, These AI models continually are getting more capable. But I think that maybe there is another era that is about to hit us, is now that the capabilities that these models are able to do are going to start to get diffused faster and broader in the economy. And then we enter, and then by the way, you still need to compute, right? Because the model cannot continue with, It keeps getting better without the compute. But it has been a singular trade of computing infrastructure. That continues, but now we will start to see what I call the changing of the complete, that second layer, that application layer will, I think, change dramatically. so at an accelerated pace. And so the Anthropic IPO is emblematic of maybe this, for the first time, we're going to have a pure, call it application company that will maybe usher in a kind of this next era AI as we go broader than just compute.",
+      "zh": "我先说几点。第一，说说变化速度。这些模型，你可以说大约每年变化一个数量级。如果大致算每年能力提升 10 倍——能力可以是智能，可以是执行长时任务的能力，或者其他各种能力——这些都是模型能力。如果你每年增长 10 倍，过去四年那就是 1 万倍，接下来四年还会再来 1 万倍，所以那很难，那是非线性的变化速度，而且还在持续。现在当我们进入又一个新时代，这种变化的速度可能还在加快。你会听到像递归自我改进（recursive self-improvement）这样的说法，也就是 AI 能够自我构建，那样的变化速度现在甚至可能还在加速。好，所以这些模型的能力一直在这样持续提升。我要说的是，模型能力的增长快于它在实体经济中的普及。我认为这正预示着将要到来的东西。不过在这头四年，一切都围绕着搭建核心基础设施，我们就是得把算力建起来，而且现在我们仍然缺算力。但我觉得，NVIDIA 发生的事、这桩 Anthropic IPO 正在发生的事，象征着我们正在进入下一个阶段。我想第一阶段讲的就是“我们把算力建起来、把基础设施建起来”，这些 AI 模型持续在变强。但我觉得也许还有另一个时代正要向我们袭来，那就是这些模型现在能做到的能力，将会开始更快、更广地向整个经济扩散，然后我们就进入了——顺便说，你依然需要算力，对吧？因为没有算力，模型就没法持续变得更好。但一直以来这都是一笔单一的算力基础设施交易，它还会继续，可现在我们会开始看到我所说的那种整体格局的转变，第二层、应用层，我想它会以加快的速度发生剧变。所以 Anthropic 的 IPO 也许就是这种转变的象征：我们第一次将拥有一家纯粹的、可以称之为应用型的公司，它也许会随着我们从单纯的算力走向更广的领域，开启下一个 AI 时代。"
+    },
+    {
+      "i": 18,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:24",
+      "en": "Right now, the big question I get in this topic is, okay, you've just described this really interesting future. The potential is obviously great, but how great is it? And the valuations right now versus the potential. So a question I got on a panel recently, I'd love to get your take on is AI properly valued right now, or is it undervalued or overvalued?",
+      "zh": "现在关于这个话题，我被问得最多的问题是：好，你刚刚描述了一个非常有意思的未来，潜力显然巨大，但到底有多巨大？以及眼下的估值和这份潜力相比如何。我最近在一场圆桌论坛上被问到一个问题，很想听听你的看法：AI 现在估值合理吗，还是被低估或高估了？"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:47",
+      "en": "Well, I, okay, so let's just go through valuation because everyone talks Talks about it. You know, broadly speaking, tech, which is now almost half of the market cap of the S & P, maybe a little less now because of the sell-off recently, but you could basically put tech into a couple categories. One is the chip and hardware complex. That's probably more than half now, maybe two-thirds of all the market cap, maybe half of the market cap of tech. Those companies now trade at a discount to the S & P. I know. It is wild. It's at a discount. In fact, they've been growing earnings multiple X, and then the stocks are going down now. And so the multiple is getting lower. So that's one. And the reason that is... Yeah, why? Well, I think people think that AI peaks in 27, and I think there is a. Increasingly formulating view that 28 is flat to down. And so the market is anticipating a down 28, a peaking of 27, and all the sum of all fears that we're seeing in the market right now, especially with Nvidia, et cetera. And so therein lies a complete disconnect. Either you believe AI continues, and then these things are radically cheap or the market or AI will start to peak and then falter and then those fears are justified. So therein lies the first big view. Either you are on the side of belief that 28 continues to grow because you've talked to the AI companies, this thing is growing throughout the decade and this is going to be transformative. But the market is saying no. That actually it might So, so then that goes to the, that's the hardware chip complex. The hyperscaler complex, you know, what I say, the big six hyperscalers, they are becoming infrastructure companies effectively, right? Because you have big companies like software, like Google and Microsoft and et cetera, Meta, they are, they are, increasingly shifting the fundamental primacy of their business to be compute infrastructure providers. Those companies' multiples also have not, they've also been de-rated. And that is because they're spending every single dollar of profit into CapEx. So the free cash flow has, they're putting upfront investments where the free cash flow is coming down. So they've been de-rated. So they're not actually, you could argue, on earnings or EBITDA or these metrics, they're also at a discount. Now the free cashflow is going to zero or negative. So, okay. And then you have what I would call, let's call it the non AI sectors that are, that are not engaged in the build out or benefit, you know, and, and they've also been derated recently. They've kind of rerated a lot of software services and these kinds of, uh, consumer-facing internet companies that are not really involved in the build-out of AI or the build-out of the model or the compute, they've also been derated in the prior years. Recently, they've been rerated higher. But in general, tech as a sector is at a discount to the broader market. And that really goes to the point of, do you believe AI continues to 28 through the end of the decade, or do we peak and get reset? And I think the market is basically saying we're peaking and resetting the valuation right now.",
+      "zh": "好，我们来捋一捋估值，因为人人都在谈它。大致来说，科技——现在几乎占到标普 500（S&P）市值的一半，因为最近的抛售也许略低一点——你基本上可以把科技分成几类。一类是芯片和硬件这一大块，现在可能占一半以上，也许三分之二，或者说占到科技市值的一半。这些公司现在的估值相对标普是折价的。我知道，这很离谱，是折价。事实上它们的盈利在成倍增长，可股价现在却在跌，所以倍数在往下走。这是一点。而之所以这样——为什么？我想人们认为 AI 会在 27 年见顶，而且越来越多人开始形成一种观点，觉得 28 年会是持平到下滑。所以市场在为“28 年下滑、27 年见顶”，为我们此刻在市场上看到的种种恐惧定价，尤其是围绕 NVIDIA 等等。这里面就存在一个彻底的脱节：要么你相信 AI 会持续下去，那这些东西就便宜得离谱；要么 AI 会开始见顶然后走弱，那那些恐惧就成立。所以这就摆出了第一个大分歧。要么你站在“28 年仍在增长”这一边，因为你跟这些 AI 公司聊过，知道这个东西整个十年都在增长、会有变革性；可市场在说“不，也许并不会”。那这就说到芯片硬件这一大块。再说超大规模厂商这一大块，我说的六大 hyperscaler，它们实际上正在变成基础设施公司，对吧？因为像 Google、Microsoft 等等、Meta 这样的大型软件公司，它们业务根本的重心正日益转向成为算力基础设施的提供商。这些公司的倍数同样被压低了（de-rated），因为它们把每一分钱利润都投进了资本开支（CapEx），前期投入巨大，自由现金流被拉低，所以它们被压了估值。于是从盈利、EBITDA 这些指标看，你也可以说它们其实也在折价，而自由现金流正在趋近于零甚至转负。好。然后还有一类，我称之为，可以说是不参与这轮建设或受益不多的非 AI 板块，它们最近也被压低了估值。前几年很多软件、服务，以及这类面向消费者的互联网公司——它们并不真正参与 AI 或大模型、算力的建设——也被压低过估值，最近又被重新抬高了（rerated）。但总体而言，科技作为一个板块，相对大盘是处于折价的。这归根结底指向那个问题：你到底相信 AI 会一路增长到 28 年、贯穿整个十年，还是我们会见顶然后被重置？我认为市场现在基本上在说：我们在见顶，估值正在被重置。"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:55",
+      "en": "And what are you saying?",
+      "zh": "那你自己怎么说？"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:57",
+      "en": "Oh, I believe this is going to continue. And I think the genie is not on the bottle, if you will. And we're radically underestimating this first concept of rate of change. The rate of change that is about to hit hit us next year. We've seen that this year has been chaotic. I think there'll be even more rate of change next year, even more than this year.",
+      "zh": "哦，我相信这会持续下去。我想，可以说，精灵已经从瓶子里放出来了，收不回去了。我们极大地低估了“变化速度”这个最初的概念。明年要冲击我们的那种变化速度——我们会发现今年已经够混乱了——我想明年的变化速度甚至会比今年还要快。"
+    },
+    {
+      "i": 22,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:23",
+      "en": "So you've described this massive transformation of the market, effectively. How do you come up with a thesis that you can invest with?",
+      "zh": "所以你描述了市场一场大规模的转变。你怎么形成一个能拿来投资的主张？"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:33",
+      "en": "Well, there's a short term, and then there is a longer median term. The market is constantly readjusting that short-term and creating a lot of volatility is very difficult. I have a long-term thesis, a multi, you know, between now and the end of the decade thesis, but you need to course correct for this volatility right now. I do think we're overshooting on the downside because, you know, a lot of it stems from the ability to finance this buildup. And When I look at the build-out of this, the trillion dollars roughly of CapEx this year, I'd say 85% to 90% of it is really in the biggest companies. 10% or 15% are in, let's say, tier two Neoclouds and others that maybe don't have the balance sheet or wherewithal. And one of the biggest supporters of that had been NVIDIA. So I think the market is overcorrecting on the ability to finance the spending. And the second question around the spending then is also, where is the return on this investment? And here, this goes to the point of the capabilities that are continuing escalating and accelerating versus the actual diffusion of this technology and adoption. And this gap seems to be growing to me. But I do think eventually that this will get adopted and you will see it. It's just that it might be next year or the year after that. But right now, the concerns around the financing and all the stuff that just happened is putting extra pressure. This is why the view is that that AI is peaking and we don't see the returns in the ROI from this investment. But I firmly believe that this will manifest. You will see it. It's just maybe not right now.",
+      "zh": "这个，有短期，也有更长的中期内。市场会不断重新调整短期定价，制造大量波动，这非常难。我有一个长期的、从现在到本十年末的主张，但你得针对眼下的波动不断修正航向。我确实觉得我们在下行端反应过头了，因为很大程度上这源于能否为这轮建设融到资。我看今年这轮建设、大约一万亿美元的资本开支，可以说其中 85% 到 90% 都集中在最大的那些公司里，10% 到 15% 在所谓的二线 Neocloud 和其他也许没有那种资产负债表或财力的公司手上，而 NVIDIA 一直是后者最大的支持者之一。所以我觉得市场在为这笔支出融资的能力上做过度纠偏。围绕这笔支出的第二个问题是，这些投资的回报在哪里，这就回到了模型能力持续升级、不断加速，与技术真正的扩散和采用之间的对比。这个差距在我看来正在拉大。但我确实认为，这些最终会被采用，你会看到它显现，只是也许是明年或后年。而现在关于融资的担忧，以及刚发生的一切，都在施加额外的压力，这就是为什么有人觉得 AI 在见顶、我们还没看到这些投资的回报率（ROI）。但我坚信这些一定会显现，你会看到的，只是也许不是现在。"
+    },
+    {
+      "i": 24,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:01",
+      "en": "So it looks like when we break down your portfolio, you've got About 40% in semiconductors. So you're overweight there versus the NASDAQ. And then hyperscaler is your underweight. You have 10% there versus the NASDAQ is 22%. Other ones are about on par. Looks like you're a little overweight hardware too. No, sorry.",
+      "zh": "那看起来，拆一下你的组合，你大约四成配在半导体上，相对纳斯达克（NASDAQ）是超配。然后超大规模厂商是你的低配，你在这一项只有 10%，而纳斯达克是 22%。其他几项基本持平。看起来你在硬件上也略微超配。不，抱歉。"
+    },
+    {
+      "i": 25,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:25",
+      "en": "Infrastructure software.",
+      "zh": "基础设施软件。"
+    },
+    {
+      "i": 26,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:26",
+      "en": "You're overweight that.",
+      "zh": "你在那一项是超配。"
+    },
+    {
+      "i": 27,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:28",
+      "en": "Do you purposely do that or are you bottom-up stock picking and it just works out that way?",
+      "zh": "你是刻意这么配置，还是自下而上（bottom-up）选股，最后自然配成了这样？"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:33",
+      "en": "Yeah. I mean, there are... Well, there's NASDAQ. There is other kind of IT benchmarks. There's other... And actually, yeah, we do bottoms up. I mean, you know, in the first couple of years, we're very, very infrastructure heavy. We have moved more increasingly to hyperscalers. You know, we also have... large position in SpaceX and others that are effectively not hyperscalers. But yeah, I do think that the first couple of years, especially, well, until recently, have been about compute. I think that continues. The hyperscaler thing, I do think the capital spending, their capex becomes the revenue of the hardware and chip companies. But I do think as that CapEx gets, when will it peak? When does the cash burn normalize? I mean, we think that's still another couple of years out. But they will ultimately benefit from that infrastructure investment. And in fact, it's kind of a necessity because their core non-AI cloud businesses will slow down as they build the AI compute. So we have been increasingly much more overweight on the chips and hardware. We've been adding, though, to leg into the cloud providers, but fully recognizing we knew that their CapEx was going to go to zero, our free cash flow was going to go negative as they're building. And so then those will benefit if you believe the AI. Again, if AI... the benefits of that investment come to fruition.",
+      "zh": "对，这个，有纳斯达克，也有其他一些 IT 基准，还有别的。确实，我们是自下而上选股。头几年我们非常非常偏基础设施，后来才越来越转向超大规模厂商。我们也持有 SpaceX 等公司很大的仓位，它们严格来说并不是 hyperscaler。但没错，我确实认为头几年，直到不久前，主题都是算力，我认为这一点还会继续。超大规模厂商这件事，我确实觉得它们的资本开支（capex）就成了芯片和硬件公司的营收。但我认为，这些资本开支什么时候见顶、烧钱什么时候正常化——我们觉得那还要再等几年——它们终究会从这轮基础设施投资中受益。事实上这在某种程度上是必然的，因为随着它们建设 AI 算力，自身核心的非 AI 云业务会放缓。所以我们在芯片和硬件上一直明显超配，不过我们也在逐步布局云厂商，同时心里清楚它们建设期间资本开支会把自由现金流压到零、甚至转负。所以如果你相信 AI，相信那些投资的红利最终兑现，这些公司就会受益。"
+    },
+    {
+      "i": 29,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:45",
+      "en": "I just saw these two names. I had to Google them and like, oh, that sounds cool. When I first was using Blue Horseshoe and seeing what you were buying. The reason it's interesting is the Japan Laser Tech Company, I mentioned in the intro, after he bought it, it went up like 20% in the next month. And then Okta, O-K-T-A, I think, some kind of cybersecurity AI agent, something or another, I mean, I, and.",
+      "zh": "我刚看到这两个名字，当时第一次用 Blue Horseshoe 看你都在买些什么，我还得现去 Google 一下，心想，哦，听起来挺酷。有意思的是，我在开头提到的那家日本激光技术公司，他买入之后，下一个月就涨了大概 20%。然后是 Okta，拼写是 O-K-T-A，我想，某种做网络安全 AI agent 之类的东西，我是说。"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:07",
+      "en": "You had never heard of it.",
+      "zh": "你之前根本没听说过。"
+    },
+    {
+      "i": 31,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:08",
+      "en": "I can only understand half the words, but it went up too. And I was like, well, this guy's really onto something. Now it wasn't just you buying it. You weren't alone. There was some other, like JP Morgan has a growth fund. Um, how does that happen? Like what, I don't know if you'll pick one of those, but.",
+      "zh": "我只能听懂一半的词，但它也涨了。我就想，这家伙是真有点东西。而且买它的也不只是你一个，你并不孤单，还有其他一些，比如 JP Morgan 有只成长基金。这到底是怎么做到的？我不知道你会不会挑中其中某一只，但是。"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:25",
+      "en": "Like, yeah.",
+      "zh": "对，是啊。"
+    },
+    {
+      "i": 33,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:26",
+      "en": "What attracts you to a stock like that, that most of us mortals have never heard of. And when do you let go? Like, are you in there for a quick one or. In that case, it went up, but these are volatile names. If you look at the history, they go up and down a lot.",
+      "zh": "是什么吸引你去看中这样一只我们大多数凡人都从没听说过的股票？你又什么时候放手？你是进去快进快出捞一把，还是？在那种情况下它涨了，但这些都是波动很大的名字，你要是看历史，它们上蹿下跳得厉害。"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:42",
+      "en": "So, I mean, we can discuss Okta for a second since we own that. You know, basically what they do is identity security, effectively. They provide a security layer that, you know, provides an identity for humans. So that was the core business before AI. Human identity. And that business had matured. And the growth rate, which was a high-flying company just five, six years ago, had matured to a slower growth rate. AI happens. And, you know, again, in 23, 24, 25 years, Again, you don't see an acceleration in that core identity business. But 26, as the AI gets built out, now AI capabilities grow, and now we have agents, which are not humans. Agents are machines. And so now, with all these security incidents that happened this year, well, there is a necessity to maybe have identity security of not just the human identity, but the agentic identity. And with the hugging face attack and these things, it's like, wow, these agents could go rogue. So you need now to have, maybe if you have 8 billion people on Earth, and they all need eventually the human identity, will there be 100 billion agents? machine identities, agentic identity. And so what you started to see is just this year, the beginnings, it's still like the very early, early, early days of now do we need to, wow, we gotta have security of all of these, the proliferation of machine identities. And that's why, but again, this happened just this year. The first four years of AI, Again, this is kind of like also timing, right? The first three or four years is all about compute, compute, compute. And now the capabilities of the AI spawn new business opportunities like cyber.",
+      "zh": "那，我们可以聊一下 Okta，因为我们持有它。本质上它们做的是身份安全（identity security），提供一层安全防护，为人类提供身份，这是 AI 出现之前的核心业务——人的身份。而这块业务已经成熟了，增速慢了下来，它五六年前还是一家一路飞涨的公司。然后 AI 来了。23、24、25 这几年，你依然看不到核心身份业务有任何加速。但到了 26 年，随着 AI 被大规模建设起来、模型能力增长，现在又有了 agent——agent 不是人，agent 是机器。再加上今年发生的种种安全事件，那么身份安全就不再只是人的身份，或许还必须延伸到 agent 的身份，这就成了刚需。像 Hugging Face 遭遇攻击这类事情，让人惊呼：这些 agent 可能会失控。所以你要想，假如地球上有 80 亿人，他们最终都需要人的身份，那会不会有 1000 亿个 agent，也就是 1000 亿个机器身份、agent 身份？于是你今年才刚刚开始看到苗头，现在还处在非常非常非常早期的阶段——我们是不是必须为这一切做安全防护，去保护这些正在激增的机器身份？这就是原因。但话说回来，这只是今年才发生的事。AI 的头四年，某种程度上也关乎时机：头三四年都是算力、算力、算力。而现在 AI 的能力又催生了像网络安全这样的新商业机会。"
+    },
+    {
+      "i": 35,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:20",
+      "en": "And does a.",
+      "zh": "那么，一家"
+    },
+    {
+      "i": 36,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:21",
+      "en": "Company like that that previously was doing something in the physical world that now moved to AI, do they put a press release out or is it an earnings call?",
+      "zh": "此前在做实体世界的事、如今转向 AI 的公司，它们是靠发新闻稿对外宣布，还是靠财报电话会？"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:29",
+      "en": "Ultimately, what happens is you have to see, you know, if a company, let's say, is growing 10%, you know, let's say it was growing 30%, it grows to, it slows to 10%, and now it's growing 15 and 20 and 25, you start to see an acceleration, and it's not because of the core business. It's because of these new AI capabilities. And so there are, and this will, you mentioned data infrastructure. You know, if you, if you were to deconstruct what a, big companies do in the future, the future will be, well, what, what will an enterprise look like, right? At the end of the day, you will bring in intelligence, pick your, pick your model. You will have a, the enter Bloomberg's or BlackRock's layer of data. And then you'll have agents on top. That's it. That's a company of the future agents. interacting with your data and you're pumping in raw intelligence. Okay. And so you need to, you know, so what have we been doing? We've been investing in that data layer. Call that like you're the plumbing of AI needs to work with the plumbing system of your company. Then you need to have these agents building these agents, and then you need to defend and protect and secure those agents. And so this is going to, this will be, and we are probably in the first inning of this complete refactoring of the, of the enterprise.",
+      "zh": "归根结底你得看，比如说一家公司原本增长 30%，后来放缓到 10%，现在又变成 15、20、25，你看到它在加速，而且这种加速不是因为核心业务，而是因为新的 AI 能力。所以有，你提到了数据基础设施。你要去拆解未来那些大公司在做什么，未来企业长什么样？说到底，你会引入智能，挑好你的模型，你会有一层像 Bloomberg 或 BlackRock 那样的数据，然后在其之上跑 agent。就这样，那就是未来的公司——agent 与你的数据交互，你往里注入原始的智力。所以我们一直在做什么？我们一直在投资那一层数据，你可以把它理解成：AI 的管道必须和你公司的管道系统对接。然后你需要建立这些 agent，再然后你需要防守、保护、加固这些 agent。这会改变一切，而我们恐怕正处在对企业彻底重构的第一局（first inning）。"
+    },
+    {
+      "i": 38,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:09",
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "i": 39,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:09",
+      "en": "Let me, let me get personal here for a minute. There was a guy who posted on Twitter like four or five years ago. He just wrote, I don't think I have any passwords left in me. And everybody could feel that it was the time before Google got smart about knowing your passwords. people just had, it was the password thing had gotten to an extreme point of like, I'm over this. I sometimes feel as a Gen Xer who's aging, I don't know how many tech changes I have left in me. You know, I helped usher in the internet, MTV, smartphones, social media.",
+      "zh": "我想聊点私人的。几年前 Twitter 上有个人发帖，就写了一句：我不觉得自己还剩下什么密码可用了。所有人都能感受到，那是 Google 开始变得聪明、能替你记密码之前的日子。人们就是已经被密码逼到了一个极端，那种“我受够了”的感觉。作为一个正在变老的 X 世代，我有时候觉得自己不知道体内还剩多少次技术变革，我帮忙见证了互联网、MTV、智能手机、社交媒体的到来。"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:46",
+      "en": "Oh, so quaint, all these things.",
+      "zh": "哦，这些东西听起来都好年代感、好天真。"
+    },
+    {
+      "i": 41,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:48",
+      "en": "And like, now I'm going to get all these agents and there's something, I feel exhausted thinking about it. And I know Like James and my team, he's already got the agents doing stuff. Ethan does. I'm like, okay, I'm going to have to like do this, but I feel tired thinking about it. Can you take us five years in advance? Like will someone like me who's like apprehensive and tired, will I be working with AI agents and it will just be like, or will it all happen behind the scenes? And like, I'll just have like, like how simple will it be? How much will I have to do work wise to get to this AI future? And like, what will the benefit be? Like, My life's pretty good.",
+      "zh": "而现在我要面对这一堆 agent，光是想想我就觉得筋疲力尽。我知道像 James 和我的团队，他已经让 agent 在干活了，Ethan 也是。我就想，好吧，我肯定得去弄这些，但光是想想就累。你能带我们提前五年看看吗？像我这种既发怵又疲惫的人，将来会不会真的跟 AI agent 一起工作、一切都变得很自然？还是说这一切都会在幕后悄悄发生，我根本不用管？到底会有多简单？我在工作上得付出多少，才能得到这个 AI 的未来？好处又会是什么？毕竟，我现在的生活已经挺好了。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:29",
+      "en": "Life is good, yeah. I think it'll become easier and easier. You won't even, you know, these agents that your colleagues and I am building, it's like, you know, the early days of App Store. Remember, like, oh, God, the Flashlight app is, like, the best app. And, like, oh, you remember, you know, web applications, WAP browsers and And right now you can know, it's like, well, how do I build these agents? How do I bring them to do what I... It will soon get to the point where it'll become invisible to you. Bloomberg will just say, Eric, what do you want? Just speak. I want.",
+      "zh": "生活是挺好的，是啊。我觉得它会越来越省事。你甚至都不会——你知道，你同事和我在建的这些 agent，就像 App Store 的早期，还记得吗，“天哪，手电筒 app 居然是最好的应用”，还记得那些网页应用、WAP 浏览器吗。而现在你在琢磨：我怎么建这些 agent？我怎么让它们替我去做我想做的事？但很快它就会变得对你隐形。Bloomberg 大概会直接说：Eric，你想要什么？开口说就行。我想要。"
+    },
+    {
+      "i": 43,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:19",
+      "en": "That's not normally how they put it.",
+      "zh": "通常他们可不是这么讲的。"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:21",
+      "en": "Eventually it'll be like, I want these seven things. And I want these things done for me every day. Yeah. I'm kidding. Okay. And then these agents will be then just be spawned and built for you. All the back end, the security, the connecting into the Bloomberg data, this, that, and the other will eventually be solved. And so then now you have these agents working for you. 24 hours a day.",
+      "zh": "最终会变成：我想要这七样东西，我希望这些每天都替我办好。是啊，我开玩笑的，好。然后这些 agent 就会被生成、为你而建。所有后台、安全、接入 Bloomberg 数据这些技术难题，最终都会被解决。到那时，你就有这些 agent 全天候二十四小时为你工作。"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:47",
+      "en": "So if I say I want some anthropic private shares, what's it going to do?",
+      "zh": "那要是我说，我想要一些 Anthropic 的私人股份，它会做什么？"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:54",
+      "en": "Well, you could say, all right, well, no, that's a good one. Okay, you could say, well, if it's connected to that data layer and you have this intelligence, et cetera, et cetera, it will go out and say, all right, it will spawn a bunch of more agents to go and search for this stuff and say, all right, I've got to go to these private secondary marketplaces. I can go to these other categories and then it'll come back and say, There's a schmuck over here. We have identified these platforms that are selling secondary stock. Here are the prices of that secondary stock, and here are the requirements. Eventually, then you could say, do you want to execute on this? Then you have to have, you know, it's like the agents will go and, you know, either linked into those apps or tools, but they'll surface all that for you and then you can make a decision.",
+      "zh": "你可以说，好啊，这个问得好。如果你把它连到那一层数据、手上有这些智能等等，它就会去做事：它会派出更多 agent 去搜寻这些东西，说我要去这些私募二级市场平台，可以去这些别的类别，然后它回来告诉你：这边有个冤大头（schmuck），我们已经锁定了这几个在卖二级股份的平台，这是这些二级股份的价格，这是相关要求。到最后你可以说：要不要执行？那你就得有——这些 agent 会去接入那些 app 或工具，把这些都在前端替你梳理清楚，然后你就能做决定。"
+    },
+    {
+      "i": 47,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:56",
+      "en": "In a case like that, five years from now, will the agent then, if you go, you know what, the first choice is great, get me shares, and you're not a member of that platform, will it sign you up and do all that BS where you have to fill your name out and stuff? Could it handle all that?",
+      "zh": "在那种情况下，五年之后，这个 agent 会——如果你说，第一选择很棒，给我弄到股份，可你并不是那个平台的会员——它会替你去注册、把那些要你填名字之类的破事都办好吗？它能搞定这一切吗？"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:10",
+      "en": "If those platforms allow it. I see, okay. Yeah, and you're seeing some of these things like, oh, we're not allowing agents to log in to Amazon to go shopping or whatever. But if you have these relationships established, eventually I think these will be established. You're legitimate, they're legitimate. And your agent and their agent can then guard rails to have these transactions. But that's like the agent getting the authority, being able to connect those tools together.",
+      "zh": "那得看那些平台允许不允许。原来如此，好。是啊，你已经能看到一些这样的事，比如说我们不希望 agent 登录到 Amazon 上去购物之类的。但如果你和这些平台之间已经建立了关系，我最终认为这些都会被打通：你是合法的，它们是合法的，然后你的 agent 和它们的 agent 之间就能设好护栏（guard rails）来完成这些交易。但那讲的是 agent 获得授权、把这些工具彼此连接起来的能力。"
+    },
+    {
+      "i": 49,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:42",
+      "en": "And all these agents running out there doing all this stuff, and there's multiple agents per person, there's probably more agents than podcasts, which is a lot. And all these agents interacting, that's where the data centers come into play because it's just a lot of machines just talking to each other.",
+      "zh": "外面跑着这么多 agent、做着这么多事，每人手里还不止一个 agent，agent 的数量可能比播客还多，而播客已经多得不得了。这么多 agent 互相交互——这正是数据中心派上用场的地方，因为那就是海量的机器在彼此对话。"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:58",
+      "en": "Oh, yeah. Exactly. So I'll give you an example. There's a company called Cloudflare. They probably have one of the biggest networks. They're able to track all the traffic of the internet. And I think they've said that now, earlier this year, that AI and machine traffic is now greater than human traffic. Okay. Same thing with the, so if you would, and human traffic is growing at some level, you know, whatever that, less than, it's not doubling. It's growing tens of percent a year, probably. Agentic traffic, let's just say there are, if there's 8 billion people, I mean, I don't think there's one agent for a person right yet. But soon there will be maybe 10 agents or 100 agents per person. And by the way, If today, let's say it's 60-40 machine versus human traffic, in five years, it'll be 99% to one. Wow.",
+      "zh": "哦，没错，正是如此。我给你举个例子。有一家叫 Cloudflare 的公司，它大概拥有最大的网络之一，能够追踪整个互联网的流量。我记得他们今年早些时候说过，AI 和机器的流量现在已经超过了人类的流量，好。同样的道理，人类流量也在以某个水平增长，你知道，大概不是翻倍，而是每年增长百分之几十。至于 agent 流量，假设地球上有 80 亿人，我是说，我认为现在还不到人手一个 agent 的地步，但很快可能每人会有 10 个、甚至 100 个 agent。另外，如果今天是机器对人类流量 60 比 40，那五年后就会变成 99 比 1。哇。"
+    },
+    {
+      "i": 51,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:14",
+      "en": "What will I be doing in that case?",
+      "zh": "那样的话，我自己会在干什么？"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:16",
+      "en": "Fishing? You will have many agents that will work around the clock for you. So your actual traffic or your computational requirements accessing the internet, this, that, or the other. Sure, you'll be doing Instagram and things like that, but that's paltry in terms of what the agents will be doing. And that's what I call, actually, even that is like what I call knowledge work. Like, you know, Bloomberg-related, researching your guests for podcasts, this and the other. However, the bigger applications will be, that will consume even more than that if you get into physical work. robotic systems. Or, you know, I mean, I think the Anthropic is talking much, and OpenAI and all the labs are talking about bringing these models to scientific discovery. So when you think about having a data center, and you have this data center that can do this much computation, I would say a sliver of it will be for human-bound AI requests. There'll be a whole other section probably dedicated for these agentic knowledge work jobs. But you could have entire data centers even just to do drug discovery or materials discovery or chemistry and biology and or training robotic systems. And so more and more and more, the computational load is not going to, in fact, it'll be 99% non-human. Yeah, so I think that is what's coming. And this goes to your first question. What is the market valuation? The market is basically saying that compute will peak and decline in 28. So then you are running completely counter to what is coming because the amount of compute that will be needed will be orders of magnitude more than what we currently contemplate. But that is where, therein lies the biggest difference. This entire, quote, AI trade, as everyone says.",
+      "zh": "在钓鱼吧？你会有很多 agent 全天候替你干活。所以你自己访问互联网、这个那个的实际流量或算力需求，当然你也会刷 Instagram 之类的，但和 agent 要做的事相比，那都少得可怜。而这正是我所说的——那甚至还是我所谓的知识工作（knowledge work），比如和 Bloomberg 相关的、为录播客去研究嘉宾这类事。但更大的应用会消耗得比这还多，尤其是当你延伸到实体工作、机器人系统的时候。或者，我是说，我想 Anthropic，还有 OpenAI 和所有实验室，都在大谈把这些模型用于科学发现。所以想想一个数据中心，它能做这么多计算，我会说其中只有一小部分是为人类发起的 AI 请求准备的，会有另外一整块大概专门用于这些 agent 做的知识工作。但你甚至可以拿整个数据中心去做药物发现、材料发现、化学和生物，或者训练机器人系统。所以算力负载会越来越多、越来越多，实际上它会有 99% 是非人类的。所以我想，这就是正在到来的东西。这又回到你最初那个问题：市场的估值是多少？市场基本上在说，算力会在 28 年见顶并回落。那你就完全逆着将要到来的东西而行，因为将需要的算力量，会比我们现在设想的再多好几个数量级。而这正是最大的分歧所在，就是人人都挂在嘴边的这一整场“AI 交易”。"
+    },
+    {
+      "i": 53,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:35",
+      "en": "So in this new era of this trade, how are you preparing for it?",
+      "zh": "那在这个交易的新阶段里，你是怎么为此做准备的？"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:40",
+      "en": "Yeah. We're preparing for it via, I think it will, let's just say, I think, while compute was the primacy of the first half of the AI trade, there will be this, Let's call it this new layer, this application layer of the AI trade that maybe many of these foundation labs could represent. And then what I think is then we will then need to re-interrogate these industries. So let's say life sciences changes. Does semi-chip design change? Does knowledge work itself, legal, tax, industry after industry, That is going to change quite a bit. Who can earn the margin? Who will lose? Who will win? Because I think that in the future, what we currently think of, you know, there's an AI lab model. Here is a piece of software. And here is a service. Tax, legal, whatever. Those three will converge to one where the AI, the service, and the software are all one thing delivered as outcomes. And so then you take that idea and you apply it to every industry in the S & P.",
+      "zh": "是的，我们在为此做准备。我认为——这么说吧——如果说算力主导了 AI 交易的上半场，那么接下来会出现一个新层，AI 交易的应用层，也许很多这类基础模型实验室（foundation lab）就能代表这一层。然后我认为，接下来我们需要重新审视各个行业。比如说生命科学变了，芯片设计变不变？知识工作本身——法律、税务——一个接一个行业都会发生相当大的变化。谁能挣到利润（margin）？谁会输、谁会赢？因为我认为，在未来，我们此刻所理解的那样东西——有一个 AI 实验室模型，这里是一款软件，这里是一项服务，税务、法律之类的——这三样会合而为一：AI、服务和软件将融成一件事，以成果（outcome）的形式交付。然后你把这套理念套用到标普（S&P）里的每一个行业上。"
+    },
+    {
+      "i": 55,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:13",
+      "en": "So what do you have agents doing for you now?",
+      "zh": "那你现在都让 agent 替你做些什么？"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:16",
+      "en": "Okay, so on the personal side, I've linked my personal calendar a few apps, tools, and email to Muse. Okay, so I have that. It's just like telling me, hey, the plumber is coming or you got to pay these taxes or do these things. I can envision in the future, like not only for telling me what to do, I could just say, well, then you do the taxes. You file the returns. Not there yet, but I've set that up. Same with, you know, I get a couple thousand emails a day at work. I start partitioning that and saying, prioritize, what am I missing? And then I've set up multiple agents because I look at all these, as an investor, I'm looking at semiconductors and data centers and genomics or whatever, and I'm starting to partition the agents to surface for me the information in an organized way. And so that's doing it a couple times a day. I'm creating longer form analysis, like, hey, every week, what is going on in AI for biology? Okay, you know, give me that information.",
+      "zh": "好，从个人层面说，我把我的个人日历、几个 app、工具和邮箱接到了 Muse 上，我就有了这个。它现在就像在提醒我：嘿，水管工要来了，或者你得缴这些税、办这些事。我能想象未来不只是它提醒我该做什么——我可以直接说，那你来报税，把申报表交了。还没到那一步，但我已经把这套设好了。同样，我上班每天收到几千封邮件，我开始把它们分区，说排个优先级，我漏掉了什么。然后我设了好几个 agent，因为作为投资人，我同时在盯半导体、数据中心、基因组学什么的，我开始给 agent 分工，让它们替我以有条理的方式把信息浮现出来。所以这个一天跑几次。我还在做更长的分析，比如每周 AI 在生物领域有什么进展，把那份信息给我。"
+    },
+    {
+      "i": 57,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:35",
+      "en": "You know it. But actually, like, legit final question for you. One of the things that's so interesting about Eric's tool, Blue Horseshoe, but the ETF, we can see what you're doing. And we can talk to you about what your thesis is. And here we are talking about a future where, like, your digital twin might be making part of that portfolio or something. How do you feel about the ETF in that future where everything is laid bare and we can all see what's happening?",
+      "zh": "我懂。但说真的，最后一个问题。Eric 的那个工具 Blue Horseshoe、还有 ETF 本身，有意思的地方在于我们能看见你在做什么，也能跟你聊你的主张是什么。而我们现在谈论的这个未来里，你的数字分身可能都在替你做这个组合的一部分了。在这样一个一切都被摊开、我们都能看见发生了什么未来里，你怎么看 ETF？"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:02",
+      "en": "I think that's... Well, that's... And you could probably create your own, I presume. I mean, that is... I think that is the... That's the reality of what's going to happen. Everything will be. If you have super intelligence in the hand of everybody, that is... that really kind of lays bare everything, right? And then, yeah, I mean, I think that is the reality of the situation. So you could see everything. I'm sure you can. So anything can be reverse engineered, I presume. A lot of software is completely reverse engineered right now.",
+      "zh": "我想这，你大概也能自己创建一个吧，我猜，那就是即将发生的现实。一切都会被看穿。如果超级智能（super intelligence）落到每个人手里，那真的就把一切都暴露无遗了，对吧？然后，是的，我认为这就是现实的处境，所以你能看到一切，我相信你肯定能做到。所以大概任何东西都能被逆向工程出来，如今很多软件早就被彻底逆向工程了。"
+    },
+    {
+      "i": 59,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:42",
+      "en": "Well, we look forward to seeing what you're up to. And thanks for taking the time to come in and talk to us on Trillionstone again.",
+      "zh": "好啊，那我们很期待看到你在做什么。谢谢你抽空再来《Trillions》和我们聊。"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:48",
+      "en": "Thank you. Thank you very much.",
+      "zh": "谢谢你们，非常感谢。"
+    },
+    {
+      "i": 61,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:57",
+      "en": "Thanks for listening to Trillions. Until next time, you can find us on the Bloomberg Terminal, Bloomberg.com, Apple Podcasts, Spotify, or wherever else you like to listen. We'd love to hear from you.",
+      "zh": "感谢收听《Trillions》。在我们下次见面之前，你可以在 Bloomberg Terminal、Bloomberg.com、Apple Podcasts、Spotify，或任何你喜欢听的地方找到我们。我们很想听到你们的反馈。"
+    },
+    {
+      "i": 62,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:07",
+      "en": "Hit us up.",
+      "zh": "随时来找我们。"
+    },
+    {
+      "i": 63,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "39:09",
+      "en": "Trillions is produced by Magnus Henriksen and Keshav Pandya.",
+      "zh": "《Trillions》由 Magnus Henriksen 和 Keshav Pandya 制作。"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:13",
+      "en": "Amy Keene is our executive producer.",
+      "zh": "Amy Keene 是我们的执行制片。"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "39:15",
+      "en": "Cheryl Brumley is the head of Bloomberg Podcasts.",
+      "zh": "Cheryl Brumley 是 Bloomberg 播客的负责人。"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:19",
+      "en": "Bye.",
+      "zh": "拜拜。"
+    }
+  ]
+}
