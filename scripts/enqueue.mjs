@@ -97,6 +97,9 @@ const IHEART_API = 'https://ww.api.iheart.com/api/v3';
 
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36';
+// 音频下载专用 UA：Buzzsprout 等播客 CDN 会拒绝浏览器 UA（返回 403），但放行播客客户端 UA
+// （实测 Overcast / 通用 podcast-client UA 拿到 206 audio/mpeg）。API/字幕/feeds 仍用上面的浏览器 UA。
+const AUDIO_UA = 'Overcast/2.0; +https://overcast.fm (MacOS; x86_64)';
 
 function log(...a) {
   console.log('[enqueue]', ...a);
@@ -115,13 +118,30 @@ async function getText(url) {
 }
 
 async function downloadFile(url, dest) {
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} 下载失败 ${url}`);
-  if (!res.body) throw new Error(`响应无 body ${url}`);
-  await pipeline(Readable.fromWeb(res.body), fs.createWriteStream(dest));
-  const size = fs.statSync(dest).size;
-  if (size < 1024) throw new Error(`下载文件过小 (${size}B)，疑似失败 ${url}`);
-  return size;
+  // 先试播客客户端 UA（多数播客 CDN 如 Buzzsprout 只放行它），失败再回退浏览器 UA。
+  const attempts = [AUDIO_UA, UA];
+  let lastErr;
+  for (const ua of attempts) {
+    const tag = ua === AUDIO_UA ? 'podcast' : 'browser';
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': ua } });
+      if (!res.ok) {
+        lastErr = new Error(`HTTP ${res.status} 下载失败 (${tag} UA) ${url}`);
+        continue;
+      }
+      if (!res.body) throw new Error(`响应无 body ${url}`);
+      await pipeline(Readable.fromWeb(res.body), fs.createWriteStream(dest));
+      const size = fs.statSync(dest).size;
+      if (size < 1024) {
+        lastErr = new Error(`下载文件过小 (${size}B)，疑似失败 (${tag} UA) ${url}`);
+        continue;
+      }
+      return size;
+    } catch (err) {
+      lastErr = err;
+    }
+  }
+  throw lastErr || new Error(`下载失败 ${url}`);
 }
 
 function runCmd(cmd, args, opts = {}) {
