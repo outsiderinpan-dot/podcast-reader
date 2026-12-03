@@ -20,6 +20,7 @@ export interface Show {
   content_style?: 'transcript' | 'article'; // 节目默认内容形态
   transcript_quality?: 'official' | 'whisper' | 'rss-or-whisper';
   category?: string; // 内容主题分类，取值见 ./categories.ts 的 id
+  coverage_since?: string; // 保证收录起始日 YYYY-MM-DD：此后发布的集都必须进队列；未设则按滚动 lookback（见 enqueue.mjs COVERAGE_LOOKBACK_DAYS）
   // —— 微信公众号专属 ——
   avatar_url?: string; // 公众号头像（用于卡片代替播客封面）
   account_biz?: string; // 公众号 biz 编号（十进制字符串）

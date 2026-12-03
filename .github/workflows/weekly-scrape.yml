@@ -1,12 +1,14 @@
 name: weekly-enqueue
 
-# 每周一 08:00 UTC（= 北京时间 16:00）三路并行抓取新单集英文转写 → 写入飞书多维表格「翻译队列」。
-# 分 3 组是为了突破单 job Whisper 预算瓶颈（每组 8 个 Whisper 名额 × 3 并行 = 24 集/周总容量）：
+# 每周一 08:00 UTC（= 北京时间 16:00）分组并行抓取新单集英文转写 → 写入飞书多维表格「翻译队列」。
+# 分组是为了突破单 job Whisper 预算瓶颈（各组独立计 Whisper 名额、独立 355 分钟超时）：
 #   official       — iHeart 官方字幕充足的节目（极少用 Whisper，跑得飞快）
 #   whisper-iheart — iHeart 但无官方字幕的节目（全靠 Whisper）
 #   whisper-rss    — RSS 来源节目（无 podcast:transcript，全靠 Whisper）
+#   whisper-mm     — Monetary Matters（RSS，去噪后仍无字幕，固定 small 模型 + 独立预算）
 # 手动触发填了 shows_filter 时，prepare 会把 filter 拆到对应的组并只跑命中的组（仍并行、互不重复）；
-# 留空则三路全跑。
+# 留空则四路全跑。每档 MAX_NEW 集 oldest-first 排空积压，窗口内未收齐的集进覆盖率报告，
+# 周三翻译任务据此对残留 >0 的节目定向补抓，杜绝静默遗漏。
 #
 # 注意：GitHub Actions 的 job 级 if 不能引用 matrix 上下文，故用 prepare 作业动态生成 matrix，
 # 而不是在 enqueue 上写 if: matrix.group.name == ...（那样会导致 workflow 解析失败）。
@@ -18,7 +20,7 @@ on:
       max_new:
         description: '每个节目本次最多入队几集'
         required: false
-        default: '5'
+        default: '8'
       whisper_max:
         description: '每组本次最多用 Whisper 转写几集'
         required: false
@@ -114,7 +116,7 @@ jobs:
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
           FEISHU_BITABLE_TOKEN: ${{ secrets.FEISHU_BITABLE_TOKEN }}
           FEISHU_TABLE_ID: ${{ secrets.FEISHU_TABLE_ID }}
-          MAX_NEW: ${{ github.event.inputs.max_new || '5' }}
+          MAX_NEW: ${{ github.event.inputs.max_new || '8' }}
           WHISPER_ENABLED: 'true'
           WHISPER_MODEL: ${{ matrix.group.model || github.event.inputs.whisper_model || 'base' }}
           WHISPER_MAX_PER_RUN: ${{ matrix.group.max || github.event.inputs.whisper_max || '8' }}

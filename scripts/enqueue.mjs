@@ -33,7 +33,8 @@
 //
 // 环境变量（GitHub Actions Secrets / Variables）：
 //   FEISHU_APP_ID / FEISHU_APP_SECRET / FEISHU_BITABLE_TOKEN / FEISHU_TABLE_ID   （必需）
-//   MAX_NEW              可选，每个节目每次最多入队几集，默认 3
+//   MAX_NEW              可选，每个节目每次最多入队几集，默认 8（oldest-first 排空积压，残留进覆盖率报告）
+//   COVERAGE_LOOKBACK_DAYS 可选，节目未设 coverage_since 时，默认保证收录最近 N 天发布的集，默认 28
 //   WHISPER_ENABLED      可选，"0"/"false" 关闭 Whisper 兜底，默认 true
 //   WHISPER_MODEL        可选，Whisper 模型，默认 small（tiny/base/small/medium）
 //   WHISPER_MAX_PER_RUN  可选，本次运行最多 Whisper 转写几集，默认 3
@@ -70,12 +71,27 @@ const APP_ID = process.env.FEISHU_APP_ID || '';
 const APP_SECRET = process.env.FEISHU_APP_SECRET || '';
 const BITABLE = process.env.FEISHU_BITABLE_TOKEN || '';
 const TABLE = process.env.FEISHU_TABLE_ID || '';
-const MAX_NEW = Number(process.env.MAX_NEW || 3);
+const MAX_NEW = Number(process.env.MAX_NEW || 8);
 
 const WHISPER_ENABLED = !/^(0|false|no)$/i.test(process.env.WHISPER_ENABLED || 'true');
 const WHISPER_MODEL = process.env.WHISPER_MODEL || 'small';
 const WHISPER_MAX_PER_RUN = Number(process.env.WHISPER_MAX_PER_RUN || 3);
 let whisperUsed = 0;
+
+// —— 覆盖率护栏：保证「保证窗口内绝不静默丢集」——
+// coverFrom = 从这天起发布的集都必须被收录（show.coverage_since 优先，否则滚动 lookback）。
+// 早于此的视为「历史目录」，不纳入必须项，避免整档老节目被误报为遗漏。
+const COVERAGE_LOOKBACK_DAYS = Number(process.env.COVERAGE_LOOKBACK_DAYS || 28);
+function daysAgoYmd(n) {
+  const d = new Date();
+  d.setUTCDate(d.getUTCDate() - n);
+  return d.toISOString().slice(0, 10);
+}
+function coverFrom(show) {
+  return (show.coverage_since || '').trim() || daysAgoYmd(COVERAGE_LOOKBACK_DAYS);
+}
+// slug -> { feedTotal, candidates, thisRunTried, mustHaveIds:[ep_id...] }
+const coverage = new Map();
 
 const IHEART_API = 'https://ww.api.iheart.com/api/v3';
 
@@ -578,6 +594,9 @@ async function enqueueCandidate(show, cand, existingIds) {
   }
   const { fields, slug, wordCount } = makeFields(show, cand, turns, src);
   const rid = await bitableCreate(fields);
+  // 入队成功即登记 ep_id：覆盖率报告据此判定「本窗口内还缺哪些」，
+  // 成功的不再算作遗漏，失败的（无字幕/报错/超出 MAX_NEW 未试）才会残留为 gap。
+  existingIds.add(String(cand.ep_id));
   log(`  ✓ ${cand.ep_id} 入队 (${turns.length} 轮, ${wordCount} 词, 来源=${src}) slug=${slug} record=${rid}`);
   return 1;
 }
@@ -590,15 +609,36 @@ async function discoverCandidates(show, existingIds) {
   }
 
   let candidates = [];
+  const from = coverFrom(show);
   if (source === 'iheart') {
     const list = await fetchEpisodeList(show);
-    // 只对未入队的最新几集取详情，控制请求量
-    const fresh = list.filter((e) => !existingIds.has(String(e.id))).slice(0, MAX_NEW);
+    const notSeen = list.filter((e) => !existingIds.has(String(e.id)));
+    // oldest-first 排空：有日期升序在前，无日期垫底，确保老积压不被新集顶掉
+    notSeen.sort((a, b) => {
+      const da = a.date || '', db = b.date || '';
+      if (!da && !db) return 0;
+      if (!da) return 1;
+      if (!db) return -1;
+      return da < db ? -1 : da > db ? 1 : 0;
+    });
+    const mustHaveIds = notSeen
+      .filter((e) => !e.date || e.date >= from)
+      .map((e) => String(e.id));
+    // 只在「保证窗口」内排空（无日期或 date>=from），排除远古目录，避免 MAX_NEW 名额被历史积压占满、
+    // 导致近一周该收的集反而被饿死；窗口内按 oldest-first 排空，残留进覆盖率报告由周三补抓。
+    const win = notSeen.filter((e) => !e.date || e.date >= from);
+    const fresh = win.slice(0, MAX_NEW);
+    coverage.set(show.slug, {
+      feedTotal: list.length,
+      candidates: notSeen.length,
+      thisRunTried: fresh.length,
+      mustHaveIds,
+    });
     if (!fresh.length) {
       log(`${show.slug}: 无新单集`);
       return [];
     }
-    log(`${show.slug}: 发现 ${fresh.length} 集新单集 → ${fresh.map((e) => e.id).join(', ')}`);
+    log(`${show.slug}: 发现 ${fresh.length} 集新单集（积压 ${notSeen.length}，保证窗口内待收 ${mustHaveIds.length}，自 ${from}）→ ${fresh.map((e) => e.id).join(', ')}`);
     for (const ep of fresh) {
       try {
         candidates.push(await resolveIheartEp(show, ep));
@@ -618,15 +658,33 @@ async function discoverCandidates(show, existingIds) {
         if (dropped) log(`${show.slug}: 标题去重剔除 ${dropped} 集姊妹节目单集，剩 ${items.length} 集`);
       }
     }
-    const fresh = items
-      .map((it) => resolveRssEp(show, it))
-      .filter((c) => !existingIds.has(String(c.ep_id)))
-      .slice(0, MAX_NEW);
+    const all = items.map((it) => resolveRssEp(show, it));
+    const notSeen = all.filter((c) => !existingIds.has(String(c.ep_id)));
+    // oldest-first 排空：有日期升序在前，无日期垫底，确保老积压不被新集顶掉
+    notSeen.sort((a, b) => {
+      const da = a.date || '', db = b.date || '';
+      if (!da && !db) return 0;
+      if (!da) return 1;
+      if (!db) return -1;
+      return da < db ? -1 : da > db ? 1 : 0;
+    });
+    const mustHaveIds = notSeen
+      .filter((c) => !c.date || c.date >= from)
+      .map((c) => String(c.ep_id));
+    // 只在保证窗口内 oldest-first 排空，排除远古目录，避免 MAX_NEW 被历史积压占满而饿死近一周该收的集。
+    const win = notSeen.filter((c) => !c.date || c.date >= from);
+    const fresh = win.slice(0, MAX_NEW);
+    coverage.set(show.slug, {
+      feedTotal: items.length,
+      candidates: notSeen.length,
+      thisRunTried: fresh.length,
+      mustHaveIds,
+    });
     if (!fresh.length) {
       log(`${show.slug}: 无新单集`);
       return [];
     }
-    log(`${show.slug}: 发现 ${fresh.length} 集新单集`);
+    log(`${show.slug}: 发现 ${fresh.length} 集新单集（积压 ${notSeen.length}，保证窗口内待收 ${mustHaveIds.length}，自 ${from}）`);
     candidates = fresh;
   }
   return candidates;
@@ -697,6 +755,30 @@ async function main() {
     }
   }
   log(`完成，新入队 ${total} 集（Whisper 实际用了 ${whisperUsed} 次，round-robin ${maxRounds} 轮），等待 QoderWork 翻译`);
+
+  // ===== 覆盖率 / 完整性报告 =====
+  // 把「静默漏」变成「可见 + 可自动补」：对每档节目，计算保证窗口内（coverage_since 或滚动
+  // lookback 起）本应收录、但本次跑完仍未进队列的集数。来源有三：①超出 MAX_NEW 本轮未试的老积压；
+  // ②试了但无字幕/报错的；③都算 gap。逐档打印人读摘要 + 机器可 grep 的 COVERAGE_GAPS 行，
+  // 周三翻译任务据此对残留 >0 的节目定向补抓（再次 enqueue 会 oldest-first 继续排空）。
+  let gapShows = 0;
+  let gapTotal = 0;
+  for (const [slug, cov] of coverage) {
+    const stillMissing = (cov.mustHaveIds || []).filter((id) => !existingIds.has(String(id)));
+    log(
+      `[覆盖] ${slug}: 窗口内待收 ${cov.mustHaveIds.length} → 本轮入队 ${cov.mustHaveIds.length - stillMissing.length} ` +
+      `| 残留 ${stillMissing.length}${stillMissing.length ? '（下轮/补抓继续排空：' + stillMissing.slice(0, 8).join(',') + (stillMissing.length > 8 ? '…' : '') + '）' : ''}` +
+      ` [feed总 ${cov.feedTotal} / 未收积压 ${cov.candidates} / 本轮试 ${cov.thisRunTried}]`
+    );
+    // 机器可解析行，供 cron / 脚本 grep：无论是否为 0 都输出，方便确认「这档本轮被检查过」。
+    log(`COVERAGE_GAPS ${slug}:${stillMissing.length}`);
+    if (stillMissing.length) { gapShows += 1; gapTotal += stillMissing.length; }
+  }
+  if (gapShows) {
+    log(`⚠ 覆盖率报告：${gapShows} 档节目在保证窗口内仍有 ${gapTotal} 集未入队，需补抓（oldest-first 会继续排空积压）。`);
+  } else {
+    log(`✓ 覆盖率报告：所有节目保证窗口内均已入队，无残留遗漏。`);
+  }
 }
 
 export {
