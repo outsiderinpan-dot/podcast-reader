@@ -1,0 +1,922 @@
+{
+  "show": "exchanges",
+  "kind": "transcript",
+  "id": "351304903",
+  "slug": "2026-12-02-how-ai-is-reshaping-the-workplace-351304903",
+  "date": "2026-12-02",
+  "title_en": "How AI Is Reshaping the Workplace at Goldman Sachs",
+  "title_zh": "AI 时代的劳动力：来自 Goldman Sachs 内部的两个视角",
+  "subtitle_zh": "CIO Marco Argenti 与全球人力资本主管 Jack Arthur 同台，谈 AI 如何重塑工程、师徒制、文化与企业竞争力",
+  "summary_zh": "本期 Goldman Sachs Exchanges 由主持 Allison Nathan 与联席主持 George Lee 共同主持，请到 Goldman Sachs 内部两位关键角色——CIO Marco Argenti 与全球人力资本管理主管 Jack Arthur——对谈 AI 时代的工作与人才。四人共识：尽管资本与关注度惊人，AI 依然非常早期，agent 两年前只是概念、今天已成主流范式。Marco 用「厨师带副厨」的比喻强调 agent 不是「发射后不管」，人必须留在创造的现场；他把 AI 定义为「时间的终极压缩算法」（GZIP for time），让单位时间内经历更多、迭代更快。Jack 说门槛从未如此之高，但传统简历对成功的预测力下降，好奇心、沟通、判断力反而更关键；师徒制正在「倒过来」，数字原住民反向赋能老兵。Marco 谈到 Goldman 通过工程信条（tenets）和增强 prompt 把文化对齐到 AI，但坚持「文化仍属于人」。收尾双方一致选择「机会」，Marco 造了新词 disruptunity（颠覆+机会）。",
+  "description": "How AI Is Reshaping the Workplace at Goldman Sachs",
+  "duration": "29:44",
+  "duration_seconds": 1784,
+  "episode_url": "https://www.iheart.com/podcast/256-exchanges-31091953/episode/how-ai-is-reshaping-the-workplace-at-goldman-sachs-351304903",
+  "audio_url": "https://mgln.ai/e/1720/traffic.megaphone.fm/GLD6332108386.mp3?source=iheart",
+  "speakers": {
+    "1": "Allison Nathan（主持）",
+    "2": "George Lee（主持）",
+    "3": "Marco Argenti（嘉宾）",
+    "4": "Jack Arthur（嘉宾）",
+    "5": "片花/免责声明（旁白）"
+  },
+  "turn_count": 112,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "Welcome to Goldman Sachs Exchanges. I'm Allison Ethan and I'm here with George Lee co-head of the Goldman Sachs Global Institute. Together we're hosting a series exploring the rise of AI and what it could mean for companies, investors and economies. George, great to see you again. Great to be here with you again.",
+      "zh": "欢迎收听 Goldman Sachs Exchanges。我是 Allison Nathan，身边是 Goldman Sachs Global Institute 联席主管 George Lee。我们将共同主持一系列节目，探讨 AI 的崛起及其对企业、投资者和经济的意义。George，很高兴再见到你。很高兴再和你同台。"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:19",
+      "en": "So George, today we're looking at what AI means for the workforce, how companies measure its impact, how jobs may change, and what skills will matter in this era of AI.",
+      "zh": "George，今天我们聊聊 AI 对劳动力的意义、企业如何衡量它的影响、岗位可能怎样变化，以及在这个 AI 时代哪些技能会真正重要。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:32",
+      "en": "So you spend a lot of time with companies talking about this and also are in all the conversations here at Goldman Sachs from what you see, how far along our companies in this process and evolution.",
+      "zh": "你花大量时间和企业讨论这件事，也参与了 Goldman Sachs 内部的很多对话。从你观察来看，我们的企业在这个进程和演进里已经走到哪一步？"
+    },
+    {
+      "i": 3,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:44",
+      "en": "Yeah, well, first of all, notwithstanding all of the attention, the excitement, the investment of capital, which you and I often talk about, we remain really, really early. Certainly in the context of historical technology, platform shifts, four or five years is just, is very novel, very embryonic.",
+      "zh": "首先要说的是，尽管有那么多关注、那么多热情、那么多资本投入——这些你我常聊——我们其实仍然处于非常非常早期的阶段。放在历史上技术平台转型的语境里，四五年时间其实非常新，非常胚胎期。"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:01",
+      "en": "And look, it's all businesses are early in this journey to kind of comprehend, apply and evolve. The technology and the way they use the technology and the degree of difficulty for that is extremely high given the rate of change in the technology itself.",
+      "zh": "而且所有企业都还在这场旅程的早期，去理解、应用并演进技术以及使用技术的方式。考虑到技术本身的变化速度，这件事的难度极高。"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:17",
+      "en": "I mean, think back two years ago, agents were sort of a conceptual matter and now they're a dominant paradigm for the way that we leverage and adopt this technology. Just goes to show you that again, that the rate of change can in its own way be an obstacle to adoption of the technology.",
+      "zh": "想想两年前，agent（智能体）还只是个概念性话题，如今已经成为我们使用和采纳这项技术的主流范式。这也再次说明，变化速度本身可能反而成为技术采纳的障碍。"
+    },
+    {
+      "i": 6,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:36",
+      "en": "Interesting perspective and we're going to bring in two additional perspectives from inside the firm. We have Marco Argenti. He is Goldman Sachs chief information officer and he's written extensively about AI in the workplace, including its impact on productivity, innovation and risk.",
+      "zh": "这个视角很有意思。我们要引入两个来自公司内部的声音。这位是 Marco Argenti，Goldman Sachs 首席信息官（CIO），他在 AI 与职场方面著述颇丰，涉及对生产力、创新和风险的影响。"
+    },
+    {
+      "i": 7,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:53",
+      "en": "And Jack Arthur is our global head of human capital management. These days, her job is a lot about what does AI mean for talent, for performance, for skills acquisition, and for culture itself. Welcome to both of you. Thanks. Great to be here.",
+      "zh": "这位 Jack Arthur 是我们全球人力资本管理主管。她的工作重心是：AI 对人才、绩效、技能习得以及文化本身意味着什么。欢迎两位。谢谢，很高兴来到这里。"
+    },
+    {
+      "i": 8,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:08",
+      "en": "Well, one thing that I'm excited about for this conversation is AI has brought engineering and human capital management closer and closer together. And I wanted to ask you how that has inflected your roles and then how you've worked together. Yeah, I mean, maybe I'll start. I remember very distinctly kind of early in the journey.",
+      "zh": "这场对话让我兴奋的一点是，AI 让工程（engineering）与人力资本管理越来越紧密地结合。我想问问，这如何改变了你们各自的角色，你们又是怎么合作的？我先说吧，我记得特别清楚，是在这段旅程的非常早期。"
+    },
+    {
+      "i": 9,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "02:29",
+      "en": "And as you said, we are early in the journey generally, but Marco looked at me and said, you and I are going to be very good friends. And it's not that we weren't already good friends, but I would say, you know, AI has really made technology and talent one shared agenda.",
+      "zh": "就像你说的，我们整体都还很早期。但 Marco 看着我说：你和我会成为非常好的朋友。不是说我们之前不是朋友，而是我想说的是，AI 真的让技术与人才变成了一个共同的议题。"
+    },
+    {
+      "i": 10,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "02:46",
+      "en": "And so, you know, Marco and his team were focused on the art of what is possible and enabling our workforce with with tools. And my role is really to think about how to enable our people to be equipped to make the most of those tools from a skills and support perspective.",
+      "zh": "Marco 和他的团队聚焦在「可能性的艺术」，用工具赋能我们的员工。而我的角色，是从技能和配套支持的角度，思考如何让大家真正具备用好这些工具的能力。"
+    },
+    {
+      "i": 11,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "03:00",
+      "en": "But together, that is one holistic agenda where we are focused on how is the work changing. How do we think about how we need to hire as that work evolves, how we need to train as that work evolves.",
+      "zh": "但合起来，这是一份整体的议程，关注工作本身如何变化。当工作在演进时，我们的招聘该怎么调整、我们的培训又该怎么跟进。"
+    },
+    {
+      "i": 12,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "03:12",
+      "en": "And it's not just about the tools and for us to be successful, ultimately, we have to think about, you know, AI is deeply embedded and integrated in our broader operating model and think about it as kind of one, you know, kind of platform, not as a separate set of tools.",
+      "zh": "这不仅仅是工具的问题。我们要想成功，最终必须把 AI 深度嵌入并整合到我们更广泛的运营模式中，把它当作一个平台，而不是零散的一套工具。"
+    },
+    {
+      "i": 13,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:28",
+      "en": "Marco, this is in some ways the most human of our technology creations. How has that influenced your own your work with Jack? So, if you look at kind of the wave at which AI has been involved within the firm, the developers were probably the first ones to experience it about, you know, almost like four years ago.",
+      "zh": "Marco，这在某种意义上是我们最有「人味」的技术创造。它如何影响你和 Jack 的工作？所以，如果看 AI 在这家公司推进的浪潮——"
+    },
+    {
+      "i": 14,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:47",
+      "en": "At the beginning was almost like, you know, your companion to autocomplete the next line of code. But even back then, we saw immediately like a polarization between people that were just, you know, embracing it to the max and others that were kind of thinking that maybe that would go away.",
+      "zh": "一开始它更像是自动补全下一行代码的伴侣。但即使那时，我们立刻就看到了分化：一批人全力拥抱，另一批人则想着也许它会自己消失。"
+    },
+    {
+      "i": 15,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:05",
+      "en": "There's been so many lessons to learn on this initial cohort of people, you know, developers tend to, they're very used to work with imperfect tools. Okay, you know, you release a new operating system for a phone. And you know, you earlier, you give it to, you know, developers to try and by design, it kind of doesn't work.",
+      "zh": "第一批人教会我们太多。工程师天生就习惯用不完美的工具工作。比如你发布一款新手机操作系统，会先给开发者试用，而按设计它本来就不会完全跑得起来。"
+    },
+    {
+      "i": 16,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:29",
+      "en": "And developers love that. So, this mentality has gotten them into kind of, you know, us to have an early cohort where we could safely kind of, you know, debug the system before we kind of took it then to GSIS system, which essentially was the tool for everybody.",
+      "zh": "而工程师很享受这种状态。正是这种心态让他们成为我们的先行梯队，让我们能在把它推到 GSIS——也就是给所有人用的那个工具——之前先安全地把系统调通。"
+    },
+    {
+      "i": 17,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:47",
+      "en": "You know, we rolled it out over two years ago. And then as you know, the last year, we reached the point in which, you know, every single one in the firm can use it and actually most of them kind of use it every week or every day. So, it's been a really like a journey of learning.",
+      "zh": "我们在两年前多前把它推了出去。过去这一年，我们到了全公司每一个人都能用它的阶段，而且大多数人每周甚至每天都在使用。所以这一路真的是一次学习的旅程。"
+    },
+    {
+      "i": 18,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:05",
+      "en": "Being something that no matter what, you know, an HTML professional or your technology professional, this thing is so new. That is like saying, the first time you see a computer and you might be in account and open a paper, but that is a new world.",
+      "zh": "不管是 HR 类岗位还是技术类岗位，这个东西都太新了。就像你第一次看到电脑，也许只会打开一份文档，但那已经是一个全新的世界。"
+    },
+    {
+      "i": 19,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:19",
+      "en": "Excel just get you, you know, a spreadsheet gets into thinking in a different dimensionality. I kind of came up with this kind of idea that, I mean, concept that kind of I wrote about, which is really not about skillsets, but is about mindset.",
+      "zh": "就像 Excel 刚出现时，一张电子表就把你带进另一个维度的思考。我提过一个概念，也写过相关的东西：关键其实不是技能集（skillsets），而是思维方式（mindset）。"
+    },
+    {
+      "i": 20,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:32",
+      "en": "And then there's not too much about only things that will change, but also the fundamental question is what was, what would say the same? And so, that's kind of what has kind of guided a little bit our journey so far. I love it. As you say, you know, the AI wave crashed upon your shores first. It really influenced engineering.",
+      "zh": "我们不只关注会变的东西，也追问一个更根本的问题：什么会保持不变？这多少引导了我们一路走来的旅程。说得真好。就像你说的，AI 这股浪最先拍打的就是你所在的工程领域。"
+    },
+    {
+      "i": 21,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:52",
+      "en": "How has it changed the role of a developer inside Goldman Sachs? And how is that instructive for other roles around the firm? It really like collapsed the roles of product management and developer. There's no developer today that just, you know, reads us back and executes that. That's almost like the role of the AI or the agent.",
+      "zh": "它如何改变了 Goldman Sachs 里开发者的角色？对公司里其他岗位又有什么启发？它把产品管理和开发这两个角色压缩到了一起。今天的开发者不再是照着需求文档去执行——那几乎是 AI 或 agent 干的活。"
+    },
+    {
+      "i": 22,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:16",
+      "en": "Developers are kind of shifting left closer and closer towards the why. And then the what? The why is kind of very human. The what is kind of discussed with the agent and the how is almost entirely in the hands of the agents and of the AI. So, whereas historically, as you know, like developers, engineers were most about the how.",
+      "zh": "开发者在往「左移」，越来越靠近「为什么（why）」，然后是「做什么（what）」。why 是很人性的部分；what 是和 agent 讨论出来；how 则几乎完全交给 agent 和 AI。历史上工程师最擅长的其实是 how。"
+    },
+    {
+      "i": 23,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:41",
+      "en": "Now the how full circle actually goes back into the hands of engineers in terms of actually setting the guidelines by which our agents or our eyes are actually creating code.",
+      "zh": "而现在，how 又回到工程师手中——他们要制定我们的 agent（AI）写代码时所遵循的准则。"
+    },
+    {
+      "i": 24,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:51",
+      "en": "And so the role of the developer has become sort of the, you know, the shall we or really the originator of like, you know, the impetus to invest on something or not, even investing in terms of time and what is really like the place where we want to focus our attention.",
+      "zh": "所以开发者的角色，某种程度上变成了「要不要做」的判断者——是投入的发起者，决定是否在某件事上投入，包括时间上的投入，以及决定我们真正想把注意力放在哪里。"
+    },
+    {
+      "i": 25,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:09",
+      "en": "And then to be sort of the guide or the mentor to the AI or to the set of agents to execute it in a way that is compliant to our roles. So complete shift, which in a way kind of I would say we talk often about apprenticeship.",
+      "zh": "然后充当 AI 或一组 agent 的导师，让它们以符合我们规范的方式去执行。这是彻底的转变。某种意义上，这也与我们常谈的师徒制（apprenticeship）相通。"
+    },
+    {
+      "i": 26,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:24",
+      "en": "I mean, there is a form of apprenticeship that is also about mentoring another sort of a species, which is now, you know, like it's probably less judgment than than the average human, I mean, one would also.",
+      "zh": "有一种师徒制，是在指导另一种「物种」——它的判断力大概还不及普通人类，但反过来讲，人也一样在带它。"
+    },
+    {
+      "i": 27,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:37",
+      "en": "And and by doing that, you're kind of shrinking and accelerating the time at which, you know, you're prepared now to actually manage people.",
+      "zh": "这样做的结果是，你在缩短并加速一个人准备好真正去管理人、管理团队的过程。"
+    },
+    {
+      "i": 28,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:45",
+      "en": "And so one thing that I've seen is that the time to kind of delegation, the time to supervision, the time to management and that kind of accountability has now become much, much shorter than than before. It used to be a decade, take a decade before you become a manager of something or someone.",
+      "zh": "我看到的是：从授权到监督、到管理、到承担责任，这段路径现在比以往要短得多。以前你可能要花十年才能成为某件事或某个人的管理者。"
+    },
+    {
+      "i": 29,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:03",
+      "en": "Now it's almost like, you know, they want because you have to manage your set of agents, you need to instruct them and make sure that they don't misbehave as on and so forth. And that, that affects probably pervasive well beyond the bounds of engineering and instructive from most any job at a firm. Absolutely.",
+      "zh": "现在更像是，因为你必须管理一组 agent，你要指导它们、确保它们不出格、不乱说话等等。这件事的影响可能远远超出工程，对公司里几乎所有岗位都有启示。完全没错。"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:20",
+      "en": "But let's key off of that because, you know, as Marco said, we are well, I mean, everyone at Goldman Sachs has access to these tools.",
+      "zh": "我们接着这一点聊下去。就像 Marco 说的，现在 Goldman Sachs 的每个人都能接触到这些工具。"
+    },
+    {
+      "i": 31,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:27",
+      "en": "You know, that really kind of raises an interesting talent question as you already alluded to Jack, you know, when you look at these tools and how we are incorporating them, you know, are you now looking for or we as a firm looking for different qualities?",
+      "zh": "这就带来一个很有意思的人才问题，Jack 你之前也隐隐提到了。当你看这些工具、看我们如何把它们用起来，我们作为公司，现在要找的品质和以前有什么不同？"
+    },
+    {
+      "i": 32,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "08:41",
+      "en": "In people that we were five years ago, I mean, what does a high caliber higher look like today? And how do you spot them? So I would say the bar is as high as ever. And actually, I mean, so much of this goes to I think the human qualities that are going to amplify the technological capabilities and bring out the most in that.",
+      "zh": "和五年前比，今天「高潜人才」的样子是什么？你怎么认出他们？我觉得门槛比以往任何时候都高。而真正决定性的，我认为是那些能够放大技术能力、把技术用到极致的人性化特质。"
+    },
+    {
+      "i": 33,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "09:02",
+      "en": "Those are fairly enduring. So I mean, when I look at what we are seeking and kind of early careers talent, we're looking for smart, motivated, hungry, resilient, curious individuals who want to build a long term career because they're interested and passionate about what we do.",
+      "zh": "这些特质其实相当持久。我们在早期职业人才招聘中，找的是聪明、有动力、有饥饿感、有韧性、有好奇心、因为对我们做的事有兴趣和热情所以愿意长期发展的人。"
+    },
+    {
+      "i": 34,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "09:17",
+      "en": "That all hasn't changed. The strongest traditional capabilities and the resume is probably less predictive of success in this context. It's more about your ability to innovate, your ability to adapt. And so that is incredibly exciting in terms of looking at the candidate spectrum.",
+      "zh": "这些没变。但过去简历上最能代表能力的传统硬技能，在今天对成功的预测力反而下降了。更重要的是你的创新能力和适应能力。所以看候选人光谱这件事，反而特别让人兴奋。"
+    },
+    {
+      "i": 35,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "09:40",
+      "en": "You know, I'm going to hear less about a resume and more are you somebody who's excited to learn and to grow. And so combining technical capabilities, AI fluency with that curiosity.",
+      "zh": "我会少看简历，多关注你是不是一个愿意学习、愿意成长的人。技术能力、AI 熟练度加上好奇心，这才是我看的组合。"
+    },
+    {
+      "i": 36,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "09:50",
+      "en": "I think, you know, going to and a little bit about, you know, kind of as you were talking about how to part of this is communication is so important, communication skills. So how do you communicate what you're trying to get out of something to teach and allow?",
+      "zh": "我也想接一下你刚才说的：沟通非常关键，沟通技能。你怎么把你想从一件事里得到的东西讲清楚，怎么教导、怎么让别人理解你的诉求。"
+    },
+    {
+      "i": 37,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "10:03",
+      "en": "You know, how do you how do you build trust and relationships and confidence? So I think that's that's more important than ever.",
+      "zh": "你怎么建立信任、关系和信心？我认为这些比以往任何时候都更重要。"
+    },
+    {
+      "i": 38,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "10:10",
+      "en": "Ultimately, though, the how we spot those things, you know, we've had a really had a tremendous commitment as a firm to our summer internship program, which is a key pipeline for talent for us into our early career space.",
+      "zh": "归根到底，我们识别这些特质的方式，是我们作为公司对暑期实习项目投入巨大——它是我们早期职业人才的一条关键输送管道。"
+    },
+    {
+      "i": 39,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "10:23",
+      "en": "We're most of our early careers talent through that pipeline. And what I love about that is we get to see all of these qualities come to light in the context of of our tools, our culture, our work for an extended period time. So we really get to see how these individuals kind of rise to that occasion and and and differentiate themselves.",
+      "zh": "我们大部分早期人才都从这条管道走出来。我喜欢这一点的是，我们能在我们的工具、文化和工作场景中，长期观察这些特质的呈现，看到这些人如何抓住机会、如何脱颖而出。"
+    },
+    {
+      "i": 40,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:43",
+      "en": "Something you said a resident with me in the sense that you have mentorship now in the developer community, really of AI agents. But if we think about these early career roles, they've traditionally been a place where people learn by doing. And a question I think a lot of people have and are asking is if AI is doing more of the doing.",
+      "zh": "你说的有一点让我很有共鸣——现在开发者社区里对 AI agent 的导师式管理。但如果我们想到早期职业岗位，传统上那是「边做边学」的地方。很多人正在问：如果「做」的这部分被 AI 拿走了怎么办？"
+    },
+    {
+      "i": 41,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:06",
+      "en": "And where where were the learning, you know, take place in this early career, how can people, you know, people, not AI agents build the judgment and the and gain from experience.",
+      "zh": "那早期职业阶段的「学」发生在哪里？人——不是 AI agent——怎么建立判断力、怎么从经验里获益？"
+    },
+    {
+      "i": 42,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:18",
+      "en": "And I think the related question is, are we setting ourselves up for a talent whole of senior roles if a lot of this early doing is being done by the AI agents and the technology.",
+      "zh": "还有一个相关的问题：如果这些早期「做」的部分被 AI agent 和技术大量承担，我们是不是在为高层岗位制造一个人才缺口（talent hole）？"
+    },
+    {
+      "i": 43,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:30",
+      "en": "I think you need to define what doing means, you know, right now, even when I do, you know, when I work with agents for many, I mean, I actually feel that I do much more. You actually do, you're right on the moment of creation. And you're steering the agents all the time. And it's not something that you, it's by far not fire and forget.",
+      "zh": "我觉得你需要先定义什么是「做」。就现在来说，即便我和 agent 一起工作，我反而觉得自己做得更多——你确实做了，你正好在创造的那一刻。你一直在引导这些 agent，这远远不是「发射出去就不管了」。"
+    },
+    {
+      "i": 44,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:51",
+      "en": "Almost like, you know, you're in a kitchen in a restaurant and you're a bunch of sous chefs. And are you not doing stuff is the chef actually just watching sports TV? No, they're incredibly engaged.",
+      "zh": "就像餐厅厨房里有一堆副厨（sous chef），主厨难道是在看电视直播的球赛吗？不是，他们的参与度极高。"
+    },
+    {
+      "i": 45,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:02",
+      "en": "And nothing happens in the kitchen without the chef actually being absolutely aware of that, even if they don't physically cut the carrots or something, right?",
+      "zh": "厨房里发生的每一件事，主厨都清清楚楚，即使他没有亲自切胡萝卜。"
+    },
+    {
+      "i": 46,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:10",
+      "en": "You have to be in the flow of the agentic work. If you think that you can be sort of a, you know, absent from that, then the product is going to be here to a place that you don't want.",
+      "zh": "你必须沉浸到 agent 工作流里。如果你以为可以游离在外，那最终产品会走到一个你并不想去的地方。"
+    },
+    {
+      "i": 47,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:22",
+      "en": "And so I tell you, it's actually, I've seen people become much more focused on the doing rather than writing, for example, a document that will just illustrate how the solution is going to be or, you know, writing a PowerPoint about what this should look like and doing a bunch of mock ups and doing a bunch of, you know, like simulations or",
+      "zh": "我可以说，我看到人们实际上更专注于「做」，而不是写一份文档去描述方案会是什么样、做一个 PowerPoint 去讲应该长什么样、做一堆 mockup 或者仿真——"
+    },
+    {
+      "i": 48,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:46",
+      "en": "Figma, etc. Now people actually build stuff. They build stuff really, really early. I generally say this is due time. It's the time of doing stuff is not talk time.",
+      "zh": "或者 Figma 等等。现在人们真的在很早很早就开始动手做东西。我常讲，这是 build time，是干活的时段，不是空谈的时段。"
+    },
+    {
+      "i": 49,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:58",
+      "en": "And you're much better off in actually building a prototype today in days or hours that explains what you want rather than, you know, writing about something that then will be translated into a spec that then will be translated into a Figma that then will be translated into a PowerPoint.",
+      "zh": "与其写一份东西、然后再翻译成 spec、再翻译成 Figma、再翻译成 PowerPoint，你不如在今天、在几天甚至几个小时内直接做一个原型来表达你想要什么。"
+    },
+    {
+      "i": 50,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:15",
+      "en": "That will end up into a meeting and maybe a few months later you will finally have something that absolutely doesn't reflect what you want. And so it's really that compression from idea to actually seeing what it is and experiencing it that has compressed it tremendously.",
+      "zh": "然后走到一个会上，也许几个月后你终于拿到一个东西，但它完全不反映你想要的。所以真正被大幅压缩的，是从想法到实际看到并体验它之间的这段距离。"
+    },
+    {
+      "i": 51,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:30",
+      "en": "And so I think reduces a lot of the frustration also of young employees that generally come into a larger corporation and they see that the time lapsed between what they would like to do and what actually happens is generally like very long. Now that time is compressing.",
+      "zh": "这也减少了很多年轻员工的挫败感——他们进到大公司，看到想做的事和实际发生的事之间的时间差往往非常长。现在这段时间正在被压缩。"
+    },
+    {
+      "i": 52,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:47",
+      "en": "In fact, you know, one day someone asked me to kind of define, you know, what is the output of AI? What's the benefit of AI? And if you are to choose one metric and my metric is AI is the ultimate compression algorithm of time. It's finally we have a GZIP for time, you know, and that was laid on anything.",
+      "zh": "事实上，有一天有人让我定义：AI 的产出是什么？AI 的好处是什么？如果只能选一个指标，我说：AI 是时间的终极压缩算法。我们终于有了一个针对时间的 GZIP，套用到任何东西上。"
+    },
+    {
+      "i": 53,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:08",
+      "en": "The time it takes to, for example, answer a question or answer a client question or, for example, schedule, you know, something complex in an agenda or, you know, build a complex piece of software or remediates it.",
+      "zh": "比如回答一个问题、回复一个客户问题，或者在日程里安排一件复杂的事，或者构建一段复杂的软件、修复一段复杂的软件。"
+    },
+    {
+      "i": 54,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:22",
+      "en": "It's just everything happens faster. And because of that, you have many, many more opportunity to iterate that cycle of iteration actually speaks much faster. Now the flywheel of innovation and iteration is faster than we've ever done and we ever had in history.",
+      "zh": "一切都变快了。因此你有更多迭代的机会，迭代周期本身也在快速缩短。今天创新和迭代的飞轮速度，比以往历史上任何时候都要快。"
+    },
+    {
+      "i": 55,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:39",
+      "en": "And so I think that is actually something that people really benefit from because it creates opportunities for judgment.",
+      "zh": "我认为这是人们真正受益的地方，因为它为「判断」创造了大量机会。"
+    },
+    {
+      "i": 56,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:46",
+      "en": "You have a lot of opportunities with judgment to apply judgment. If you work with agents for real and you have this warm of 10, 15 agents that work for you, you need to apply judgment multiple times per minute in all hours.",
+      "zh": "你会有一大堆需要动用判断力的机会。如果你真的和 agent 一起工作、手下有一群（swarm）10 个、15 个 agent 为你效力，你每分钟都要多次做出判断。"
+    },
+    {
+      "i": 57,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:00",
+      "en": "And that part I think is actually something that is completely redefining how you learn and this completely redefining how apprenticeship works. And also takes away a lot of the mechanical work that is not really high thought process. So the tools themselves, you're learning by needing just technology and these tools.",
+      "zh": "这部分我认为正在彻底重塑「学习」这件事，也在重塑「师徒制」的运作方式。同时它拿走了大量机械化的、不需要太高思考的活儿。工具本身也让你通过技术边用边学。"
+    },
+    {
+      "i": 58,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "15:18",
+      "en": "I like, I like markers chopping carrots analogy a lot. That really resonates to me. I think we have to focus on making sure that when we're accelerating productivity, we're also accelerating capability.",
+      "zh": "我特别喜欢 Marco 那个切胡萝卜的类比，非常打动我。我们要确保：在加速生产力（productivity）的同时，也在加速能力（capability）。"
+    },
+    {
+      "i": 59,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "15:29",
+      "en": "And look, our apprenticeship model, which has been a core part of our culture, going back to some of you said earlier, that is still very much in play in the context of how work is shifting. And we just have to be deliberate about really managers giving those perspectives to their teams around the why.",
+      "zh": "我们的师徒制一直是文化的核心，回到你之前说的：在「工作形态正在转变」的语境下，它依然有效。我们只需要有意识地去让管理者把「为什么」这件事的视角传递给团队。"
+    },
+    {
+      "i": 60,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:48",
+      "en": "So why is the work changing? What was the judgment and context they applied? So the people are learning through that experience.",
+      "zh": "也就是：工作为什么在变？他们用了什么判断、什么情境？人们就在这种体验中学习。"
+    },
+    {
+      "i": 61,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:56",
+      "en": "But I really do think in this period of change and with the tools, that apprenticeship model and the collaboration and the critical thinking and the judgment that's applied collectively is a very powerful tool to offset some of the concern that automation is going to automate the learning way with the task.",
+      "zh": "但我确实认为，在这个变化期、在这些工具的加持下，师徒制、协作、批判性思维以及集体做出的判断，是抵消「自动化会把任务和学习一起自动化掉」这种担忧的有力武器。"
+    },
+    {
+      "i": 62,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "16:16",
+      "en": "Marco's point about compression, which I very much agree with, implies more experiences for our best people per unit of time. And more experiences per unit of time for our most ardent adopters of this technology, which has the potential of creating divergences and performance.",
+      "zh": "Marco 讲的「压缩」这一点我很赞同，它意味着我们的顶尖员工在单位时间内会有更多经历，我们最热衷拥抱这项技术的人也会获得更多经历——这可能带来绩效上的分化。"
+    },
+    {
+      "i": 63,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "16:33",
+      "en": "We want that performance trajectory to be very steep, but also be pretty common across the firm. How are you thinking about that and how should we deal with that too? Both encourage people to give them the agency to adopt really fast, but make sure this is something we all do as fellow travelers.",
+      "zh": "我们希望绩效轨迹足够陡峭，同时也希望它在全公司普及。你怎么看？我们又该怎么办？既要给大家自主权去快速采纳，又要保证这是我们所有人共同旅程的一部分。"
+    },
+    {
+      "i": 64,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "16:49",
+      "en": "There's a level of foundational kind of education that we've been focused on doing around the firm in terms of you, Marco mentioned AI assistant and the other tools that we have available to our broader employees.",
+      "zh": "我们在全公司做的一层基础教育是：Marco 提到过 AI Assistant 和其他面向全体员工开放的工具。"
+    },
+    {
+      "i": 65,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "16:59",
+      "en": "My observation, and we're doing very practical training in the context of how and when are the right times to apply these tools in your roles for our broad based employees. But I think as you look ahead in terms of development, there's probably three things I'd mention.",
+      "zh": "我们在做的事，是很贴合实际的培训——针对广大员工，什么岗位、什么时候、怎么用这些工具才合适。往前看发展这块，我觉得大概有三点。"
+    },
+    {
+      "i": 66,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "17:17",
+      "en": "One, ultimately learning has got to be continuous. The pace of change is accelerated. And so we really have to be emphasizing with our employees that they're going to have to focus on learning and keeping a pace with this on an ongoing basis. It's not a one time commitment. It's all the time.",
+      "zh": "第一，学习终究要变成持续的事。变化的节奏在加速，我们要反复和员工强调：你要持续学、持续跟上节奏。这不是一次性的承诺，而是时刻如此。"
+    },
+    {
+      "i": 67,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "17:37",
+      "en": "Two, are people learned by doing, and this goes back to their apprenticeship model, you know, being experiential and being hands-on keyboard and kind of in the trenches, and seeing how these things work in practice has a much more profound effect on learning and the quality of learning. And we're certainly seeing that in our data.",
+      "zh": "第二，人是边做边学的，回到师徒制——亲身体验、亲手上键盘、真正下场看这些工具在实践中怎么跑，对学习的效果和质量影响远更深。我们的数据也确实在印证这一点。"
+    },
+    {
+      "i": 68,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "17:56",
+      "en": "And then, you know, third, it's got to be in the context of your role and your business and the work that you're doing and the tools that are relevant for you. So it's a more customized kind of journey, I would say.",
+      "zh": "第三，学习必须放在你的岗位、你的业务、你正在做的工作、你真正用得上的工具的语境里。所以这是一条更定制化的路径。"
+    },
+    {
+      "i": 69,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:09",
+      "en": "But if I overlay on top of all of that, I think these human skills and continuing to develop the human skills and leadership in particular, going to your point on pace of change and evenness.",
+      "zh": "但如果要在这些之上再叠加一层，我觉得关键还是这些人性技能（human skills），持续培养人的技能和领导力——尤其呼应你关于变化节奏和均衡性那点。"
+    },
+    {
+      "i": 70,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "18:22",
+      "en": "What you see is a huge multiplier effect for managers who are modeling this from the top down, providing both formal and informal opportunities to learn on the job and really really kind of setting that tone for their teams.",
+      "zh": "你会看到，如果管理者自上而下地以身作则，既提供正式的也提供非正式的岗位学习机会，为团队定好基调，那会产生巨大的乘数效应。"
+    },
+    {
+      "i": 71,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "18:36",
+      "en": "But Jack, you said though that ultimately you got to be in the trenches. You got to be hands-on practicing. A lot of this is just trial and error, as you said, as well. But how do you balance that trial and error, that experimentation with the fact that there's going to be lots of mistakes and errors along the way?",
+      "zh": "Jack，你刚说了一路都得真下场、得动手练习，很多就是试错。但怎么平衡这种试错、这种实验，同时又面对一路上一定会出现大量错误和偏差这个事实？"
+    },
+    {
+      "i": 72,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "18:57",
+      "en": "How do you balance that with holding people accountable for those results? Look, there is no substitute for human accountability. The human has to be accountable for the outcome and that's something we're really trying to reinforce through kind of our AI training.",
+      "zh": "又怎么把它和「让每个人对自己的结果负责」平衡起来？没有人类问责（accountability）的替代品——人必须对结果负责，这正是我们 AI 培训一直在强化的东西。"
+    },
+    {
+      "i": 73,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "19:14",
+      "en": "What is responsible AI usage look like, the application of that judgment, the challenging, when to slow down, when to ask questions, ultimately recognizing that we want people to come forward be honest, transparent when they're making mistakes, reassess how to recalibrate.",
+      "zh": "什么是有责任地用 AI？是判断力的运用，是敢于挑战，是知道什么时候要慢下来、什么时候要提问。最终，我们要让大家在犯错时能站出来，坦诚、透明，重新评估、重新校准。"
+    },
+    {
+      "i": 74,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:33",
+      "en": "And again, the role of managers are really helping people to understand how to see around those corners, what to shift in their approach for the next time.",
+      "zh": "管理者的角色再次凸显——帮助大家理解怎么「提前看到拐角」、下一次在方法上要做什么调整。"
+    },
+    {
+      "i": 75,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:41",
+      "en": "But ultimately, this is something that is a core part of the journey we're on in terms of emphasizing with our people that these tools do not, in any way, abdicate their responsibility for owning this output.",
+      "zh": "归根到底，这是我们所走的这段路上的核心：我们要不断告诉员工，这些工具不会以任何形式免除他们对最终产出应负的责任。"
+    },
+    {
+      "i": 76,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:56",
+      "en": "Marco, Jack's comments really go to the heart of the thing that distinguishes Goldman Sachs the most in my opinion, which is our culture. With the AI machines as a core part of how we work and deliver service to clients, how do we imbue them with culture and how do we think about AI and culture?",
+      "zh": "Marco，Jack 刚才说的其实正好击中我认为 Goldman Sachs 最独特的核心——我们的文化。当 AI 机器已经成为我们工作方式和服务客户方式的核心，我们怎么给它注入文化？我们该怎么理解 AI 与文化的关系？"
+    },
+    {
+      "i": 77,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:18",
+      "en": "We have this concept of tenets, right? I think a culture is many things, but one of the things that I believe is a culture forming mechanism is when you have a set of tenets that everybody adheres to or actually aspires towards.",
+      "zh": "我们有一个「信条（tenets）」的概念。文化有很多面，但其中我认为一种文化形成机制，是你有一套大家都遵守、或者都向往的原则。"
+    },
+    {
+      "i": 78,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:36",
+      "en": "And you see that in society with constitutions, you see it within all bunch of examples throughout history, religion, et cetera, et cetera. And so when we started our journey as engineering at COCIOs, remember one of the first things that we did seven years ago was to establish the engineering tenets, okay?",
+      "zh": "在社会里你看到宪法，在历史、宗教等各处你都能看到类似的东西。当年我们在 CIO 体系下启动工程旅程的时候——七年前我们做的第一件事之一，就是确立工程信条。"
+    },
+    {
+      "i": 79,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:58",
+      "en": "And those become actually really key part of the conversation. They come into performance conversations, they come into the discussion every day. You can instruct the AI's to adhere and to align to principles that are very similar to our business principles in Goldman or in fact derived or our engineering tenets.",
+      "zh": "这些信条后来成了日常对话里非常关键的一部分。它们进入绩效谈话，进入每一天的讨论。你可以让 AI 去遵守、对齐一些原则——这些原则和 Goldman 的商业原则非常像，甚至就是从我们的工程信条里衍生出来的。"
+    },
+    {
+      "i": 80,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:20",
+      "en": "In fact, one of the things that you notice when you look at, for example, the statistics, how AI gets used is that you wouldn't expect that, but the input tokens to the model are actually higher than the output tokens.",
+      "zh": "事实上，从 AI 使用统计数据里你会发现一件意想不到的事：输入给模型的 token 数其实比输出的还要多。"
+    },
+    {
+      "i": 81,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:32",
+      "en": "And you would say, why is that? You know, you're not that you're answering, you're asking like super, super long question. It's simply that with every question comes a payload to the model. There is a combination of instructions following your instructions, tenets, compliance, guidelines.",
+      "zh": "你可能会问：为什么？并不是你问了超超超长的一个问题——是每一次提问都附带一份 payload 传给模型。它里面包含了对你的指令的遵循、信条、合规、指引等等。"
+    },
+    {
+      "i": 82,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:51",
+      "en": "And those are constantly evolving. And so essentially those are, that's the way how we align the culture with the AI by basically providing the model. Not kind of the naked prompt, but an augmented prompt that actually represents the way we codify our culture.",
+      "zh": "而这些内容还在持续演进。所以本质上，我们把文化对齐到 AI 的方式，就是给模型不是扔一个裸 prompt，而是一个被「增强」过的 prompt（augmented prompt），它就是我们把文化写成文字（codify）的方式。"
+    },
+    {
+      "i": 83,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:11",
+      "en": "And then of course you provide feedback, but I think that form of alignment, it's multi-layer. You have, you know, the labs that are going to do the first form of alignment, which is almost like, you know, when you're born or DNA actually gives you some hints.",
+      "zh": "然后你当然会给反馈。但我觉得这种对齐是多层的：模型厂商（labs）先做第一层对齐，这有点像你天生带了一些 DNA 给你的提示。"
+    },
+    {
+      "i": 84,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:27",
+      "en": "For example, that something that looks like a spider, you probably don't want to play with, and you don't need to teach that, or something that looks like fire, you probably don't want to embrace it. So you have that alignment already in your DNA, and that's the constitutional alignment that comes from the model.",
+      "zh": "比如长得像蜘蛛的东西你大概不会去玩，不用教；像火的东西你大概不会去抱。DNA 里已经有这种对齐，这就是模型自带的「宪法式对齐（constitutional alignment）」。"
+    },
+    {
+      "i": 85,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:43",
+      "en": "But then you have further opportunities for alignment, which are actually, you know, implemented with regards to your MD file that tells the model how to behave, your tenets, and even the skills that you're putting inside the machine. But last thing I want to say is, that's why I continue to talk about alignment and instruction following.",
+      "zh": "但在此之外，你还有更多对齐的机会——比如你的 MD 文件里定义了模型该怎么表现、你的信条，甚至你放进机器里的技能。最后一件事我想说：这就是我为什么一直在讲对齐和「指令遵循（instruction following）」。"
+    },
+    {
+      "i": 86,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:04",
+      "en": "You're not going to see me use the word culture too much applied to AI's. I don't like to use the two of them in the same sentence, because somehow, I don't know, maybe because of my upbringing or my age or whatever it is, but the word culture remains very attached to humans, in my opinion.",
+      "zh": "你不会看到我把「文化（culture）」这个词太多地用在 AI 上。我不太喜欢把它们放在同一个句子里。也许是因为我的成长背景或年纪，但在我看来，文化这个词仍然是紧紧连着「人」的。"
+    },
+    {
+      "i": 87,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:26",
+      "en": "And so you can translate the culture into tenets that then become instruction following for, or they become, in a way, guiding principles for the AI. But I wouldn't go as far to say that you're not creating an AI culture in a way that is kind of equally at the same level as human culture. I think culture remains centrally human.",
+      "zh": "你可以把文化翻译成信条，让它们变成对 AI 的指令，或者以另一种方式成为 AI 的指导原则。但我不会说你在创造一个和人类文化同等级的「AI 文化」——文化的核心仍然是人。"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:49",
+      "en": "That's a great opportunity to recognize and thank you for that impetus to create the tenets when we were Kosi Ios together. I think it's been persistently really influential.",
+      "zh": "正好借这个机会感谢你——当年我们在一起共事的时候，是你推动了建立这些信条。这么多年下来，它的持续影响力真的很强。"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:58",
+      "en": "And it causes me to ask, is that a precondition or something that's the best practice when you're running a business nowadays is to be more intentional about articulating principles, context. Yes. Is that instruction set to the machines? Absolutely.",
+      "zh": "这也让我想问：这是前提，还是当下经营企业的最佳实践？也就是更刻意地把原则、把语境讲清楚？是的。让这套指令去对机器说话？绝对的。"
+    },
+    {
+      "i": 90,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:14",
+      "en": "Every company that starts today, that starts embracing models, models just out of the box kind of, you know, as they come completely sort of stock models, they can be useful.",
+      "zh": "每一家今天开始拥抱模型的公司，即使是开箱即用、原封不动的 stock 模型，也可以有用。"
+    },
+    {
+      "i": 91,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:28",
+      "en": "But they become much, much more powerful if they're actually aligned with the principles that are actually your beliefs on how you want to run a business, your outcomes, why are you actually there and what you're trying to achieve.",
+      "zh": "但如果它们真的与你的原则对齐——也就是你对怎么经营一家公司的信念、你想要的结果、你为什么存在、你想达成什么——它们的力量会大得多。"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:40",
+      "en": "Jack, any thoughts on that? Is that something that we've talked to other business leaders about doing more intentionally or proactively and I've got a follow-up for you?",
+      "zh": "Jack，你怎么看？这是我们和其他企业领导者聊过要更刻意、更主动去做的事吗？我这里还有一个追问。"
+    },
+    {
+      "i": 93,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:49",
+      "en": "Yeah, I mean, listen, I would say this is something leading through times of change and transformation and ultimately, you know, building a culture where a culture of trust and transparency where people understand their roles in that.",
+      "zh": "我的意思是，这就是在变化和转型时期领导的方式。归根到底，是建立一个信任和透明的文化，让大家理解自己在其中的角色。"
+    },
+    {
+      "i": 94,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "25:03",
+      "en": "And they have confidence in alignment and the direction of travel is incredibly important in terms of accomplishing your objectives and doing it responsibly and safely. I want to key on something you mentioned earlier too, which is this idea that we're having people arrive from campus into our buildings who are true AI natives.",
+      "zh": "大家对方向有一致的信心，这对你达成目标、并且负责任地、安全地做到，都非常关键。我还想抓一下你之前提到的一点：现在从校招进来的人，已经是真正的 AI 原住民（AI native）。"
+    },
+    {
+      "i": 95,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:22",
+      "en": "Yeah, in a way, this is sort of an inverted apprenticeship model that is emerging where all of us who are experienced professionals here benefit a lot from the grassroots intuition and skills of junior people, how are we trying to amplify that up the chain?",
+      "zh": "某种意义上，这是一种「倒过来的师徒制」正在出现——我们这些老兵，其实大量受益于初级员工的草根直觉和技能。我们打算怎么把这种价值往上放大？"
+    },
+    {
+      "i": 96,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "25:40",
+      "en": "I mean, I love it. These digital natives come in with a little bit of business context. They are incredibly impactful and helping us to reimagine our work. Our apprenticeship model has never been one way or a very flat firm from a culture perspective.",
+      "zh": "我特别喜欢这一点。这些数字原住民带着一点点业务背景进来，他们对我们重新构想工作影响巨大。我们的师徒制从来都不是单向的——从文化上讲我们是一家很扁平的公司。"
+    },
+    {
+      "i": 97,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "25:55",
+      "en": "We truly want the best ideas to come to the surface and I think it's an incredible opportunity to be a junior professional here and bring in these skills, learn kind of the context of our work and really help us to reimagine and imagine beyond what we're doing now to the other opportunities.",
+      "zh": "我们真心希望最好的想法能浮出水面。在这里做一个初级员工是一个巨大的机会——把这些技能带进来，学着理解我们工作的语境，真正帮助我们跳出当下、想象别的可能。"
+    },
+    {
+      "i": 98,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:13",
+      "en": "Well, maybe we will conclude. We have a question for both of you. One word. We need one word to answer please. Over the next five years, will AI bring more disruption or more opportunity to the workforce? I think you just answered that, Jack.",
+      "zh": "那我们也许就收尾。两位各回答一个问题，一个词就好：未来五年，AI 会给劳动力带来更多颠覆（disruption）还是更多机会（opportunity）？Jack，我觉得你刚刚已经回答了。"
+    },
+    {
+      "i": 99,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "26:28",
+      "en": "Yeah, I mean, I'm definitely a glass half full person. I would wholeheartedly say opportunity. I think it's a really exciting time. I know it's not one word. I think ultimately how big of an opportunity is is how much it relates to how much we invest in our people.",
+      "zh": "我天生是半杯水偏满的人。我会毫不犹豫说「机会」。这是让人非常兴奋的时代。我知道这不只一个词。归根到底，机会有多大，取决于我们在人身上投入多少。"
+    },
+    {
+      "i": 100,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:43",
+      "en": "Marco, I think you might be in the opportunity. Same question. Same question. It will be opportunity, but I don't know if I want to use the word disruption, but there will be opportunity, but there will be the need of actually kind of shake up certain beliefs that we have.",
+      "zh": "Marco，估计你也选机会。同样的问题——会是机会，但我不确定我想用「颠覆」这个词。会有机会，但同时我们有些既有信念也要被撼动。"
+    },
+    {
+      "i": 101,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:57",
+      "en": "So I think we need to actually capture the opportunity in places that my action not be the ones that we expect. And so there is, let's say great opportunity, definitely with the moment of uncertainty. Disruptive opportunity. I'm creating a new conjunction of disrupt unity.",
+      "zh": "所以我们要在那些未必是我们预期的地方去抓住机会。所以我说的「很大的机会」，一定伴随着不确定性。颠覆性机会——我现在造一个新词：disruptunity（颠覆+机会合体）。"
+    },
+    {
+      "i": 102,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:14",
+      "en": "I love it. Just great. Absolutely. You heard it here. It was coined by George. Marco, Jack, thanks so much for joining us and sharing your insight. Thank you so much. Thank you. Thank you. George, what did you think of that? Well, it's fascinating discussion with you and my favorite people at the firm. So no surprise.",
+      "zh": "太棒了，非常好。你们在这里第一次听到这个词——是 George 造的。Marco、Jack，非常感谢你们加入、分享洞见。谢谢。谢谢。George，你怎么看？和你们还有公司里我最喜欢的一群人聊，这注定是一场迷人的对话。"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:32",
+      "en": "Hey, I think you can see the chemistry of how they work together and how critical that is in this moment. And then second, I think this idea of how machines are and AIs are promoter of opportunity.",
+      "zh": "你能看出他们俩合作的化学反应有多好，在这个时刻这种默契有多关键。另外就是——机器和 AI 作为机会的推动者，让人能做更多工作，在单位时间里获得更多信息。"
+    },
+    {
+      "i": 104,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:47",
+      "en": "Allow people to do more work, have more experience per unit of time, and the opportunity set for growth that that provides a check dwell done at the end. And that's a fantastic discussion. I can't agree with you more. I mean, you think about how we spent our young years here to wheeling away at what people would call busy work.",
+      "zh": "而它最终给出的，是一个成长机会的集合。这是一场非常精彩的讨论，我完全同意你。想想我们年轻时花那么多时间在这家公司做别人眼里的「杂活」（busy work）。"
+    },
+    {
+      "i": 105,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:05",
+      "en": "And, you know, the fact that this technology is eliminating a lot of that and getting on to more important productive tasks is really very exciting. I hope that's a key takeaway for a lot of people listening to this. Absolutely. I think that's a good place to leave it. Good. Thank you. Great to be with you.",
+      "zh": "现在这项技术把很多杂活消掉了，让大家能做更重要的、更有产出的工作——这真的非常让人兴奋。希望这是给听节目的各位的一个重要 takeaway。完全同意。今天就到这里吧。好，谢谢，和你一起很开心。"
+    },
+    {
+      "i": 106,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:21",
+      "en": "This episode of Goldman Sachs exchanges was recorded on Wednesday, October 28th, 2026. If you enjoyed the show, we hope you've subscribed to Apple Podcasts, Spotify, or wherever you get your podcasts and leave us a rating and comment. I'm Allison Nathan. Thanks for listening.",
+      "zh": "本期 Goldman Sachs Exchanges 录制于 2026 年 10 月 28 日星期三。如果你喜欢这期节目，欢迎在 Apple Podcasts、Spotify 或你常用的播客平台订阅、打分和留言。我是 Allison Nathan，谢谢收听。"
+    },
+    {
+      "i": 107,
+      "speaker": 5,
+      "speaker_zh": 5,
+      "ts": "28:51",
+      "en": "This material may contain forward-looking statements. Pass performance is not indicative of future results. Neither Goldman Sachs nor any of its affiliates make any representations or warranties expressed or implied as to the accuracy or completeness of the statements or information contained herein.",
+      "zh": "本材料可能包含前瞻性陈述。过往业绩不代表未来结果。Goldman Sachs 及其任何关联机构，均不就本材料所载陈述或信息的准确性或完整性作出任何明示或默示的陈述或保证。"
+    },
+    {
+      "i": 108,
+      "speaker": 5,
+      "speaker_zh": 5,
+      "ts": "29:11",
+      "en": "And, disclaim any liability whatsoever for reliance on such information for any purpose.",
+      "zh": "亦不就任何人基于此信息用于任何目的而承担任何责任。"
+    },
+    {
+      "i": 109,
+      "speaker": 5,
+      "speaker_zh": 5,
+      "ts": "29:15",
+      "en": "Each name of a third-party organization mentioned is the property of the company to which it relates, is used here strictly for informational and identification purposes only, and is not used to imply any ownership or license rights between any such company and Goldman Sachs.",
+      "zh": "本材料中提及的每一个第三方机构名称，均为其所属公司所有的商标， herein 仅用于说明与识别，不暗示该公司与 Goldman Sachs 之间存在任何所有权或许可关系。"
+    },
+    {
+      "i": 110,
+      "speaker": 5,
+      "speaker_zh": 5,
+      "ts": "29:27",
+      "en": "A transcript is provided for convenience and may differ from the original video or audio content. Goldman Sachs is not responsible for any errors in the transcript.",
+      "zh": "本文本转录仅为方便阅读，可能与原始视频或音频内容存在差异。Goldman Sachs 不对转录中的任何错误承担责任。"
+    },
+    {
+      "i": 111,
+      "speaker": 5,
+      "speaker_zh": 5,
+      "ts": "29:34",
+      "en": "This material should not be copied, distributed, published, or reproduced in whole or in part, or disclosed by any recipient to any other person without the express written consent of Goldman Sachs. We write 2026 Goldman Sachs, all rights reserved.",
+      "zh": "未经 Goldman Sachs 明确书面同意，本材料不得被整体或部分复制、发行、出版或再制，也不得由任何接收方向他人披露。Copyright 2026 Goldman Sachs，保留所有权利。"
+    }
+  ]
+}

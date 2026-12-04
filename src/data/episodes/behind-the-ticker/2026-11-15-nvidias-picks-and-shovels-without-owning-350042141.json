@@ -1,0 +1,727 @@
+{
+  "show": "behind-the-ticker",
+  "kind": "transcript",
+  "id": "350042141",
+  "slug": "2026-11-15-nvidias-picks-and-shovels-without-owning-350042141",
+  "date": "2026-11-15",
+  "title_en": "Nvidia's Picks and Shovels, Without Owning Nvidia | Joe DeYonker, PurePlay ETFs",
+  "title_zh": "不持有 NVIDIA，也能押注它的「卖铲子」生意｜PurePlay ETFs 创始人 Joe DeYonker 谈 NVPS",
+  "subtitle_zh": "PurePlay 创始人 Joe DeYonker 拆解 NVPS：用 50% 收入测试和六大支柱固定权重，投 NVIDIA 价值链上的「卖铲人」。",
+  "summary_zh": "主持人 Brad Roth 对话 PurePlay ETFs 创始人 Joe DeYonker。他路径不典型：先在 DuPont 养老金信托做私募市场投资，后在 UAW 退休医疗信托管理约 110 亿美元实物资产与信贷组合，再创办人力公司 Lumenhaven Advisors 并出售，最终回到投资业创办 PurePlay。他批评主题型 ETF 存在「主题稀释」，举例某只 AI ETF 重仓 Netflix，主张持仓必须与主题直接对应。旗舰产品 NVPS 于 2026 年 6 月发行，是美国首只追踪单一公司价值链的 ETF，只投 NVIDIA 的供应商，明确排除 NVIDIA 本身、其客户与竞争对手（如 AMD）。方法上以 FactSet 供应链数据为起点做业务相关性分析，要求至少 50% 收入来自制造、设备、HBM、原材料、封装等既定职能；再按六大支柱设固定权重，并按 critical/core/supporting 三级评定单股权重，ASML 因独家 EUV 光刻最关键。组合季度再平衡、半年重构，可投西欧、韩国、台湾，但不投中国。他坦言最大挑战是在合规约束下做差异化营销。",
+  "description": "Nvidia's Picks and Shovels, Without Owning Nvidia | Joe DeYonker, PurePlay ETFs",
+  "duration": "25:16",
+  "duration_seconds": 1516,
+  "episode_url": "https://www.iheart.com/podcast/269-behind-the-ticker-169761786/episode/nvidias-picks-and-shovels-without-owning-nvidia-joe-deyonker-pureplay-etfs-350042141",
+  "audio_url": "https://www.buzzsprout.com/2162961/episodes/20103735-nvidia-s-picks-and-shovels-without-owning-nvidia-joe-deyonker-pureplay-etfs.mp3?source=iheart",
+  "speakers": {
+    "1": "Brad Roth（主持）",
+    "2": "Joe DeYonker（嘉宾）"
+  },
+  "turn_count": 88,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "Welcome to Behind the Ticker, the podcast where we go beyond the symbol and into the strategy. I'm Brad Roth, founder and chief investment officer at Thor Funds, and in each episode I sit down with ETF managers, CIOs, and industry leaders to break down how these funds are",
+      "zh": "欢迎收听 Behind the Ticker，一档带你看透代码（ticker）背后策略的播客。我是 Brad Roth，Thor Funds 的创始人兼首席投资官（CIO）。每一期节目，我都会和 ETF 管理人、首席投资官以及行业领袖坐下来，拆解这些基金究竟是"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:23",
+      "en": "actually built, how they behave in real markets, and how advisors use them in real portfolios. People will just see a ticker symbol, but we know much more goes on behind the ticker.",
+      "zh": "怎么构建出来的、在真实市场里表现如何，以及投资顾问在真实组合里怎么用它们。大家看到的只是一个代码，但我们知道，代码背后（behind the ticker）发生的事情要多得多。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:40",
+      "en": "Hey, Joe, welcome to the show. Hey, Brad, thanks for having me on. So why don't you take some time and give everybody a bit about your background. I saw you started at DuPont Capital Management on the private markets team managing roughly 30 billion on their pension trust. And then somewhere in the middle you've got entrepreneurship",
+      "zh": "嘿，Joe，欢迎上节目。／嘿，Brad，谢谢你邀请我。／那你先花点时间，跟大家介绍一下你的背景吧。我看到你最早是在 DuPont Capital Management 的私募市场团队，管理他们养老金信托大约 300 亿美元的资产。然后中间你还有一段创业经历，"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:57",
+      "en": "in there, you started a staffing company, eventually sold it, and now you're back to investing. So can you tell us about your career and a little bit about your entrepreneurial detour that pulled you back here to investing? Yeah, so yeah, like you mentioned, I probably",
+      "zh": "你创办了一家人力资源（staffing）公司，后来把它卖掉了，现在又回到了投资行业。那你能不能讲讲你的职业经历，还有那段把你重新拉回投资圈的创业弯路？／好的。嗯，就像你说的，我的经历可能"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:11",
+      "en": "have somewhat of a non-traditional background relative to some of your other guests on the show, especially when you look at how I ended up actually starting an ETF company. So I graduated from Michigan State University in 2014, and my first job out of school was with the DuPont",
+      "zh": "算是比较非传统的，跟你节目里的其他嘉宾相比尤其如此，特别是我最后怎么会去创办一家 ETF 公司。我 2014 年从 Michigan State University 毕业，毕业后的第一份工作就是在 DuPont"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:29",
+      "en": "pension trust, like you mentioned. That was a really interesting place to kind of start my career because it gave me exposure to institutional investing at a very early point. And the DuPont pension trust was essentially the pension plan for the DuPont Chemical Corporation,",
+      "zh": "养老金信托，就像你说的。作为职业生涯的起点，那是个非常有意思的地方，因为我很早就接触到了机构投资。DuPont 养老金信托本质上就是 DuPont 化学公司的养老金计划，"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:46",
+      "en": "and at the time it was around a $30 billion pension trust. So I was getting to see how a very large institutional investor actually thinks about allocating capital. And like you mentioned, I was on the private markets team there, and our job was primarily focused on evaluating and",
+      "zh": "当时规模大约 300 亿美元。所以我能看到一家超大型机构投资者实际上是怎么思考资本配置的。就像你说的，我在私募市场团队，我们的工作主要是评估和"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:04",
+      "en": "investing in private equity, private credit, and venture capital funds on behalf of the pension. So instead of sitting there and picking individual public stocks or equity research, like you would typically see with some of these ETF issuers in their backgrounds, I was spending a lot of time looking at private investment managers,",
+      "zh": "代表养老金投资私募股权（private equity）、私募信贷（private credit）和风险投资基金。所以我不是坐在那里挑单个公开上市股票、做股票研究——很多 ETF 发行人的背景通常是这样——而是花大量时间去研究私募投资管理人，"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:22",
+      "en": "kind of understanding their strategies, evaluating their track records, meeting with investment teams, and trying to figure out where we wanted to allocate capital over a very long time horizon.",
+      "zh": "理解他们的策略、评估他们的历史业绩、和投资团队见面，并弄清楚在非常长的时间跨度里我们想把资本配置到哪里。"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:36",
+      "en": "What was interesting is we also had third-party capital that we were raising through some fund-up fund products that the firm managed. So I got exposure to not only the investment side, but also fund-raising in the relationship side of the businesses as well. So honestly,",
+      "zh": "有意思的是，我们还通过公司管理的一些母基金（fund-of-funds）产品募集第三方资金。所以我接触到的不仅是投资端，还有募资以及业务中的客户关系端。所以老实说，"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:52",
+      "en": "that experience really shaped how I think about investing today, because you get a very different perspective when you're looking at investments from a standpoint of a large institutional allocator. You're thinking about portfolio construction, risk, liquidity, how individual investments fit",
+      "zh": "那段经历真的塑造了我今天对投资的思考方式，因为站在大型机构配置者的角度看投资，你会得到一个非常不一样的视角。你会考虑组合构建、风险、流动性，考虑单笔投资如何嵌入"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:11",
+      "en": "much larger portfolio. So that was great. And then after Dupont, I moved over to the UAW retiree medical benefits trust, which was another large institutional public capital. So that trust was roughly $64 billion and was responsible for managing the retiree medical benefits for employees",
+      "zh": "一个更大的组合。那段经历很棒。离开 DuPont 之后，我去了 UAW Retiree Medical Benefits Trust，那是另一个大型机构资本池。这个信托规模大约 640 亿美元，负责管理"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:31",
+      "en": "and retirees associated with Ford, GM, and Chrysler. I was specifically on the real assets and credit team there. And I was involved in managing a portfolio of roughly $11 billion across strategies like energy, infrastructure, real estate, public and private credit. And then we also",
+      "zh": "与 Ford、GM 和 Chrysler 相关的员工和退休人员的退休医疗福利。我具体在实物资产与信贷团队，参与管理一个规模大约 110 亿美元的组合，覆盖能源、基础设施、房地产、公开和私募信贷等策略。另外我们也"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:49",
+      "en": "did underwriting across the board at the firm as well with some private equity underwrites and some more unique structures as well. So I was able to get a pretty broad exposure to different parts of the investment world. And one of the things I really enjoyed about both of those experiences",
+      "zh": "在公司层面全面做承销（underwriting），包括一些私募股权项目的承做，以及一些更独特的结构。所以我能相当广泛地接触到投资世界的不同部分。这两段经历里我非常享受的一点是，"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:06",
+      "en": "was that I was constantly meeting with managers, executives, entrepreneurs and people who were building businesses. So I got to see how they thought about raising capital, how they built strategies and how they positioned products. And I think that experience ended up being",
+      "zh": "我不断地见到各种管理人、高管、创业者和正在创建企业的人。所以我看到了他们怎么思考融资、怎么构建战略、怎么给产品定位。我觉得这段经历后来变得"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:26",
+      "en": "really important because later I started to realize that I always had a really strong entrepreneurial mindset. I enjoyed investing in finance, but I also really wanted to build something myself. So I eventually made the decision to lead the institutional investment world and kind of start a",
+      "zh": "非常重要，因为后来我开始意识到，我一直有很强的创业者心态。我喜欢投资和金融，但我也真的很想自己建立点东西。所以我最终决定离开机构投资圈，去创办"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:43",
+      "en": "staffing company, Loomhaven Advisors. So as you can imagine, that was a pretty significant change because I went from working at these large institutional investment organizations to basically building a business from scratch. So we started the company in over roughly three years,",
+      "zh": "一家人力资源公司 Lumenhaven Advisors。你可以想象，这是个相当大的转变，因为我从这些大型机构投资组织出来，基本上是从零开始创业。我们创办了这家公司，在大约三年多的时间里，"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:01",
+      "en": "grew it to have clients all across the country pretty much. And it was really a valuable experience because I got to experience the entrepreneurial side of things firsthand and build relationships, bringing clients, hire people, manage the business, kind of where all the typical hats that you",
+      "zh": "把客户发展到了几乎遍布全美。这真的是一段很宝贵的经历，因为我亲身体验了创业的一面：建立关系、拉来客户、招人、管理业务，基本上就是你在创业者身上能看到的所有典型"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:19",
+      "en": "would see an entrepreneurial where. So we ultimately sold that staffing business to a Florida based consulting firm. And after that, I kind of had to figure out what to do next. The funny thing was even though I had enjoyed entrepreneurial experience, I really realized",
+      "zh": "角色。后来我们把这家人力资源公司卖给了一家总部位于 Florida 的咨询公司。之后我就得想清楚下一步做什么。有意思的是，虽然我很享受创业经历，但我真正意识到"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:39",
+      "en": "that staffing wasn't really what I was super passionate about. My core interest had always been finance and investing. So I started to think about what I could build within the investment world that would kind of combine my investment experience with entrepreneurial experience I had just gain.",
+      "zh": "人力资源并不是我真正充满热情的领域。我的核心兴趣一直是金融和投资。所以我开始思考，在投资世界里我能建立什么，把我的投资经验和刚刚获得的创业经验结合起来。"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:56",
+      "en": "So that's what led me to ETFs. I started spending a lot of time researching the ETF industry, looking at different products, looking how thematic ETFs were constructed and trying to understand where there might be opportunities to create something different. So that's how I ended up starting",
+      "zh": "这就是把我引向 ETF 的原因。我开始花大量时间研究 ETF 行业，看不同的产品，看主题型 ETF（thematic ETF）是怎么构建的，试图理解哪里可能有机会做出点不一样的东西。这就是我最后创办"
+    },
+    {
+      "i": 21,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:12",
+      "en": "peer play. Yeah, I mean, let's get right into peer play. So you built a firm around, as you just mentioned, a very specific frustration, which is what you call like thematic delusion inside of thematic ETFs. So at the high level, like what does that mean and what does peer play stand for?",
+      "zh": "PurePlay 的由来。／是啊，那我们就直接聊聊 PurePlay。就像你刚提到的，你围绕一个非常具体的痛点建立了这家公司，也就是你所谓的主题型 ETF 内部的「主题稀释」（thematic dilution）。那从大的层面说，这是什么意思？PurePlay 又代表着什么？"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:29",
+      "en": "Yeah. So at a high level, peer play is a ETF sponsor focused on creating thematic investment products that are very intentional about the kind of exposure that they're giving to investors. So the name peer play really comes from that idea. And I remember looking at a AI focused ETF,",
+      "zh": "好。从大的层面说，PurePlay 是一家 ETF 发行人（sponsor），专注于打造主题投资产品，并且对自己给投资者提供什么样的敞口非常有讲究。PurePlay 这个名字正是来自这个理念。我记得有一次我在看一只聚焦 AI 的 ETF，"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:47",
+      "en": "for example, and I won't mention the name, but I saw Netflix was one of the larger holdings in the fund. And my immediate reaction there was basically like, how did Netflix end up becoming one of the biggest holdings in an AI ETF? And I'm not saying Netflix is a bad company area. I can't benefit",
+      "zh": "我就不提名字了，但我发现 Netflix 是这只基金里较大的持仓之一。我当时的第一反应基本就是：Netflix 怎么就成了 AI ETF 里最大的持仓之一？我不是说 Netflix 是一家糟糕的公司，也不是说它不能从"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:03",
+      "en": "from AI, but the point is, if an investor buys an ETF because they specifically want exposure to a particular theme, I think there's a pretty strong argument that the holding should actually reflect that theme. And when someone looks at one of the names of our funds, we want there to be",
+      "zh": "AI 中受益，但关键在于：如果一位投资者买 ETF 是因为他明确想要某个特定主题的敞口，那么我认为有一个很有力的理由——持仓应该真正反映那个主题。当别人看我们某只基金的名称时，我们希望"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:21",
+      "en": "a very clear connection between the theme we're talking about and the companies that are actually in the portfolio. And I think there's a lot of value and simplicity when it comes to investing. And if an investor is interested in a particular trend or industry, they should be able to look",
+      "zh": "我们所讲的主题和组合里实际持有的公司之间有非常清晰的关联。我觉得在投资上，简单本身很有价值。如果一位投资者对某个特定趋势或行业感兴趣，他应该能够看一眼"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:37",
+      "en": "at a fund and have a pretty good understanding of what they're actually getting exposure to. So that's kind of the philosophy behind peer play. And it's really about creating focus, targeted thematic ETFs, rather than trying to make the theme so broad that it can pretty much",
+      "zh": "这只基金，就大致明白自己实际上获得的是什么敞口。这就是 PurePlay 背后的理念。核心是打造聚焦、有针对性的主题 ETF，而不是把主题做得宽泛到几乎"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:56",
+      "en": "encompass anything. So we want to be able to identify a specific investment opportunity, kind of define what we believe actually represents that opportunity, and then build a product around it. So that's really where the name peer play comes from. Well, let's get into one of those",
+      "zh": "什么都能装进去。我们希望能够识别一个具体的投资机会，界定我们认为真正代表这个机会的东西，然后围绕它构建一只产品。这就是 PurePlay 这个名字的真正由来。／好，那我们来聊聊其中一只"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:13",
+      "en": "products. So we've got NVPS, which is your new video ecosystem picks and shovels ETFs. You guys launched this in June at a high level. What is this fund and what is the problem that it's solving? Exactly. So NVPS is really the product that brought the whole peer play concept to life.",
+      "zh": "产品。你们有 NVPS，也就是你们新推出的 NVIDIA 生态系统「卖铲子」（picks and shovels）ETF，6 月发行的。从大的层面说，这只基金是什么？它解决的问题是什么？／没错。NVPS 实际上就是把整个 PurePlay 概念落地的那只产品。"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:31",
+      "en": "So it's our first product. It's our flagship product. So NVPS is unique because it's actually the first ETF in the US designed to track any specific company's value chain. And in this case, that's NVIDIA, one of the world's largest corporations. And obviously they have a massive",
+      "zh": "它是我们的第一只产品，也是我们的旗舰产品。NVPS 的独特之处在于，它实际上是美国第一只专门追踪某一家具体公司价值链（value chain）的 ETF。这里追踪的就是 NVIDIA——全球最大的公司之一。显然他们有一个庞大的"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:51",
+      "en": "global network and supply chain that they rely on. So at a very high level, what we're trying to do with the fund is give investors exposure to the broader ecosystem of companies that support NVIDIA and the production and deployment of its technology, rather than simply owning NVIDIA itself.",
+      "zh": "全球网络和它所依赖的供应链。所以从很高的层面说，我们想用这只基金做的事情，是给投资者提供对更广泛公司生态系统的敞口——那些支撑 NVIDIA 及其技术生产与部署的公司——而不只是持有 NVIDIA 本身。"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:08",
+      "en": "So I think the easiest way to understand the idea is to kind of think about what it actually takes to build and deploy the technology behind AI. When people think about NVIDIA, they obviously think about the GPUs because that's the part of the story that gets the most attention.",
+      "zh": "我觉得理解这个想法最简单的办法，就是去思考：要构建并部署 AI 背后的技术，实际上需要什么。人们想到 NVIDIA 时，当然会想到 GPU，因为那是整个故事里最受关注的部分。"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:24",
+      "en": "But NVIDIA doesn't operate isolation. So they're on a completely fabulous model. And so there's a massive network of other companies involved in actually producing the chips in the systems around them. You know, you have companies involved in manufacturing, memory, equipment, packaging,",
+      "zh": "但 NVIDIA 并不是孤立运作的。他们采用的是完全的无晶圆厂（fabless）模式。所以有一张庞大的其他公司网络，参与实际生产芯片以及芯片周边的系统。你知道，有公司做制造、存储、设备、封装，"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:45",
+      "en": "and all the way from kind of the raw materials that into the data center infrastructure that goes into actually powering these GPUs. So the basic idea behind NBPS is rather than just looking at a company at the center of the ecosystem, can we actually invest in the ecosystem around it?",
+      "zh": "一直延伸到原材料，以及为这些 GPU 提供动力的数据中心基础设施。所以 NVPS 背后的基本想法是：与其只盯着生态系统中心的那家公司，我们能不能投资它周边的整个生态系统？"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:05",
+      "en": "And that's where the terms picks and shovels comes from as I'm sure you know. It's the same basic concept that you hear when people talk about the Gold Rush show. You know, during the Gold Rush, you don't necessarily have to be the person who discovers gold. There's also companies selling",
+      "zh": "「卖铲子」（picks and shovels）这个说法就是这么来的，我相信你了解。这跟人们讲淘金热（Gold Rush）故事时听到的基本概念一样。在淘金热里，你不一定非得是那个挖到金子的人。还有公司在卖"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:20",
+      "en": "the tools, supplies that allow, you know, the miners actually do what they're doing. And we think there's a similar concept happening with AI. You know, there's obviously an enormous attention on the companies designing the chips and building AI models. But there's also an enormous, you know,",
+      "zh": "工具和物资，让矿工能干他们干的活。我们认为 AI 领域正在发生类似的事。显然，设计芯片和构建 AI 模型的公司受到了极大的关注。但同时也有一个极其庞大的、"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:39",
+      "en": "physical ecosystem required to support that growth. So, you know, we're trying to follow the value chain of a specific company rather than just trying to identify companies that might, you know, generally benefit from a broad technology trend. And I think that's what makes NBPS unique. So",
+      "zh": "支撑这种增长所需的实体生态系统。所以我们要做的，是沿着一家具体公司的价值链去投，而不只是去识别那些可能笼统受益于某个宽泛技术趋势的公司。我觉得这正是 NVPS 的独特之处。所以"
+    },
+    {
+      "i": 37,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:57",
+      "en": "we launched the fund in June of 2026. So it's only, you know, it's only a couple of months old here. And, you know, you're essentially taking what's a very complicated global ecosystem and putting it into one investment vehicle. So you mentioned in there that NVIDIA is a fabulous model",
+      "zh": "我们在 2026 年 6 月发行了这只基金，也就是说它到现在才几个月而已。／你实际上是把一个非常复杂的全球生态系统装进了一个投资工具里。你刚才提到 NVIDIA 是无晶圆厂模式，"
+    },
+    {
+      "i": 38,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:18",
+      "en": "which makes it an interesting investment ecosystem. Can you just break down for the advisors listening like what does fabulous mean and why does it create, you know, a value chain that's appealing? Yeah. So they don't fabricate any of their GPUs or chips or any of the raw materials",
+      "zh": "这让它的投资生态系统很有意思。你能不能给正在听的顾问们拆解一下：无晶圆厂（fabless）是什么意思？为什么它会产生一条有吸引力的价值链？／好。他们自己不制造任何 GPU 或芯片，也不生产进入 GPU 的任何原材料。"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:34",
+      "en": "that goes into their GPU. So essentially what that means is they're relying on a massive global network from everything like I mentioned from the actual silicon, the physical silicon waifers that they're purchasing all the way into, you know, the fabricators like TSMC who are",
+      "zh": "所以本质上说，他们依赖一张庞大的全球网络，涵盖我提到的一切：从实际的硅、他们采购的实体硅晶圆（silicon wafer），一直到像 TSMC 这样的晶圆代工厂——"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:52",
+      "en": "actually fabricating and building these chips and kind of bringing to life. And what NVIDIA is really doing is they're funding that ecosystem essentially and bringing it all together. And so they can build that one end component for their customers, which are mostly hyper scalars and",
+      "zh": "真正制造、构建这些芯片并让它们成形的公司。NVIDIA 实际在做的事情，本质上是在为这个生态系统提供资金，并把所有环节整合起来。这样他们就能为客户交付那一个终端组件，而客户主要是超大规模云厂商（hyperscaler）和"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:08",
+      "en": "large cloud customers that are purchasing these to ultimately operate their data centers. So they have, you know, hundreds of different suppliers, you know, across across the globe. Obviously, all those suppliers aren't within this vehicle. There's, you know, minimum market cap requirements",
+      "zh": "大型云客户，他们买这些东西最终是为了运营自己的数据中心。所以他们在全球有数百家不同的供应商。显然，并不是所有这些供应商都在这只产品里。有最低市值要求"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:25",
+      "en": "and stuff like that and a lot of these companies on public, but those public companies that are in this vehicle are part of that value chain that's ultimately bringing those GPUs to life. Let's talk about the methodology real quick. From what I read, it's a 50% revenue test. So a company",
+      "zh": "之类的条件，而且这些公司里有很多是非上市的；但在这只产品里的那些上市公司，都属于最终让 GPU 成为现实的那条价值链。／我们快速聊聊方法论吧。我看到的说法是有一个 50% 的收入测试。也就是说，一家公司"
+    },
+    {
+      "i": 43,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:39",
+      "en": "needs to derive at least half of its revenue from activities connected to the NVIDIA ecosystem. And then you would just mention, too, there's another market cap. So what is the methodology around actually getting into the CTF? Yeah. So the methodology is probably one of the most important",
+      "zh": "至少一半的收入要来自与 NVIDIA 生态系统相关的业务。你刚才也提到还有市值门槛。那么，一只股票要进入这只 ETF，方法论到底是什么？／好。方法论可能是这只基金"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:56",
+      "en": "parts of the fund. Obviously, this is a passive vehicle that tracks a Google's base index, but it's a lot different of a model than other passive funds. And we designed it that way because we wanted to make sure there is a very clear and objective process for determining what actually",
+      "zh": "最重要的部分之一。显然，这是一只追踪规则化指数（rules-based index）的被动产品，但它的模式跟其他被动基金很不一样。我们之所以这样设计，是想确保在判断什么才真正"
+    },
+    {
+      "i": 45,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:12",
+      "en": "belongs in the NVIDIA ecosystem. So we didn't want to just start with the list of companies that we thought were related to AI or semiconductor stocks and then try to make the portfolio fit the theme. We wanted to start with the actual relationship between NVIDIA and the companies in the",
+      "zh": "属于 NVIDIA 生态系统这件事上，有一个非常清晰、客观的流程。所以我们不想一开始就拿一份我们认为跟 AI 或半导体股票有关的公司名单，然后设法让组合去迎合主题。我们想从 NVIDIA 与"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:28",
+      "en": "ecosystem and then work our way through a series of screens from there. So the first step is really identifying, you know, companies that have an existing commercial relationship with NVIDIA. So we do that by using the facts that supply chain relationship data set that as a starting point",
+      "zh": "生态系统中那些公司之间的真实关系出发，然后依次做一系列筛选。第一步实际上是识别那些与 NVIDIA 已有商业关系的公司。我们是用 FactSet 的供应链关系数据集作为起点"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:46",
+      "en": "to determine those relationships. So they have a very large database that maps relationships between public companies around the world and it identifies things like supplier and partner relationships. So we're not just saying, you know, this company makes this, you know, semi-conductors",
+      "zh": "来确定这些关系。他们有一个非常庞大的数据库，绘制了全球上市公司之间的关系图谱，能识别出供应商关系、合作伙伴关系等等。所以我们不是说「这家公司做半导体，"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:01",
+      "en": "and semi-conductors are important to NVIDIA and, you know, therefore let's put them in the fund. We're starting with an actual identified relationship between the company and NVIDIA. And I think that's important because, you know, it gives us a much more direct starting point",
+      "zh": "半导体对 NVIDIA 很重要，那就把它放进基金里」。我们是从公司与 NVIDIA 之间一个已经被识别出来的真实关系出发。我认为这很重要，因为它给了我们一个直接得多的起点"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:16",
+      "en": "for defining the ecosystem. And, you know, once we have that universal companies that have, you know, a qualifying relationship with NVIDIA, we then conduct our own business relevance analysis, is what we call it. And that's where we really start getting into, you know, what these companies",
+      "zh": "来界定这个生态系统。一旦我们有了那个由与 NVIDIA 存在合格关系的公司组成的池子，我们就会做我们称之为「业务相关性分析」（business relevance analysis）的工作。到这一步，我们才真正开始深入这些公司"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:33",
+      "en": "actually do and how important their business is to the NVIDIA ecosystem. So we look at things like supply chain data, company filings, you know, public disclosures, you know, all available information to understand, you know, the actual business relationship and what role that company",
+      "zh": "实际在做什么，以及它们的业务对 NVIDIA 生态系统有多重要。我们会看供应链数据、公司申报文件、公开披露等等，所有可获得的信息，来理解真实的业务关系，以及这家公司在"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:49",
+      "en": "plays in the broader NVIDIA ecosystem. And then we kind of taken another step further with what I think is, you know, one of the most important parts about the methodology. And like you mentioned, which is the revenue test. So, you know, a company doesn't qualify simply because it has some",
+      "zh": "更广泛的 NVIDIA 生态系统中扮演什么角色。然后我们再往前推一步，也就是我认为方法论中最重要的部分之一——就像你提到的收入测试。一家公司并不会仅仅因为跟 NVIDIA 有某种"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:04",
+      "en": "relationship with NVIDIA. We require that at least 50% of the company's revenue comes from one or more of the functions that we've identified as representing the NVIDIA picks and shovels ecosystem. And those functions cover things like, like, manufacturing, equipment, HBN, raw materials,",
+      "zh": "关系就合格。我们要求这家公司至少 50% 的收入来自我们所认定的、代表 NVIDIA「卖铲子」生态系统中的一项或多项职能。这些职能涵盖制造、设备、HBM（高带宽内存）、原材料、"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:23",
+      "en": "you know, packaging substrates, you know, all those different areas. And, you know, that 50% revenue requirement is really where I think the peer play philosophy kind of comes into the methodology. Because again, you know, the whole idea behind the firm is that we want the portfolio",
+      "zh": "封装基板等等各个不同领域。而这 50% 的收入要求，正是我认为 PurePlay 的理念真正进入方法论的地方。因为再说一次，这家公司背后的整个想法就是：我们希望组合"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:40",
+      "en": "to have a very direct relationship with the investment theme. You know, so if a company has a tiny part of its business that happens to touch AI or NVIDIA, you know, that's not necessarily enough for us, you know, we want, we want the relevant business to represent a meaningful portion of what",
+      "zh": "与投资主题有非常直接的关系。所以，如果一家公司只有一小块业务恰好碰到了 AI 或 NVIDIA，那对我们来说不一定够。我们希望相关业务在其"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:56",
+      "en": "the company actually does. So, recording at least, you know, 50% revenue from those, you know, defined functions is designed to create a more focused exposure to the theme. And then, lastly, you know, once a company kind of passes those screens, we organize the companies into",
+      "zh": "实际业务中占有有意义的比重。所以，要求来自这些已定义职能的收入至少达到 50%，就是为了对该主题形成更聚焦的敞口。最后，一旦一家公司通过这些筛选，我们会把这些公司归入"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:13",
+      "en": "six pillars based on, you know, what part of the ecosystem they actually serve. And these pillars all have, you know, fixed weights within the methodology. So, that's raw materials, tools, fabrication, packaging, infrastructure, and connectivity. And I think that's another important part",
+      "zh": "六大支柱（pillars），依据是它们实际服务于生态系统的哪一部分。这些支柱在方法论中都有固定权重，分别是原材料（raw materials）、工具（tools）、晶圆制造（fabrication）、封装（packaging）、基础设施（infrastructure）和连接（connectivity）。我觉得这也是另一个重要部分，"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:31",
+      "en": "because the NVIDIA ecosystem is broad. It's not just any conductors. And, you know, their company is providing materials that go into the manufacturing process, companies building the equipment, you know, all the different infrastructure that actually goes into bringing these to",
+      "zh": "因为 NVIDIA 生态系统很宽，不只是半导体。还有公司在提供进入制造过程的材料，有公司在制造设备，还有各种各样真正参与把这些产品变成现实的"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:47",
+      "en": "life like we talked about. And so, the six pillars basically give us a way to organize the ecosystem and make sure we're capturing the different parts of the value chain rather than just concentrating in, you know, one specific area. You know, then we get, you know, another part of the methodology",
+      "zh": "基础设施，就像我们谈到的那样。所以这六大支柱基本上给了我们一种组织生态系统的方式，确保我们捕捉到价值链的不同部分，而不是只集中在某一个特定领域。然后我们还有方法论的另一部分，"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:04",
+      "en": "that I think kind of represents the peer play philosophy as well is that we differentiate the companies in the pillars and assign them classifications based on their criticality to the overall NVIDIA ecosystem. So, more critical bottlenecks within the value chain get higher weightings",
+      "zh": "我认为它同样体现了 PurePlay 的理念：我们会在支柱内部对公司做区分，并根据它们对整个 NVIDIA 生态系统的关键程度给它们分级。所以在价值链中更关键的瓶颈环节会获得更高的权重，"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:21",
+      "en": "to the fund ultimately. And so, that just gives investors, you know, more exposure to the, to the more critical companies within that value chain. So, I want to stay on this for a minute because I think the weighting methodology is super interesting. So, you go through, if I understand what you",
+      "zh": "最终体现在基金里。这样一来，投资者就能对价值链中更关键的公司获得更多敞口。／我想在这个话题上多停一会儿，因为我觉得这套权重方法论非常有意思。如果我没理解错你"
+    },
+    {
+      "i": 61,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:38",
+      "en": "said correctly, you go through, you're going to do your, you know, your larger screen to figure out who's actually in the ecosystem or whether or not they make the revenue test. Then what you're going to do is, then what you've done is you categorize the fund into six separate pillars,",
+      "zh": "说的：你们先做那个更大的筛选，弄清楚谁真正在这个生态系统里，或者它们能不能通过收入测试。然后你们做的事情是，把基金划分为六个独立的支柱，"
+    },
+    {
+      "i": 62,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:53",
+      "en": "which you mentioned are tools, fabrication, infrastructure, packaging, you know, those. So, each of those have a defined weight. Are they equal or do they have differentiated weights like at strategic target? So, they're, they're, they have, they're not equal weighted. So, like, for",
+      "zh": "你提到的是工具、晶圆制造、基础设施、封装等等。那么每个支柱都有一个既定的权重。它们是等权的，还是有差异化的权重，像设定了某种策略目标那样？／它们不是等权的。比如说，"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:09",
+      "en": "example, like more important parts of the value chain have higher weightings. Like raw materials, that's way far down the, the value chain. So, that's going to have less of a, of a weighting within the portfolio. But companies like fabricators, that's going to have a larger weighting. So,",
+      "zh": "价值链中更重要的部分权重更高。像原材料，那是在价值链很下游的位置，所以在组合里的权重会更小。但像晶圆代工厂这类公司，权重就会更大。所以，"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:26",
+      "en": "there's predefined weights based on where they sit in the value chain. And so, those more important areas of the value chain have those higher fixed weights. And those weights won't change throughout the life cycle of this, this fund as well. And then from there, though, you have, I would say,",
+      "zh": "有基于它们在价值链中所处位置的预设权重。价值链上更重要的那些领域就有更高的固定权重。而且这些权重在这只基金的整个生命周期内都不会变。／那么在那之下，你们还有，我会说，"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:43",
+      "en": "three pillars underneath that that derived single names weighting, which is critical core and supporting. So, are those all, you know, fixed weights would a, would a critical company in fabrication? I'm assuming gets a higher weight than maybe a critical company in raw materials.",
+      "zh": "三类分级用来推导单只股票的权重，即关键（critical）、核心（core）和辅助（supporting）。那这些都是固定权重吗？我猜晶圆制造环节的一家关键型公司，权重会高于原材料环节的一家关键型公司？"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:04",
+      "en": "So, it depends on the fixed weight for the pillar. Because if the pillar has a larger percentage exposure to the vehicle, then ultimately a critical exposure within that higher weighted pillar is going to result in a higher weighting for the fund. But, you know, essentially a critical",
+      "zh": "这取决于该支柱的固定权重。因为如果某个支柱在这只产品里占的百分比敞口更大，那么在这个更高权重的支柱里，一个关键型持仓最终就会在基金中获得更高的权重。不过本质上说，一家关键型"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:23",
+      "en": "company is essentially one where NVIDIA can't meaningfully operate without the company or where the company represents a single source or, you know, particularly important supply chain relationship. A core company provides an essential component kind of piece of equipment, software",
+      "zh": "公司基本上是指：没有它 NVIDIA 就无法正常运营，或者它代表着单一货源（single source），或者说是一条特别重要的供应链关系。核心型公司提供某种必要的组件、设备、软件"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:38",
+      "en": "infrastructure to the ecosystem, but there are alternative competitors that exist. And then, you know, supporting companies contribute to the ecosystem, but aren't considered essential to the manufacturing and deployment process. So, those result in a score of three, two, or one based",
+      "zh": "或基础设施给这个生态系统，但存在可替代的竞争者。而辅助型公司对生态系统有贡献，但并不算制造和部署过程中不可或缺的。所以这三类分别对应 3 分、2 分或 1 分，依据是"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:54",
+      "en": "on if they're more critical or supporting. And that plays into the overall way of that component of the vehicle. So, like, the most clear example of this, for example, is like a company like ASMR. You know, lethography is obviously one of the most important parts that the, you know, building,",
+      "zh": "它们更接近关键型还是辅助型。这会影响该产品中这一部分的整体权重。最清楚的例子就是像 ASML 这样的公司。光刻（lithography）显然是制造"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:11",
+      "en": "building a memory chip or a GPU. And there's really only one company that can do EUV lethography right now. And that's ASMR. So, that's going to be rated as a more critical part of the value chain and ultimately result in a higher weighting to the fund. Okay. So, just how often are you",
+      "zh": "存储芯片或 GPU 过程中最重要的环节之一。而现在真正能做 EUV（极紫外）光刻的公司只有一家，就是 ASML。所以它会被评为价值链中更关键的一环，最终在基金里获得更高的权重。／好。那你们多久"
+    },
+    {
+      "i": 71,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:31",
+      "en": "rerunning the screen? Is it annually, quarterly, monthly? Like, how often? Because we're seeing new entrance. This is a fast moving space. Like, how often are we rerunning the screen? Okay. So, yeah, good question. So, the portfolio rebalances quarterly, but it reconstitutes semi-annually.",
+      "zh": "重跑一次筛选？是每年、每季度还是每月？因为我们不断看到新进入者，这是个变化很快的领域。到底多久重跑一次筛选？／好，这是个好问题。组合每季度再平衡（rebalance），但每半年重构（reconstitute）一次。"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:47",
+      "en": "So, on the reconstitution, we'll rerun all the screens, rerun the revenue tests, rerun the facts that supply chain data set, see what new entrances are in the market, have build relationships with NVIDIA. And, you know, like you mentioned, this is a very fast moving, you know, industry right",
+      "zh": "在重构的时候，我们会重跑所有筛选、重跑收入测试、重跑 FactSet 的供应链数据集，看看市场上有哪些新进入者、跟 NVIDIA 建立了关系。就像你说的，这是一个变化非常快的行业，"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:07",
+      "en": "now. So, those portfolio, those holdings will ultimately be either added to the fund or removed from the fund, depending on how the market has changed throughout that six month period. And NVPS is obviously global. Like, you're not limiting the portfolio to U.S. companies,",
+      "zh": "所以这些持仓最终会被加入基金或从基金中剔除，取决于这六个月期间市场发生了什么变化。／NVPS 显然是全球性的。你们并没把组合限制在美国公司，"
+    },
+    {
+      "i": 74,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:24",
+      "en": "I've see companies in there. Like, I've had a lot of these types of ETFs on recently, you know, SK Heinix is in there, TSMC. Now, these are very core to the ecosystem. So, can you talk about why going international like really matters here and we can't just rely on the U.S.",
+      "zh": "我看到里面有公司——最近我请了不少这类 ETF 的嘉宾——比如 SK Hynix 在里面，TSMC 也在。这些公司对生态系统非常核心。那你能不能谈谈，为什么走国际化在这里真的很重要，为什么我们不能只依赖美国"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:40",
+      "en": "in order for you to get the exposure you need? Yeah, exactly like you mentioned. So, there's companies like Taiwan, Semi, you know, in Taiwan. Taiwan's one of the most important, I think, areas for actually fabricating these chips. And one of the, they have several suppliers in Taiwan.",
+      "zh": "就能获得你需要的敞口？／对，就像你说的。比如台湾有 TSMC 这样的公司。我认为台湾是实际制造这些芯片最重要的地区之一，而且他们在台湾有好几家供应商。"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:56",
+      "en": "South Korea as well, you know, you're going to see companies in South Korea that are very, very important to NVIDIA's ecosystem as well as Western Europe. So, the fund only restricts us from investing in China. So, that's one area that we're not allowed to allocate capital is to",
+      "zh": "韩国也一样，你会看到韩国有对 NVIDIA 生态系统非常非常重要的公司，西欧也是如此。这只基金唯一限制我们投资的是中国。也就是说，有一个地区我们不允许配置资本，就是"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:13",
+      "en": "Chinese companies. But, you know, we're able to invest in developed markets, Western Europe, South Korea, and Taiwan. And that's where you're going to see the most important parts of NVIDIA's value chain anyway. So, that's why we chose to do that. So, if you're walking into an advisor's",
+      "zh": "中国公司。但我们可以投资发达市场、西欧、韩国和台湾。而且反正 NVIDIA 价值链中最重要的部分就在这些地方，所以我们才这么选。／那么，如果你走进一位投资顾问的"
+    },
+    {
+      "i": 78,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:30",
+      "en": "office, they already own NVIDIA directly or they hold SMH or QQQ. Like, what does NVPS really add that they're not already getting and make the case for why this belongs in the portfolio? Maybe alongside of those names. Yeah, exactly. So, one thing I'll mention is this fund does not own NVIDIA",
+      "zh": "办公室，他已经直接持有 NVIDIA，或者持有 SMH 或 QQQ。那 NVPS 真正增加了什么他们没有的东西？请你论证一下为什么它应该出现在组合里，也许可以和那些标的并列。／对。我要提到的一点是，这只基金完全不持有 NVIDIA，"
+    },
+    {
+      "i": 79,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:51",
+      "en": "at all. So, NVIDIA is actually specifically excluded from this fund. So, you're not getting additional exposure to NVIDIA. We also specifically exclude their customers and their competitors to NVIDIA. So, there's no customer exposure. Obviously, the hyperscalers for the most part.",
+      "zh": "NVIDIA 实际上被明确排除在这只基金之外。所以你并不会获得对 NVIDIA 的额外敞口。我们还明确排除了 NVIDIA 的客户和它的竞争对手。所以没有客户敞口——显然大部分是那些超大规模云厂商；"
+    },
+    {
+      "i": 80,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:09",
+      "en": "And there's no competitor exposure. Companies like AMD as well. So, this is purely just the suppliers. This is a pure play on the suppliers to NVIDIA. And investors might not have that full value chain exposure. Like, I mentioned, all the way from companies like Sumco who provide",
+      "zh": "也没有竞争对手敞口，比如 AMD 这样的公司。所以这纯粹就是供应商，这是对 NVIDIA 供应商的一个纯粹押注（pure play）。而投资者可能并没有那种完整的价值链敞口。就像我提到的，从像 SUMCO 这样提供"
+    },
+    {
+      "i": 81,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:27",
+      "en": "the raw silicon that goes into the chips. You're not going to see a lot of people with exposure to that in their funds. And so, you know, this is a true end-to-end value chain product where you can get the entire supply chain exposure. So, that's kind of the pitch to investors. And specifically,",
+      "zh": "进入芯片的原始硅料的公司开始——你不会看到很多人的基金里有这类敞口。所以这是一只真正端到端（end-to-end）的价值链产品，你可以获得整条供应链的敞口。这大致就是我们向投资者推介的说辞。而且具体来说，"
+    },
+    {
+      "i": 82,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:44",
+      "en": "you know, not just like a general AI supply chain, but we're tying this. This is a NVIDIA supply chain fund. So, this is focused specifically on NVIDIA supply chain itself. And they have different partnerships and suppliers that they rely on. And some of these other semiconductor",
+      "zh": "不只是一条泛泛的 AI 供应链，我们把它绑定了：这是一只 NVIDIA 供应链基金，专门聚焦 NVIDIA 供应链本身。他们有自己依赖的不同合作伙伴和供应商，其中一些和其他半导体"
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:00",
+      "en": "companies as well. So, it's a very specific kind of a niche vehicle. So, Jill, the fund's a little over three months old. Being an entrepreneur, you get it. There are a lot of surprises starting a new business or launching a new fund. So far, how's it going?",
+      "zh": "公司也有重叠。所以这是一个非常具体的利基型（niche）产品。／Joe，这只基金成立三个多月了。作为创业者你懂：开一家新公司或者发行一只新基金会有很多意外。到目前为止进展如何？"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:16",
+      "en": "And what's been the biggest surprise since launch? Yeah. So, you know, it's an uphill battle right now, for sure. You know, it's, you know, there's a lot of competition in the market. Obviously, I'm a first-time ETF sponsor. And so, it's really about getting the name pure play out there.",
+      "zh": "自发行以来最大的意外是什么？／嗯，现在确实是一场硬仗。市场竞争非常激烈。显然，我是第一次做 ETF 发行人，所以关键在于把 PurePlay 这个名字打出去，"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:33",
+      "en": "Kind of marketing the fund in a compliant way. Obviously, there's a ton of different rules around compliance. And I think that's probably to answer your question. But then the biggest surprise is, you know, it's difficult to market this fund because of those rules. So,",
+      "zh": "以合规的方式营销这只基金。显然，合规方面有大量不同的规则。我觉得这大概就是对你问题的回答。而最大的意外是，因为这些规则，营销这只基金很难。所以"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:46",
+      "en": "we're trying to figure out differentiated ways to go about marketing and really getting the name out there and talking to advisors and pitching to advisors on how this is differentiated. So, that's probably been the biggest challenge right now is, you know, figuring out how to market",
+      "zh": "我们在想办法用差异化的方式做营销，真正把名字打出去，跟投资顾问交流，向他们推介这只产品的差异化之处。所以这大概是目前最大的挑战：想清楚如何在一个"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:02",
+      "en": "in a pretty saturated, pretty mature industry. In kind of position ourselves as something that's differentiated and unique in the market. Yeah. Well, you know, having a passive index is nice from a compliance perspective because you could talk about-",
+      "zh": "相当饱和、相当成熟的行业里做营销，并把自己定位为市场上差异化、独特的存在。／是啊。嗯，从合规角度看，采用被动指数是有好处的，因为你可以谈论——"
+    }
+  ]
+}

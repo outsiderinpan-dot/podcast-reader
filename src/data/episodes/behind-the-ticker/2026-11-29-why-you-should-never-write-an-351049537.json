@@ -1,0 +1,943 @@
+{
+  "show": "behind-the-ticker",
+  "kind": "transcript",
+  "id": "351049537",
+  "slug": "2026-11-29-why-you-should-never-write-an-351049537",
+  "date": "2026-11-29",
+  "title_en": "Why You Should Never Write an Index Call | Jay Hatfield, Infrastructure Capital",
+  "title_zh": "永远别去写指数看涨期权 | Jay Hatfield, Infrastructure Capital",
+  "subtitle_zh": "Infrastructure Capital 的 Jay Hatfield 谈 QVOL：为什么写个股、短期限的备兑看涨期权，而不是对纳斯达克指数直接下注",
+  "summary_zh": "本期 Behind the Ticker 由 Brad Roth 对话 Infrastructure Capital 创始人 Jay Hatfield。Hatfield 回顾了自己从投行、SAC Capital 到创办管道公司与对冲基金、再把这套方法带入 ETF 的经历，并聊到面向低收入学生的辅导公益与 538（Trump accounts）配套。核心围绕收入型 ETF：他强调 PFFA、BNDS 等高收益固收基金能让客户在下跌市中不必被迫清仓；股票端则以 QVOL 为代表，反对直接写指数看涨期权，主张用基本面研究、PEG 估值与技术阻力位去精选个股、卖出短期限看涨期权，从而追求高到期作废率、获取 theta 时间价值与 alpha。Hatfield 还谈到低配 Nvidia、看多亚马逊、看空沃尔玛，预测美联储先加后降、油价 75 美元、明年通胀大幅回落，并推荐剔除科技股的等权标普产品与 TLT 等避险工具。",
+  "description": "Why You Should Never Write an Index Call | Jay Hatfield, Infrastructure Capital",
+  "duration": "34:30",
+  "duration_seconds": 2070,
+  "episode_url": "https://www.iheart.com/podcast/269-behind-the-ticker-169761786/episode/why-you-should-never-write-an-index-call-jay-hatfield-infrastructure-capital-351049537",
+  "audio_url": "https://www.buzzsprout.com/2162961/episodes/20167407-why-you-should-never-write-an-index-call-jay-hatfield-infrastructure-capital.mp3?source=iheart",
+  "speakers": {
+    "1": "Brad Roth（主持）",
+    "2": "Jay Hatfield（嘉宾）"
+  },
+  "turn_count": 115,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "Welcome to Behind the Ticker, the podcast where we go beyond the symbol and into the strategy. I'm Brad Roth, founder and chief investment officer at Thor Funds, and in each episode I sit down with ETF managers, CIOs, and industry leaders to break down how these funds are",
+      "zh": "欢迎收听 Behind the Ticker，在这档播客里，我们不只看代码，更探究背后的策略。我是 Brad Roth，Thor Funds 的创始人兼首席投资官。每期节目我都会和 ETF 管理人、CIO、行业领袖坐下来，拆解这些基金到底是怎么……"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:23",
+      "en": "actually built, how they behave in real markets, and how advisors use them in real portfolios. Most people will just see a ticker symbol, but we know much more goes on behind the ticker.",
+      "zh": "构建的、它们在真实市场里如何表现、以及投资顾问如何把它们用进真实的投资组合。大多数人只看到一个代码，但我们知道代码背后还有多得多的东西。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:41",
+      "en": "Hey Jay, welcome to the show. Great, thanks for having me on, Brad. So why don't we start by you giving everybody a bit about your background. You started as a CPA at Ernst Young, you got your MBA at Wharton, and then you had quite a career. You ended up founding Infrastructure Capital in 2012.",
+      "zh": "Jay，欢迎来节目。——很高兴受邀，Brad。——那我们先从你聊聊你的背景开始吧。你在 Ernst & Young 做注册会计师（CPA）出身，在 Wharton 读了 MBA，之后经历了一段相当精彩的职业生涯，最后在 2012 年创办了 Infrastructure Capital。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:57",
+      "en": "Can you kind of walk us through how your path unfolded?",
+      "zh": "你能带我们梳理一下你这一路是怎么走过来的吗？"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:01",
+      "en": "Yes, our advertisements say industry veteran, and that's certainly true.",
+      "zh": "好，我们的广告里都写着「行业老兵」，这一点确实没错。"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:08",
+      "en": "If nothing else, I'm an industry veteran. So yeah, I started as an investment banker, did that for about 15 years during energy and pipelines.",
+      "zh": "至少我是个行业老兵。我是做投资银行出身的，在能源和管道领域干了大约 15 年。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:18",
+      "en": "I worked for two different hedge funds, including Steve Cohen's, what was then SAC Capital and ran income funds both on the fixed income and equity income side, then launched my own firm with some capital from Steve. But that was OE, so instead of focusing on the edge fund, I started a pipeline company with an",
+      "zh": "我在两家对冲基金工作过，其中一家是 Steve Cohen 的——当时还叫 SAC Capital——负责收入型基金，既做固收端也做股票收入端，后来带着 Steve 给的一笔资金出来自立门户。但那是场硬仗，所以我没有只盯着基金本身，而是……"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:42",
+      "en": "old client to mine Mike Cremble. That's a public company and GEO and G partners. They're doing quite well now, how to come through the pandemic and deal with some leverage issues.",
+      "zh": "和一位老客户联手创办了一家管道公司。那是一家上市公司，和 GEO、G Partners 合作。他们现在干得相当不错，从疫情里熬了过来，也处理了一些杠杆问题。"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:54",
+      "en": "And about 12 years ago, I launched our hedge fund, and right after that, we launched AMCA, which is our pipeline fund, for obviously obvious reasons, since I was an investment banker and founded a company there, and really used that to launch all of our ETFs. We have",
+      "zh": "大约 12 年前，我创立了我们的对冲基金，紧接着又推出了 AMCA，也就是我们的管道基金——原因很显然，因为我做过投行、又在那儿创办过公司。我们实际上用它撬动了旗下所有 ETF 的成立。我们有……"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:13",
+      "en": "eight in the US for equity income funds, for fixed income funds, all the equity funds, income funds, we get both substantial dividends, but right covered calls, which I think is a fantastic way. Not just a generic income, but alpha, if you do it the way we do, which is",
+      "zh": "8 只在美股的股票收入型基金、固收型基金，所有的股票基金、收入基金，都能拿到可观的分红，而且用的是备兑看涨期权（covered call）——我觉得这是极好的方式。它不只是泛泛的收入，而是 alpha，前提是你按我们的做法来做，也就是……"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:32",
+      "en": "individual calls. And then we manage fixed income funds, but more on the high yield side, we don't really believe in fixed income that produces 4% yields. That's really not enough to move the needle for retirement. So our funds yield between 8 and 10%. We think that's the right strategy for",
+      "zh": "写个股看涨期权。另外我们还管理固收基金，但更偏高收益（high yield）那一端。我们其实不太相信那种只有 4% 收益率的固收，那点对退休生活根本不起决定作用。所以我们的基金收益率在 8% 到 10% 之间，我们认为这才是固收……"
+    },
+    {
+      "i": 11,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:53",
+      "en": "fixed income. So I always like to ask before we get into like the nitty gritty of the episode, any hobbies, what do you do when you're not working? You know, I played basketball almost every day and or tennis when I'm traveling, which I'm now, I picked tennis because it's hard to find a",
+      "zh": "该有的策略。所以在进入本期细节之前，我总要问一句：你有什么爱好？不工作的时候做什么？我几乎每天都打篮球，出差时打网球——我现在就在出差。我选网球是因为很难找到……"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:11",
+      "en": "pick up basketball game. But I'm taller when I stand up and you can't teach tall. So even though I'm older, I can still be somewhat competitive at least. We can people argue about that, but when I block their shot, they acknowledge that teach tall. I love it. I just picked up tennis",
+      "zh": "野球局来打篮球。不过我站起来个子高，而身高是教不出来的（can't teach tall）。所以就算我年纪大了，至少还能有点竞争力。人们可以争论，但我封盖他们投篮时，他们就承认身高教不来了。我很喜欢。我今年才开始打网球……"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:34",
+      "en": "this year. My daughter, who's nine, has picked up the game. He's gotten pretty good at it. So I figured dad better get pretty good at it to give her a challenge and help her practice. And it's fun. It's a really, really fun sport, hard sport to pick up. It is. I think you had an advantage because",
+      "zh": "我九岁的女儿已经上手了，打得相当不错。所以我想当爹的也得更练两手好给她点挑战、陪她练习。这项运动很有意思，是项真正好玩的运动，但也很难入门。——确实如此。——我觉得你有优势，因为……"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:50",
+      "en": "I learned way too long ago. So I had to relearn. And so it's better to just learn from Scotch then relearn things, but I can I can start to hit it now. So when I was doing some research, I know you found a company called or company tutoring America, which provides tutoring to low income students.",
+      "zh": "我学球实在太多年前了，所以得重新学。与其从头学不如重新捡起来——不过我现在已经能开始打上球了。对了，我做研究的时候了解到，你创办了一家叫 Tutoring America 的公司，给低收入家庭的学生提供辅导。"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:08",
+      "en": "Are you could you talk a little bit about that? Yeah, thanks for mentioning that. Super excited about it. So I do believe that it's critical in the United States. We have a great economy, but to focus on upward mobility because that's really should be the key criteria. Not equality,",
+      "zh": "你能谈谈这块吗？——谢谢你提到它，我对这件事非常兴奋。我确实认为在美国这很关键。我们有很棒的经济，但要专注于向上流动（upward mobility），那才应该是核心标准——不是平等……"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:25",
+      "en": "but upward mobility. So if somebody, you know, like my college roommate, his parents were from Mexico, and they weren't, you know, well, that well off when they came here this in California, but he, when he retired, he was worth like $30 million as father, that is. He started a deli,",
+      "zh": "而是向上流动。比如我的大学室友，他父母来自墨西哥，刚来加州时并不宽裕，但他退休时身家大概有 3000 万美元——就这么白手起家，开了家熟食店……"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:45",
+      "en": "et cetera, et cetera. And all these kids went to school at UC Davis in the case of my roommate, and are super successful. So that's a that's what we want. But certain parts of the country, Mississippi, low income areas, the kids get behind, they drop out, some of them are incarcerated.",
+      "zh": "等等，诸如此类。这些孩子全都上了学，我室友读的是 UC Davis，现在都非常成功。这才是我们想要的。但在某些地区，比如密西西比的低收入地带，孩子会掉队、辍学，有些人还会入狱。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:03",
+      "en": "So we have a tutoring organization. We've proven that everybody is very capable throughout the country and even overseas, but they need to sometimes are behind because of low income status, be tutored. We also give technology. It's hard to believe when you're from Silicon Valley,",
+      "zh": "所以我们做了个辅导机构。我们已经证明，全国各地甚至海外，每个孩子都很有能力，但有时因为低收入落后了，需要有人辅导。我们也提供技术设备——你从硅谷来可能难以相信……"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:21",
+      "en": "but in central Mississippi, not enough technology. And more recently, we also match the 538 accounts, aka Trump accounts, which are, you know, the fantastic program, the best thing I would argue about the Trump administration. I could even argue it's the only good thing from about the Trump administration,",
+      "zh": "但在密西西比中部，技术设备根本不够。最近我们还配套 538 账户（538 accounts，也就是 Trump accounts），那是个很棒的计划——我甚至敢说它是特朗普政府最好的一件事，我甚至能argue说它是唯一的好事……"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:40",
+      "en": "but that's a little bit colloquial. But, you know, so that's an IRA bird. Every thousand you put in when you're born produces 500,000 by the time you're 60. So if there's some matching from the Dell foundation, people like us, then that can be a billion and a billion five. And that's what we",
+      "zh": "不过这话说得有点随意。那本质上是一种 IRA，你出生时每投入 1000 美元，到 60 岁就能变成 50 万美元。所以如果 Dell 基金会、像我们这样的人提供一些配套，那就能变成 10 亿、15 亿。而这正是我们……"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:58",
+      "en": "want, upward mobility, participation in stock market, participation in capitalism. And we give, we actually just link another organization to do financial literacy training because the huge problem, you know, if you just talk to every friend to understand that stocks are great",
+      "zh": "想要的：向上流动、参与股市、参与资本主义。我们还链接了另一个机构来做财商教育，因为这是个巨大的问题——你只要和每个朋友聊，让他们明白股票是很好的投资、有复利、不是赌博……"
+    },
+    {
+      "i": 22,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:17",
+      "en": "investment, there's compounding that it's not gambling. So we need those things to balance out this economy and have universal opportunity. Well, thanks for doing that work, Jay. You know, I'm sure there's kids all across country and it sounds like maybe even across the world, which,",
+      "zh": "所以我们需要这些东西来平衡经济、实现普遍的机会。谢谢你做这些工作，Jay。我相信全国各地的孩子——听起来甚至全世界的孩子——都需要帮助，……"
+    },
+    {
+      "i": 23,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:36",
+      "en": "you know, need the help. And so, you know, Kudos to you and your team working on that. But let's get into what we're here for, which is the ETF QVOL as well as infrastructure capital. You touched on infrastructure capital a little bit at the beginning here. The firm manages around four billion in",
+      "zh": "向你和你的团队致敬。不过我们回到正题，也就是这只 ETF——QVOL——以及 Infrastructure Capital。开头你提到了 Infrastructure Capital，这家公司管理着大约 40 亿美元……"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:53",
+      "en": "his best known, as you said, for your income strategies. Again, high level, can you give us a high level of the firm and the investment philosophy there? Well, we do think that it's for particularly if you're looking towards retirement, which you can be young and like towards retirement, but",
+      "zh": "你最为人知的，正如你所说，是你的收入策略。先大致讲讲这家公司和它的投资理念吧？我们认为，尤其是面向退休的人——你年轻时也可以着眼退休——但……"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:10",
+      "en": "typically people a little bit older to have an income component. We talked to our clients all the time and they're, you know, one client this morning was freaking out about the markets and I just said, well, focus on the income, not the market market. And I don't think you need to",
+      "zh": "通常是年纪稍大一些的人需要配置一个收入部分。我们经常和客户交流，今早还有个客户因为市场慌得不行，我就说：关注收入，别管市场。我觉得你不必……"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:25",
+      "en": "cover your whole nut or your whole requirements for for income with income, but it's good to have three quarters, 80 percent. And that way you can try not to look at the markets. You know, you're not a hedge fund manager. You should just understand that stocks go up over long periods of",
+      "zh": "用收入基金覆盖你所有的退休需求或全部收入要求，但配到四分之三、80% 是好的。这样你就能尽量不去盯市场。你不是对冲基金管理人，你只要明白长期来看股票是上涨的……"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:46",
+      "en": "time. But what you don't want is to liquidate your portfolio when it's down like it is now. So if you have a whole bunch of income coming in, then that avoids that problem. And so, as I mentioned earlier, we have PFFA and BNDS. Those are flagship fixed income funds.",
+      "zh": "但你不希望在它下跌——像现在这样——的时候被迫清仓。所以如果有一大笔收入源源不断进来，就避免了那个问题。正如我之前提到的，我们有 PFFA 和 BNDS，这两只是旗舰固收基金。"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:06",
+      "en": "BNDS yields almost nine PFFA is totally dislocated right now and a huge buy, I would argue,",
+      "zh": "BNDS 收益率接近 9%，PFFA 现在被严重错杀，我认为是绝佳的买点——前提是市场迟早会企稳，它的收益率超过 10%。"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:13",
+      "en": "assuming the market ever stabilizes, yielding above 10. So both of those give you equity, right, like returns, but maybe and more of safety because you get paid first, not necessarily in all markets like everybody's freaking out about the Fed right now. You might get a little bit of",
+      "zh": "所以这两只都能给你接近股票般的回报，同时又更稳健一些，因为你先被偿付。不一定所有市场都这样——比如现在大家都为美联储（Fed）抓狂，你或许会有一点波动，但你要记住你是先拿钱的那一方。"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:31",
+      "en": "volatility, but you have to keep in mind to get paid first. A lot of time to win if you have common stock equities that pay a lot of dividends, the management team when the yield goes up, they're tempted to cut the dividend. But with preferred stocks, they're forced to pay the dividends,",
+      "zh": "想赢，很多时候靠的是那种付很多股息的普通股——但一旦收益率上升，管理层就忍不住想削减股息。而优先股（preferred stock）是被迫付息的，"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:47",
+      "en": "they either accrue, and then there's consequences if they don't pay them. And then you have financials, they really have to pay them or else they'll lose their regulatory status. So there's a very, very few suspensions of preferred dividends, bonds, you have to file bankruptcy, nobody wants to",
+      "zh": "它们要么累积起来，不付就有后果。金融股更是必须付息，否则会失去监管资格。所以优先股股息被暂停的情况极少极少；债券的话，你得申请破产，没人愿意这么做。"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:06",
+      "en": "do that. So keep getting paid, market market doesn't matter. And then, so those are those two funds, we have four equity funds, AMGA was our first, it's a pipeline fund spectacular in this market because it's defensive, QVAL, you know, correlative with the NASDAQ, but this strategy, which we do",
+      "zh": "所以就一直拿钱，市场涨跌无所谓。回到那两只基金——我们还有 4 只股票基金，AMGA 是我们第一只，是只管道基金，在这个市场里表现出色，因为它是防御性的；QVOL 和纳斯达克相关性高，但我们的这套策略——四只基金都用……"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:26",
+      "en": "for all four funds, of writing individual calls, highly curated. So at a minimum at a gain, usually where we see full valuation and technical resistance. And so what we want is a lot, most of the options expiring worthless and producing alpha, if you look at our competitors,",
+      "zh": "写个股看涨期权，高度精选。至少在有浮盈的时候卖，通常是在我们看到估值见顶、且遇到技术面阻力位的时候。我们要的是：绝大多数期权到期作废、从而产生 alpha。你看那些竞争对手……"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:48",
+      "en": "they write index calls, does actually work okay if the market's plunging every day like it is now. But in over a long period of time, markets going to be up 10 to 15% every year and they're going to annihilate themselves by having ridden those index calls because you can't do anything with them.",
+      "zh": "他们写指数看涨期权（index call）。如果市场每天像现在这样暴跌，那其实还行。但长期看，市场每年要涨 10% 到 15%，他们会因为持有那些指数看涨期权把自己消灭掉，因为你拿它毫无办法。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:06",
+      "en": "When you write individual calls, so, you know, so we have a bunch of 700 AMP calls. Oh, it's a very bold to stock, it could go to 700 in short order. I'm okay with that. That's where we see full value, we have a gigantic gain there. We wouldn't just say, oh, too bad and",
+      "zh": "而当你写个股看涨期权时——比如我们有一堆 AMD 700 的看涨期权。哦，这是只波动很大的股票，短时间内就能冲到 700，我无所谓，因为那就是我们看到的充分价值，我们在那里已经有巨大浮盈。我们不会只说一句「真可惜」……"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:25",
+      "en": "retire it, what you have to do with an index call, we just let it get called away. And then we would look for cheaper stocks at more reasonable peg ratios. I would urge everybody listening to never invest in a stock unless, you know, the peg ratio, so P to growth, it's a short end for",
+      "zh": "就把它了结——那是你面对指数看涨期权不得不做的事——我们只是让它被行权、被叫走，然后去找 PEG 比率更合理的、更便宜的股票。我强烈建议每一位听众：除非一只股票的 PEG 比率（P to growth）……"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:41",
+      "en": "discounted cash flow. And you will never go wrong buying stocks, but with the proviso that are reasonably priced relative to the growth rate, which is effectively, it's a short end for discounted cash flow. So that's what we do to curate the stock side, but the powerful thing is to",
+      "zh": "——它其实是折现现金流（discounted cash flow）的简写——合理，你就别买。你永远不会因为买股票而犯错，前提是其估值相对于增速是合理的，而这本质上就是折现现金流的简写。这就是我们在股票端做精选的方式，但更强大的是……"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:58",
+      "en": "curate the individual call writing. And we do that with iCAPS, our S&P, option income fund, sCAPS, our small cap option income fund, do it with AMGA. And it's easiest with cue ball, because that's the other thing about writing individual calls. I mentioned AMD,",
+      "zh": "对个股看涨期权写作的精选来做。我们用 iCAPS（我们的标普期权收入基金）、sCAPS（我们的中小盘期权收入基金）、还有 AMGA 来做。而用 QVOL 做起来最容易，因为这正是写个股看涨期权的另一大好处——我提到过 AMD，"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:16",
+      "en": "like you get 70, 75 balls. When you write an index, the balls are more like 20, 30, because you know, they kind of move together. And then also, you have stocks like Walmart, Nixon, and the Mazda can craft times and modulies. So you don't capture the volatility.",
+      "zh": "你能收到 70、75 个基点的权利金。而写指数时，大概只有 20、30，因为它们多少一起动。而且指数里还有像沃尔玛、Nvidia、亚马逊这些股票——你根本捕捉不到那种波动率。"
+    },
+    {
+      "i": 40,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:36",
+      "en": "So let's get into cue ball a little bit deeper. I know we just touched on you. Just this fund was launched on May 12th of this year. You know, you've said cue ball is built to monetize the increased volatility across NASDAQ listed company. So why the volatility in the NASDAQ names,",
+      "zh": "我们更深入聊聊 QVOL 吧。我知道我们刚才提了一点。这只基金是今年 5 月 12 日成立的。你说过 QVOL 是为了把纳斯达克上市公司升高的波动率变现而打造的。那么纳斯达克这些股票的波动率，"
+    },
+    {
+      "i": 41,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:53",
+      "en": "why does that create such a good setup for an income strategy and income for option and come strategy rather than maybe some of the other options out there or indexes out there. Right. Well, so most of the other of our competitors do index call writing. And one of them even",
+      "zh": "为什么它能为收入策略、为期权收入策略创造这么好的条件——相比之下，市面上其他一些期权或指数就没这优势？——对。我们大部分竞争对手做的都是指数看涨期权写作，其中有一只甚至在……"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:09",
+      "en": "does it at the market, which is just an unmitigated disaster, because they're you're basically almost trying to have it exercised. And if you look at the returns, historically, they've been terrible. It's important to look through the returns through cycles, because actually they're probably",
+      "zh": "按市价来做，那就是一场彻头彻尾的灾难，因为你几乎就是在盼着被行权。你若看它的回报，历史上一直很糟。重要的是穿越周期去看回报，因为实际上它们最近大概……"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:25",
+      "en": "pretty good recently. Again, if you write them, the market collapses, but in the long run, NASDAQ is going to do great. And so the benefit is getting higher volatility, but most importantly, also using judgment. So we do, you know, certain companies are more predictable, like an Amazon,",
+      "zh": "最近还不错。再说一遍：如果你写这些期权，市场崩盘时它会获利，但长期看纳斯达克会表现很好。所以好处是拿到更高的波动率，但最关键是运用判断力。我们确实——有些公司更可预测，比如亚马逊，"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:46",
+      "en": "one of our biggest positions. We do see it very undervalued, but it's unlikely that everybody just decides tomorrow that that's worth an infinite amount. So that's a good subject for writing calls, even though the volatility is a little bit lower. And so, and we have a pretty big gain in that,",
+      "zh": "它是我们最大的持仓之一。我们确实认为它被严重低估，但不太可能明天大家就一致认定它值无穷大。所以它是很适合写看涨期权的标的，尽管它的波动率略低一点。我们在它身上已经有相当可观的浮盈，"
+    },
+    {
+      "i": 45,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:03",
+      "en": "even the NASDAQ super week like now right now. So it's it's absolutely critical to do the work and choose. And this is what we do every day. You know, it's what I do every day. I've just finished doing it for today's trading is to analyze all of your positions, analyze which",
+      "zh": "哪怕是在现在这样纳斯达克剧烈波动的时期。所以做功课、做选择绝对关键。这正是我们每天都在做的事，我每天都做。我刚为今天的交易做完这些：分析你所有的持仓，分析哪些……"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:23",
+      "en": "stocks have been doing well and write those or whatever criteria like I mentioned. You know, use judgment as to what's a more of a momentum stock versus a stable stock. Look at the volatility, look at where you think it's fully valued and look where there's technical resistance.",
+      "zh": "股票表现得好，就对那些股票写期权，或者按我提到的各种标准来。用判断力区分哪些是动量股、哪些是稳健股。看波动率，看你认为哪里是估值充分的位置，看哪里有技术面阻力。"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:41",
+      "en": "So you use all those to try to get a very high expiration rate, but also if it like I mentioned before, if it gets exercised, it's not a class problem. You know, just go buy more of it or retire it at a loss. You say, okay, you know, AMD at 700, I mean, I bought a bunch of 450 when it collapsed.",
+      "zh": "所以你用这些因素去争取很高的到期作废率；但即使像我之前说的它被行权了，也不是什么大问题。你只需要再去买更多，或者亏本把它了结。你会说：好，AMD 到 700 了——我是说，它崩的时候我在 450 买过一大批。"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:58",
+      "en": "So it's got to be cheaper stock than the AMD of 700. So and also when I had to write the whole position there, you lose, you know, half percent or quarter percent. That's what you should do when you're, I mean, a lot of individuals don't do it because they don't want to take the cap gains,",
+      "zh": "所以肯定有比 700 的 AMD 更便宜的股票。而且当我不得不把整个头寸都写上期权时，你可能损失半个百分点或四分之一个百分点。这是你应该做的——很多个人投资者不做，因为他们不想兑现资本利得（capital gains），"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:13",
+      "en": "but we can manage that. So we should, if you have a stock that's the huge buy and it's a big position, then it runs up to 200 points. You should take some of it off and look for cheaper stocks. So kind of something you would do normally and really is a great discipline and we're confident",
+      "zh": "但我们可以管理这件事。所以：如果你有一只强烈看好、仓位又重的股票，它涨了 200 点，你就应该卖掉一部分，去找更便宜的股票。这本来就是你平时该做的，是一种极好的纪律，我们很有信心……"
+    },
+    {
+      "i": 50,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:33",
+      "en": "like we have with our funds, they will add tremendous alpha, not just in, you know, technical income, but alpha so that we can beat the indices. So QVOL from what my research says can both buy and write calls and puts. That's very, that's a lot more flexible than the standard covered call funds. Can you walk us through how you use those",
+      "zh": "就像我们对自家基金的信心那样，它们会带来巨大的 alpha，不只是技术性的收入，而是真正的 alpha，让我们能跑赢指数。据我了解，QVOL 既可以买入也可以卖出看涨和看跌期权，这比标准的备兑看涨期权基金灵活得多。你能讲讲你如何在组合里运用这些……"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:53",
+      "en": "different tools in the portfolio? Yeah, we have that flexibility and so things were really pure Armageddon. We would buy some puts. We in retrospect, I guess things are close to Armageddon right now within video, fired, sex buying scandal, but that was hard to predict. So we not, we don't",
+      "zh": "不同的工具？——是的，我们有那种灵活性。如果局面真的到了末日（Armageddon）般的崩塌，我们会买入一些看跌期权（puts）。回想起来，眼下——Nvidia 换帅、SEC 调查那场风波——可能也接近末日情形了，但那很难预测。所以我们一般……我们通常不……"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:14",
+      "en": "usually buy options. It's a good way to lose money. You, when you buy puts, the normally, when you think you should buy puts is when the volatility is at the highest and if you don't trade it perfectly, it's really hard to make money on it. So we would do more sometimes we'll",
+      "zh": "买期权。买期权很容易亏钱。通常，你觉得该买看跌期权的时候，往往是波动率最高的时候，如果你不能精准择时交易，靠它赚钱真的很难。所以我们会用更常规的方式，有时候我们会……"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:30",
+      "en": "raise cash to hedge versus doing that, but we have that flexibility in case, you know, it's just pure horrible like a time like the pandemic would be a good example because you kind of could, I mean, it took a little while to figure out what was happening, but then it was pure Armageddon.",
+      "zh": "通过筹集现金来对冲，而不是去做那件事，但我们保留那种灵活性，以防局面真的极度糟糕——像疫情那样的时期就是个例子。你本来可以做到，我的意思是，当时花了一点时间才看清发生了什么，但随后就是纯粹的末日景象。"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:46",
+      "en": "So it's mostly just running covered calls, maybe every once in a while we could buy a call. When you're running these concentrated, NASDAQ is concentrated, so you have limits. But again, we would be very reluctant to do this, but you could. So, you know, Nvidia is a huge part of the",
+      "zh": "所以主要还是在运作备兑看涨期权，偶尔我们可能会买一张看涨期权。当你的组合很集中时——纳斯达克本身很集中——你就有限制。但再说一遍，我们会很不情愿这么做，不过你确实可以。比如，Nvidia 是那个指数里占比很大的……"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:07",
+      "en": "index, but we can't get overweighted much and buy a call on a video, but that's also a good way to lose money. So we're mostly short calls, but individual ones not buying a lot unless there's some very unusual situation. So the, as we've kind of touched on, but it helped me go a little bit",
+      "zh": "成分，我们不能大幅超配然后再去买一张 Nvidia 的看涨期权——那同样很容易亏钱。所以我们大部分是卖出看涨期权，而且是个股的，除非有非常反常的情形，一般不会买太多。就像我们前面略微提到的，这能帮我更深入……"
+    },
+    {
+      "i": 56,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:29",
+      "en": "deeper here to understand why the fund is benchmarked in NASDAQ, but it doesn't track it. You don't, you don't write against the index. You're picking stocks and actively managing the option overlay on those individual stocks. So for the financial advisor who's listening to this, who is not",
+      "zh": "地理解：为什么这只基金以纳斯达克为基准，却并不跟踪它。你不是对着指数写期权，你是在选股，并对那些个股的期权头寸做主动管理。所以，对正在收听、但对这一点不太熟悉的理财顾问来说……"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:47",
+      "en": "familiar as to why this approach would produce a better outcome, can you just really make it simple for them to understand? Well, the key is to get aspirations. And so that's what we're targeting. So which you can't really do with the NASDAQ as a whole, because it's just a huge momentum trade.",
+      "zh": "你能不能把这种方法为什么会带来更好结果讲得通俗易懂？——关键在于提高到期作废率（expirations）。这正是我们的目标，而拿整个纳斯达克来做根本做不到这一点，因为它就是一笔巨大的动量交易。"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:11",
+      "en": "Like it's either like today, it's super weak. And if Nvidia beats, it'll be super strong. And so you can't use any analysis or judgment to fix that problem. But, you know, like right now, the companies that are viewed as more of the safe haven, like Apple, everybody's buying, but it's",
+      "zh": "比如像今天，它特别弱；可一旦 Nvidia 业绩超预期，它就特别强。所以你没法用任何分析或判断去修正这个问题。但你看，现在那些被视为避风港的公司，比如苹果，所有人都在买，可它……"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:34",
+      "en": "not like it's going to infinity. But so you can use the judgment, say, well, straightening it a four and a half peg, like the NASDAQ's almost like one peg. So growth, you know, the PE equals a growth rate. And Apple's at a four and a half peg. And Apple's a great company. Some of my clients",
+      "zh": "不至于涨到无穷。所以你可以运用判断：比如苹果现在是 4.5 的 PEG，而纳斯达克几乎是 1 的 PEG——也就是市盈率（PE）大致等于增长率。苹果 PEG 是 4.5，而且苹果是家很伟大的公司。我有些客户……"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:50",
+      "en": "were defending it. And I said, yeah, it's a great company. But it grows at 10% trades at almost 40 times earnings. And so if you hold it forever and it's still trades at 40 times earnings, you get a 10% yield, you hold Amazon at 20 multiple for five years, you get 20 and it ends at 20",
+      "zh": "在力撑它。我说：是啊，是家好公司，但它增长 10%，估值却接近 40 倍盈利。如果你永远持有、它仍然以 40 倍盈利交易，你就只能拿到 10% 的回报；而如果你在 20 倍市盈率买入亚马逊、持有五年，它结束时还是 20 倍……"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:08",
+      "en": "multiple, you get 20%. So that would be a good example right now, where like you don't want to just go write an index call right now. Like something good is likely to happen at some point, right? We're 7400 and SP, it's kind of support. NASDAQ's down, I don't know what, almost 20% in short",
+      "zh": "市盈率，你就能拿到 20% 的回报。这就是当下一个很好的例子——你现在绝对不该贸然去写一个指数看涨期权。因为在某个时点，好事很可能会发生，对吧？标普在 7400 点附近算是支撑，纳斯达克短期内我不知道跌了多少，差不多 20%……"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:27",
+      "en": "order. So if you write the index call, you're almost certainly going to lose money. If you do it three months, you know, two, three months out, if you write Apple calls out to real four weeks, so ours are much shorter as well, because we can get better volatility right two or three weeks out.",
+      "zh": "之内。所以如果你现在写指数看涨期权，几乎肯定亏钱。如果你做两三个月到期的——而我们的期限也短得多，苹果我们只写到未来四周左右，因为我们能在两三周这个期限上拿到更好的波动率溢价。"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:44",
+      "en": "And then if just the safety trade continues, what we might say, okay, we'll lose that Apple, because again, when there's a rally, we don't even really want that at 44 peg. Or we could buy more Apple stock as it goes through the option price or near the option price. And so then we",
+      "zh": "然后，如果避险交易继续，我们可能会说：好，那就让苹果被行权、被叫走吧，因为再说一次，一旦反弹，我们其实在 4.4 的 PEG 上本来就没那么想留着它。或者我们可以在股价逼近期权行权价时再买更多苹果的股票。这样一来，我们……"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:05",
+      "en": "maintain the same weighting as Apple. So you just can't do that with indexes. When they're running, what are you going to do? Like you can't even deliver the whole, you don't deliver your whole portfolio to, you know, to the index options. So it's just, it's like a terrible strategy versus a fantastic",
+      "zh": "就能维持和苹果相同的权重。而这一切你对指数根本做不到。当它们在跑的时候，你能怎么办？你甚至没法交付整个组合——你不会把整个投资组合都交割给指数期权。所以那简直是糟糕的策略，而我们的……"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:24",
+      "en": "strategy. And the numbers bear that out. I mean, our funds not long enough. And we also, we don't buy what we call the dogs of decks, we don't have craft times and modellies. And those stocks are doing really well right now. So our, our funds are a great way to play a recovery in the NASDAQ,",
+      "zh": "策略则非常精妙，数据也印证了这一点。虽然我们的基金成立时间还不够长。而且我们也不买我们所说的「指数里的拖油瓶」，我们没持有 Kraft、Moelis 这类股票——可它们现在涨得很好。所以我们的基金是押注纳斯达克复苏的好方式……"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:41",
+      "en": "because it's more, it's about 70% tech, whereas the NASDAQ 100 is about 55. And so we have Starbucks and other companies, but we don't have overvalued stocks like in our models Walmart and Costco and craft times. And also Charter, which is under tremendous pressure from Netflix and other streamers.",
+      "zh": "因为我们的组合科技股占比约 70%，而纳斯达克 100 指数只有约 55%。我们有星巴克和其他公司，但不持有我们模型里认为被高估的那些股票，比如沃尔玛、Costco、Kraft，还有 Charter——后者正面临 Netflix 和其他流媒体平台的巨大压力。"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:02",
+      "en": "So we're using our research to pick the best companies. So in the long run, those stock picks should do well. But we know, even if, if in the short run, the stock picks underperform, we know those options are expiring. They're using our, our research and judgment to find the ones that",
+      "zh": "所以我们在用研究来挑最好的公司。长期来看，这些选股应该表现出色。但即便短期选股跑输，我们也知道——那些期权会到期作废。我们靠自己的研究和判断力去找出那些……"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:23",
+      "en": "are extremely likely to expire worthless, produce the capital gain, produce alpha and income. So even if you don't buy a fund, that's, and if you're doing it through your own portfolios, I would always write individual calls and very dangerous straight index calls. I just recommend",
+      "zh": "极可能到期作废、从而带来资本利得、alpha 和收入的期权。所以即使你不买基金，而是用自己的组合来做这件事，我也永远建议写个股看涨期权；直接写指数看涨期权非常危险。我就是建议……"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:41",
+      "en": "not doing it. It's kind of like, if you had a portfolio and then you told your client, oh, and by the way, I also play parlay's on the NFL over the weekend to advance, you know, to enhance the return. And they'd say, well, okay, but that's kind of a separate bet.",
+      "zh": "别那么做。这就好比你有个投资组合，然后你对客户说：哦对了，我周末还会用 NFL 打串关（parlay）来提高收益。他们大概会说：好吧，但那算是另一笔独立的赌注。"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:00",
+      "en": "So why are you betting against this index that always goes up? By the way, unless there's a deep recession, you know, the market goes up because earnings go up because companies are re-investing their earnings, they attract the rates. Most people don't seem to understand that. But that's",
+      "zh": "那你为什么要去和这个永远在涨的指数对赌呢？顺便说一句，除非有深度衰退，市场是会上涨的，因为盈利在增长，因为企业在把盈利再投资，它们能带来更高的回报。大多数人似乎不明白这一点。但正因如此……"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:15",
+      "en": "why the market goes up 10% as we've already discussed on the industry veteran, which I've been around too long. And I calved my IRA. I know exactly how much money I've put into it because I did it for five years. It's up 4,000%, which sounds like bragging, but it's 9.66%. Like, I don't",
+      "zh": "这就是为什么市场每年涨大约 10%——就像我这位「行业老兵」已经说过的，我在这个圈子待得太久了。我有个 IRA，我很清楚往里投了多少钱，因为我连续投了五年。它涨了 4000%——听起来像在吹牛——但换算成年化是 9.66%。我其实……"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:34",
+      "en": "actually manage it. I manage our funds and it just doesn't, you know, do that much. I don't do that much with it. So it's had what exactly what you'd expect. 10. So if you bet every year that the market's not going to go up, you're going to be wrong like 90% of the time. So just not a good",
+      "zh": "没怎么主动管理它。我管理的是我们的基金。这个账户我几乎没做什么操作，所以它的表现正是你预期的那样——10%。所以如果你每年都赌市场不会涨，你大概 90% 的时间都会错。所以对赌指数根本不是桩好买卖……"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:50",
+      "en": "business to bet against the indices, but a great business to use fundamental research and technicals to find stocks where you want actually want the option to be exercised because you have a gain at sector target. So given your background, you've taken a hedge fund like approach here,",
+      "zh": "，但用基本面研究和技术分析去找到那些你真心希望期权被行权的股票，却是门好生意——因为你在目标价位上已经有浮盈。所以，考虑到你的背景，你其实是把一套类似对冲基金的做法……"
+    },
+    {
+      "i": 74,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:13",
+      "en": "I would say, and brought it to the ETF space. So you do have analyst covering companies and building their own estimates. How does that research process show up in QVAL stock selection? Is that is that the stock selection? Absolutely. So we do our own estimates. And a lot of times there's",
+      "zh": "搬到了 ETF 领域。你们确实有分析师覆盖公司、自己建模型做盈利预测。那么这套研究流程在 QVOL 的选股上是如何体现的？这就是你们的选股逻辑吗？"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:32",
+      "en": "nothing secret about the companies, but sometimes analysts don't appreciate certain upsides. And then we put those estimates into a relative value based on peg ratios. And so, you know, in our models, not that it's going to go to infinity anytime soon, but just",
+      "zh": "——完全是。我们自己做盈利预测。很多时候这些公司并没有什么秘密，但有时分析师会低估某些上行空间。然后我们把这些预测换算成基于 PEG 比率的相对价值。所以在我们的模型里——虽说估值不会马上冲上天——但光是……"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:51",
+      "en": "Amazon's like super cheap on a peg ratio basis, Walmart's super expensive. So to your point, we have a, we're really, we usually have a position where it's not a hedge fund. So, you know, we don't like Nvidia kind of got lucky about the sex vice candle, but we didn't, we sold a bunch of",
+      "zh": "亚马逊按 PEG 比率看就极其便宜，沃尔玛则极其昂贵。所以就像你说的，我们通常会有一个不算对冲基金式的头寸。比如，我们对 Nvidia——那次换帅/SEC 风波我们算是躲得比较幸运——我们卖出了一批……"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:12",
+      "en": "220. We're underweight five, but we still have one or two percent of it. So we don't go crazy and like have zero, like we have a little bit of Walmart, like a half percent. It's like two and a half and the Nasdaq 100. But we write a lot of calls on Walmart because we just don't see any upside",
+      "zh": "220 价位。我们对它低配，但仍持有百分之一二。所以我们不会极端到清零——就像我们也会持有一点沃尔玛，大约半个百分点，而它在纳斯达克 100 里有 2.5% 左右。但我们会在沃尔玛上写大量看涨期权，因为我们实在看不到它有什么上行空间。"
+    },
+    {
+      "i": 78,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:28",
+      "en": "to it really. It's great to just kind of hold and not, you know, be in Nvidia. But so if you use your own research and then focus on valuation in the long run, in the short run, you know, Walmart's getting more expensive and Amazon's getting cheaper. But it's important not",
+      "zh": "真的看不到。能这样持有、又不太押注 Nvidia，其实是好事。所以如果你用自己的研究、并长期专注于估值——短期来看，沃尔玛越来越贵，亚马逊越来越便宜——但重要的是不要……"
+    },
+    {
+      "i": 79,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:45",
+      "en": "to get to focus on market market, like everybody selling preferds right now. This is completely irrational. The Fed's been irrational. The yield over 10 and the 10 years at five. There's no default risk. So we cancel everybody to be, that's why it's great to have income is then, you",
+      "zh": "过于关注市场情绪。比如现在所有人都在抛售优先股，这完全非理性；美联储也非理性。收益率超过 10%，而 10 年期国债在 5%——这里根本没有违约风险。这就是为什么持有收入很重要，这样你……"
+    },
+    {
+      "i": 80,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:04",
+      "en": "don't have to worry like what the market market is and you can be hedge funds underperform because they're too short term oriented. They lose all their capital. They don't do well every month. If you're longer term, you can do really, really well because you can take these opportunities",
+      "zh": "就不用担心市场情绪如何。对冲基金跑输，是因为它们太短视了——它们要每个月表现好，否则资本就流失了。如果你看得更长远，你能做得非常好，因为你可以抓住那些……"
+    },
+    {
+      "i": 81,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:17",
+      "en": "created by short term traders to get long hold these companies, realize all that growth, their reasonable multiples and then collect some call premium as you go. I didn't say the last point. I didn't fully emphasize. It's way better to raise shorter term calls. You know,",
+      "zh": "由短线交易者制造出来的机会：买入并长期持有这些公司，兑现它们的增长和合理估值，同时一路上收取看涨期权的权利金。我还没充分强调最后一点——卖期限更短的看涨期权要好得多。你知道……"
+    },
+    {
+      "i": 82,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:34",
+      "en": "what you don't want to do is like buy Amazon and write like a call a year out at 270, you know, because same thing like it's going to go up because it's a creation and it's all you're doing is just giving your upside to Amazon. But if it expires Friday or next Friday or following Friday,",
+      "zh": "你不该做的是：买入亚马逊，然后写一张一年后到期、行权价 270 的看涨期权。理由一样——它在持续增长、注定会上涨，你这么做只是把上行空间白白送给了亚马逊。但如果它这周五、下周五、再下周五就到期，情况就不同了："
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:51",
+      "en": "number one, the decay or theta is really high. So you're getting that income in effect. And number two, you can manage the position. Like if it gets called away on, you know, at 270 or something and then it trades off like on Friday and it goes away, well, then on one day, the following",
+      "zh": "第一，时间价值衰减（theta）很高，所以你实际上是在赚取那笔收入。第二，你能管理这个头寸。比如它在 270 被行权叫走了，然后周五成交了、消失了——那么紧接着的周一……"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:06",
+      "en": "Monday and it trades down, you can buy it back. But if you wrote the 270 out of year, just sitting there with this obligation and it's capping your upside. So that's the these index call writing funds 10 because they're not getting enough income because the volatility's aren't very good.",
+      "zh": "如果它跌下来，你还能再买回去。但如果你写的是那张一年期、270 的看涨期权，你就只能干等着这个义务挂在那儿，它把你的上行空间封住了。这也是这些指数看涨期权基金跑输的原因之一——它们拿到的收入不够多，因为波动率并不好。"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:23",
+      "en": "They tend to write them further out. So that's a bad thing. So if you're going to buy",
+      "zh": "它们往往把期限写得更长。这是件坏事。所以如果你要买期权，……"
+    },
+    {
+      "i": 86,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:28",
+      "en": "options, they should be long term. If you're going to write them, they should be shorter term. Because you don't want that decay if you are law options and you do want the decay, the technical next theta, but it's just a Greek term. So we optimize the theta and so the chances of producing",
+      "zh": "就该买长期的；如果你要卖出期权，就该选短期的。因为如果你买入期权，你不想要那种衰减；而如果你是卖方，你恰恰想要衰减——也就是那个技术性的 theta，它只是个希腊字母术语。所以我们优化 theta，这样产生……"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:48",
+      "en": "profits is super high. Whereas if you sell it further out, then you get very little theta that you cap your upside. So for an advisor thinking about QVAL, you know, advisors thinking buckets, is this a core growth holding? Is this an income sleeve? Like how do you think about implementing",
+      "zh": "利润的概率就极高。而如果你卖得更长期，你拿到的 theta 很少，还封住了自己的上行。那么，对于正在考虑 QVOL 的理财顾问——顾问们习惯用「策略桶（buckets）」来思考——这算是核心成长持仓，还是一个收入子组合？你如何看待把它落地……"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:07",
+      "en": "this and the advisors, you know, diversified model portfolio? The way the reason I love it, so I'm adding it to my array. I have a ton of PFFA, which is pure fixed income and some BNDS. But I have a decent I have a good amount of income because you know, I would probably",
+      "zh": "进顾问的多元化模型组合里？我喜欢它的原因就在于此，所以我正把它加进我自己的配置。我持有大量 PFFA——那是纯固收——还有一些 BNDS。我已经有相当可观的收入，因为你知道，我大概……"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:26",
+      "en": "work time to die anyway. And so and I but I like income, but I want that capital appreciation as well. So it's for it's a good sleeve for a client that wants good income, but also growth. And it's been extremely popular. And I think that, you know, it's a great",
+      "zh": "迟早要退休。我确实喜欢收入，但我也想要资本增值。所以对既想要不错收入、又想要成长的客户来说，这是个很好的子组合。它一直非常受欢迎。我觉得——现在是个绝佳的……"
+    },
+    {
+      "i": 90,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:51",
+      "en": "entry opportunity right now because by not having the dogs of the duck or these non-technology companies, you can really participate in the upside that has been created by Nvidia and you know, core reefs problems and the Fed being hotfish. So it's a good pure, not totally pure,",
+      "zh": "入场时机。因为通过不持有那些「拖油瓶」或非科技公司，你能真正参与由 Nvidia、CoreWeave 的问题以及美联储的鹰派（hawkish）所创造出来的上行空间。所以这是一种比较纯粹的——不算完全纯粹——……"
+    },
+    {
+      "i": 91,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:12",
+      "en": "but pure technology way to play the Jews. Well, Jay, I appreciate you going through all that. I got a little bit of an education there, which is health. I want to pivot just really quickly, starting a new little segment here only because it helps me find other cool and interesting ideas.",
+      "zh": "但基本纯粹的科技方式来布局复苏。Jay，感谢你讲了这么多，我从中受益匪浅。我想赶紧切换一下，开一个小小的新环节——因为它能帮我找到其他有趣的好点子。"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:28",
+      "en": "So there's been so many launches. I think there's close to 5,000 ETFs. What are a couple ETFs you like that aren't in your lineup? You know, that's let me all think about it for a second. One thing that I'm notably bad at is commenting on every other, every other company's ETFs because",
+      "zh": "最近发行了太多新基金了。我记得 ETF 差不多有 5000 只。有哪几只不在你自家产品线、但你觉得不错的 ETF？让我想一下。我特别不擅长的一点，就是去点评别人家的每一只 ETF，因为……"
+    },
+    {
+      "i": 93,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:50",
+      "en": "there's plenty of stocks. Like I probably, I don't know, like 5,000 stocks or something. So I don't need to go spend tons of time on everybody else's ETF, but there's got to be something that I could think of TLT. I actually think it's good, like the 10, the 30 years, a good buy, 10, 30 years,",
+      "zh": "股票够多了。大概有——我不知道——五千只股票左右，所以我没必要在别人家的 ETF 上花大量时间。不过总得想出一个——我能想到的是 TLT。我其实觉得它不错，比如 10 年期、30 年期的国债，是个好买点——10 年、30 年，……"
+    },
+    {
+      "i": 94,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:09",
+      "en": "a good buy because everybody's getting way too nutty about inflation. It's actually totally under control and the Fed. We're forecasting the Fed will raise one or two times and then cut one or two times because they're completely irrational. So owning a little TLT, if you want, that's a good",
+      "zh": "都是好买点，因为现在大家对通胀太慌了。通胀其实完全可控。我们预测美联储会加息一到两次，然后再降息一到两次，因为它们完全非理性。所以——如果你愿意——持有一点 TLT 是很好的……"
+    },
+    {
+      "i": 95,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:25",
+      "en": "safety trade, tends to be up in days like today. And then I guess, yeah, I would be more like better to come up with stock ideas. And so I can't really think of anything, but I'm not trying to be mean to our competitors, but it's not something that occupies a lot big part of my brain",
+      "zh": "避险交易，在像今天这样的日子里往往是上涨的。另外，我想，其实给出股票想法更有价值。所以我一时也想不出别的。我不想贬低竞争对手，但这件事在我脑子里占的分量不大……"
+    },
+    {
+      "i": 96,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:45",
+      "en": "because I've got plenty of time. That's fair. I do one of these interviews a week. So there's always ETFs bouncing around in my brain. So yeah, it's going to be off to interview you and ask you. So what if you answer the question? What's your best idea outside of our ETFs?",
+      "zh": "因为我有很多自己的事要忙。——这倒是合理。我每周做一个这样的访谈，所以脑子里总有许多 ETF 在转。所以轮到我采访你、问你这个问题了：在你自家 ETF 之外，你最好的一个想法是什么？"
+    },
+    {
+      "i": 97,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:02",
+      "en": "Yeah. No, I mean, this is a great idea. Look, there's just a lot of very cool and different things being launched right now. Actually, the episode that just came out last week was everything that goes into NVIDIA, but doesn't hold NVIDIA. So all the picks and shovels that",
+      "zh": "——这个问题问得好。眼下确实有很多很酷、很不一样的新东西在发行。实际上，上周刚出来的那一期，讲的就是「所有供给 Nvidia、但不持有 Nvidia 的东西」——也就是推动 Nvidia 增长的所有「卖铲人」，"
+    },
+    {
+      "i": 98,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:20",
+      "en": "drive NVIDIA's growth, their whole chain, but it doesn't actually invest in NVIDIA. That was just the most recent one. It's something that occurred to me because I was thinking about launching something like this, but there's, I don't know what the ticker is, but it's a big company",
+      "zh": "整条产业链，但本身并不投资 Nvidia。那只是最新的一只。我之前也想到过这个点子，因为我正考虑发一只类似的，不过已经有——我不知道代码是什么——但是一家大公司……"
+    },
+    {
+      "i": 99,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:36",
+      "en": "that launched it. It's basically the equal way to S&P without any tech. Yeah. Because everybody says, well, the equal weight is outperforming the overall market, but you sort of forget that there's so many names that are tech, right? Because I actually even want to know what that",
+      "zh": "把它发出来了。它基本上就是「等权重的标普 500，但不含任何科技股」。对。因为大家都说等权指数跑赢了大盘，但你往往会忘记，里面有那么多名字其实都是科技股，对吧？我其实还挺想知道那个……"
+    },
+    {
+      "i": 100,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:56",
+      "en": "stat is. And so I thought about launching it, but of course, these big firms are always launching hundreds of these things. So I forgot the ticker. I think it's XPXT or something like that, but because we're kind of all overexposed to tech. So instead of just getting equal weight, we get",
+      "zh": "具体比例是多少。我本来想过发一只，但当然，这些大公司总在不断发行成百上千这类产品。我忘了代码，好像是 XPXT 之类的。因为我们对科技股多少都超配了，所以与其只买等权重，不如去买一只……"
+    },
+    {
+      "i": 101,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:12",
+      "en": "30% or smaller tech companies get something that has none of it. And so that's kind of interesting if you're kind of burned out on worrying about NVIDIA's latest problem or whatever. The latest fear about, I think they're overblown, but if you want to sleep and not just have know that,",
+      "zh": "剔除科技、或者只留 30% 以下中小科技公司的产品。如果你已经厌倦了天天担心 Nvidia 最新的麻烦——各种最新的担忧——我大多觉得那些都被夸大了，但如果你想睡得安稳、又能知道……"
+    },
+    {
+      "i": 102,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:32",
+      "en": "well, this ETF, I have no tech in it, then that's a good alternative. Anything cool and interesting, your reading or listening to right now? You know, we did a ton of work over the weekend on oil.",
+      "zh": "「这只 ETF 里我没有一点科技股」，那它就是个好选择。——你最近在读什么、听什么有趣的东西吗？我们周末在原油上做了大量研究。"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:45",
+      "en": "And partly because I do things like this podcast, but also because I was getting depressed.",
+      "zh": "一部分是因为我要做像这档播客之类的事，另一部分是因为我最近有点沮丧。"
+    },
+    {
+      "i": 104,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:53",
+      "en": "And because I sort of puzzle by the administrations, you know, starting this war and then stopping it, you know, aka, tacoing the war. But then I started to do research on oil market, which I know pretty well because we have a, you know, energy company. And you start to realize that",
+      "zh": "因为我有点被政府搞糊涂了——先是挑起这场贸易战，然后又停下来，也就是所谓「TACO」（临阵退缩）。但后来我开始研究原油市场，这块我还挺熟，因为我们自己就有一家能源公司。你会逐渐意识到……"
+    },
+    {
+      "i": 105,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:14",
+      "en": "the great thing about markets is they adjust. And so the straight has been closed for so long that now there's been like, you know, nearly 10 months of time for the world to adjust to the energy market. And so what are you saying? 1.6 million more barrels being produced outside of OPEC,",
+      "zh": "市场最了不起的地方在于它会自动调节。供应中断已经拖了这么久，现在差不多有将近 10 个月的时间让全球去适应能源市场的变化。OPEC 之外要多产 160 万桶/日，还能看到巨大的需求节约。"
+    },
+    {
+      "i": 106,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:36",
+      "en": "seeing tremendous conservation. The UAE is going to bring a pipeline on. So we're forecasting $75 oil next year. But importantly, already. So that's why the Fed, we're going to start a campaign to abolish the Fed. But the Fed is so massively incompetent because they never do any,",
+      "zh": "阿联酋（UAE）也要让一条管道投产。所以我们预测明年油价 75 美元，而且这已经反映在市场里了。这就是为什么——我们打算发起一场「废除美联储」的运动——美联储太无能了，因为他们从来不做……"
+    },
+    {
+      "i": 107,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:56",
+      "en": "they don't even look at the data. The oil prices come off 20% and all the components. And that's really what's causing inflation to be higher. So that research was very enlightening to me because even if the straight doesn't reopen, if we get $75 oil, you know, and keep in mind inflation is",
+      "zh": "功课，他们甚至不看数据。油价回落了 20%，波及所有分项，这才是真正压低通胀的因素。所以那项研究对我很有启发：即使这条中断的供应不恢复，只要油价到 75 美元——你要记住，通胀是……"
+    },
+    {
+      "i": 108,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:17",
+      "en": "always a year over year. So we're going to have big declines in inflation. So this whole notion that inflation is running out of control and the Fed needs to do something is completely ridiculous. So we're forecasting one or two more Fed rate increases and then two cuts after that because the",
+      "zh": "永远同比来看的，所以我们会看到通胀大幅回落。那种「通胀失控、美联储必须出手」的说法完全荒谬。所以我们预测美联储还会加息一到两次，之后再降两次息，因为……"
+    },
+    {
+      "i": 109,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:33",
+      "en": "economy is pretty weak too. Check expenditures actually are mostly imports. So data centers are great for Taiwan's economic development, but not so much for the U.S. And so it's important to do that for work. And I would recommend ours because it's pretty unique. But David Kelly was just on",
+      "zh": "经济本身也相当疲软。资本开支其实大多是进口。所以数据中心对台湾的经济发展是好事，对美国就没那么有益。所以做这类功课很重要。我会推荐看我们家的研究，因为它相当独到。不过 David Kelly 最近刚上……"
+    },
+    {
+      "i": 110,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:54",
+      "en": "CNBC. They do pretty good work. So try to find reasonable people because you don't have the right economic outlook. You probably won't pick the right stocks or ETFs. You know, like I mentioned TLT. Well, the reason I said that is I just think this whole depression about inflation's way ever done.",
+      "zh": "了 CNBC，他们的研究做得不错。所以要去找理性的人，因为如果你的宏观判断错了，你多半也选不对股票或 ETF。比如我刚才提到的 TLT——我之所以那么说，是因为我觉得整个市场对通胀的悲观被大大夸大了。"
+    },
+    {
+      "i": 111,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:13",
+      "en": "But it goes for pretty much every ETF and every fixed income investment. You've got to get the macro rate first and then choose your asset allocation. Well, Jay, I really appreciate you spending some time with me today. Before I can let you go, where can people find information about your firm",
+      "zh": "这一点几乎适用于每一只 ETF、每一笔固收投资——你得先判断对宏观利率，再去决定资产配置。Jay，非常感谢你今天抽时间和我对谈。在你离开之前，人们在哪里能找到你公司……"
+    },
+    {
+      "i": 112,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:31",
+      "en": "infrastructure capital and get any information they need on QVAL? It's infercapbunds.com. You can also sign up for webinar. And you can see all the data that underpins those economic views. Because also I would just recommend everybody focus on data and not opinions.",
+      "zh": "Infrastructure Capital 的信息、以及关于 QVOL 的所有资料？网站是 infercapbunds.com。你还可以报名参加我们的网络研讨会（webinar），能看到支撑那些经济观点的全部数据。因为我一贯建议大家关注数据、而非观点。"
+    },
+    {
+      "i": 113,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:52",
+      "en": "If somebody has a logical conclusion from data, that's interesting. But if Jamie Diamond tells you the world's coming to an end and doesn't give you any data, if you follow that, you just be all the market for the last 10 years because he's always negative because he runs a bank and",
+      "zh": "如果有人基于数据得出合乎逻辑的结论，那值得听。但如果 Jamie Dimon 告诉你世界末日要来了，却不给你任何数据，你要是照做，过去 10 年你就踏空了整个市场——因为他总是唱空，因为他经营一家银行，……"
+    },
+    {
+      "i": 114,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:07",
+      "en": "that's to be conservative. So try not to listen to people's opinions and more look at the data. And we have a lot of unique data on our website. So I'd recommend. Well, Jay again, thanks for being with me. Thanks for having me.",
+      "zh": "谨慎是应该的。所以尽量别听别人的观点，多去看数据。我们网站上有大量独到的数据，我建议大家去看看。——Jay，再次感谢你今天做客。——谢谢邀请我。"
+    }
+  ]
+}

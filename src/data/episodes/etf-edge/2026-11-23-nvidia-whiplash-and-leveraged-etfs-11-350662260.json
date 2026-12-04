@@ -1,0 +1,905 @@
+{
+  "show": "etf-edge",
+  "kind": "transcript",
+  "id": "350662260",
+  "slug": "2026-11-23-nvidia-whiplash-and-leveraged-etfs-11-350662260",
+  "date": "2026-11-23",
+  "title_en": "Nvidia whiplash and leveraged ETFs 11/23/26",
+  "title_zh": "ETF Edge：NVIDIA 风波下的杠杆与反向 ETF",
+  "subtitle_zh": "NVIDIA 董事会 180 度大转弯、Jensen Huang 复任引爆行情，两位嘉宾拆解杠杆与反向 ETF 的波动、成本与生命周期。",
+  "summary_zh": "本期 ETF Edge 由主持人 Dominic Chu 对话 GraniteShares 创始人兼 CEO Will Rhine 与 ETFAction 创始合伙人 Mike Aikens，紧扣录制当天 NVIDIA 董事会一致投票请回 Jensen Huang、股价盘中暴涨逾 30% 的罕见行情。Mike 指出这类上蹿下跳的震荡并非健康市场特征，通常出现在熊市或 AI 交易承压时，预示未来波动更大；他用 NVDL 过去三年的数据说明杠杆 ETF 因每日复利而显著偏离两倍长期回报，2022 年至今流入 330 亿美元却只剩 170 亿美元，差额基本来自糟糕择时。Will 谈到当天发行首批 2 倍做多、做空 Anthropic 的 ETF（AIL、ANS），却因 NVIDIA 抢走风头而成交平淡。两人还讨论了基金发行逻辑、散户为主的持仓结构、费用竞争力（应按保证金、期权等杠杆方式而非指数 ETF 作比较）、杠杆 ETF 靠互换（swap）实现倍数敞口及每日重置带来的路径依赖回报，以及是否放大市场波动——Will 认为单只大盘股产品体量相对标的小得多，主要提供流动性。",
+  "description": "Nvidia whiplash and leveraged ETFs 11/23/26",
+  "duration": "34:38",
+  "duration_seconds": 2078,
+  "episode_url": "https://www.iheart.com/podcast/269-etf-edge-62217042/episode/nvidia-whiplash-and-leveraged-etfs-11-23-26-350662260",
+  "audio_url": "https://www.podtrac.com/pts/redirect.mp3/cnbc.simplecastaudio.com/a409893e-2251-473a-bf35-5e57ee029dee/episodes/e14a3f59-cfd4-4597-b55d-c84e4328ac11/audio/128/default.mp3?aid=rss_feed&awCollectionId=a409893e-2251-473a-bf35-5e57ee029dee&awEpisodeId=e14a3f59-cfd4-4597-b55d-c84e4328ac11&feed=v1mmN2o3&source=iheart",
+  "speakers": {
+    "1": "Dominic Chu（主持）",
+    "2": "Mike Aikens（嘉宾）",
+    "3": "Will Rhine（嘉宾）",
+    "4": "片花/广告（旁白）"
+  },
+  "turn_count": 110,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "ETF Edge is sponsored by State Street Investment Management, getting their starts here. Welcome to ETF Edge, the podcast. If you're looking to learn the latest insights on all things exchange traded funds, you're in the right place. Every week, we're bringing you compelling interviews,",
+      "zh": "ETF Edge 由 State Street Investment Management 赞助，好戏开场。欢迎收听 ETF Edge 播客。如果你想了解关于交易所交易基金（ETF）的最新洞察，那你可来对地方了。每周我们都会带来精彩的访谈、"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:17",
+      "en": "thoughtful market analysis, and breaking down what it all means for investors. I'm your host, Dominic Chu. Will the unprecedented NVIDIA share drops and pops during the Jensen Huang Saga help or hurt the business of leveraged ETFs. Here is my conversation with Will Rhyne, the Grenet Cheers founder and CEO,",
+      "zh": "深入的市场分析，并为大家拆解这一切对投资者意味着什么。我是你们的主持人 Dominic Chu。NVIDIA 股价在 Jensen Huang 风波中罕见地暴跌又暴涨，这究竟会助推还是会伤害杠杆 ETF 这门生意。以下是我与 GraniteShares 创始人兼 CEO Will Rhine 的对话，"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:38",
+      "en": "along with Mike Aikens, the ETF Action Founding Partner.",
+      "zh": "以及 ETFAction 创始合伙人 Mike Aikens。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:44",
+      "en": "Gentlemen, thank you very much for this conversation. I should note for all of us and everybody in the audience right now, as we are doing this show, of course, we are talking about leveraged and inverse ETFs, specifically on a day when NVIDIA made a ton of news this morning.",
+      "zh": "两位，非常感谢这次对话。我想先替我们所有人、也在场的每一位观众说明一下：就在我们录制这期节目时，我们讨论的正是杠杆和反向 ETF，而偏偏今天 NVIDIA 一大早就制造了海量新闻。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:02",
+      "en": "By having its board of directors make a complete U-turn and announce that after saying Jensen Huang the founder and CEO of NVIDIA was not coming back any time at all, to now unanimously reinstating Jensen Huang as CEO of NVIDIA by a unanimous vote of the board. With all of that in mind, I'm going to go first of all to you, Mike Aikens,",
+      "zh": "它的董事会彻底来了个大转弯——之前还说 Jensen Huang，也就是 NVIDIA 的创始人兼 CEO 一时半会儿不会回来了，现在却以全体一致投票把 Jensen Huang 重新请回 NVIDIA CEO 的位置。带着这些信息，我想先请教你，Mike Aikens，"
+    },
+    {
+      "i": 5,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:28",
+      "en": "about just the type of price action that we're seeing on the screen right now, and then what exactly it says about just how tightly wound this tech and AI trade is, both by the way to the downside and today to the upside.",
+      "zh": "谈谈我们此刻在屏幕上看到的这种价格波动，以及它究竟说明了这轮科技和 AI 交易被绷得有多紧——顺便说，无论是下行还是今天的上行都是如此。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:52",
+      "en": "Hey, Mike, I'm not sure if your mic is muted or not. Can you hear me? Yes, sorry about that. I was fighting a cold and I forgot to unmute after I had a look off. So, yeah, so that price action we're seeing today and NVIDIA is wild. I mean, that 30% mark is, you know, since the 2000s, since early 2000s, we saw this type of action in NVIDIA",
+      "zh": "嘿，Mike，我不确定你的麦克风是不是静音了，你能听到我说话吗？是的，抱歉。我最近感冒了，刚才离开了一下，回来忘了取消静音。好，说到今天 NVIDIA 的走势，那真是疯狂。我是说，30% 这个幅度，从 2000 年代初以来，我们才又在 NVIDIA 身上看到这种走势"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:18",
+      "en": "being the largest company in the world again today with that type action. It's crazy. Obviously, it's playing through to the ETF market, especially the leverage in single stock market. So, we're seeing some incredible activity in SOXL, SOXL, which is the semi-conductor",
+      "zh": "而今天它又重新成为全球市值最大的公司，还配上这样的波动，太不可思议了。显然，这种行情正在传导到 ETF 市场，尤其是单只股票杠杆市场。所以我们看到 SOXL 的成交量爆表——SOXL 是这只半导体"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:34",
+      "en": "leverage product as well as NVIDL already trading well over 100% of its full-day volume on the market. I think, you know, bigger picture how it plays into the markets. These types of whipsaw moves are not healthy. Historically speaking, we do not see these types of large",
+      "zh": "杠杆产品，还有 NVDL，今天的成交量已经轻松超过其全天正常成交量的 100%。我想从大局来看它如何影响市场——这种上蹿下跳的震荡走势并不健康。从历史上看，在健康的市场里我们不会看到如此剧烈的回撤"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:54",
+      "en": "drawdowns followed by huge drives up in a healthy market. It usually tends to be when you're in a recession or in a bear market territory, which we're not technically in for the broader market, but we are in for this AI trade. So, I think, you know, big picture. It's just, to me,",
+      "zh": "紧接着又是巨大的反弹。这种情况通常发生在衰退期或熊市里，而我们就大盘而言技术上都还不算熊市，但就这轮 AI 交易而言确实是。所以我觉得，大局上看，这对我来说"
+    },
+    {
+      "i": 10,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:13",
+      "en": "forecasting more volatility ahead. All right. With that in mind, Will, as we talk to a fund provider who provides many of these inverse and lever type products, what exactly would you expect to see coming from your particular funds with regard to how they have reacted to times",
+      "zh": "预示着未来还会有更多波动。好，带着这一点，Will，我们正和一家提供大量这类反向和杠杆产品的基金管理方对话，对于过去面对头条催化事件时你的这些基金表现如何，以及今天交易到现在你已经开始看到的苗头，你具体会预期些什么？"
+    },
+    {
+      "i": 11,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:34",
+      "en": "of headline, I guess, catalyst in the past and what you're already seeing develop right now in trading today. You know, Mike had mentioned some of the trading volumes. They are exploding right now across many parts of the market and specifically within tech and AI. How exactly do you expect",
+      "zh": "你知道，Mike 已经提到一些成交量数据了，现在市场很多板块的成交都在暴涨，尤其集中在科技和 AI。面对像今天这样来自 NVIDIA 的头条，你具体预期你的基金、以及同类杠杆或反向基金"
+    },
+    {
+      "i": 12,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:49",
+      "en": "today to kind of play out with regard to how your funds and similar type funds that are levered or inverse in nature would react to headlines out of NVIDIA like today, Will? Well, I'll tell you, this is an unbelievable day, Don, because today we launched the first 2X long,",
+      "zh": "今天会如何演变，Will？我跟你说，这真是难以置信的一天，Don，因为我们今天推出了首批 2 倍做多、"
+    },
+    {
+      "i": 13,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:07",
+      "en": "2X short, anthropic ETFs, AIL, and ANS. And this for us was, you know, we thought this was going to be the biggest news event of the day with anthropic the first leverage ETFs going live. And I can tell you, this is like a side show compared to what we're seeing within NVIDIA. NVIDIA, our 2X",
+      "zh": "2 倍做空的 Anthropic ETF，AIL 和 ANS。对我们来说，我们本以为 Anthropic 首批杠杆 ETF 上线会是今天最大的新闻，我可以告诉你，和我们在 NVIDIA 上看到的一切相比，这简直成了配角。NVIDIA——我们这只 2 倍"
+    },
+    {
+      "i": 14,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:26",
+      "en": "long NVIDIA, that's the largest NVIDIA leveraged ETF in the world, that will probably trade more than $2 billion today. Maybe be the highest trading volume day we've ever seen in the fund by a time we close today. So just huge amounts of interest in the fund, obviously huge amounts",
+      "zh": "做多 NVIDIA 的基金，是全球最大的 NVIDIA 杠杆 ETF，今天成交量可能超过 20 亿美元。到收盘时也许会是这只基金有史以来成交最高的一天。所以人们对这只基金的兴趣巨大，显然对公司"
+    },
+    {
+      "i": 15,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:45",
+      "en": "of interest in the company. And of course, huge amounts of interest in Jensen himself. Well, what exactly does that tell you? You obviously put product out to meet investor and trader demand. And that's one of the reasons why you have the fun suite of products that you do.",
+      "zh": "的兴趣也巨大，当然对 Jensen 本人的兴趣也巨大。那么这一切究竟说明了什么？你显然是为了满足投资者和交易者的需求才推出产品，这也是你拥有目前这套产品系列的原因之一。"
+    },
+    {
+      "i": 16,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:00",
+      "en": "What exactly do you think this says about the way that the current market is set up both from the investor and trader standpoint and from the corporate standpoint about just how these markets operate and how they evolved over the course of the last 20, 30, 40 years? Are things maybe good fast or bad",
+      "zh": "从投资者和交易者角度，以及从公司角度看，你觉得这说明了当前市场是怎样的结构，这些市场在过去二三十、四十年里是如何运作、如何演变的？是不是好得很快、坏得也很快，涨得猛、跌得也猛？"
+    },
+    {
+      "i": 17,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:18",
+      "en": "fast, good volatile, bad volatile? Or is it even fair to look at them in terms of good or bad with regard to price action like this? I think when it's a bit like what Mike just said, I mean, these things, you don't want to see these kind of extreme volatile moves, particularly",
+      "zh": "对于这样的价格波动，甚至用“好”或“坏”去衡量它们公平吗？我觉得，就像 Mike 刚说的那样——你不希望看到这种极端的剧烈波动，特别是"
+    },
+    {
+      "i": 18,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:35",
+      "en": "on the downside that we've seen over the last couple of weeks. And I think this is really all about the market as we know has been led by AI growth. Nvidia has been the most important company in the AI trade. And of course, Jensen, the founder of the CEO, being removed or resigning",
+      "zh": "过去几周我们看到的下行。我想这一切归根结底还是因为，我们所熟知的市场一直由 AI 增长引领，NVIDIA 是这轮 AI 交易里最重要的公司。而 Jensen，这位创始人兼 CEO，被罢免或卸任"
+    },
+    {
+      "i": 19,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:56",
+      "en": "clearly from his post as leading the top AI company in the world, shook the market, shook a huge amount of confidence in the AI trade itself. And that's really, I think, the cause and effect of a lot of the volatility that we've seen over the last few weeks. And so this news",
+      "zh": "这家全球顶尖 AI 公司领导人职位的消息，显然冲击了市场，也重创了人们对 AI 交易本身的信心。我认为这正是过去几周很多波动的因果关系。所以今天这条消息"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:13",
+      "en": "today, you know, you can see the reaction not just in the price of Nvidia, but of course the market as a whole in terms of we really needed this or shot in the arm to say that, hey, the AI trades back on again. Hey, Mike, this is something that we've spoken about in a lot, I mean, I wouldn't say",
+      "zh": "你能看到反应，不仅在 NVIDIA 的股价上，也在整个市场上——我们需要这么一剂强心针来宣告：嘿，AI 交易又回来了。嘿，Mike，这是我们之前聊过很多次的——"
+    },
+    {
+      "i": 21,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:32",
+      "en": "a lot, but we've addressed the kind of funds that we're talking about in the past. But it kind of bears repeating and just to kind of refresh ourselves about just the types of price action and the types of performance that these funds tend to generate. I bring it up because for many of these",
+      "zh": "也不完全是很多次，但我们过去确实讨论过我们此刻谈到的这类基金。不过值得再强调一遍，也让我们重温一下这类基金倾向于产生的那种走势和那种表现。我之所以提到这点，是因为对很多"
+    },
+    {
+      "i": 22,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:50",
+      "en": "kind of levered single stock type products, if you've been a buy and holder of some of these funds, you can even look at the price action and say, hey, on a one year basis, this particular stock is up, but my two X levered product is not performing anywhere near. I thought the way that it would.",
+      "zh": "这类单只股票杠杆产品，如果你一直买入并持有某些基金，你甚至看着走势就会说，咦，以一年为维度，这只股票是涨的，可我的 2 倍杠杆产品表现却远没有那么好，跟我想的差远了。"
+    },
+    {
+      "i": 23,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:12",
+      "en": "Can you take us through again the mechanics of many of these types of funds, Mike, and just why you can't just take a performance on a weird date or a one year basis, multiply it by two, and then say that that's my expected gain in hindsight of any kind of price move.",
+      "zh": "Mike，你能再给我们讲讲这类基金的运作机制吗？就是为什么你不能随便挑个奇怪的日子、或按一年来看，把某个表现乘以二，然后就声称那才是你在事后看来本该得到的收益。"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:29",
+      "en": "You bet. Keep it real simple. I mean, these are designed for price action of that single day. So you get a compounding effect over time. Just use NVDL, which tracks Nvidia on a two X basis over the last three years as of the close Friday. Nvidia is up 150% over that time period. NVDL,",
+      "zh": "当然。说简单点。我的意思是，这些产品是为单日的价格波动设计的，所以随着时间推移你会得到一个复利效应。就用 NVDL 来说吧，它追踪 NVIDIA 的 2 倍表现，以周五收盘为节点、过去三年间，NVIDIA 涨了 150%。NVDL，"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:49",
+      "en": "which is two X in video, is down or is up 100%. So trailing 50% when if it was a long term tracking of that two X, it would be up 300%. Now on a daily basis, these products do extraordinarily well. If you were to pull up NVDL versus NVDL right now, it's going to be right at 2% whatever",
+      "zh": "也就是 2 倍做多 NVIDIA，涨了 100%。所以落后了 50%，而如果它是长期精确地跟住那个 2 倍，本该涨 300%。但在每日维度上，这些产品表现非常好。如果你现在打开 NVDL 对比 NVIDIA，它基本就正好是 2%，无论"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:08",
+      "en": "Nvidia is. And so that illustrates that they are trading vehicles. And to that extent, the only way we can really evaluate how well they're doing in the market is to look and say, well, are the investors timing it well? And within the single stock space, the evidence is pretty",
+      "zh": "NVIDIA 是多少。这就说明它们是交易工具。正因如此，我们衡量它们在市场里表现好坏的唯一真正办法，就是去问：投资者是不是踩准了时机？而在单只股票这个领域，证据相当"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:26",
+      "en": "clear. If you think about over the last 2022 forward, there's been $33 billion that have come into single stock, levered ETFs. And they currently sit as of the close Friday with $17 billion. So about a $15 billion difference, that delta is bad timing, right? The investor experience.",
+      "zh": "清楚。想想从 2022 年至今，有 330 亿美元涌入了单只股票杠杆 ETF，而到周五收盘时它们目前只有 170 亿美元。所以大约 150 亿美元的差额，这个差就是糟糕择时的结果，对吧？就是投资者的体验。"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:53",
+      "en": "Now every investor's experience is different. And I'm certain there are people that are better at trading these than others. But on the whole, timing the market is very, very hard. And the data is supporting how hard that is. Well, as you, as the CEO of a company like Granted Shares,",
+      "zh": "当然每个投资者的体验都不一样，我也确信有人比别人更擅长交易这些产品。但总体而言，择时非常非常难，数据也印证了这有多难。那么，作为像 GraniteShares 这样一家公司的 CEO，"
+    },
+    {
+      "i": 29,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:12",
+      "en": "kind of conceive or think about what your investment committee with your operations committee about just the types of products you would look to roll out in the future. You mentioned that today is a big one because you're unveiling and introducing a levered and inverse type",
+      "zh": "你在构思或思考未来要推出什么产品时，你的投资委员会、运营委员会是怎么考虑的？你今天提到今天是个大日子，因为你正在推出一款杠杆和反向类型的"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:28",
+      "en": "anthropic-related products. How exactly do you come to a decision about the types of funds to launch in this kind of space? Is it kind of investor roundtables? Are you doing surveys? Is it just based upon trading volumes of some of the underlying anticipatory trading volume kind of expectations?",
+      "zh": "Anthropic 相关产品。在这种领域，你到底是依据什么来决定要发行哪类基金？是搞投资者圆桌？做调研？还是仅仅根据标的的预期交易量来判断？"
+    },
+    {
+      "i": 31,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:48",
+      "en": "What exactly is maybe the kind of bigger picture thought process will about how you've launched these types of funds? I think something like anthropic is a little bit special because that's one where we don't need an investor survey or a roundtable to guess that it's going to be",
+      "zh": "Will，你在推出这类基金时，更宏观的思路到底是什么？我觉得像 Anthropic 这种有点特别，因为这一只我们根本不需要靠投资者调研或圆桌去猜，它一定会"
+    },
+    {
+      "i": 32,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:05",
+      "en": "a huge amount of interest in that name. And therefore, a huge amount of interest in a leverage DTF both long and short because the size, the sheer size of the IPO, the size of the placement means that there'll be enough interest both on the long side and the short side. I think it's more",
+      "zh": "引起巨大关注，因此对做多和做空的杠杆 ETF 都会有巨大兴趣——因为这次 IPO 的规模、这次配售的规模，意味着多头和空头两边都会有足够的兴趣。我觉得更多"
+    },
+    {
+      "i": 33,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:24",
+      "en": "with stocks that are already in the market and have been seasoned for a long time. It's thinking about what stocks are relevant to people and that's largely we call it about the enthusiasm for that particular name. And sometimes that's just a reading of what stocks are popular in the market at",
+      "zh": "要思考的是那些早已上市、已经交易了很长时间的股票——哪些股票对人们有意义，我们称之为对某只标的的热情。有时候，这纯粹就是读一读当下市场里哪些股票最受欢迎。"
+    },
+    {
+      "i": 34,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:44",
+      "en": "the time. That could be a combination of volume. It could be a combination of trending volume particular ways. It could be a certain volatility for the stock because you know, leveraged ETF traders like to see volatility. They're like things that move around a lot. So you've seen stocks",
+      "zh": "这可能是成交量，可能是朝某个方向的趋势性成交量，也可能是某只股票的波动率，因为杠杆 ETF 交易者喜欢看到波动，他们喜欢那些上蹿下跳的东西。所以你也会看到"
+    },
+    {
+      "i": 35,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:01",
+      "en": "in such as Berkshire Hathaway, for example, on a leverage basis not work because they don't move around enough for investors. But ultimately, it's really about bringing that enthusiasm and not all stocks have it at the moment. That's definitely AI stocks to less extent some on the",
+      "zh": "像 Berkshire Hathaway 这样的股票，在杠杆维度上行不通，因为它们波动不够大，不能满足投资者。但归根结底，关键还是带来那种热情，而现在并不是所有股票都具备这种热情。肯定是 AI 股票，其次是"
+    },
+    {
+      "i": 36,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:19",
+      "en": "crypto side. But it's the companies that are really leading the charge on the AI side that people see the most amount of future growth and want to add leverage to that in the form of obviously the 2x long or 2x short. Sure, sure. Mike, everything that Will said makes total sense with regard to",
+      "zh": "加密那一边的部分标的。是人们觉得未来增长最多、最想通过 2 倍做多或 2 倍做空来加杠杆的那些真正领跑 AI 的公司。是的是的。Mike，Will 说的一切，就涉及到的"
+    },
+    {
+      "i": 37,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:37",
+      "en": "the activity that's involved. You do want some of these higher beta slightly to more volatile stocks for people to be drawn into the levered and inverse type world. Can you take us through in your kind of research and study about who typically uses these types of products, why they do them,",
+      "zh": "那种活跃度而言完全讲得通。你确实希望这些高贝塔、稍微更波动一些的股票，把人吸引进杠杆和反向的世界里。根据你的研究和观察，通常是哪些人在用这类产品、他们为什么用？"
+    },
+    {
+      "i": 38,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:56",
+      "en": "are they kind of trading positions that are kind of ancillary and around a core type holding that you then use to kind of seek alpha around the edges? How exactly are these funds used by the ETF community, Mike? Yeah, I mean, I think you have to separate this from investing and",
+      "zh": "它们是围绕某个核心持仓、用来在边缘寻找超额收益（alpha）的辅助性交易仓位吗？ETF 社群到底是怎么使用这些基金的，Mike？是的，我的意思是，我觉得你得把它和投资、"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:14",
+      "en": "trading. Again, if the data is pretty clear, take NVDL, right? One of the most successful single stock leverage products out there at the end of 930. So we just got through 13 F reporting, which is where all of the institutional investors tell us what they hold and we can claim that data.",
+      "zh": "交易分开看。再说一次，数据相当清楚，就拿 NVDL 来说，它是最成功的单只股票杠杆产品之一，到 9 月 30 日为止。我们刚过完 13F 报告期，就是所有机构投资者向我们披露他们持仓、我们可以拿到数据的那个环节。"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:30",
+      "en": "97% of that ownership is unknown, which essentially is also known as retail, right? So this is definitely a retail trading vehicle. And to that extent, how they're using it, I think it's a trade or a bet, if you will. There's a lot of excitement in that and I think it's okay to have a little",
+      "zh": "其中 97% 的持仓归属不明，这基本上也就是散户，对吧？所以这绝对是一个散户的交易工具。至于他们怎么用，我觉得那是一笔交易、一个赌注。这里面有很多兴奋感，我觉得有一点"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:53",
+      "en": "fund trying to trade that. But as I said before, the evidence is suggesting, especially with these single stock products, that the investors that are using them are yet to be successful on the whole, right? I think that the vague that they're paying the juice to trade them is too much to",
+      "zh": "资金想去这么交易也无妨。但正如我之前说的，证据表明，尤其是这些单只股票产品，用它们的投资者总体上还没成功，对吧？我觉得他们为了交易而付出的那点费用，代价太高，"
+    },
+    {
+      "i": 42,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:14",
+      "en": "overcome on the whole of the entire product set. And Mike, can I just follow up because you brought up the cost side of things as well? Many of these types of products are more expensive with regard to kind of the amount of management fees that are charged for them. It's hard to say that they're",
+      "zh": "从整个产品线来看很难赚回来。Mike，我想追问一下，因为你也提到了成本这一面。很多这类产品相对更贵——就管理费而言。很难说它们是"
+    },
+    {
+      "i": 43,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:31",
+      "en": "excessive, but they do trade with a higher premium with regard to cost and price than many other products in the market within ETFs. There's a reason for that movement in that price of how it costs to kind of own them, the management funds that you pay. How exactly then do people reconcile",
+      "zh": "过分，但就成本和价格而言，它们相对市场里其他很多 ETF 确实溢价更高。这一切的背后是有原因的，包括持有一只基金的成本、你付的管理费。那么人们到底怎么权衡"
+    },
+    {
+      "i": 44,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:50",
+      "en": "the cost of owning a fund like this versus trading to get the ultimate outcomes on their own? Is it simply a cost and ease factor? Because I could think many traders who would be sophisticated enough to use these might just develop their own option strategies on their own to try to seek",
+      "zh": "持有这样一只基金的成本，和自己直接交易去获得最终结果之间的差别？是不是纯粹一个成本和便利的问题？因为我能想到很多本来足够老练、可以用这些产品的交易者，也许干脆自己设计期权策略，"
+    },
+    {
+      "i": 45,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:07",
+      "en": "similar type returns. So on that point, I think the cost is fine. The expense ratio that Granted shares, this is a lot of work that goes into packaging it up. And from an average investor's perspective with your Schwab account or your fidelity account, the reality is just using NVDL versus",
+      "zh": "去追求类似的回报，对吧。所以在这一点上，我觉得成本没问题。GraniteShares 的费用率——把产品打包起来是有很多工作的。而从一个用着你 Schwab 或 fidelity 账户的普通投资者角度看，现实是：直接用 NVDL，相比"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:26",
+      "en": "trying to run your own options strategy or your own trading is a lot better solution for a number of reasons. There's no more margin calls. You're just buying a long strategy. You can hold it. You're not going to run a follow of any margin test. So there's a lot of simplicity. The bigger ones",
+      "zh": "自己去跑期权策略或自己做交易，在很多方面都是更好的方案。不再有追加保证金通知（margin call），你就是在买一个多头策略，你可以持有，不会被追加保证金。所以简单多了。像 NVDL 这样规模大一些的"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:46",
+      "en": "like NVDL trade very liquid. So it's very easy to get in and out of. So as a packaging, my Granted shares and the other providers in this market do a good job providing what there is demand for. I just question whether that demand is leading to a good investor experience for",
+      "zh": "交易得非常活跃，进出都很容易。所以作为打包方案，GraniteShares 和这个市场里的其他发行方在满足需求方面做得不错。我只是质疑，这种需求是否给"
+    },
+    {
+      "i": 48,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:08",
+      "en": "the vast majority of the users of these products. Interesting point there will because you do have these products in your portfolio if you've launched them and you administered them and manage them. Has there been any kind of pushback from traders and investors with regard to some of the costs",
+      "zh": "绝大多数用户带来了良好的投资体验。Will，这是个有意思的点，因为如果这些产品是你推出、你管理、你运作的，交易者或投资者有没有对这些成本提出过什么异议？"
+    },
+    {
+      "i": 49,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:26",
+      "en": "associated with use of these types of products? We know that for the most part, commissions don't really exist from a headline level anymore. Many places allow you to trade them without the friction of those transaction costs. Those are kind of held elsewhere that maybe aren't as transparent.",
+      "zh": "我们知道，大体上从表面看佣金已经几乎不存在了。很多地方允许你在没有这些交易成本摩擦的情况下交易。这些成本被藏在别处、也许没那么透明的地方了。"
+    },
+    {
+      "i": 50,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:41",
+      "en": "But for the most part, the evolution of markets has made it much cheaper for retail traders and investors to traffic in these types of products, especially when it comes to leverage an inverse ETF. But how exactly does an ETF issuer like yourself kind of view the fees that go along with these",
+      "zh": "但总体而言，市场的演进已经让散户交易者和投资者买卖这类产品便宜得多，尤其在杠杆和反向 ETF 上。那么，像你这样的 ETF 发行方，又是怎么看待这些产品附带的费用、"
+    },
+    {
+      "i": 51,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:58",
+      "en": "things and just the kind of price point that you think maybe either creates more demand or maybe starts to take away from it? I think Mike nailed it. We don't get any pushback on the fees because the fees are really, really competitive. But you have to put the fees in the context of what you'd",
+      "zh": "以及你认为那个价格点会不会一方面吸引更多需求、另一方面又可能损害需求？我觉得 Mike 说到点子上了。我们在费用上收不到什么异议，因为费用真的非常有竞争力。但你得把费用放在"
+    },
+    {
+      "i": 52,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:18",
+      "en": "pay for other leveraged investments. You can't put the fees in the context of a Vanguard S&P 500 ETF because that's just comparing apples to oranges. So if the right comparison is how can I take on a leveraged, you know, a leverage against the stock or an index, then the right comparison",
+      "zh": "你为其他杠杆投资所付成本的语境里去看。你不能把费用和一只 Vanguard 标普 500 ETF（S&P 500 ETF）去比，那完全是拿苹果比橘子。所以如果正确的比较是“我怎么对某只股票或指数加杠杆”，那么正确的比较对象"
+    },
+    {
+      "i": 53,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:38",
+      "en": "is against margin in a brokerage account. It's options. It's other forms of leverage, whether it's a structured product, world, et cetera. And that's why we come out incredibly competitively. And look, the ETF market is brutally, brutally competitive. And if these fees were out of line,",
+      "zh": "应该是券商账户里的保证金、是期权、是其他形式的杠杆，无论结构化产品等等。正因如此，我们的费用才极具竞争力。你看，ETF 市场是残酷地、极度竞争激烈的，如果这些费用不合理，"
+    },
+    {
+      "i": 54,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:57",
+      "en": "guess what? No one would buy the product. No one would use the product. There's like we've seen time and time again in ETF world. But the fact is they do when people, you know, are really drawn to the product and use it really well because when you look at the investment objective of the fund,",
+      "zh": "会怎样？没人会买这个产品，没人会用这个产品。就像我们在 ETF 世界反复看到的那样。但事实是，当人们真的被产品吸引、并且用得好的时候，他们确实会用，因为当你看基金的投资目标时——"
+    },
+    {
+      "i": 55,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:16",
+      "en": "the investment objective is to replicate two times the daily movement in the underlying stock price. And when you think about that in terms of fees, that's less than one basis point a day. It's a fraction of a basis point, a fraction of one hundredth of a percent. So for people, it's practically free",
+      "zh": "投资目标是复制标的股价的每日两倍波动。你把这个放到费用的角度去想，那就是每天不到一个基点（basis point），是几分之一基点，是百分之一里的几分之一。所以对每天交易的人来说，这几乎是免费的"
+    },
+    {
+      "i": 56,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:34",
+      "en": "if they're trading on a daily basis. And it's much more expensive to use traditional forms of leverage. So that's why when it comes to fees, the right comparison obviously is always to compare apples to apples. It's comparing the cost of a NVDL or an AIL or an ANS with the actual cost of what it would",
+      "zh": "而如果按日交易的话，用传统的杠杆方式要贵得多。这就是为什么一谈到费用，正确的比较显然永远都是拿苹果比苹果——是拿 NVDL、AIL 或 ANS 的成本，和你自己去做"
+    },
+    {
+      "i": 57,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:57",
+      "en": "cost to do it yourself. And of course, if it's cheaper to do it yourself, by all means, but the reason why leverage ETFs are so popular is because the fees aren't the issue. Okay. And as we kind of wrap things up here today, Mike, my question to you is there are levered and inverse products for",
+      "zh": "所要花的真实成本去比。当然，如果自己做更便宜，那尽管去做，但杠杆 ETF 之所以如此受欢迎，正是因为费用不是问题。好，我们今天就快收尾了，Mike，我想问你是：有针对"
+    },
+    {
+      "i": 58,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:16",
+      "en": "the single stocks like Nvidia because it's the news of the day. We know that will and is shop over at Granite Shares is launching the kind of levered and inverse type product with Anthropic. How much more trend-wise are we seeing the use of index level levered in ETF products versus",
+      "zh": "Nvidia 这类单只股票的杠杆和反向产品，因为它是当日新闻。我们知道 GraniteShares 那边正在推出与 Anthropic 挂钩的杠杆和反向产品。从趋势上看，我们看到的指数层面杠杆 ETF 产品的使用"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:35",
+      "en": "the single stock type ones? And do you see trends that tell you that those dynamics might shift in the coming quarters in years? Well, I think the number of products, the AUM and the volume, tells you that there is a plenty of appetite in this current market for anything levered whether",
+      "zh": "相较单只股票类的，到底谁更热？你有没有看到某些趋势，说明这些动态在未来几个季度、几年里可能会转变？嗯，我觉得产品数量、资产规模（AUM）和成交量都告诉你，当前市场里对任何加杠杆的东西——无论是单只股票还是指数层面——"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:56",
+      "en": "that's single stock or at index level. The numbers are crazy, right? At the end of 2022, there was 22 single stock levered ETFs and $900 million. Today, there's 388 and 18 billion as of the close-on on Friday. That number is going to jump significantly today, you know, prior to the",
+      "zh": "都有充足的胃口，数字太夸张了。2022 年底，单只股票杠杆 ETF 只有 22 只、9 亿美元，到今天有 388 只、180 亿美元（截至周五收盘）。这个数字今天还会大幅跳升。在"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:15",
+      "en": "drawdown of this current tech sell-off, they eclipsed 45 billion. So the product issuers are going to continue to develop and deliver where there is demand. And I think that leverage is there now.",
+      "zh": "这轮科技抛售下跌之前，它们一度超过了 450 亿美元。所以产品发行方会继续在有需求的地方开发和交付，而我认为这种杠杆需求眼下是在的。"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:34",
+      "en": "Historically, this ends, we saw it in the financial crisis. It ends when you get into the demand ends when you get into a sustained bull market. We have not seen a true, I mean, bear markets. We have not seen a true bear market in, you know, a long period of time, really, really since the",
+      "zh": "从历史上看，我们金融危机时见过，需求会在持续牛市到来时结束。我们还没见过真正的——我是说熊市，我们真的很久没见过真正的熊市了，自"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:54",
+      "en": "financial crisis. And this ability to buy the dip has worked over and over again. It's working again today for all the folks like there was big inflows into leverage, especially AI-related names last week. And they're getting rewarded today. So that will fuel more demand for this type of",
+      "zh": "金融危机以来一直如此。而这种逢低买入的能力一次次奏效，今天又在起作用，上周有大量资金流入杠杆、尤其 AI 相关标的，今天他们得到了回报。这会为这类叙事"
+    },
+    {
+      "i": 64,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:16",
+      "en": "story. But where the product proliferation and where the AUM falls is if we get into a sustained bear market where they're not able to earn their money back when they double down on these traits. All right. And that brings us to our last question, which I will pose to you will. I'll give you",
+      "zh": "催生更多需求。但产品扩张和 AUM 会萎缩的地方，是我们陷入一场持续熊市、当他们加倍下注这些交易却无法把钱赚回来的时候。好，这就来到我们最后一个问题，我要抛给 Will。我把"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:37",
+      "en": "the last word here. With all of that in mind, is there a lifecycle or is there kind of like an expiration date, if you will, to some of these types of strategies? Or do we feel as though the levered and inverse products that are being brought to market are being brought to market because",
+      "zh": "最后的话语权留给你。带着这一切，这类策略有没有生命周期，或者有没有某种“到期日”？还是说，我们觉得这些正在推向市场的杠杆和反向产品，是因为存在一种"
+    },
+    {
+      "i": 66,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:52",
+      "en": "there is this kind of perpetual two-way interest in some of these types of inverse and levered type products where it can find some kind of a self-sustaining mechanism for these funds. It's no different to the ETF just in terms of other asset classes or other indexes that are",
+      "zh": "对这类反向和杠杆产品持久的双向兴趣，从而能为这些基金找到某种自我维持的机制？这跟 ETF 本身、跟被包装进来的其他资产类别或其他指数没有区别——"
+    },
+    {
+      "i": 67,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:13",
+      "en": "wrapped in it in that the ETF will only be around for so long as there's interest in whatever that packaging is. So you've already seen within the leveraged world and the leverage single stock world, you've already seen closures of funds that had exposure to underlying stocks that people",
+      "zh": "只要有人对某种包装感兴趣，这只 ETF 就会存在下去。所以你在杠杆领域、在杠杆单只股票领域，已经看到了一些基金关闭，它们敞口于人们"
+    },
+    {
+      "i": 68,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:32",
+      "en": "just didn't find interesting or it wasn't the right time for whatever reason. So, you know, absolutely for as long as there's enthusiasm in the underlying name, you know, people will want to trade it and most likely want to trade it with leverage either on the long on the short side.",
+      "zh": "觉得不够有趣、或时机不对的标的股票。所以，只要有对底层标的的热情，人们就会想交易它，而且很可能想加杠杆交易，要么做多、要么做空。"
+    },
+    {
+      "i": 69,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:46",
+      "en": "I think there's clear trend, you know, within the industry as a whole that we're seeing more fun closures, you know, across the board. And that's on the one hand a product of just more launches, you know, we've got back-to-back record launches in the ETF industry, you know, this year and last",
+      "zh": "我觉得整个行业有一个明显趋势，就是我们看到基金关闭变多了，这是全行业的现象。一方面，这纯粹是发行量变多的结果，我们 ETF 行业今年和去年连续创发行纪录。"
+    },
+    {
+      "i": 70,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:02",
+      "en": "year. But also I think that the taboo of closing funds is not what it used to be and therefore people are happy to or more accepting of the fact that, you know, funds at the end of the day need to be closed down if there's no demand and there's no point in having strategies out there that people",
+      "zh": "但另一方面，我觉得关闭基金这件事的忌讳已经大不如前，所以人们更愿意、或更能接受这样一个事实：归根结底，如果没有需求，基金就该关闭，没必要把没人想要的"
+    },
+    {
+      "i": 71,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:21",
+      "en": "don't want. All right, a fascinating conversation about just what the dynamic is like these days with regard to levered and inverse ETF products. Now it's time to round out the conversation with some thoughtful analysis and perspective to help you better understand ETFs with our markets 102",
+      "zh": "策略一直摆在外面。好，一场关于当前杠杆和反向 ETF 产品动态的迷人对话。现在轮到我们节目的 Markets 102 环节，用一些深入分析和视角，帮你更好地理解 ETF。"
+    },
+    {
+      "i": 72,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:38",
+      "en": "portion of the podcast. Will Rhine, the founder and CEO of Granite Shares, continues with us now. You know, Will, it was a fascinating conversation just about how these levered and inverse products have worked not just in today's trading, but over time. And of course, today, as of this podcast",
+      "zh": "GraniteShares 创始人兼 CEO Will Rhine 继续和我们在一起。Will，刚才那场关于这些杠杆和反向产品不仅在今天、也在过去一段时间里如何运作的对话非常精彩。当然，截至本期播客"
+    },
+    {
+      "i": 73,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:55",
+      "en": "taping, we are dealing with the extreme volatility and ripple effects around the Nvidia Board of Directors voting unanimously to, by the way, turn an entire about face at a 180 degree turn and then bring back Jensen Huang as CEO of the company, which of as of right now is leading to a",
+      "zh": "录制时，我们正面对 NVIDIA 董事会投票的极端波动和连锁反应——顺带说，那是彻底地来了个 180 度大转弯，重新请回 Jensen Huang 担任公司 CEO，而眼下这正带来"
+    },
+    {
+      "i": 74,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:15",
+      "en": "30 plus percent pop in Nvidia Shares on an intraday basis, which makes some of the funds that you have that have 2x exposure to this up 60 percent, 60 in one day. Can you take us through a little bit about how this kind of volatility sits with you as an issuer of these types of products?",
+      "zh": "NVIDIA 盘中 30% 以上的暴涨，这让你旗下那些对它 2 倍敞口的基金一天涨 60%。你能给我们讲讲，作为这类产品的发行方，这种波动你怎么看？"
+    },
+    {
+      "i": 75,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:37",
+      "en": "Yeah, no, Dom, this is the kind of day, I suppose, that our investors would dream about, the largest move in video for over quarter of a century. And this kind of move is unprecedented for a company of this size. I mean, the 30 plus percent move, that's 60 plus percent in Nvidia L",
+      "zh": "是的，Dom，这大概就是我们投资者梦寐以求的那种日子——NVIDIA 四分之一世纪以来的最大单日涨幅。这样量级的波动对一家这个规模的公司来说是前所未有的。我是说，30% 以上的涨幅，换算到 NVDL 上就是今天 60% 以上，"
+    },
+    {
+      "i": 76,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:01",
+      "en": "today. We'll see where where we close at the end of the day, but yeah, the objective of NVDL, which is the 2x long granite Shares Nvidia ETF is to provide two times the daily return or 200 percent of the daily return of a video stock. And so on a day like today, when Nvidia returns are 30",
+      "zh": "我们看收盘时最终落在哪里。但 NVDL——也就是 GraniteShares 的 2 倍做多 NVIDIA ETF——的目标，是提供 NVIDIA 股票每日回报的两倍、也就是 200% 的日回报。所以在像今天这样 NVIDIA 回报是 30%"
+    },
+    {
+      "i": 77,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:22",
+      "en": "percent plus, NVDL will be 60 percent plus today, which is extraordinary. Of course it is. I guess it maybe leads some folks in the investing universe and landscape who aren't maybe as familiar or sophisticated about the way that ETFs function. It lends them",
+      "zh": "以上的一天，NVDL 今天会是 60% 以上，这太惊人了。当然惊人。我想，这也许会让投资界里一些不那么熟悉或不那么精通 ETF 运作方式的人"
+    },
+    {
+      "i": 78,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:42",
+      "en": "to kind of question maybe how exactly these types of products work. And they are very much kind of derivatives based, right? They involve mechanics that don't typically just entail buying a basket of stocks and having that basket of stocks marked to market and have a net asset",
+      "zh": "忍不住去质疑这类产品到底怎么运作。它们非常是基于衍生品的，对吧？它们涉及的机制通常不只是买一篮子股票、把这篮子股票按市值计价、得出一个像多数基金那样的净资产价值（NAV）。"
+    },
+    {
+      "i": 79,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:59",
+      "en": "value like they would for most funds. Can you take us through a little bit about how exactly a levered or inverse ETF works mechanically? I guess is the best way to put it. And you mentioned daily returns. These things reset on a daily basis. So tomorrow could be a completely different day",
+      "zh": "你能给我们讲讲，一只杠杆或反向 ETF 在机制上到底是怎么运作的吗？也许这么说最贴切。你提到了每日回报，这些东西每天都会重置，所以明天可能因为价格波动而完全不同，"
+    },
+    {
+      "i": 80,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:17",
+      "en": "based on the price action because it is again tracked on daily. How exactly does an ETF firm like yours get exposure to give to investors that allows them to trade inverse or on a one, two X levered basis for many of these funds? How does the ETF actually work?",
+      "zh": "因为它始终是每日跟踪的。像你这样的 ETF 公司，到底怎么给投资者提供敞口，让他们能对这些基金做反向、或者 2 倍杠杆的交易？这只 ETF 究竟是怎么运作的？"
+    },
+    {
+      "i": 81,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:38",
+      "en": "So it works because whenever you have leverage, you need to have financing in order to give you that two times or two hundred percent that multiplied to return. And so we do that in the form of derivative contracts called swaps. And so we have agreements in place with number of large",
+      "zh": "它之所以能运作，是因为只要你有杠杆，你就需要融资，才能给你那个两倍、也就是 200% 的倍数回报。我们是通过一种叫互换（swap）的衍生品合约来做这件事的。我们和大量大型"
+    },
+    {
+      "i": 82,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:00",
+      "en": "investment banks and broker dealers whereby they are providing the financing to the leverage ETFs in the form of these swap contracts. And therefore it is our job to deliver that investment return on the investment objective, meaning the two times return. And we do that via these",
+      "zh": "投行和券商达成协议，由它们通过这类互换合约为杠杆 ETF 提供融资。因此我们的职责，就是兑现那个投资目标上的回报，也就是两倍回报，而我们正是通过这些"
+    },
+    {
+      "i": 83,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:19",
+      "en": "derivative contracts called swaps. And that is the way the all leveraged ETFs work. So it is something that is common practice across the industry and is the most efficient way to deliver that leverage. In terms of the investment objective, like you said, Dom, it is to provide two times",
+      "zh": "叫互换的衍生品合约来做到这一点。这就是所有杠杆 ETF 的运作方式，它是整个行业的通行做法，也是提供杠杆最高效的方式。就投资目标而言，就像你说的，Dom，它是提供两倍"
+    },
+    {
+      "i": 84,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:37",
+      "en": "the daily return. We sometimes refer to that as constant leverage. So when you buy the reason why we have a 2x stated in the title or the actual description of the fund is because whether you buy today, whether you buy tomorrow, whether you buy six months time or six years time, you'll always",
+      "zh": "的每日回报。我们有时称之为恒定杠杆（constant leverage）。之所以在基金的名字或描述里写着 2 倍，是因为无论你今天买、明天买，还是六个月后、六年后买，你在任何给定的一天"
+    },
+    {
+      "i": 85,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:55",
+      "en": "get two times or 2x leverage on that given day. And the only way you can achieve that is if you rebalance the portfolio at the end of the day and reset the leverage for the next trading day. Now, the consequence of that is that over periods longer than a day, the 2x ETF return will",
+      "zh": "永远都会获得两倍、即 2 倍的杠杆。而实现这一点的唯一办法，就是在每天结束时重新平衡组合、为下一个交易日重置杠杆。这样做的后果是，在超过一天的时间跨度里，这只 2 倍 ETF 的回报会"
+    },
+    {
+      "i": 86,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:16",
+      "en": "deviate from 2x the underlying. So for example, if you were to hold NVIDIA over a year, let's say for argument sake, you held it for 12 months, then the return of NVIDIA will be different to 2x the return of NVIDIA stock. And that is because the ETF introduces this",
+      "zh": "偏离标的的两倍。举个例子，如果你持有 NVIDIA 一年——比如说为了论证，你持了 12 个月——那么这只 ETF 的回报会和 NVIDIA 股票回报的两倍不同。这是因为 ETF 引入了这种"
+    },
+    {
+      "i": 87,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:38",
+      "en": "portfolio rebalancing on a daily basis, at least a compounding of returns in a positive or negative direction, depending on the underlying. But it's a path dependent return, not a linear return, which people think about when they just think about applying two times the return of an underlying.",
+      "zh": "每日的组合再平衡，从而沿正方向或负方向产生回报的复利，取决于标的走势。但这是一条路径依赖的回报，不是线性的回报——而人们在只想“把标的回报乘以二”时，往往是按线性去理解的。"
+    },
+    {
+      "i": 88,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:57",
+      "en": "Well, there have been a lot of takes and opinions and views with regard to kind of how the markets have been reacting, especially in this day and age, given the kind of technological innovation and not just the markets themselves, but also the instruments and assets that are part of the market.",
+      "zh": "关于市场一直以来——尤其是当下——如何反应，有很多看法和观点，考虑到技术创新，不仅市场本身如此，市场上作为组成部分的工具和资产也是如此。"
+    },
+    {
+      "i": 89,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:18",
+      "en": "Levered in inverse ETFs are part of that story. And I've spoken to a number of folks who are intimate with the markets about just kind of the effect that these products are having. There are some folks out there who believe that some of the more volatile parts of the market today",
+      "zh": "杠杆和反向 ETF 是这个故事的一部分。我和很多深谙市场的人聊过这些产品正在产生的影响。有些人认为，当下市场里波动更大的那部分"
+    },
+    {
+      "i": 90,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:37",
+      "en": "are directly related, maybe not the primary component, but directly related to the kind of emergence and prevalence now of derivatives-based exchange-traded products that somehow volatility in the market is being exacerbated, both to the upside and to the downside, because of the use of",
+      "zh": "直接相关——也许不是主因，但直接相关——与衍生品型交易所交易产品（ETP）的兴起和普及有关，认为某种程度上的市场波动正因使用"
+    },
+    {
+      "i": 91,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:57",
+      "en": "some of these derivatives-based instruments like Levered ETFs. Is that a fair characterization in your mind of just how much these Levered products either do or do not contribute to the markets overall stability and or volatility? I think in some cases that is or can be a fair question,",
+      "zh": "这类杠杆 ETF 这样的衍生品工具而被放大，无论涨跌都是如此。在你看来，这些杠杆产品到底在多大程度上——无论有助与否——影响市场整体稳定性或波动性，这样的说法公平吗？我觉得某些情况下，这是个合理的问题，"
+    },
+    {
+      "i": 92,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:22",
+      "en": "but to me it's very much case-by-case. I've always thought when you take a company like Nvidia, I mean it's just a massive company, depending on the day we're talking about, you know, Fortrillion market cap. You know, our NVDL at its peak was six and a half billion in assets",
+      "zh": "但对我来说这非常要一具体案例具体来看。我一直认为，就拿 NVIDIA 这样的公司来说，它是个庞然大物，取决于你说的是哪天，可能有三四万亿的市值。我们的 NVDL 在巅峰时也不过 65 亿美元的规模，"
+    },
+    {
+      "i": 93,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:41",
+      "en": "in terms of size. And even at the peak, massive trading volumes on a daily basis, that was a drop in the bucket compared to the valuation of Nvidia and the value of Nvidia. So yes, it trades a lot. Yes, it's a volatile instrument by providing two times the return, but",
+      "zh": "即便在巅峰期日成交量巨大，与 NVIDIA 的估值、NVIDIA 的价值相比，那也是沧海一粟。所以，是的，它成交很大；是的，作为提供两倍回报的工具它确实波动，"
+    },
+    {
+      "i": 94,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:03",
+      "en": "it's tiny compared to the size of Nvidia. I think, you know, there are certainly instances where maybe you get a smaller cap stock and maybe has some outsized trading volume at certain times and that can have an effect. But with a certainly a lot of the large cap stocks, it's difficult to see",
+      "zh": "但和 NVIDIA 的体量相比它微不足道。我觉得，当然会有一些情形，比如一只小盘股在某些时候成交量异常大，那可能会有影响。但对于很多大盘股而言，"
+    },
+    {
+      "i": 95,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:22",
+      "en": "just the Leveraged ETFs themselves having much of an impact. I think in aggregate, of course, my view is always that, you know, what we're providing is liquidity to the market. And, you know, what Leveraged ETFs do do and it's unquestionable is they have huge, huge trading volume.",
+      "zh": "很难说杠杆 ETF 本身能有多大影响。总体来看，我的看法始终是，我们为市场提供的是流动性。而杠杆 ETF 毋庸置疑地、也确确实实地拥有巨大的成交量。"
+    },
+    {
+      "i": 96,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:41",
+      "en": "And huge trading volume means that there's a lot of liquidity both coming in and out of the market. And I think even if you look at Anthropic, you know, that was one of the bull cases for the stock amongst certain of the retail communities and things online today was that today was the day",
+      "zh": "巨大的成交量意味着有大量流动性流入和流出市场。我想，即便看看 Anthropic 也是这样——今天在线上的某些散户群体里，这只股票的看多理由之一，就是今天是杠杆 ETF"
+    },
+    {
+      "i": 97,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:59",
+      "en": "that Leveraged ETFs, you know, from Granite and from other companies were launching and also was the official options on the company. So the argument was that you've got all of these other liquidity points starting in the market today and therefore that will augment the overall liquidity",
+      "zh": "——无论来自 Granite 还是其他公司——上线的日子，也是这家公司正式期权上线的日子。所以理由是：你今天就有了所有这些新的流动性节点进入市场，从而会增强整体流动性，"
+    },
+    {
+      "i": 98,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:18",
+      "en": "and therefore, you know, increase the appetite for the stock. And so I think, you know, liquidity's king and arguably what we've seen over the last few days is a breakdown liquidity which is kind of exacerbated the falls in the market until obviously today. And one final point, one question",
+      "zh": "进而提升对这只股票的兴趣。所以我觉得，流动性为王（liquidity is king），可以说过去几天我们看到的是流动性的崩塌，这放大了市场的下跌，直到今天。最后一个点、一个问题"
+    },
+    {
+      "i": 99,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:36",
+      "en": "before we let you go here. Today is also a big day because you guys are unveiling and have launched Leveraged and Inverse type products tied to Anthropic stock. Of course, the IPO of the day, the hour, the year, arguably, the biggest IPO in the history of mankind from a monetary standpoint.",
+      "zh": "在我们放你走之前。今天之所以也是个大日子，还因为你们正在推出与 Anthropic 股票挂钩的杠杆和反向产品。当然是当日、当刻、当年最大的 IPO，可以说从金额上是人类历史上最大的 IPO。"
+    },
+    {
+      "i": 100,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:56",
+      "en": "How much do you expect interest in a name like Anthropic to carry into raising AUM assets under management for your Leveraged and Inverse products tied to Anthropic? And how much does that play into your strategy for what possibly happens with open AI maybe down the line next year?",
+      "zh": "你预计像 Anthropic 这样一只名字的关注度，会在多大程度上转化为你旗下 Anthropic 挂钩杠杆和反向产品的 AUM 增长？这又在多大程度上影响你的战略——比如明年 OpenAI 可能发生的事？"
+    },
+    {
+      "i": 101,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:17",
+      "en": "Yes, funny. I mean, we thought this was this was the big one. I mean, SpaceX was massive. Of course, at that time, there was euphoria for not just SpaceX, but I think the market overall, I mean, when SpaceX came to market, it was around the peak in semiconductor stocks.",
+      "zh": "是，挺有意思。我是说，我们本以为这才是那个大事件。SpaceX 当时确实很火。当然那时不只是 SpaceX，整个市场都处于一种狂热中——SpaceX 上市时，正赶上半导体股票的高点附近。"
+    },
+    {
+      "i": 102,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:35",
+      "en": "Very different environment to the last few weeks, but we didn't think that Anthropic would be similar in terms of demand. And maybe unfortunately for Anthropic, we'll see it's early days, but really launched into a terrible, that sort of terrible mood music as far as the market's concerned.",
+      "zh": "这和过去几周的环境非常不同，我们也没想到 Anthropic 的需求会像那样。也许对 Anthropic 来说很不凑巧——我们还早、走着看吧——但它真的是发行在市场情绪非常糟糕、那种糟糕的氛围音乐当中。"
+    },
+    {
+      "i": 103,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:55",
+      "en": "And today, we're launching AIL, which is the 2X Anthropic long and ANS, the 2X Anthropic short. And I can tell you that although the day hasn't finished, you know, the volume is very muted, very underwhelming compared to what we expected. And certainly a lot lower than what we experienced",
+      "zh": "今天我们推出 AIL，即 2 倍做多 Anthropic，和 ANS，即 2 倍做空 Anthropic。我可以告诉你，虽然一天还没结束，但成交量非常平淡、远不如我们的预期，而且肯定比我们在 SpaceX、随后是 SK Hynix 上"
+    },
+    {
+      "i": 104,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:12",
+      "en": "with SpaceX and then SK Heinex after that. So I think today can maybe only assume that Jensen's stolen show here. And, you know, everybody's attention has been on and Nvidia. Everyone's attention has been on, you know, NVDL, at least as far as the leverage single stock space is concerned.",
+      "zh": "经历的要低得多。所以我想今天大概只能理解为 Jensen 抢走了这场秀。大家的注意力都在 NVIDIA 上，就杠杆单只股票领域而言，所有人的注意力至少在 NVDL 上。"
+    },
+    {
+      "i": 105,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:33",
+      "en": "But what a day and to take the shine off of the Anthropic launches is quite some achievement.",
+      "zh": "但真是奇妙的一天，能把 Anthropic 发行的风头都盖过去，这本身可算是一项成就。"
+    },
+    {
+      "i": 106,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:40",
+      "en": "It certainly is. It maybe speaks to just how much investors and traders these days really do pay that much more attention to news flow, given technology and media distribution than they have in years past. So it's something we'll have to keep it on for sure. Will, I want to thank you so",
+      "zh": "确实如此。这也许正说明，如今投资者和交易者对新闻流的关注程度，考虑到技术和媒体传播，真的比过去多年更高。所以这是我们肯定得持续关注的一件事。Will，非常感谢你"
+    },
+    {
+      "i": 107,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:55",
+      "en": "much for joining us here on the ETF Edge podcast. We appreciate it. That's Will Rhine, the CEO of Granite Shares. We appreciate it. We'll see you soon, sir. Pleasure. All right. Well, that does it for each EF Edge. The podcast. Thanks for listening and join us again next week. We're just head over to ETF Edge dot CMBC dot com.",
+      "zh": "来到 ETF Edge 播客。我们很感激。这就是 GraniteShares 的 CEO Will Rhine。谢谢，回头见，先生。是我的荣幸。好，本期 ETF Edge 播客就到这里。感谢收听，下周再会。我们这就去 etfedge.com。"
+    },
+    {
+      "i": 108,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "34:16",
+      "en": "How did I get here? I've spent 20 years building motorcycles.",
+      "zh": "我怎么会在这里？我花了 20 年打造摩托车。"
+    },
+    {
+      "i": 109,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "34:22",
+      "en": "I've been building something from a family to invest in where you're going. Get the growth potential of mid cap companies in one ETF with MDY from State Street. Before investing, consider the funds and investment objectives, risks, charges and expenses. Visit statestreet.com slash IM for a prospectus containing this.",
+      "zh": "我一直在打造一样东西，一个让家庭去投资未来方向的东西。用 State Street 的 MDY，一只 ETF 就把握中盘股的增长潜力。投资前，请考虑基金的投资目标、风险、收费和开支。访问 statestreet.com/IM 获取包含相关信息的招募说明书。"
+    }
+  ]
+}

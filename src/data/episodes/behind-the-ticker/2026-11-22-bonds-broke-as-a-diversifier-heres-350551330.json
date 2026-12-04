@@ -1,0 +1,807 @@
+{
+  "show": "behind-the-ticker",
+  "kind": "transcript",
+  "id": "350551330",
+  "slug": "2026-11-22-bonds-broke-as-a-diversifier-heres-350551330",
+  "date": "2026-11-22",
+  "title_en": "Bonds Broke as a Diversifier. Here's What Fills the Gap | Andrew Beer, DBi",
+  "title_zh": "债券作为分散化工具失灵了，什么来补位？| Andrew Beer（DBi）",
+  "subtitle_zh": "DBi 联合创始人 Andrew Beer 复盘 DBMF 突破 50 亿美元之路，解读管理期货为何是后 60/40 时代的补位者，以及新基金 DBAR 的行为金融逻辑。",
+  "summary_zh": "本集邀请 DBi 联合创始人 Andrew Beer，探讨债券在 60/40 组合中作为分散化工具的「失灵」与管理期货（managed futures）的崛起。Beer 回顾 DBMF 从 2022 年底约 10 亿美元增长到 2026 年 9 月突破 50 亿美元的历程，指出管理期货 ETF 领域从 2019 年仅 3 亿美元规模发展到如今 100 亿美元，DBi 约占 50% 份额。他解释 DBMF 用自上而下的方式复制顶级对冲基金的关键交易：只交易 10 个高流动性期货市场，以简单、高效、低费用的方式长期大幅跑赢大型对冲基金。谈及 9 月发行的新基金 DBAR，Beer 称其在 100% 管理期货敞口之上叠加 30% 的 S&P 敞口，收费 85 个基点，意在让不愿为分散化牺牲增长的投资者能在完整市场周期中拿得住。他还分享了 AI（Claude）正帮助投资者克服对复杂策略的抵触的观察：已有家族办公室用 Claude 生成专业分析报告后直接申购其欧洲基金。Beer 预计管理期货将成为模型组合中标准的 3% 到 5% 配置。",
+  "description": "Bonds Broke as a Diversifier. Here's What Fills the Gap | Andrew Beer, DBi",
+  "duration": "29:34",
+  "duration_seconds": 1774,
+  "episode_url": "https://www.iheart.com/podcast/269-behind-the-ticker-169761786/episode/bonds-broke-as-a-diversifier-heres-what-fills-the-gap-andrew-beer-dbi-350551330",
+  "audio_url": "https://www.buzzsprout.com/2162961/episodes/20133423-bonds-broke-as-a-diversifier-here-s-what-fills-the-gap-andrew-beer-dbi.mp3?source=iheart",
+  "speakers": {
+    "1": "Brad Roth（主持）",
+    "2": "Andrew Beer（嘉宾）"
+  },
+  "turn_count": 98,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "Welcome to Behind the Ticker, the podcast where we go beyond the symbol and into the strategy. I'm Brad Roth, founder and chief investment officer at Thor Funds, and in each episode I sit down with ETF managers, CIOs, and industry leaders to break down how these funds are",
+      "zh": "欢迎来到 Behind the Ticker，这是一档透过代码看策略的播客。我是 Brad Roth，Thor Financial 的创始人兼首席投资官。每一期节目，我都会和 ETF 管理人、CIO 以及行业领袖坐下来，拆解这些基金究竟是如何"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:23",
+      "en": "actually built, how they behave in real markets, and how advisors use them in real portfolios. Most people just see a ticker symbol, but we know much more goes on behind the ticker.",
+      "zh": "构建出来的、它们在真实市场中表现如何，以及投资顾问如何在真实组合中使用它们。大多数人只看到一个交易代码，但我们知道，代码背后有更多东西。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:40",
+      "en": "Hey, Andrew, welcome back to the show. Thank you, thrilled to be back. So before we get going, first of all, congratulations are in order. Since we last spoke, DBMF has crossed $5 billion in assets in September. You guys went from I think like a billion in late 2022 to five, you know, five billion",
+      "zh": "嘿，Andrew，欢迎回到节目。谢谢，很高兴再次来做客。正式开始之前，首先得恭喜你们。自从我们上次对谈之后，DBMF 在 9 月资产规模突破了 50 亿美元。你们从 2022 年底的大概 10 亿美元，做到了 50 亿，三年时间 50 亿"
+    },
+    {
+      "i": 3,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:59",
+      "en": "three years later. So what's it like kind of inside the walls as you experience, you know, that growth that is as we all know as ETF issuers is very, very difficult to come by? Sure. Well, look, I mean, we, we, you know, we're the space that we're in, by the way, you know,",
+      "zh": "美元。那么在你们公司内部，经历这样的增长是什么感受？我们都知道，作为 ETF 发行商，这种增长是非常非常难得的。好的。嗯，这么说吧，我们所在的这个领域，顺便说一下，"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:15",
+      "en": "when we, when we launched DBMF back in 2019, the space was only two managers users ETFs with 300 billion AUMs. It's a $10 billion space right now. I'm proud to say that we have about a 50% market share, but I'm also thrilled that the rest of the space is also grown. And we've had BlackRock and Vesco fidelity, you know, and other sort of",
+      "zh": "2019 年我们推出 DBMF 的时候，整个领域只有两家管理人发行 ETF，管理规模只有 3 亿美元。现在这是一个 100 亿美元的领域。我很自豪地说，我们占了大约 50% 的市场份额，但我也很高兴整个领域的其他部分也在增长。BlackRock、Fidelity 这些"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:37",
+      "en": "serious players come to the space. So, so part of it is, is it has just been a constant drumbeat of, listen, if you're starting with stocks and bonds and you like ETFs, you know, you need liquidity, you care about fees. This is about as straightforward as a diversifier as you can think",
+      "zh": "重量级玩家也进入了这个领域。所以一部分原因是，我们一直在反复敲打同一个鼓点：听着，如果你从股票加债券的组合出发，又喜欢 ETF，你需要流动性、在意费用，那么作为一种分散化工具，这大概是你能想到的最直白易懂的"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:54",
+      "en": "about putting into your portfolio. And so, so really, I mean, our pitch really has a change. What's happened, I think, is just that we, DBMF was built for a very, very specific target audience, which is the model allocator. And the model allocator, most of the people who invest with us",
+      "zh": "选择，可以放进你的组合。所以其实我们的推介词并没有变。我认为发生的事情只是——DBMF 从一开始就是为一个非常非常特定的目标群体打造的，那就是模型组合配置者（model allocator）。而这些模型配置者，投资我们产品的大多数人"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:11",
+      "en": "are looking at overall portfolio. And if, you know, we're not being a three or five percent allocation there portfolio, they want somebody to solve that three to five percent allocation for them. They don't want to have to worry about interviewing 10 different managers and figuring",
+      "zh": "看的是整体组合。如果我们只是他们组合里 3% 到 5% 的配置，他们希望有人替他们把这 3% 到 5% 的配置问题解决掉。他们不想操心去面试 10 家不同的管理人，"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:25",
+      "en": "out which is the best one this year and what's going to be the best one next year and how to put them together in a package. And so, you know, so I think, you know, the, the long term idea is we can help make portfolio model portfolio construction better. And, and, and again, let people",
+      "zh": "琢磨今年哪家最好、明年哪家会最好，以及怎么把它们打包组合起来。所以我认为，长期的理念是，我们能让模型组合的构建变得更好。再说一次，让人们"
+    },
+    {
+      "i": 9,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:42",
+      "en": "do brain damage trying to figure out the rest of their portfolio. We'll take care of this little corner for you. Well, and it was interesting. Like you said, I mean, there's like, there's a handful of you, you know, I'm on X, I'm on LinkedIn, I see it. But you, you already",
+      "zh": "把脑筋花在琢磨组合的其余部分上，我们来替他们打理好这一小块角落。嗯，这很有意思。就像你说的，这个领域就这么一小撮人，我在 X 上、在 LinkedIn 上都能看到。但你刚才已经"
+    },
+    {
+      "i": 10,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:55",
+      "en": "mentioned this in 2019, your entire managed futures category was 300 million, right? So like, you've got guys like you, I've seen, you know, Corey Hofstein, you've got, you know, Bob Elliott, you know, the, you guys have really, you know, kind of pioneered and pushed this, you know,",
+      "zh": "提到，2019 年的时候，整个管理期货（managed futures）类别只有 3 亿美元，对吧？所以现在有你，我还看到 Corey Hoffstein、Bob Elliott，你们这些人真的可以说是开创并推动了"
+    },
+    {
+      "i": 11,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:10",
+      "en": "space forward. Like, did it come down to, it's almost like Bitcoin in the early days for advisors. Is it just education? Is that what it came down to? A lot of it's education. So, so what's interesting about, so I'm probably the loudest person in the space in terms of just kind",
+      "zh": "这个领域的发展。这几乎有点像早期的 Bitcoin 之于投资顾问，靠的就是投资者教育吗？归结起来就是教育吗？很大程度上是教育。有意思的是——我可能是这个领域里嗓门最大的人，就是不停地"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:26",
+      "en": "of talking about the space. It's, it's education about it, but it's also been how asset allocation has been changing. You know, for the 2000s and 2010s, all you needed were stocks and bonds. You know, and I mean, I always tell this story about you get to the end of 2021. And everyone's",
+      "zh": "讲这个领域。这是关于它的教育，但同时也因为资产配置本身在发生变化。你知道，在 2000 年代和 2010 年代，你只需要股票和债券就够了。我总讲这个故事：到了 2021 年底，所有人都"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:44",
+      "en": "been talking about inflation all year. You're earning nothing on your bonds, right? It's all downside, no upside. And what do you do if you're a benchmark to 6040 is you sell stocks to buy bonds. And so, and I think what's happened is this decade, people spend a lot of time hoping",
+      "zh": "一整年都在谈论通胀。你的债券赚不到任何收益，对吧？只有下行风险，没有上行空间。而如果你的基准是 60/40 组合，你能做的就是卖股票买债券。所以我认为，这十年里人们花了大量时间指望"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:00",
+      "en": "that fixed income would come back and work in a way that it really hasn't. And so whatever, you know, so broadly, if 6040 has moved to 60 2020, people are now focused on how do I fill the other 20? You know, what can I help to help to offset some of the equity risk? So the education",
+      "zh": "固定收益能重新发挥作用，但它其实并没有。总而言之，如果 60/40 已经变成 60/20/20，人们现在关注的是怎么填满另外那 20%？有什么能帮忙对冲掉一部分股票风险？所以这种投资者教育"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:16",
+      "en": "really works. What's interesting to me about this space is that the standard educational playbook does not work in the broader wealth management space. It's very arcane, very technical. And it's really geared toward an institutional allocator who has nothing to do all day long, like a fund selector",
+      "zh": "真的奏效了。我觉得这个领域有意思的地方在于，标准的教育套路在更广泛的财富管理领域是行不通的。那些东西非常晦涩、非常技术化，其实是面向那种整天没事干的机构配置者的，比如基金筛选员，"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:37",
+      "en": "is nothing to do all day long, but interview a series of different funds in this space. And here, all of these things about how, you know, all modeling and complexity and all these other things. And just as an investor is an allocator, those arguments never really resonated",
+      "zh": "整天除了面试这个领域的一只只基金没别的事干。而在这里，所有关于建模、复杂性之类的说辞，对于一个既是投资者又是配置者的人来说，那些论点从来没有真正引起"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:52",
+      "en": "with us. We think it's much more simpler than that. And so the simple can be better, you know, a you can get access to a strategy in an ETF and beat hedge funds at a year over year. That message has really ended up resonating with model allocators, REAs, etc.",
+      "zh": "共鸣。我们觉得事情比那简单得多。简单反而可以更好：你可以用一只 ETF 获得某个策略的敞口，而且年复一年地跑赢对冲基金。这个信息最终真的在模型配置者、RIA（注册投资顾问）等群体中引起了共鸣。"
+    },
+    {
+      "i": 18,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:11",
+      "en": "Yeah. So for we talked probably, I mean, maybe two years ago at this point for new listeners, because we've grown, you know, I wish our ETFs has grown as much as yours, but we've grown our listeners pretty good over the last two years. Can you give us a refresher on DBMF? And like,",
+      "zh": "是的。我们上次对谈大概——对新老听众来说——可能是两年前了，因为我们的节目也成长了不少，真希望我们的 ETF 能像你们的一样增长，但过去两年我们的听众增长得相当不错。你能给我们复习一下 DBMF 吗？"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:27",
+      "en": "what is it doing? What is it replicating? You know, the pre fee returns of like big CTA edge funds. Like, what does that all actually mean to somebody? Sure. So it's fine. I was on a call earlier today with a a guy who runs a family office for a, you know, one of the pioneers of the hedge fund and private equity world. And the hilarious",
+      "zh": "它在做什么？它在复制什么？据说是复制大型 CTA 对冲基金的费前收益。这些对普通人来说到底意味着什么？好的。有意思的是，今天早些时候我刚和一个人开完电话会，他为一位对冲基金和私募股权领域的先驱管理家族办公室。"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:49",
+      "en": "thing is he hates to pay fees. He said he said he was great to run for, okay, where you get paid but I'm not doing it with my own money. And I come from that world. You know, the,",
+      "zh": "好笑的是，他特别讨厌付费用。他说，替别人管钱当然好，你收管理费，但换成自己的钱他就不这么干了。而我正是从那个世界出来的。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:06",
+      "en": "what we do is we try to identify a space that we thought dollar for dollar would be the most valuable or one of the most valuable incremental allocations for somebody building a model portfolio. So what do I mean by that? You build a model portfolio. Your world is based upon two assumptions.",
+      "zh": "我们做的，是试图找出一个我们认为每一美元都最有价值、或者说是对构建模型组合的人来说最有价值的增量配置之一的领域。这话什么意思？你构建一个模型组合，你的世界建立在两个假设之上。"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:26",
+      "en": "One is we diversify across asset classes, which means not only having Nvidia, but doing a lot, you know, building a more durable and robust portfolio for different market environments. And we move slowly. And the whole idea of strategic asset allocation at the institutional level,",
+      "zh": "第一，我们跨资产类别分散，也就是说不只持有 Nvidia，而是构建一个在各种市场环境下都更持久、更稳健的组合。第二，我们行动缓慢。战略资产配置（strategic asset allocation）这整套理念，无论是在机构层面"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:43",
+      "en": "the wealth management level was designed to counteract very, very well known human failings when it comes to this stuff. We all panic, want to panic and sell everything at the bottom. You know, look at last Thursday, a lot of people are getting out of equities wholesale last Thursday.",
+      "zh": "还是财富管理层面，本来就是为了对抗人性中那些众所周知的弱点。我们都会恐慌，想在底部把一切卖光。看看上周四就知道了，上周四很多人在不计成本地逃离股市。"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:02",
+      "en": "And we also, you know, we don't like to diversify because it means taking away some of the, you know, our fun candy basically. And so, so that is right most of the time, right? And 60, 40, doing that is an extreme example that that was right for a very long period of time.",
+      "zh": "而且我们也不喜欢分散化，因为那意味着要把我们的「趣味糖果」拿走一部分。这么做大部分时候是对的，对吧？60/40 组合就是一个极端的例子，它在很长一段时期里都是对的。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:19",
+      "en": "What is missing is the ability to be more tactical in a faster moving world. You know, there was whatever you thought about oil in December of last year changed in February. You know, whatever you thought about interest rates before 2022 basically has, you know,",
+      "zh": "缺的是在一个变化更快的世界里更加战术化的能力。比如你去年 12 月对石油的任何看法，到 2 月就变了；你在 2022 年之前对利率的任何看法，基本上也"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:38",
+      "en": "it's a completely different world. So the strategy that we focused on across the hedge fund world was a strategy that is tactical and uses quantitative models to figure out big shifts in the markets and try to get in front of them. Some people technically in this space call it trend",
+      "zh": "完全变了一个世界。所以我们在对冲基金世界里重点关注的策略，是一种战术性的策略，用量化模型去识别市场的重大转变，并试图抢在前面。这个领域里有些人在技术上称之为趋势"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:56",
+      "en": "following. That doesn't work for me. I want to be contrarian early and right. That's how I'm going to make money. In 2022, if I'm betting on inflation early on in the year and I hold that throughout the course of the year, I'm contrarian early and right. That's why our ETF was up 23%,",
+      "zh": "跟踪（trend following）。这个说法打动不了我。我要的是又早、又逆向、又正确，这才是我赚钱的方式。2022 年，如果我年初就押注通胀，并且全年一直持有，我就是又早、又逆向、又正确。这就是为什么我们的 ETF 涨了 23%、"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:16",
+      "en": "22%, 23%, and 22. So I'd love the idea of the strategy. The problem when you decide I like the idea and then I want to implement it, one problem is it's very unpredictable when you try to pick this manager versus that manager versus that manager. It's a little bit, I always say it's like,",
+      "zh": "22%、23%、22%。所以我很喜欢这个策略的理念。问题在于，当你决定「我喜欢这个理念，我要去实施它」的时候，一个问题是，你在这家管理人、那家管理人之间挑选时，结果非常不可预测。这有点像——我总是这么比喻——"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:35",
+      "en": "you know, imagine if you wanted to invest in emerging markets and then but somebody said just just pick your best stock. It could go really well. It could, most likely, it's going to go very, very badly at some point. The other thing is just the fees. The implementation of the space between",
+      "zh": "想象一下你想投资新兴市场，然后有人说，那就挑你最好的一只股票呗。结果可能非常好，但更大概率是，某个时点会变得非常非常糟。另一个问题就是费用。在这个领域里，"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:52",
+      "en": "those great macro trades, you often end up with these very, very real gold work like complicated ways of expressing it. What we do is we basically, instead of trying to build our own strategies from the bottom up, we said, let's go top down like an asset allocation and say, we love what",
+      "zh": "在那些精彩的宏观交易和你最终的落地方式之间，往往隔着非常非常繁复、像 Rube Goldberg 机器一样复杂的实现结构。我们做的事情是，与其自下而上构建自己的策略，我们不如说，像做资产配置一样自上而下：我们喜欢"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:11",
+      "en": "this space does broadly. There are a lot of smart people in this space. They're going to be doing work every day trying to figure out what the next best opportunity is. But let's study what they're doing and basically find the key trades, the big drivers of performance and then deliver that in",
+      "zh": "这个领域整体上做的事情。这个领域有很多聪明人，他们每天都在研究下一个最好的机会是什么。那我们就去研究他们在做什么，找出关键交易、业绩的主要驱动因素，然后以"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:33",
+      "en": "the most efficient, most client-friendly way that we can. That idea of simple, more efficient can actually outperform complex. The insane result of it is over doing this more than 10 and a half years. We've beaten every large hedge fund by a wide margin since we started over that",
+      "zh": "我们能做到的最高效、对客户最友好的方式交付。简单、更高效反而能跑赢复杂——这个理念带来的结果很疯狂：在我们做这件事的 10 年半里，从一开始算起，我们以巨大优势跑赢了每一家大型对冲基金，"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:52",
+      "en": "period of time and are delivering it in ETF. The appeal of what we do is the diversification benefits, but you can actually do better in a more client-friendly vehicle. That's part of the pitch that's resonated for us and our investors more so than I would say the broad look at how cool",
+      "zh": "而且是用 ETF 的形式交付。我们做的事情的吸引力在于分散化收益，但你实际上可以在一个对客户更友好的载体里做得更好。这也是我们的推介中真正打动我们和投资者的部分，相比之下，更泛泛地去讲这个策略有多酷、"
+    },
+    {
+      "i": 34,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:11",
+      "en": "and complicated this strategy pitch has been in the wealth management space. Well, I mean, any advisor or client for that matter, here's CTA, here's trend following, here's hedge fund, and they immediately think very complex. Basically, your portfolio comes down or DBMF comes down to",
+      "zh": "多复杂，在财富管理领域反而没什么用。嗯，我是说，任何顾问乃至客户，一听到 CTA、趋势跟踪、对冲基金，第一反应就是「非常复杂」。而基本上，你的组合、或者说 DBMF，归结起来就是"
+    },
+    {
+      "i": 35,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:29",
+      "en": "10 liquid futures contracts, right? You're investing in the S&P, emerging market equities, treasuries, why does that simplicity just make this a lot easier? You've proven, as you just said, you've been able to outperform without making it hard. I think it comes out of just common sense.",
+      "zh": "10 个流动性好的期货合约，对吧？你投资的是 S&P、新兴市场股票、国债。为什么这种简单性就让一切容易得多？就像你刚说的，你已经证明可以在不把产品做复杂的情况下跑赢。我觉得这纯粹是常识。"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:49",
+      "en": "This year, so RETF 3S, it was about 15% this year. It would have 14% last year. When you say, we only trade 10 big liquid markets because it is 10 big liquid markets that matter. When you wake up in a panic at 3 in the morning and try to figure out what's going on in the markets,",
+      "zh": "今年这只 ETF 大概涨了 15%，去年涨了 14%。你说「我们只交易 10 个大的流动性好的市场，因为真正重要的就是这 10 个市场」——当你凌晨 3 点惊恐地醒来，想搞清楚市场发生了什么的时候，"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:08",
+      "en": "you don't look at what wheat is doing. What are equities doing? What are bonds doing? Maybe you care about foreign exchange or you care about commodities. People are like, it's too simple. The day-to-day movement of the markets is not a zillion different things",
+      "zh": "你不会去看小麦在怎么走，而是看股票在怎么走、债券在怎么走，也许你会关心外汇或者大宗商品。有人会说，这也太简单了。但市场每天的波动并不是无数种不同的东西"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:30",
+      "en": "going in different directions. They're going up, down, or sideways. The reason it works from a performance perspective is because what, in a very complicated way, what these managers are doing is very successfully looking across the world. At the end of the day, what they're identifying",
+      "zh": "在往不同方向走，无非是涨、跌，或者横盘。从业绩角度看它之所以有效，是因为这些管理人虽然用非常复杂的方式在做的事，本质上就是非常成功地纵观全球市场。归根结底，他们识别出来的"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:51",
+      "en": "are big trends. If you look at our portfolio this year, they started to go along the energy complex in January. Energy is between nothing and then it started to move. Why? I think somebody knew something. Some energy supplier is being asked to move more ships than usual to some refueling",
+      "zh": "就是大趋势。看看我们今年的组合，1 月份他们开始布局整个能源板块。当时能源毫无动静，然后就启动了。为什么？我觉得是有人知道了什么。比如某个能源供应商被要求调派比平时更多的船去某个"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:15",
+      "en": "station somewhere. Somebody is seeing something additional demand or contracts coming in. There's some hoarding. Somebody knew something and they were acting on it. These hedge funds end up picking up that signal. What do we see? We buy crude oil in the 60s, following what they're doing.",
+      "zh": "加油点。有人看到了额外的需求、新签合同，有人在囤货。有人知道了什么，并且在据此行动。这些对冲基金最终捕捉到了那个信号。我们看到什么？我们就跟着他们的动作，在 60 多美元的价位买入原油。"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:38",
+      "en": "With inflation coming back and what was happening in the bond markets, there were signs of that.",
+      "zh": "通胀回归以及债券市场正在发生的变化，同样早有迹象。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:44",
+      "en": "Before we had this many bond market tantrum, they end up in the way you would express that. It's a little complicated. You end up expressing it by shorting bonds, by shorting futures on bonds, because when interest rates go up, the price goes down. That's how you make money.",
+      "zh": "在债市出现这轮「发脾气」之前，他们最终就会用某种方式表达出来。这种表达有点复杂：你要通过做空债券、做空债券期货来表达，因为利率上升时价格下跌，这就是你赚钱的方式。"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:56",
+      "en": "But they see it early. They're early contrary and in right. We then copy what they're doing in an efficient way. We're then early contrary and right and you make money on it. I think it's nice symbiosis of big, important trades are what you want to be invested in. Then we found a way to",
+      "zh": "但他们看得早，他们又早、又逆向、又正确。然后我们以高效的方式复制他们的操作，于是我们也变得又早、又逆向、又正确，你就靠这个赚钱。我觉得这是一种很好的共生关系：那些重大、关键的交易正是你想持有的，而我们找到了"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:18",
+      "en": "do that very, very efficiently and that efficiency ends up mattering a lot just in terms of the implementation and it matters in an ETF. That's why it's so easy to trade as always. It's so easy to trade our ETF relative to more complicated strategies. Let's get into the new fund. You guys",
+      "zh": "非常非常高效地做到这一点的方法，这种效率在实施层面非常重要，在 ETF 里也很重要。这就是为什么我们的 ETF 交易起来总是那么容易，相对那些更复杂的策略而言非常容易交易。我们来聊聊新基金吧。你们"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:35",
+      "en": "launched a second fund, D-Bar, D-B-A-R, which is your absolute return ETF. You guys launched this in September. It keeps 100% exposure to the managed future strategy and then layers a 30% exposure to US equities. What's the idea behind that? Can you give me everything you know or can explain",
+      "zh": "推出了第二只基金 DBAR，也就是你们的绝对收益 ETF，9 月发行的。它保持 100% 的管理期货策略敞口，然后再叠加 30% 的美股敞口。这背后的思路是什么？能把你知道的、能讲的都讲讲吗？"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:54",
+      "en": "about D-Bar? Sure. D-B-M-F, since it was launched on May 7, 2019, has delivered far more alpha than any other ETF out there and then almost every other mutual fund out there. The only ones that where you kind of put in the same category are some other managed future trend flying products",
+      "zh": "关于 DBAR？好的。DBMF 自 2019 年 5 月 7 日成立以来，创造的 alpha 远超市面上任何其他 ETF，也几乎超过所有共同基金。唯一能归入同一类的，是其他一些管理期货、趋势跟踪产品，"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:17",
+      "en": "and AQR has a number of alpha generation machines, but they're also like 400 basis points and mutual funds. The diversification benefits of D-B-M-F is not controversial. What is more challenging, as somebody says, I want that on my portfolio because it will make my clients portfolios better",
+      "zh": "还有 AQR 的一批「alpha 生成机器」，但那些也是收费高达 400 个基点的共同基金。DBMF 的分散化收益是没有争议的。更有挑战的地方在于，当有人说「我想把它放进我的组合，因为它会让我客户的组合随时间变得更好、"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:37",
+      "en": "and more robust over time. But how do I explain to my clients if the S&P goes up 100% over the next three years that this allocation, which is maybe up 30 over that period of time, so no one should be complaining if you're up 10-10-10 over three years at a strategy like this, but they're still",
+      "zh": "更稳健」的时候，如果 S&P 未来三年涨了 100%，而这笔配置同期可能只涨了 30%，我要怎么向客户解释？对这样的策略，三年每年涨 10% 按理没人该抱怨，但人们还是会"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:57",
+      "en": "saying 30 is less than 100. So there is about $12 billion of capital out there in mutual funds that was basically designed to, we're going to help you with that modest line item issue by putting in some equity exposure. Those other funds out there generally do about 50% equity",
+      "zh": "说 30 小于 100。所以市面上共同基金里大约有 120 亿美元的资金，这类产品的设计初衷基本就是：我们通过加入一些股票敞口，来帮你解决那个「不起眼的配置项」的问题。那些基金通常配置约 50% 的股票"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:18",
+      "en": "exposure. They're all priced well above 100 basis points, up to 200 basis points. They are tax inefficient. If there's $12 billion of eager capital for expensive tax inefficient products with what I would consider to be a often a mediocre managed-shooters engine,",
+      "zh": "敞口，定价全都远高于 100 个基点，最高到 200 个基点，而且税务效率低。如果有 120 亿美元的迫切资金，愿意去买这些昂贵、税务低效、而且在我看来往往搭载着平庸的管理期货引擎的产品，"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:39",
+      "en": "what if I do an ETF at 85 basis points with a 30% S&P allocation? Now a 30% S&P allocation means it's just as though you had your five basis point S&P ETF and you rolled it into this, so that instead of being up 30% over three years, I'm up 60 over that period of time.",
+      "zh": "那我做一只收费 85 个基点、配 30% S&P 的 ETF 怎么样？30% 的 S&P 配置意味着，就好像你把你那只 5 个基点的 S&P ETF 并进了这只产品，于是三年下来就不是涨 30%，而是涨 60%。"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:00",
+      "en": "So this is something I started looking about three years ago. We finally launched it because we've been so busy on DBMF, but there are, we know that there is a pool of investors out there who would love to have the diversification benefits, but just are concerned about the quarterly",
+      "zh": "这是我大约三年前就开始研究的东西。因为 DBMF 太忙，我们直到现在才发行。但我们知道，外面有一批投资者非常想要分散化收益，只是担心季度"
+    },
+    {
+      "i": 53,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:15",
+      "en": "client meetings talking about where this is relative to activities. So you've kind of described DBAR as a way to make it easier for clients to stay invested. Is this more of a behavioral finance type play in having them hold an alternative, especially in a year where you've already explained this, but clients and your type of strategy",
+      "zh": "客户会议上，这笔投资相对股票的表现怎么说。所以你算是把 DBAR 描述成一种让客户更容易拿得住的工具。这更像是一种行为金融学（behavioral finance）式的打法，让他们持有一个另类资产？特别是——你已经解释过了——对这类策略，客户"
+    },
+    {
+      "i": 54,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:37",
+      "en": "will complain when you're lagging, but in 2022 DBMF was up 23%, sure they say thank you, but when you get a runner, you're going to lag, it can be generally how it works with managed futures for some time. So is this like a behavioral finance play to allow them to stay",
+      "zh": "在你落后的时候会抱怨。当然 2022 年 DBMF 涨了 23%，他们会说谢谢，但当市场出现大涨行情时你就会落后，这在一段时间里基本上就是管理期货的运作规律。那么这是不是一种行为金融学打法，让他们能"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:55",
+      "en": "invested in your products through more of a market cycle rather than just piling into them when they think that they need them? Well, the question that I would ask them is to say, so DBMF was up, let's say 23% in 2022, right? Would you, how much",
+      "zh": "在更完整的市场周期里持有你们的产品，而不是等到觉得需要的时候才蜂拥而入？嗯，我会反问他们：假设 DBMF 在 2022 年涨了 23%，对吧，如果我们只涨了 15%，你会"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:15",
+      "en": "unhappier would have been if we were up 15? But I, most people that I know, as long as you're in the green, we call DBMF a beacon of green and a sea of red, because everything else was down, right? Your big tips play, gold didn't do anything, your big tips play was down 12%.",
+      "zh": "多不爽？据我所知的大多数人，只要是正收益就行。我们称 DBMF 为「一片红海中的绿色灯塔」，因为其他一切都在跌，对吧？你重仓的黄金毫无表现，你那个大的 TIPS 押注跌了 12%。"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:33",
+      "en": "2022 was very, very rough. It wasn't terrible from an equity bar market perspective. It was terrible from a portfolio construction perspective. So, but then in 23, when equities come soaring back and DBMF is down, would you have rather been flat to up?",
+      "zh": "2022 年非常非常艰难。从股票熊市的视角看还不算可怕，但从组合构建的视角看是可怕的。但到了 2023 年，股市强势反弹而 DBMF 下跌的时候，你是不是宁愿当时是不涨不跌？"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:53",
+      "en": "The next year when equity is taken off, would you rather be up? So a lot of hedge fund strategies essentially have these different drivers of returns in them. So yes, it's a behavioral thing. It's a very pragmatic, realistic thing that sometimes you have to package things in a way",
+      "zh": "第二年股市起飞的时候，你是不是宁愿自己是上涨的？很多对冲基金策略本质上就包含这些不同的收益驱动。所以没错，这是一个行为层面的问题，也是非常务实、现实的考量：有时候你必须用一种"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:11",
+      "en": "that helps the client to hold it over a long period of time. When you look at the long term return, so DBMF, since inception, has done a little bit under 10% for ANO, which is over 7 plus years. I mean, that's a very, very, very, very high return profile. And I think the way we do it,",
+      "zh": "帮助客户长期持有的方式去打包产品。看长期收益：DBMF 自成立以来年化略低于 10%，这是超过 7 年多的时间，这是非常非常非常高的收益特征。而且我认为以我们的做法，"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:28",
+      "en": "you can get to cash plus six over a market cycle. Again, you're getting close to equity market returns. Equity risk premium would be 8% over time or something. When you put in a 30% kicker on that, you are actually looking like equity returns over time when you run the numbers",
+      "zh": "一个市场周期下来能做到现金加 6%。这已经很接近股票市场的回报了——股票风险溢价（equity risk premium）长期大概是 8% 左右。在此之上再叠加 30% 的股票增强，你把数字算下来，长期看其实就是股票级的回报，"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:51",
+      "en": "with meaningless volatility. But importantly, when the manager's side kicks in as a year like 2022, or if you're doing an 08, it would have been a year like 08, or even back to the .com prices. So it's among the most interesting combinations of strategies that I've seen. And again,",
+      "zh": "而且波动性更低。更重要的是，当管理期货那一端在像 2022 年那样的年份发挥作用时——如果是 2008 年，那年也会一样，甚至回溯到互联网泡沫时期也是如此。所以这是我见过的最有意思的策略组合之一。再说一次，"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:13",
+      "en": "we just want to take, it's not, I mean, other people have thought of this and do it in different ways, but we wanted to find a way to package it like DBMF and what we thought was the most sensible way for an advisor, an allocator, etc. Yeah. So if, when advisors listening to this and they're",
+      "zh": "我们只是想——这不是说别人没想到过，也有人用不同的方式在做——但我们想找到一种像 DBMF 那样的打包方式，一种我们认为对投资顾问、配置者等最合理的方式。好的。那么，如果正在听节目的投资顾问们"
+    },
+    {
+      "i": 63,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:30",
+      "en": "trying to pick and choose, you know, and you were sitting with them and you have DBMF in front of them and DBR in front of them, you know, are they built for different clients? Are they built for different model portfolios? Or is it just, you know, investor appetite and risk tolerance?",
+      "zh": "在做取舍，而你坐在他们面前，把 DBMF 和 DBAR 都摆在他们眼前——这两只是为不同的客户设计的吗？是为不同的模型组合设计的吗？还是说只是取决于投资者的偏好和风险承受能力？"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:47",
+      "en": "So the typical buyer of DBMF has an existing diversifying bucket,",
+      "zh": "DBMF 的典型买家已经有一个现成的分散化「桶」，"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:53",
+      "en": "and they are looking for things to fill the diversifying buckets that don't have basically done a equity exposure. You know, so they'll do 5% DBMF, 5% gold, 5% something something, 5% something something exciting again, they're done basically without 20% bucket. DBR DBR is basically more for",
+      "zh": "他们在找能填满这个分散化桶的东西，基本上是不带纯股票敞口的。比如他们会配 5% 的 DBMF、5% 的黄金、5% 的其他什么、再来 5% 的刺激点的东西，这样 20% 的桶基本就填满了。而 DBAR 更多是面向"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:12",
+      "en": "the person who's starting with stocks and bonds. They may have, they have been benefiting from equities going up over time. Their client face is not conditioned at this point to have, let's say, a 30% bucket. They don't want to give up on that line at a basis. They don't want to give up",
+      "zh": "那些从股票加债券出发的人。他们一直在享受股市长期上涨的红利，他们的客户目前还不习惯有一个比如 30% 的分散化桶。他们不想放弃那条基准线，不想用"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:28",
+      "en": "growth for diversification. And so, so I think the, I think the advisor using it will be the ones who don't think about it in the context of who's, who punches above their weight in that 20% standalone allocation. But, but can I have you next to my equities, next to my bonds as really just a,",
+      "zh": "增长换分散。所以我认为会用它的是这样一些顾问：他们不去想「谁在那 20% 的独立配置桶里更能超水平发挥」，而是想「能不能让它挨着我的股票、挨着我的债券，就作为一个"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:53",
+      "en": "a, a, a 5% allocation, which is going to get compared to everything else. And because it's looking at the broader portfolio, I've got to keep up with equities over time. And, and, and I think this is a strategy that can keep up with equities over time, but with a very, very different",
+      "zh": "5% 的配置，会被拿来和其他所有东西比较」。因为它着眼的是更大的组合，它就必须长期跟得上股票。而我认为这是一个长期能跟得上股票的策略，但它的收益特征非常非常不同，"
+    },
+    {
+      "i": 69,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:08",
+      "en": "return profile, that's very different for most hedge funds, right? And diversifiers. Interesting. So, stocks and bonds, you know, since inflation has kind of come back, have been more correlated. So, you know, is that going to continue to kind of push, you know, your case for",
+      "zh": "和大多数对冲基金以及分散化工具都不一样。有意思。通胀回归以来，股票和债券的相关性变高了。那么这是否会继续强化你关于"
+    },
+    {
+      "i": 70,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:27",
+      "en": "a standard position of like three to five percent in every model portfolio should have this leave for managed futures. Like, I was looking at it chart yesterday. I think I saw it were, it's like 63% correlation or 64% correlation, you know, today is this only making the case for you",
+      "zh": "「每个模型组合都应该有一个 3% 到 5% 的管理期货标准仓位」的论点？我昨天看了一张图，记得是 63% 或 64% 的相关性。如今这是不是反而让你"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:45",
+      "en": "easier to sell, you know, managed futures in an overall diversified portfolio. So, so I think bonds broke as a diversifier, right? And so, so what drove 6040 portfolios was a very unique combination of market circumstances. I wrote a set of slides that's on our website. It's called",
+      "zh": "在整体分散化组合中推销管理期货变得更容易了？所以我认为，债券作为分散化工具已经失灵了。驱动 60/40 组合的，是一组非常独特的市场环境组合。我在我们网站上放了一组幻灯片，叫"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:11",
+      "en": "the great 6040 head fake, right? And, and, but part of it was that your bonds in 2000s, 2010s was going through a 20 year bubble, really. Interesting. It's went from reasonable interest, you know, whatever. Then after that, it just went down and down and down and down and down at $1.8 trillion",
+      "zh": "《60/40 的大假动作》（The Great 60/40 Head Fake）。其中一部分原因是，2000 年代和 2010 年代的债券其实经历了一场 20 年的泡沫。有意思的是，它从还算合理的利率水平开始，之后就一路下行、下行、再下行，一直到 1.8 万亿美元"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:27",
+      "en": "of negative yielding debt. That was a one way road, right? But it meant that for 20 years using the Bloomberg Ag data, you were earning 300 basis points more than cash, you'd a max draw down to 4%. You had negative correlation equities. This was the superman of diversifiers for 20",
+      "zh": "的负收益率债务。那是一条单行道，对吧？但这意味着，用 Bloomberg Agg（彭博综合债券指数）的数据看，20 年里你比现金多赚 300 个基点，最大回撤只有 4%，还和股票负相关。20 年间它就是分散化工具里的超人，"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:46",
+      "en": "years, right? But it came to an end. And this decade, you're talking about a 55% correlation of equities returns less than cash and a max run out of 16%. Right? So, so people are trying to figure out what to do with that because once you build, once you put buckets into asset allocation",
+      "zh": "对吧？但它结束了。而这十年，你说的是与股票 55% 的相关性、回报还不如现金、最大回撤 16%。所以人们在想办法应对，因为一旦你把各种「桶」搭进资产配置"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:12",
+      "en": "models, it's very, very hard for people to get rid of them. And so, the fascinating thing for us is that we see more and more and more people going to AI to help them on the portfolio construction side. Because one of the the resistance that we feel from allocators or advisors looking at what we do",
+      "zh": "模型里，人们就很难再把它们拿掉。所以对我们来说很有意思的一点是，我们看到越来越多的人开始借助 AI 来做组合构建。因为我们从研究我们产品的配置者或顾问那里感受到的一种阻力，"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:32",
+      "en": "is it sounds complicated, right? And if it sounds complicated, you feel like you're going to miss something and how am I going to explain it to my client? We're getting more and more incomings from Claude where an Asian investor, family office, put money into one of our funds in Europe",
+      "zh": "就是它听起来很复杂，对吧？听起来复杂，你就会觉得会漏掉什么，而且我要怎么向客户解释？我们从 Claude 那边收到的问询越来越多，比如有一个亚洲的家族办公室投资者把钱投进了我们在欧洲的一只基金，"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:49",
+      "en": "and they popped up after they put the money in to have a call. And I got on the call with them. And I wasn't selling them on what we do when our strategy. They were showing me what they had done with Claude. It's in a 15 page deck that was as professional as you get from BlackRock and Aladdin.",
+      "zh": "钱投进去之后他们又冒出来要求开个电话会。我上了这个电话会，我不是在向他们推销我们的策略，而是他们在向我展示他们用 Claude 做的东西：一份 15 页的演示文稿，专业程度不亚于你从 BlackRock 的 Aladdin 拿到的东西。"
+    },
+    {
+      "i": 78,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:10",
+      "en": "Looking at it, because Claude, they basically said, how do we make our portfolio better? Claude found managed few troops because it's the worst case in benefits. It found us. It did a comparative analysis for them. Then it looked at this in the context of everything else that they're",
+      "zh": "事情经过是，他们基本上就是问 Claude：我们怎么让组合变得更好？Claude 找到了管理期货，因为它能带来最好的分散化收益；它找到了我们，替他们做了对比分析，然后把这放到他们组合中所有其他投资的"
+    },
+    {
+      "i": 79,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:25",
+      "en": "doing in their portfolio. Every day, their portfolio down versus how this did relative to it. I mean, you cannot believe the granularity of the analysis. And so, we know it's rational to have this in the portfolio. And what Claude and AI is doing is actually helping people to overcome what otherwise",
+      "zh": "背景里去考察：每一天，他们组合下跌的时候，这个策略相对表现如何。那个分析的颗粒度你简直不敢相信。所以，我们知道把它放进组合是理性的，而 Claude 和 AI 正在做的，实际上是帮助人们克服原本"
+    },
+    {
+      "i": 80,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:45",
+      "en": "might be resistance to it because they don't have the time to look at 50 different managers in the space or 30 managers in space. They don't have the time. They don't. And so I think we're just moving toward a point where this becomes just a standard three or five percent allocation, whether it's",
+      "zh": "可能存在的抵触情绪，因为他们没有时间去看这个领域里 50 家或 30 家不同的管理人，他们真的没有时间。所以我认为，我们正走向这样一个节点：这会变成一个标准的 3% 或 5% 的配置，无论是"
+    },
+    {
+      "i": 81,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:01",
+      "en": "us or whether they use other people. And I think that we're going to get away with the idea that this is a hedge fund strategy that we're somehow letting you through the velvet rope to invest in the strategy. It's always been liquid. Like, why on earth would you pay somebody an incentive fee",
+      "zh": "用我们的产品还是别人的。而且我认为，「这是一种对冲基金策略，我们算是拉你越过天鹅绒绳才能投进去」这种观念将会消失。它从来都是流动的。想想看，为一个模型驱动的策略付激励费、"
+    },
+    {
+      "i": 82,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:20",
+      "en": "for a model driven strategy and tie up your money and take K ones for it? That's just foolish.",
+      "zh": "把钱锁起来、还要收 K-1 税表，这到底图什么？那纯属愚蠢。"
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:27",
+      "en": "But there is a whole business and a whole industry around doing it. And given a hammer, people will keep hammering that until somebody takes away the hammer. And so I think most of the people that we're talking to, I would characterize as new entrance to the space or people who are",
+      "zh": "但围绕这种做法有一整套生意、一整个行业。而只要手里有锤子，人们就会一直敲下去，直到有人把锤子拿走。所以我认为，和我们交流的大多数人，我会归类为这个领域的新进入者，或者是"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:42",
+      "en": "familiar with the space, but are trying to find a more rational way of investing in it. So Andrew, anything we can expect new from DBI or are you going to run a small two ETF shop and just focus here? So our business, we do the European business, which has been growing a lot. So we're spending more time actually. So I don't,",
+      "zh": "熟悉这个领域、但在寻找更理性的投资方式的人。那么 Andrew，DBi 还会有什么新东西值得期待吗？还是说你们就做一家小小的两只 ETF 的公司，专注在这里？我们的业务方面，我们在做欧洲业务，增长很快，所以我们实际上在花更多时间在欧洲上。所以，"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:04",
+      "en": "you know, I don't believe there are a lot of great products out there. And I think one of the great tragedies of this liquid alternative space is that people, it's often set up to launch new products with Ben Johnson of Morningstar calls the spaghetti cannon. You know, you've got this big expensive",
+      "zh": "我不认为市面上有很多伟大的产品。我觉得这个流动性另类（liquid alternatives）领域的一大悲剧是，人们往往按照 Morningstar 的 Ben Johnson 所说的「意面炮」（spaghetti cannon）模式来发新产品：你养着一支庞大昂贵的"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:23",
+      "en": "distribution team and you never know what products you're going to have. So shoot as many things at the wall and lo and behold, at least you'll have something to sell. That's lousy from an incline perspective because the person who's selling you the product, they are motivated to get you",
+      "zh": "销售团队，而你根本不知道会有什么产品，所以就往墙上猛甩意面，看什么能粘住——瞧，至少你有东西可卖了。从激励机制的角度看这很糟糕，因为向你推销产品的人，他们的动机是让你"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:39",
+      "en": "to buy it today. And if it doesn't work out for three years, nothing happens to them.",
+      "zh": "今天就买。如果三年后产品表现不佳，他们也不会有任何损失。"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:44",
+      "en": "There's no, there's no penalty function for that. In the hedge fund industry, it's a little bit different. People often develop new products because they think it's a great opportunity to do it. So we are less focused on more products. As you can see, even with D bar, which is our first",
+      "zh": "没有相应的惩罚机制。在对冲基金行业，情况有点不一样，人们开发新产品往往是因为觉得那是个很好的机会。所以我们不太追求更多产品。你也看到了，即便是 DBAR——我们在美国的"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:01",
+      "en": "new product in the US, it's less about coming up with a new strategy or new product or new kind of replication than it is about just trying to listen to clients and try to make the delivery points better. So I'm doing more on the institutional side now with larger institutions who've historically",
+      "zh": "第一只新产品——重点也不在于想出一个新策略、新产品或新的复制方式，而更多是倾听客户，把交付环节做得更好。所以我现在在机构端做更多工作，面向那些历史上"
+    },
+    {
+      "i": 90,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:18",
+      "en": "not been buyers of something like this because they love the complexity. They've got a hedge fund bucket. They're going to fill a hedge fund bucket. But what we're seeing is more interesting than that. So my energy is really less about, is more about growing the manager's spine, making sure I have",
+      "zh": "从不买这类产品的大型机构——因为他们喜欢复杂性，他们有一个对冲基金桶，就要去填满那个对冲基金桶。但我们看到的情况比那更有意思。所以我的精力其实不在于发更多产品，而在于把这块业务的骨架撑大，"
+    },
+    {
+      "i": 91,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:32",
+      "en": "enough time to educate as many people as possible. And then also to find a way to take this asset class that historically has been very technical in nature and described in very great technical terms and bring it back to what really matters to those. Why does it make sense? You know, why should my",
+      "zh": "确保自己有足够的时间去教育尽可能多的人；同时也是想办法把这个历史上非常技术化、总是用极其专业的术语来描述的资产类别，拉回到对人们真正重要的问题上：它为什么合理？你想想，为什么我的"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:50",
+      "en": "clients sitting across me a kitchen table look at this $250,000 allocation from their personal portfolio and look at me and say, thank you. That makes a lot of sense. I'm really glad you put that in my portfolio. And that is not impressing them with statistical nuance. Yeah. Well, Andrew, I always appreciate our",
+      "zh": "客户坐在自家餐桌对面，看着他们个人组合里这笔 25 万美元的配置，然后看着我说「谢谢你，这非常有道理，我真高兴你把它放进了我的组合」？靠的不是用统计学的细枝末节去打动他们。是的。Andrew，我总是很珍惜我们"
+    },
+    {
+      "i": 93,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:06",
+      "en": "time together. Before I can let you go, where can people learn more about DBI and both your funds here in the US? Yeah. So the easiest place to go is there is www.dbmf.com, dbmf is the ticker. So there's a microsite that our partners host for it that has all the key information.",
+      "zh": "在一起的时光。放你走之前，大家去哪里可以更多了解 DBi 和你们在美国的这两只基金？最简单的入口是 www.dbmf.com——dbmf 就是那个交易代码。我们的合作伙伴托管了一个微型网站，上面有所有关键信息。"
+    },
+    {
+      "i": 94,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:27",
+      "en": "With respect to our firm, it's dbi.co. People like to joke that we replicated a real",
+      "zh": "至于我们公司本身，网址是 dbi.co。人们喜欢开玩笑说，我们连一个真实的"
+    },
+    {
+      "i": 95,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:33",
+      "en": "a real email address with only five letters. So no M, we didn't need the M. That has some of the research and a collection of things that we posted recently. That's a, you know, it kind of tells you philosophically where we are. And please reach out to me on LinkedIn.",
+      "zh": "邮箱地址都只用五个字母就复制出来了——没有 M，我们不需要那个 M。上面有我们的一些研究，还有最近发布内容的合集，大体上能让你了解我们在理念上站在什么位置。也欢迎在 LinkedIn 上联系我。"
+    },
+    {
+      "i": 96,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:49",
+      "en": "You know, I do a lot of commentary since I've tossed hand grenades around the industry and see what happens. But I'm not on X anymore. I decided that my long-term mental health was better off without it. But I am on LinkedIn. And if anybody has any questions that you can always reach out to me",
+      "zh": "我会做很多评论，毕竟我喜欢往行业里扔手榴弹，看看会发生什么。但我已经不用 X 了，我觉得为了长期的心理健康，不用它更好。不过我在 LinkedIn 上。有任何问题都可以随时找我，"
+    },
+    {
+      "i": 97,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:08",
+      "en": "directly, I'll return anybody's phone call or email incoming. And so I do like just talking about this and understanding how people are thinking. Well again, Andrew. Thanks again.",
+      "zh": "任何人打来的电话或发来的邮件我都会回复。我确实喜欢聊这个话题，了解大家是怎么想的。再次感谢你，Andrew，谢谢。"
+    }
+  ]
+}

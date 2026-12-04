@@ -1,0 +1,1241 @@
+{
+  "show": "swimming-with-allocators",
+  "kind": "transcript",
+  "id": "351290381",
+  "slug": "2026-12-02-the-lp-playbook-for-finding-winners-351290381",
+  "date": "2026-12-02",
+  "title_en": "The LP Playbook for Finding Winners",
+  "title_zh": "挖掘赢家的 LP 打法",
+  "subtitle_zh": "从 GP 到配置者，Courtney Russell McCray 谈如何在一片雷同之海中提前识别早期管理人的嫩芽",
+  "summary_zh": "本集 Swimming with Allocators 由主持人 Alexa Binns 对话 ReCast Capital 联合创始人兼董事总经理 Courtney Russell McCray。她经 Kaufman Fellowship 从 GE Capital 债权投资转型为风投 GP，后在 WeatherGauge 做了十年基金中的基金投资人，如今专注投资处于 1 到 3 号基金阶段的早期管理人。她的核心观点是：回报好坏往往取决于 GP 的背景与其所做之事是否匹配，而非品牌或策略类型；她主张警惕策略漂移（strategy drift），对某只基金要么 100% 投入、要么不投，并讲述在雷同之海中提前识别 Floodgate、Felicis、Founder Collective 等赢家、看到“嫩芽”再出手的经历。中段插入 Sidley 税务专家 Edan Netzer 关于科技退出征税、常设机构、成本加成与预约定价安排（APA）的赞助对谈。最后她介绍 Recast 的基金中的基金与面向 GP 的项目两大业务，以及被拒多与其本人无关、当下看好优秀操盘手与前创业者转型的洞察。",
+  "description": "The LP Playbook for Finding Winners",
+  "duration": "47:05",
+  "duration_seconds": 2825,
+  "episode_url": "https://www.iheart.com/podcast/269-swimming-with-allocators-126968343/episode/the-lp-playbook-for-finding-winners-351290381",
+  "audio_url": "https://traffic.megaphone.fm/TGL8306571369.mp3?source=iheart",
+  "speakers": {
+    "1": "Alexa Binns（主持）",
+    "2": "Courtney Russell McCray（嘉宾）",
+    "3": "片花/广告（旁白）",
+    "4": "Edan Netzer（嘉宾）"
+  },
+  "turn_count": 152,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:00",
+      "en": "This episode is brought to you by Indeed. You're ready to level up your business, but the pressure to find the right person to make that happen is intense. Indeed sponsor jobs can help carry the load. It boosts your job post to help it reach quality talent fast. Cut through the chaos with Indeed sponsor jobs.",
+      "zh": "本集由 Indeed 赞助播出。你已经准备好让业务更上一层楼，但招到合适人选的压力不小。Indeed 的推广职位（sponsor jobs）能帮你分担这份压力——它会提升你的职位帖曝光，让优质人才更快看到。用 Indeed 推广职位，拨开招聘的纷乱。"
+    },
+    {
+      "i": 1,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:18",
+      "en": "Get a $75 sponsor job credit at Indeed.com slash podcast, terms and conditions apply. Hirey now, then this is a job for Indeed sponsor jobs.",
+      "zh": "前往 Indeed.com/podcast 领取 75 美元的推广职位额度，条款适用。现在就招聘吧——这正是 Indeed 推广职位的用武之地。"
+    },
+    {
+      "i": 2,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:31",
+      "en": "More holiday magic, more gifts checked off your list. During lows, December deal drops get up to 25% off select holiday decor. Plus shop select to walk craftsmen and cobalt power tools for under $100. So go ahead and deck those hallways, check off that list and bring on the Mary with new weekly savings.",
+      "zh": "更多节日魔力，清单上的礼物再多划掉几样。在 Lowe's，12 月促销季精选节日装饰最高可享 25% 折扣，另有精选 Craftsman 和 Kobalt 电动工具百元以下。所以尽情装点走廊、划掉清单，用每周上新折扣带来满满节日气氛。"
+    },
+    {
+      "i": 3,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:52",
+      "en": "December deal drops are on now at Lowes, in store and online. Bell of the 1224, while supplies last, selection varies by location. Sort of like you too. It's how they're able to still be relevant all these years later. You to the band. They also have very good economics. You're talking to 240 year olds.",
+      "zh": "Lowe's 的 12 月促销季现已开启，线上线下同步进行，12 月 24 日前售完即止，各门店品类不同。（转闲聊）这就像你一样——这正是他们这么多年后还能保持热度的原因。还有那支乐队，他们的经济效益也很好。你面对的可是两位 40 岁的人。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:10",
+      "en": "We got we I still I still have U2's album on my iPhone for some reason, even though I didn't ask for it. It's classic. Yeah, it was before it's time.",
+      "zh": "（闲聊）我 iPhone 上不知为何还留着 U2 的专辑，虽然我也没主动要过。太经典了。是啊，那可是超越时代的。"
+    },
+    {
+      "i": 5,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:23",
+      "en": "Welcome to Swing with Allicators. The VC podcast from the LP perspective. With your host Alexa Bins and Ernest, you ready? So let's dive in. Welcome to today Courtney Russell McCray. She is co-founder and managing director of ReCast Capital with her to help to partner Sarah Zolkowski, investing in emerging venture managers,",
+      "zh": "欢迎来到 Swimming with Allocators——一档从 LP 视角出发的 VC 播客。主持人是 Alexa Binns。准备好了吗？那我们开始。今天请到的是 Courtney Russell McCray，她是 ReCast Capital 的联合创始人兼董事总经理，与联合创始人 Sarah Zolkowski 一起，投资那些处于 1 号到 3 号基金阶段的早期基金管理人（emerging venture managers）。"
+    },
+    {
+      "i": 6,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:44",
+      "en": "somewhere between Fund 1 and Fund 3. We know many of you listening. This qualifies you exactly. So we're thrilled to hear more about why Courtney got into this business and what she's looking for. Thanks for coming Courtney. Thank you for having me Alexa. Yes, absolutely.",
+      "zh": "我知道在座很多听众正好符合这个定位，所以我们特别想听听 Courtney 为何进入这一行、又在寻找什么。欢迎你来，Courtney。谢谢你们邀请我，Alexa。当然。"
+    },
+    {
+      "i": 7,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:01",
+      "en": "You started on the GP side and so you certainly can understand the people who are sitting across from the table from you.",
+      "zh": "你最初是在 GP 一侧起步的，所以你一定能理解坐在你对面桌子那头的那些人。"
+    },
+    {
+      "i": 8,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:10",
+      "en": "And I believe you were part of the original batch of Kaufman. This is like group three or something.",
+      "zh": "我记得你是 Kaufman Fellowship 最早一批的学员，大概是第三期之类的。"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:17",
+      "en": "What was the sort of impetus of Kaufman at that point and how did that help kind of launch you to where you are today? So the Kaufman Foundation was really advanced in their thinking that if you had more diverse general partners, they would invest in more diverse founders. Most of the Kaufman Foundation's philanthropic work",
+      "zh": "当时 Kaufman 项目的初衷是什么？它又是如何把你托举到今天的？Kaufman Foundation 的思路其实非常超前——他们认为，如果有更多元化的普通合伙人（GP），他们就会投资更多元化的创始人。Kaufman Foundation 大部分公益工作"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:39",
+      "en": "was around helping people who were in poverty start their own businesses and be self-sufficient. And so this was just an extension of that effort. And so for me it was really a game changer for my career. I had been investing really debt. And back then we got a slug of warrants alongside the KKRs",
+      "zh": "都是帮助贫困人群创业、实现自给自足。所以这个项目只是那份努力的延伸。对我个人而言，它是职业生涯的转折点。我之前主要做债权投资。当年在 GE Capital，我在 KKR、Blackstone 这类机构旁边拿到过一批认股权证（warrants）。"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:59",
+      "en": "and the Blackstones of the world while I was at GE Capital. But this made the transition for me from being on the debt side of the house to actually being trained into how to become a general partner, how to make investments in privately held companies at their earliest stages. And it was very transformative for my career.",
+      "zh": "但正是这个项目，帮我完成了从债权一侧到股权一侧的过渡——被训练如何成为一名 GP，如何在最早期投资私有公司。这对我的职业生涯是脱胎换骨的。"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:20",
+      "en": "They literally paid my salary for two years.",
+      "zh": "他们真金白银地替我付了两年的薪水。"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:25",
+      "en": "And then I got matched with a growth equity fund. There was no guarantee that there was going to be a full-time",
+      "zh": "然后我匹配到一家成长型股权（growth equity）基金。当时并不保证会有一个全职"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:32",
+      "en": "opportunity. The idea was this is an apprenticeship business. And if someone will take you under their wing and teach you the business what a term sheet is, how to be a good actor with founders, what this whole business is like and how you do it, that that would be something that you could take with you",
+      "zh": "的机会。这个项目的理念是：这是一门学徒制生意。如果有人愿意把你带在身边、教你这行——什么是条款清单（term sheet）、如何与创始人做好搭档、这整门生意是什么样子、你该怎么做——那你学到的东西"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:51",
+      "en": "to another job or another opportunity. But it really made the transition for me into the venture capital and growth equity investment stage. Courtney, your venture career didn't stop there in just those first two years. You eventually made a general partner of a growth equity fund. But eventually then you moved over to the allocator seat.",
+      "zh": "可以带去下一份工作、下一个机会。但它确实帮我完成了向风险投资和成长股权投资的过渡。（主持人插话）Courtney，你的风投生涯并不止于最初那两年。你后来成了一家成长股权基金的 GP，但最终还是坐到了配置者（allocator）这一侧。"
+    },
+    {
+      "i": 16,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:16",
+      "en": "Could you talk to us about the transition and what you saw in the opportunity going to the other side of the table?",
+      "zh": "能和我们聊聊这次转变、以及你走到桌子另一头时看到的机会吗？"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:22",
+      "en": "Absolutely. So yes, I had been with the same growth equity fund for seven years, start as a principal that promoted a general partner. And I became very opinionated about what made for a good growth equity fund in a right-sized. And so I wanted to move over to the allocator side to actually make investments in those managers",
+      "zh": "当然。我在同一家成长股权基金待了七年，从 principal 一路升任 GP。我对“什么才算一家好的、规模适中的成长股权基金”变得非常有主见。所以我想转到配置者一侧，去投那些我认为更有优势、能跑赢的基金管理人。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:46",
+      "en": "that I thought were better positioned out-perform. It's very strange when you move from the GP side to the LP side. All these LPs were like, why do you want my job? I want your job.",
+      "zh": "从 GP 一侧转到 LP 一侧是很奇怪的。那些 LP 都说：你为什么想要我的工作？我反倒想要你们的工作。"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:59",
+      "en": "I'm like, this is very peculiar. And it was another woman actually who's now the founder and CEO of Midi, Joanna Strober, who had been a venture capitalist. She had moved to the allocator side. And she said, come join me. And then shortly thereafter, I joined",
+      "zh": "我就觉得这很奇妙。其实是另一位女性——她如今是 Midi 的创始人兼 CEO Joanna Strober——她原本也是风投人，转到了配置者一侧。她说：来加入我吧。不久之后，我就加入了"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:17",
+      "en": "Weathergage, which is the venture capital fund of funds that I was at for 10 years. And it was fast, intellectually fascinating. So they said to me, you have these hypotheses on what makes for a good growth equity fund. Go out and meet with as many managers as you can, Hoover up as much raw data as you can.",
+      "zh": "WeatherGauge，那是一家风投基金的基金（fund of funds），我在那儿待了十年。节奏很快，也极有智力上的吸引力。他们对我说：你对“什么是好的成长股权基金”有这些假设，那就去市场上见尽可能多的管理人，把尽可能多的原始数据都搜集起来。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:38",
+      "en": "And I literally ran regressions on my hypotheses. It's not statistically significant, but wow, intellectually fascinating. And it proved what I think is the right outcome, which is you can make or lose a lot of money in a lot of different strategies. So you can use a lot of debt. And it could lose a lot of money.",
+      "zh": "我真的针对自己的假设跑了回归分析。虽然统计上不显著，但哇，太有智力趣味了。它印证了我认为是正确的结论——就是在很多不同策略下你都能赚大钱或亏大钱。你可以用很多债务杠杆，结果可能亏得很惨；"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:03",
+      "en": "You could use a lot of debt. And you could invest in fast growing companies. And you could make or lose a lot of money. You could be doing turnarounds. And you could make or lose a lot of money. And really comes down to the background of the general partners and whether or not what their expertise is maps to what they're actually doing.",
+      "zh": "你也可以用很多债务，同时投高增长公司，照样可能大赚或大亏；你可以做 turnaround（困境反转），同样可能大赚或大亏。归根结底在于 GP 的背景，以及他们的专长是否真的匹配他们实际在做的事。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:24",
+      "en": "And one of the challenges that sometimes happens, and this is true in venture as well, is you become very, very successful in a more modest size fund. And then you end up raising larger and larger funds. And pretty soon, what your specialty is is no longer applicable to this new market that you're investing in. So it's very hard.",
+      "zh": "而有时会出现的一个挑战——在风投里也一样——就是你在一个规模不大的基金里做得非常成功，然后开始募集越来越大的基金。很快，你的专长已经不再适用于你正在进入的新市场了。所以这非常难。"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:46",
+      "en": "You have to keep an eye as an allocator. I believe you have to keep an eye on strategy drift. And that's where the returns tend to get more muted because my special sauce isn't applicable to this new area that I'm focused on because my fund size is so much larger. But maybe you can help answer a question for me,",
+      "zh": "作为配置者，你必须盯着——我相信你必须盯着策略漂移（strategy drift）。正因如此，回报往往会趋于平淡，因为我的独门秘方已经不再适用于我新聚焦的领域，因为我的基金规模大了太多。（转入提问）不过也许你能帮我回答一个问题——"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:03",
+      "en": "which is that it feels like some allocators emerging manager programs are this like talent scouting in order to then follow them on throughout their career. Sort of in hopes of almost like duplicating what Yale, the like crazy unlock Yale had maybe 20 years ago.",
+      "zh": "那就是一些配置者的早期管理人项目，感觉像是在做星探式的人才发掘，然后一路跟随他们整个职业生涯。几乎是抱着一种期望，想要复刻当年耶鲁（Yale）那种疯狂的成功——那大概是 20 年前的事了。"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:22",
+      "en": "But what you're also sharing is that it makes no sense to invest in somebody's fund one and their fund four because those are totally different. People in totally different times and places with totally different strategies. Well, so I think it's a little bit more nuanced than that. There are funds out there and I can name them,",
+      "zh": "但你同时也在说：投某个人的 1 号基金、再投他的 4 号基金是没有意义的，因为那完全是不同的人、处在不同的时间地点、用着不同的策略。（嘉宾回应）嗯，我觉得这事儿比那要更微妙一些。确实有一些基金——我可以说出名字——"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:42",
+      "en": "you know founder collective benchmark. There are funds that continue to raise the right size fund for their strategy. Yeah. And if they're properly compensate their colleagues and they continue doing the same thing, you could follow those funds on to fund 12. But they need to be continuing to raise a right size fund for their strategy.",
+      "zh": "比如 Founder Collective、Benchmark——会有一些基金始终为其策略募集规模恰当的基金。是的。如果他们给同事的报酬合理、又持续做同样的事，你是可以一路跟到他们的 12 号基金的。前提是他们得持续募集与策略匹配的恰当规模。"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:09",
+      "en": "And they need to find a way that the the senior partners don't take all the economics and they are not going to work and the younger folks that are putting up the numbers, you know get frustrated then they go plant their own flag. So you know benchmark is done an exceptional job of of doing that.",
+      "zh": "而且他们得找到一个方式，让资深合伙人不把全部经济利益都拿走，否则那些真正做出业绩的年轻人干得不爽，就会去自立门户。所以 Benchmark 在这点上做得非常出色。"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:28",
+      "en": "And you know they you know you're either 100% in or you're not 100% in but there's no 50% in just because you made great great great performance 10 years ago. So that's how yeah sort of like you too. It's how they're able to still be relevant all these years later. You to the band. They also have very good economics. Very very yeah.",
+      "zh": "也就是说，对于某只基金，你要么 100% 投入、要么不投，不存在 50% 的投入——只因为人家十年前做出过漂亮业绩就投。就是这么回事。（闲聊穿插）就像你一样——这就是他们这么多年后还能保持热度的原因。那支乐队也是。他们的经济效益也很好，非常、非常好。你面对的可是两位 40 岁的人。"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:49",
+      "en": "You're talking to two you're talking to two 40 year olds. We got we I still I still have U2's album on my iPhone for some reason even though I didn't ask for it. It's classic. Yeah it was before it's time. So when you first transitioned into this I don't know this idea of you going out into the market and doing a regression",
+      "zh": "我们 iPhone 上不知为何还留着 U2 的专辑，虽然我也没主动要过。太经典了。是啊，那是超越时代的。（主持人转话题）所以你刚转到这一侧时——我很好奇，你出去跑到市场上、拿自己的假设去做回归这件事，太有意思了。"
+    },
+    {
+      "i": 31,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:13",
+      "en": "on your hypotheses is fascinating to me. And it actually made me think of a conversation I was having with another LP whose firm I think was 30 35 years old and they were speaking about when they first were getting into building their fund of funds.",
+      "zh": "它甚至让我想起我跟另一位 LP 的对话，我想他所在的公司大概有三十五年的历史，他们讲到当初刚开始搭建自己的基金中的基金时——"
+    },
+    {
+      "i": 32,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:30",
+      "en": "They're like 40 50 firms right. And so people at time to like meet people and understand and see where it kind of like this",
+      "zh": "那时候整个行业也就四五十家公司。所以那时候人们得花时间去见人、去理解、去看这种策略转变是如何发生的。那么在那段岁月里，你学到了哪些你认为到今天依然适用的东西？因为现在公司实在太多了。（嘉宾）嗯，那也许我先倒退一步说。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:39",
+      "en": "strategy shift was happening. And so what did you learn during that time that you feel is still Apple global today because there are just so many more firms. Yeah so maybe going back a step. So back when I was at weather gauge and I I was I mean I worked under Judith Elcia and Timbley Amtus",
+      "zh": "当年在 WeatherGauge 时，我是在 Judith Eiland 和 Timothy Delaney-Amstutz 手下工作的，"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:02",
+      "en": "and they were exceptional practitioners of investing in venture funds. So it was a great apprenticeship time for me during my 10 years at weather gauge. And you're absolutely right.",
+      "zh": "他们是投资风投基金的杰出实践者。所以在 WeatherGauge 的那十年，对我来说是一段极好的学徒岁月。你说得一点没错。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:14",
+      "en": "It has never been a stagnant list of 10 top venture funds. It like changes every year.",
+      "zh": "这从来不是一份一成不变的“十大风投基金”名单。它几乎年年都在变。"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:23",
+      "en": "It used to be that there just weren't that many venture funds. And so it's so important to really be a student of the industry. It's so important to meet with as many managers as you can. Here is many different pitches as you can because it becomes a sea of sameness. And this was true 15 years ago when I was investing in venture funds",
+      "zh": "过去风投基金本来就没那么多。所以做一个行业的学生太重要了，去见尽可能多的管理人太重要了，去听尽可能多样的路演太重要了——因为这一行会变成一片雷同之海。十五年前我投风投基金时如此，今天也依然如此：你要找的是某个不一样的东西。"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:49",
+      "en": "and it's true today is what you're looking for is something that's different. Something that's contrarian, the way they add value, how they source investment opportunities, perhaps how they get an exit, how they add value, something is different. And it hits you over the head when you hear it.",
+      "zh": "某种逆向的、与众不同的东西——他们如何创造价值、如何挖掘投资机会、或许如何退出——总得有什么是不同的。当你听到时，它会像被敲了一记一样击中你。"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:09",
+      "en": "Then you spend your time trying to figure out if it's contrarian good or contrarian bad because they can be very close to one another. I mean an example, you know, let me think of an example of this. So dorm room fund, just as an example. Molly Fowler, we worked with her through our GP facing programs which we can get to later.",
+      "zh": "然后你花时间去判断，这种逆向到底是“好的逆向”还是“坏的逆向”，因为两者可以非常接近。举个例子——让我想一个例子——比如 Dorm Room Fund，仅作为一个例子。Molly Fowler，我们通过我们面向 GP 的项目（后面可以细谈）和她合作过。"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:31",
+      "en": "But she's investing in and has been investing in college,",
+      "zh": "她投资的对象一直是——而且一直都在投——大学里的在读学生、"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:37",
+      "en": "college MBAs and college students. She trains them to become venture capitalists and then they identify their peers that they think are well positioned to create incredible companies. That is different. That's contrarian and you have to spend time and a lot of smart folks can say, ah, that's not going to work. They're too young.",
+      "zh": "大学里的 MBA 学生和本科生。她把他们训练成风投人，然后由这些学生去识别他们认为有潜力打造伟大公司的同龄人。这就叫不一样。这就叫逆向。你得花时间；很多聪明人会说：这行不通，他们太年轻了。"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:59",
+      "en": "That's not going to work. Those companies are going to be small ball. And other folks can say, well, that's different. I don't know, maybe it can work. Maybe it can work. I don't know. And so, but that's definitely contrarian. And so then is what happens is over time. And as she's investing in companies, you start to see green shoots.",
+      "zh": "这行不通，那些公司都是小打小闹。而另一些人则会说：这不一样，说不定能成，说不定能成，我也不确定。这确实是逆向的。于是接下来发生的是——随着时间推移，随着她投的公司越来越多，你开始看到嫩芽。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:18",
+      "en": "You start to see that the model is working. And then, so we invested with her when we started to see green shoots. When we started to see nice markups, nice exits, and she's raising right sized fund. And then as she's fundraising, a company that she invested preceded in a university founder",
+      "zh": "你开始看到这个模式在跑通。我们就是在看到嫩芽时投了她——当我们看到漂亮的账面增值（markup）、漂亮的退出，而她在募集规模恰当的基金。就在她募资的时候，她早期投的一位大学创始人的公司成了 Cursor，被全额现金收购，估值约 600 亿美元。"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:40",
+      "en": "became cursor which was sold for all cash transactions to space, like for $60 billion. At that, at that point, her fund became oversubscribed.",
+      "zh": "到那一刻，她的基金立刻被超额认购。"
+    },
+    {
+      "i": 44,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:53",
+      "en": "Immediately. Immediately. Immediately. There's so many stories you could teach us from weathered age. And so I'm torn because I would love to hear what,",
+      "zh": "立刻，立刻。（主持人）WeatherGauge 有太多故事可以给我们讲了。所以我很纠结：一方面我特别想听那段经历、听那些故事；"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:04",
+      "en": "what that experience, some of those stories. But I also know what you're doing right now is so spectacular. So I sort of defer to you. Would you like to dig in like on one more? Well, yeah, we have time. We have time. I want to make sure that to be able to link the two,",
+      "zh": "但另一方面我也知道你现在做的事太精彩了。所以我听你的——你是想再深挖一个故事吗？嗯，我们时间够，时间够。我想把两件事串起来——"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:23",
+      "en": "one is like, you've had experience in seeing those green shoots in a sea of sameness. You have a track record of that. And so I would love to hear one of the stories, whether it's about floodgate or fallecis or founder collective. What did you see in those?",
+      "zh": "一是你经历过如何在一片雷同之海中看到那些嫩芽，你有这方面的业绩记录。所以我很想听听其中一个故事，不管是关于 Floodgate、Felicis 还是 Founder Collective。你从这些"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:43",
+      "en": "Founding GPs that made you say, yeah, I think something's here and I can get access before everybody else sees the obvious. So back in 2010. So sometime ago, 2009, 2010, we saw that the cost of starting a business had fallen precipitously. And so you really just needed a computer and an internet connection to start a new",
+      "zh": "创始 GP 身上看到了什么，让你说“是的，我觉得这里有东西，而且我能在别人看出端倪之前拿到份额”？（嘉宾）那要回到 2010 年——很久以前了，2009、2010 年左右，我们看到创业的成本断崖式下跌。"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:12",
+      "en": "company, whereas historically, you needed very large early stage commitments in order to get these businesses going, buying servers and so forth. And so at roughly that time, we were seeing that not all but many of the brand name, high-romanumeral venture capital funds, as their fund sizes got larger and larger,",
+      "zh": "你基本上只需要一台电脑、一根网线就能开一家新公司，而历史上你需要非常早期的大额投入才能把这些生意跑起来——买服务器之类。大约在那段时间，我们注意到：不是全部、但许多那些品牌响亮、用罗马数字命名的老牌风投基金，随着基金规模越做越大、"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:37",
+      "en": "and the general partners got wealthier and wealthier for some reason. And the returns were just becoming math.",
+      "zh": "GP 们越来越富有——不知为何——回报却彻底变成了一道数学题。"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:44",
+      "en": "And so we did a deep dive into all three funds were coming back at the same time, which is somewhat remarkable. And we were able to do a deep dive on the performance by company, by fund, by general partner.",
+      "zh": "于是我们做了一次深度尽调，因为有三只这样的基金同时回来募资，这本身有点耐人寻味。我们能够按公司、按基金、按 GP 逐一深挖它们的业绩。"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:56",
+      "en": "And we actually abandoned all three. And we could have raised our fund on their backs because they were brand name firms.",
+      "zh": "最后我们三只全放弃了。其实我们本可以靠着它们的名头把自己的基金募起来，因为它们都是响当当的品牌机构。"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:04",
+      "en": "And we replaced them with what other folks would have said, why would you have done that? We backed, so we were thinking back then that brand name doesn't matter so much anymore",
+      "zh": "而我们换成了一些别人会问“你们为什么要这么做”的对象。我们当时在想——品牌名字在最早期其实没那么重要了，"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:19",
+      "en": "at the earliest stage because this guy with an internet connection and a laptop doesn't need a brand name at that point. It's what he needs is somebody that can help him, can help him write code, can help him get his first customer, can help him find his next employee, somebody that can get into the trenches with him or her.",
+      "zh": "因为在最早期，那个拿着笔记本和网络连接的人在那个阶段并不需要品牌背书。他真正需要的，是一个能帮他的人——帮他写代码、帮他拿下第一个客户、帮他找到下一个员工，一个能和他一起卷起袖子跳进战壕的人，"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:38",
+      "en": "More of a code. And so get it off the ground. Get it off the ground. And so normally the type of person that's really exceptional at that is somebody who'd been a founder themselves not that long ago. And so we backed Mike Maples, who had been at Tivoli, and he'd been brand marketing.",
+      "zh": "帮他把生意从零做起来、启动起来。而通常真正擅长这件事的人，是不久前自己刚当过创始人的那种人。于是我们投了 Mike Maples，他曾在 Tivoli，做品牌营销出身。"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:56",
+      "en": "And so he was able to come into these companies right of small check that would be meaningful to his more modest-sized fund. By the way, Mike, people floodgate fund one solar GP, there were three LPs. It was us, a Horsley Bridge, and University of Chicago, and that was it. And that doesn't happen anymore with emerging managers.",
+      "zh": "所以他能够带着对他那规模不大的基金来说依然有分量的相对小额支票，进入这些公司。顺便说一下，Mike，Floodgate 1 号基金只有三个 LP：我们、Horsley Bridge 和芝加哥大学，就这么多了。这种事在今天的早期管理人身上再也不会发生了。"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:18",
+      "en": "But back then there weren't many emerging managers to your point. And then next up we met this man who had been, he's a man of international. He speaks multiple languages, ran international",
+      "zh": "但就像你说的，当年压根没多少早期管理人。接下来我们遇到另一个人，他是天生的国际主义者，会说好几种语言，"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:34",
+      "en": "for Google, really early employee, and he had had a really sporty angel track record that we could really sink our teeth into and make reference calls with people that came out of their skin as to why they took his money and why he was a great investor for their company.",
+      "zh": "曾负责 Google 的国际业务，是非常早期的员工。他有一份非常亮眼的天使投资记录，我们能把这份记录嚼得透透的——给他投过的创始人打参考电话，听他们掏心窝子地说，为什么收他的钱、为什么他是他们公司的好投资人。"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:53",
+      "en": "And we really liked the things that he was investing in and those types of companies. And that was Iden Sedkat, who is the founder of Felicis. And his first fund, not the ball out of the park.",
+      "zh": "我们真的很喜欢他投资的那些东西和那类公司。他就是 Ilya Suetin，Felicis 的创始人。他的第一只基金，一炮打响。"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:09",
+      "en": "That's an example, by the way, of a fund that went from being small to being much larger. And yet, it didn't collapse.",
+      "zh": "顺便说一句，这就是一个从很小做到很大、却没有垮掉的基金的例子。"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:20",
+      "en": "They continued, they hired senior partners who had billion dollar exits. So it can happen. You can make the transition. It's just hard. They were successful at it.",
+      "zh": "他们继续前行，聘请了有十亿美元级退出的资深合伙人。所以这种事是可能发生的，你可以完成这种转变——只是很难。他们成功了。"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:33",
+      "en": "We also backed founder collective in that fund. Founder collective at the time was a very contrarian pitch. They said we will never raise over $100 million. We will never follow on in our investments, which you never hear that. We are going to be a true partner to our CEOs.",
+      "zh": "我们在那只基金里也投了 Founder Collective。当时的 Founder Collective 是一个非常逆向的主张：他们说我们永远不会募集超过 1 亿美元的基金，我们永远不会对已投项目做后续加注（follow-on）——你从没听过这种话。我们要做 CEO 们真正的伙伴。"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:54",
+      "en": "They were two founders. They had co-founded their business together. And they said if we're doing follow-ons on some companies and not on other companies, that's going to be a signaling market. So we're just going to say we're never going to do follow-on. And by the way, if you are only investing precede and you never ever do follow-ons",
+      "zh": "他们是两位创始人，一起创办过自己的公司。他们说：如果我们对一些公司做后续加注、对另一些不做，那就会变成一个信号市场，所以我们干脆宣布永远不做后续加注。而且，如果你只投最早期、永远不做后续加注，"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:14",
+      "en": "and you have a right size fund to do that, by definition, you're never getting into these companies at a lower valuation. So if you're particularly good at picking early-stage companies, I believe you should never follow on. If you believe that your ability to find other really great early-stage companies is not great,",
+      "zh": "又有一只与之匹配的恰当规模基金，那从定义上讲，你永远不可能在比早期更低的估值进入这些公司。所以如果你特别擅长挑选早期公司，我认为你永远不该做后续加注。如果你认为你自己发掘其他优秀早期公司的能力没那么强，"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:33",
+      "en": "then always follow on. And I know that's contrarian, I know that's contrarian to what other LPs are saying. But by definition, you will never ever get into these companies at a lower valuation than an early stage. And if you don't raise a billion dollars, you don't have to be investing massive amounts of capital.",
+      "zh": "那就永远做后续加注。我知道这很逆向，我知道这和很多其他 LP 的说法相反。但从定义上讲，你绝不可能在比早期更低的估值进入这些公司。而且如果你不募 10 亿美元，你就用不着投入那么大体量的资本。（主持人）我们稍事休息，去和我们的赞助商聊一聊。"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:50",
+      "en": "Now we're going to take a quick break to speak with our sponsor. On the show today, we have industry expert Edan Netzer, co-leader of Siddley's Emerging Companies and Venture Capital Practice, ECVC. Welcome, Edan. Edan, you've been on the show before and you were a most requested guest, because you have this expertise in tanks.",
+      "zh": "今天节目上，我们有行业专家 Edan Netzer，他是 Sidley 新兴公司与风险投资业务组（ECVC）的联合负责人。欢迎，Edan。Edan，你之前上过我们的节目，而且是最受欢迎的嘉宾之一，因为你在税务这块非常专业。"
+    },
+    {
+      "i": 66,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "19:09",
+      "en": "There's been a lot of policy shifts globally, domestically. Any that you would want to draw our attention to? Yeah, so obviously people like to be very excited about tax and international tax. There's not a lot of us out there. Those tax parties are not the best parties to attend to if you need to go to the party.",
+      "zh": "全球、国内政策变动很多，有没有你想特别提醒我们关注的？（Edan）是啊，显然做税、尤其是国际税的人天生容易兴奋，我们这个圈子人不多。那种税务派对也不是最好玩的——除非你非去不可。"
+    },
+    {
+      "i": 67,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "19:26",
+      "en": "But the point is that one of the things we see, we see two very interesting trends that they're worth discussing. One is that many tax authorities are becoming substantially more aggressive when it comes to reaching out and grabbing what is high-value dollar amounts from big tech exits.",
+      "zh": "但重点是，我们看到两个非常值得讨论的有趣趋势。其一，许多税务机关在从大型科技退出中争取高额税款这件事上，变得强势得多——"
+    },
+    {
+      "i": 68,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "19:45",
+      "en": "Tech has received a lot of attention in recent years. Tech valuations are very high. The companies are breaking the triple, multiple companies are breaking the trillion dollar valuation ceiling or floor nowadays. Investments are receiving a lot of attention, secondary transactions,",
+      "zh": "主动出击去抓取那些金额巨大的款项。科技行业这几年备受关注，科技估值非常高，多家公司正冲破万亿美元的估值天花板（或地板）。投资、二级市场交易、"
+    },
+    {
+      "i": 69,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "20:02",
+      "en": "sale of shares, tender offers, and taxing authorities are paying attention. And the scene opportunity to try to increase the revenue collection by focusing on the tech sector. What does that mean? It means, again, we talked about movement of IP post acquisition. We talked about where the IPs and where the people and the operations are.",
+      "zh": "股权转让、要约收购（tender offer）都受到关注，税务机关也在盯着，看到机会通过聚焦科技板块来增加税收。这意味着什么？我们之前谈过收购后 IP 的转移，谈过 IP、人员和运营所在地。"
+    },
+    {
+      "i": 70,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "20:24",
+      "en": "Tax authorities, one, are focusing on what they call high-value intangible. So where are the value drivers' assets of a business? And how can we tax those assets? And a lot of it is based on the market. France, for example, is notorious in trying to apply a digital sales tax on activities that",
+      "zh": "税务机关一方面聚焦他们所谓的高价值无形资产——也就是一个企业的价值驱动资产在哪里，我们怎么对这些资产征税。很多是基于市场来定的。比如法国，以试图对通过数字媒介在线传输进入法国市场的活动征收数字服务税而闻名。"
+    },
+    {
+      "i": 71,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "20:45",
+      "en": "are transmitted online through digital medium into the French market. Right? The argument is, this is where the market is. Therefore, we should have the right to tax those revenues. Regardless of where the IP is. And we see a lot of taxing authorities becoming as aggressive, Australia is another one of those.",
+      "zh": "他们的论点是：市场在这里，所以我们就有权对这些收入征税，而不论 IP 在哪里。我们看到很多税务机关变得同样强势，澳大利亚也是其中之一。"
+    },
+    {
+      "i": 72,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "21:04",
+      "en": "Just trying to tax operations of technology companies. Perhaps a simpler version of this would be, if a company is operating in a jurisdiction through a salesperson or through having a team on the ground that is trying to sell products or services, a taxing authorities can say, you have a permanent establishment,",
+      "zh": "它们只是想对科技公司的运营征税。也许更简单的版本是：如果一家公司通过一名销售人员、或通过在当地派驻一个销售产品或服务的团队在某个司法辖区经营，税务机关就可以说：你在这里构成常设机构（permanent establishment），"
+    },
+    {
+      "i": 73,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "21:21",
+      "en": "you have a presence in the country. And we're going to try to tax profits that are attributable to the tax presence in the market. And it's no longer a single digit percentage point. It's no longer a wall tax three, four, five percent of the revenue. The amount of starting to be high.",
+      "zh": "你在这个国家有存在，我们要对归属于该市场存在的利润征税。而且这不再是低个位数的百分点，不再是营收 3%、4%、5% 那种薄税，金额开始变得可观。"
+    },
+    {
+      "i": 74,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "21:39",
+      "en": "So if a taxing authorities is trying to tax 15 percent of the revenue attributable to the country on a gross basis without deductions without taking into account tax attributes or deductions of the income base, those things can become pretty expensive. A very typical model for a lot of technology companies is a cost plus model.",
+      "zh": "所以，如果一个税务机关试图对归属于某国的营收按 15% 在毛额基础上征税，不做任何扣除、不考虑收入基数上的税收属性或抵扣，这些东西就会变得非常昂贵。很多科技公司一个很典型的模式是成本加成（cost plus）模式。"
+    },
+    {
+      "i": 75,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "22:00",
+      "en": "So you would have an R&D team, for example, in India operating on a cost plus basis. So cost plus simply means the income reported in the country and the tax that is being paid in India is based on the cost associated with the India operations plus a markup, which markup will become profit which then will be taxed.",
+      "zh": "比如你可能在印度有一个研发团队，按成本加成的方式运营。成本加成就是说，在该国申报的收入、在印度缴纳的税，是基于印度运营相关的成本加上一个加价（markup），这个加价就变成了利润，然后再被征税。"
+    },
+    {
+      "i": 76,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "22:21",
+      "en": "Well, the India tax authorities are now applying the 20 percent markup. So those marks are becoming very, very expensive. So what one way to deal with it is, again, to simply structure the inter-company relationships, agreements and trust-repressing studies in a way that optimizes not necessarily one country",
+      "zh": "而印度税务机关现在套用 20% 的加价，这些加价就变得非常非常昂贵。应对的办法之一，还是那句话——通过合理安排公司间的关系、协议和转让定价（transfer pricing）研究，去优化的不是某一个国家的"
+    },
+    {
+      "i": 77,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "22:41",
+      "en": "tax outcome, but rather the entire group operations in terms of, again, minimizing tax leakage and inefficiencies within different entities in the group. So while we've seen a lot of tax authorities becoming more aggressive, we've also seen a shift towards what we call mutual tax agreements, APAs, APAs are advanced pricing agreements.",
+      "zh": "税务结果，而是整个集团运营的税负，尽量减少集团内各实体之间的税收漏损和低效。虽然我们看到很多税务机关变得更强势，但我们也看到一种转向所谓预约定价安排（APA，Advanced Pricing Agreement）的趋势。"
+    },
+    {
+      "i": 78,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:03",
+      "en": "And there can be unilateral, bilateral, or multilateral when we sit with multiple jurisdictions and essentially reaching agreement on how the group's profits should be taxed. Now, these are expensive projects, so they're typically better suited for growth companies or",
+      "zh": "APA 可以是单边、双边或多边的：我们与多个司法辖区坐下来，就集团利润应如何被征税达成一致。这些是昂贵的项目，所以通常更适合成长型公司、"
+    },
+    {
+      "i": 79,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:20",
+      "en": "companies that are generating a lot of revenue, but it's important to know that tax authorities actually do welcome the opportunity to see down in structure and agreement that is acceptable or no parties. The benefit, you know, tremendous amount of certainty in terms of the flexibility of profits in multiple jurisdictions.",
+      "zh": "或者营收很高的公司。但重要的是要知道，税务机关其实很欢迎这样的机会——坐下来达成一项对各方都可接受的安排。好处是：你在多个司法辖区利润归属上获得巨大的确定性。"
+    },
+    {
+      "i": 80,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:38",
+      "en": "So those projects tend to take many, many months. They're not like, you know, a few weeks of a project that they're expensive. But again, the outcome is no audit, no examination, tax certainty, ability to report back to the board, if it's a public company to report back to the public,",
+      "zh": "这些项目往往要耗时很多个月，不是几周就能做完的项目，而且很贵。但结果是无审计、无稽查、税务确定、能够向董事会汇报（如果是上市公司还能向公众汇报），"
+    },
+    {
+      "i": 81,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:54",
+      "en": "how the flexibility of the company, the effective tax rate, what is the impact of the operations of the company on the company's tax payments are going to look like for the next potentially five to seven years ahead. And that's just a big, big benefit.",
+      "zh": "说明公司未来可能五到七年的利润归属、有效税率、以及公司运营对公司税款支付的影响会是什么样子。这就是一个非常非常大的好处。我们看到的另一个趋势是——"
+    },
+    {
+      "i": 82,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:07",
+      "en": "And that's so another trend that we see is sort of there's a lot more bilateral APAs when we say, hey, you know, we want to reach an agreement with the U.S., but that's not enough for us. We want India in the U.S., we want Korea in the U.S., we want UK in the U.S.",
+      "zh": "有更多的双边 APA：我们会说，我们想和美国达成协议，但对我们来说还不够；我们要印度和美国、韩国和美国、英国和美国——"
+    },
+    {
+      "i": 83,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:22",
+      "en": "in a multilateral parties agreement to essentially agree with the taxpayer on what the flexibility should be and where the profits should reside. This is a very welcome development that I hope is going to continue. Again, these are big projects and they're expensive ones, but they're typically worth the investment.",
+      "zh": "在多边 APA 中，就利润应归属于谁、应有多少利润，与纳税人达成一致。这是一个非常受欢迎的进展，我希望它能持续下去。这些都是大项目、花销也大，但通常都值得投入。"
+    },
+    {
+      "i": 84,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:41",
+      "en": "That makes so much sense that you're not putting yourself at risk of being having multiple jurisdictions looking to take claim on the same revenue. Interesting. Thank you for joining us on the show. If you are a VC LP or working with some founders looking",
+      "zh": "（主持人）这太有道理了——你不想让自己陷入多个司法辖区都想对同一笔收入主张征税的风险。有意思。感谢你上我们的节目。如果你是一位 VC 的 LP，或者正在和那些寻求"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:58",
+      "en": "for expert guidance, please visit Sidley's website to find Edons contact info and get in touch. And now back to our LP interview. Clearly, you have a passion for emerging managers and have had success, and so I was just going to kind of segue into could you share with the audience, you know, how recast came to be and",
+      "zh": "专业指导的创始人合作，请访问 Sidley 的网站找到 Edan 的联系方式并取得联系。（回到 LP 访谈）很明显，你对早期管理人充满热情并取得了成功。所以我想顺势问一下：能否和听众分享 Recast 是如何诞生的，"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:21",
+      "en": "your two initiatives that you all are doing. My co-founder Sarah and I had known each other for some time, but she was at the time, the world's largest venture capital fund of funds, Green Spring Associates, now Stepstone. And it was another limited partner who said,",
+      "zh": "以及你们在做的那两个项目。（嘉宾）我和我的联合创始人 Sarah 认识很久了，她当时在全球最大的风投基金中的基金 Green Spring Associates（现在是 StepStone）工作。是另一位有限合伙人说："
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:40",
+      "en": "you kind of should really reconnect because you see this venture world in the same way. And that was back in 2019. So we spent a lot of time diligence in one another. I mean, as institutional investors in funds, it's easier, in my opinion, to back a solo GP",
+      "zh": "你们真该重新联系一下，因为你们看风投世界的方式是一样的。那是在 2019 年。所以我们花了很多时间互相尽调——作为机构投资人，在我看来，投一位单枪匹马的 GP，"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:01",
+      "en": "than it is to back two individuals who've just come together. So we really wanted to get comfortable with the partnership risk. So I spent a lot of time saying, what risks will you take in a fund? What risks won't you take in a fund? Will you invest in someone just because of their background,",
+      "zh": "比投两个刚刚走到一起的人要容易。所以我们非常想把合伙人风险弄清楚。我花了很多时间去问：你会在一个基金里承担哪些风险？不会承担哪些？你会不会因为一个人的背景就投他，"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:20",
+      "en": "even though it might not produce outsized performance? You know, there was a lot of back and forth. We actually even looked at funds together to make sure that we were, and also documentation, all the things. And so we launched recast in 2020 before the pandemic. And we both, my partner,",
+      "zh": "哪怕这可能带不来超额回报？来回讨论了很多。我们甚至还一起看基金、看文件，把所有这些都过一遍。于是我们在 2020 年、疫情之前发起了 Recast。我们俩——我的合伙人 Sarah"
+    },
+    {
+      "i": 90,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:43",
+      "en": "Sarah is more of an entrepreneur than I am. And she said, you know how in any well-constructed fund of funds, you say no more than you say yes. And you're helpful. There are managers that you know are going to go on to greatness. But for your own portfolio construction, you cannot invest in",
+      "zh": "比我更有创业精神。她说：你知道，在任何一只结构良好的基金中的基金里，你说的“不”永远比“是”多，而且你是 helpful 的。有些管理人你知道他们注定会走向伟大，但出于你自己组合构建的考虑，你没法投他们。"
+    },
+    {
+      "i": 91,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:02",
+      "en": "them. And both she and I would, on a one-off basis, try and be helpful. Introduce them to potential LP, introduce them to a potential co-investor, something. Introduce them back then. It was hard to find outsourced fund admin. And so we actually knew a couple of resources. And so we'd also",
+      "zh": "我和她都会偶尔零散地帮忙——把他们介绍给潜在的 LP、介绍给潜在的联合投资人。那时候找外包的基金行政（fund admin）都很难，所以我们知道几个可用的资源，"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:26",
+      "en": "use that as a value ad. She said rather than doing it on a one-off, let's productize it. And so we started with a, so we've got our fund of funds that only invest in what we believe to be top performing, emerging managers in venture, institutional funds, one, two, or three. So you",
+      "zh": "也把它当成一项增值服务。她说：与其零散地做，不如把它产品化。于是我们从——我们有一只基金中的基金，只投我们认为是顶尖的早期风投管理人，投他们规模适中的 1 号、2 号或 3 号基金。所以你"
+    },
+    {
+      "i": 93,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:47",
+      "en": "get some fund for us in there. And then, and 12 to 15 managers, two to three, vintage year diversification, diversification by fund iteration, diversification by underlying industry sector,",
+      "zh": "在里面会看到一些基金分散配置——12 到 15 个管理人，2 到 3 年的年份分散、按基金轮次分散、按底层行业赛道分散、"
+    },
+    {
+      "i": 94,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:03",
+      "en": "vintage year diversification. But it's predominantly early stage focused because we believe that is worthy out. So you get less diversification in terms of stage. To complement that part of the business, we have our GP facing program. It started as a labor of love, tuition free,",
+      "zh": "年份分散。但它以早期为主，因为我们相信早期最有超额回报的潜力。所以你在阶段上的分散度会更低。作为这块业务的补充，我们有面向 GP 的项目（GP-facing program）。它最初是一份出于热爱的事业，免学费，"
+    },
+    {
+      "i": 95,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:21",
+      "en": "on Zoom, 12 to 15 managers, helping them to navigate the fundraising process and the process of running and evolving into more of an institutional type of a fund, making their decks better, making their pitch stronger, helping them with one of the things I could listen to every day,",
+      "zh": "在 Zoom 上做，帮 12 到 15 个管理人应对募资流程、以及把基金打造成更机构化的过程——把他们的融资材料（deck）做得更好、把路演讲得更强。帮助他们的其中一件事——我可以天天听——"
+    },
+    {
+      "i": 96,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:42",
+      "en": "are GPs who have crossed the chasm from starting their own fund to now being just on the other side of that and, and yet still being reflective on what they did well and what they could have done better. And, you know, hearing their journeys and their advice. So we would also bring in those",
+      "zh": "就是那些已经跨过“创办自己的基金”这道鸿沟、刚站到另一侧、却依然能反思自己哪里做得好、哪里本可以做得更好的 GP。听他们的经历和建议。所以我们会请这些人来做那样的对话。"
+    },
+    {
+      "i": 97,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:01",
+      "en": "types of individuals to have those conversations. And, and then also just Sarah and I have been, both been around the, you know, so, so also just sometimes just getting our, our unvarnished opinion on things and the fact that there's not some things, there's an absolute right or wrong",
+      "zh": "然后也因为我俩在圈子里都待了有些年头，有时就是给出我们未经修饰的看法。LP 圈里有些事是有绝对对错之分的，"
+    },
+    {
+      "i": 98,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:19",
+      "en": "answer in the LP community. And sometimes it's, you know, you can, you can make a lot and lose a lot of money with both of those strategies and you need to find your people. It's, it's not about changing who you are, it's about finding the LPs that believe in what you're doing and how you're",
+      "zh": "而有时并没有——你用这两种策略都可能大赚或大亏，你需要找到相信你的人。这不是要改变你是谁，而是找到那些相信你正在做的事、相信你做事方式的 LP。"
+    },
+    {
+      "i": 99,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:35",
+      "en": "doing it. And so, because a lot of these folks come from industry and a lot of these folks come, they've got incredible networks of entrepreneurs who matter and they can get into these companies, but they've never raised a venture fund before. And for those of us that have seen thousands and",
+      "zh": "很多这些人来自产业界，很多这些人拥有真正有用的创业者网络，他们能进入这些公司，但他们从没募过一只风投基金。而对我们这些看过成千上万份路演、看过无数 deck 的人来说，这事儿多少有点套路。"
+    },
+    {
+      "i": 100,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:53",
+      "en": "thousands of presentations and, and, and decks, it's a little bit of a formula. And so we're just kind of trying to share the formula. So, fast forward to today. We've worked 167 managers.",
+      "zh": "所以我们就是想把这套“套路”分享出来。快进到今天，我们已经服务过 167 个管理人。Pivotal Ventures 帮助我们成为了一家非营利机构——"
+    },
+    {
+      "i": 101,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:08",
+      "en": "Pivotal ventures help to make us a non-profit. So we are physically sponsored non-profit.",
+      "zh": "我们是一家由机构赞助的非营利组织。但目标——他们的目标、也是我们的目标——是在三年内把女性风投人的数量翻一番。好消息是，我们所有人合力确实做到了这一点。坏消息是，她们获得的资本严重不足。而现在快进到今天，我们"
+    },
+    {
+      "i": 102,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:15",
+      "en": "But the goal, their goal and our goal was to double the number of female venture capitalists over the course of three years. The good news is collectively, all of us have done that. The bad news is they're woefully under-capitalized. But, and now fast forward to today, we have,",
+      "zh": "一直在持续扩张、持续运营这个项目，并在地域上把它铺开。我们最新一期学员里有来自拉丁美洲的五个人、五只来自拉丁美洲的基金。我们也在纽约州做一些工作，和纽约州本地的管理人合作。"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:34",
+      "en": "we were continuing to expand, continuing to run the program and expand the program geographically. Our latest cohort have had five people from Latin America, five funds from Latin America. We're also doing some work in New York State, in New York State, with New York managers.",
+      "zh": "如今，凭借来自 Pivotal 的资金、以及我们陆续拿到的其他非营利资助，我们有一支三人的团队在运营面向 GP 的项目，很快会到四人，这样 Sarah 和我就能更专注于基金中的基金。尽管"
+    },
+    {
+      "i": 104,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:50",
+      "en": "And so, and we now, again, with the funding from Pivotal and now other non-profit funding we've received, we have a staff of three soon to be four individuals that run our GP facing program. So Sarah and I can be much more focused on the fund of funds. Although there is an incredible",
+      "zh": "我们的基金中的基金和面向 GP 的项目之间有着极好的协同。有一点是我们获得了信息优势：我们从这些管理人身上了解他们的挑战是什么，我们得到了内幕。他们会告诉我们，各自赛道的估值变化如何、"
+    },
+    {
+      "i": 105,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:09",
+      "en": "synergy to the fund of funds that we have the GP facing program. One thing is we get an information advantage. We're learning from these managers on what their challenges are, what the, we get the inside, inside baseball. You're telling us what the valuation changes have",
+      "zh": "做早期投资人面临的挑战是什么。我们也从 LP 那里收到很好的反馈——哪些 LP 做得好、哪些 LP 做得不好。我们现在有一个 LP 数据库。我们先把三个 LP 放进去，你就能获得我们所有管理人之间的全部讨论。"
+    },
+    {
+      "i": 106,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:29",
+      "en": "been in their sectors, what the challenges are being an early stage investor. We also get great feedback on the LPs and wish LPs are acting badly in which LPs are acting well. And we now have a database of LP database. We put three LPs in there. You get access to all of the chatter from",
+      "zh": "还有一件我们能做的事，是在他们旅程非常早期就做个有用的人，而且我们不向他们收任何费用。如果是高质量的，我相信——于是我们得以了解他们的基金表现如何。我们有个管理人刚刚"
+    },
+    {
+      "i": 107,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:50",
+      "en": "all of our managers. And so, and the other thing we get to do is we're helpful to them very early in their journey and we don't charge them anything. And so, if you, if it's high quality, I believe, so we get knowledge about how their funds are doing. I just, one of our managers just reached",
+      "zh": "通过邮件联系我，说她在一家公司上、15 个月做到了 6 倍回报，她是做生命科学赛道的。我这就去接个电话，对吧？所以我相信，如果你在他们早期就是这样的盟友，也许在份额很难拿的时候他们会给你一点份额——"
+    },
+    {
+      "i": 108,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:08",
+      "en": "out to me via email and she's had a 6X on a company in 15 months and she's in the life science space. I'm going to, I'm going to take a call, right? You know, so I believe that if you are this type of an ally to them early on, maybe they'll give you an allocation when it's hard to get an",
+      "zh": "也许我能在共识形成之前就看到那些嫩芽，因为我是第一个被告知“一切正在飞速向好”的人。（主持人）你当初的判断——押注单个的前创业者会成为更好的早期投资人——真的为你带来了回报。"
+    },
+    {
+      "i": 109,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "32:28",
+      "en": "allocation. Maybe I'll see the green shoots before there's consensus and I'll get in because I got the first, I was, I was given the information that things are rocking and rolling before everyone else knew that. Your insight, your bet on now individual ex-founders are going to",
+      "zh": "（主持人）能否再帮我们重申一下你现在的判断——也就是我当下在管理人身上寻找的那个赌注？（嘉宾）优秀的操盘手能成为优秀的风投人，但不是所有优秀的操盘手都能"
+    },
+    {
+      "i": 110,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:49",
+      "en": "make better preceding investors really paid off for you. Can you reiterate for us like the, your current sort of insight that's like this is, this is my current bet on what I'm looking for in managers. Great operators can make great venture capitalists but not all great operators can",
+      "zh": "成为优秀的风投人。有些优秀的操盘手——你给一个人一把锤子，"
+    },
+    {
+      "i": 111,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:15",
+      "en": "be great venture capitalists. Some great operators, you give a man a hammer. The operators who are not as successful at being a venture capitalist usually are evaluating companies on what they could do with the business as opposed to assessing the CEO and what they're capable of doing. There are",
+      "zh": "那些做风投不那么成功的操盘手，通常是按“自己能拿这家公司做什么”去评估公司，而不是去评估 CEO 本人以及他能做到什么。还有一些人，"
+    },
+    {
+      "i": 112,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:34",
+      "en": "also individuals who are experts at something that's very valuable to early stage companies. So one of the managers who backed was running Uber Canada, which is largely a recruiting job. Then they went to hired.com which is a recruiting company and he has a very thoughtful way of assessing early stage companies and identifying what their",
+      "zh": "是对某件对早期公司极有价值的事很精通的专家。比如我们投过的一位管理人，曾负责 Uber 加拿大——那在很大程度上是一份招聘性质的工作。后来他去了 hired.com，一家招聘公司。他有一套非常缜密的方式去评估早期公司、识别它们"
+    },
+    {
+      "i": 113,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:04",
+      "en": "hires should be today and tomorrow. And he's exceptional of actually going into the company and rolling up his sleeves and helping to identify the talent, interview the talent, and help to onboard the talent. That's an example of someone who instead of necessarily being a rock star",
+      "zh": "今天和明天该招什么人。他真正出色的地方，是卷起袖子进到公司里，帮他们识别人才、面试人才、帮助把人才招进来。这就是一个例子：他未必是个明星操盘手，"
+    },
+    {
+      "i": 114,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:24",
+      "en": "operator, it was more that he had this skill that's valuable to early stage companies. So it could be either of those types of archetypes. The archetype where I am",
+      "zh": "而是他拥有某种对早期公司很有价值的技能。所以可能是这两类原型之一。而我最为迟疑的那类原型，"
+    },
+    {
+      "i": 115,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:39",
+      "en": "more apprehensive is the brand name spin-out. There are some brand name spin-outs that are exceptional and have done very, very well. But the problem with brand name spin-outs is it's like a magic cape. I've got a business card from Bessimer. I've got a business card from",
+      "zh": "是名牌机构出来自立门户的 spin-out。有些 spin-out 非常出色、做得很好。但名牌 spin-out 的问题在于，那就像一件魔法斗篷——我有一张 Bessemer 的名片、我有一张"
+    },
+    {
+      "i": 116,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:01",
+      "en": "Andrews and Horowitz. Am I getting into that deal because of me or am I getting into that deal because I work for that institution? And the other thing that we found, not a big sample size, but this happened to me at Weathergage and it's now happening to me at Recast is you can never",
+      "zh": "Andreessen Horowitz 的名片。我拿到这个交易是因为我自己，还是因为我供职于那家机构？还有一件事我们也发现——样本不大，但这件事在我还在 WeatherGauge 时发生过，现在在 Recast 又发生了——你永远"
+    },
+    {
+      "i": 117,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:18",
+      "en": "get a straight reference call from the firm that they left. They will tell you they're fabulous, they will tell you that they're money makers, and they're lying to you, but it's for their own",
+      "zh": "没法从他们离开的那家机构那里拿到一次坦诚的参考电话。他们会告诉你这些人有多棒、多能赚钱，而他们在骗你——但那多半是为了他们自己"
+    },
+    {
+      "i": 118,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:32",
+      "en": "probably NDA that they signed or they want their offspring to all go off and be successful. I don't know, but I don't trust any reference I get from a brand name venture fund. And I",
+      "zh": "签的保密协议（NDA），或者他们希望自己的徒子徒孙都出去各自成功。我不知道，但我不信任任何一家名牌风投机构给我的参考评价。我更看重的"
+    },
+    {
+      "i": 119,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:48",
+      "en": "it's more about the CEOs. It's talking to the CEOs they've worked with. It's talking to the ecosystem players. But the other thing is, if I worked in a brand name venture fund,",
+      "zh": "是 CEO，是去和他们共事过的 CEO 聊、和生态里的其他玩家聊。还有一点：如果我在一家名牌风投机构工作，"
+    },
+    {
+      "i": 120,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:00",
+      "en": "I'd likely was not involved with fundraising. I'd likely was not involved with fund ops. So those are all skills that you're going to have. That's true with anybody, but sometimes, anyway, I just think there are higher obstacles in backing a brand name spin-out. Not impossible,",
+      "zh": "我多半从没参与过募资，多半没参与过基金运营。而这些都是你要具备的技能——对任何人都一样——但总之我觉得，支持一个名牌 spin-out 的门槛更高。不是不可能，"
+    },
+    {
+      "i": 121,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:17",
+      "en": "but harder. The other thing that I think is harder is, again, it's easier to back a solo GP than it is to back two GPs that come together. Not impossible. There are exceptions to everything, but I just it's going to take a little bit more work to make sure that you're not going to get a divorce.",
+      "zh": "只是更难。我还觉得更难的是：投一位单枪匹马的 GP，比投两个刚刚走到一起的 GP 要容易。不是不可能，凡事都有例外，但你就是得多做一点功课，确保你不会看到一场“离婚”。"
+    },
+    {
+      "i": 122,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:38",
+      "en": "Yeah. I think those are really good insights as well as you're not saying it's impossible, but you know, for you have to do a little bit more work even for the brand name spin-outs. I think a lot of people assume that, oh, if I speak to their former managing partner and they",
+      "zh": "（主持人）是啊，我觉得这些都是很好的洞察，而且你也没说它不可能——只是即便是对名牌 spin-out，你也得做更多工作。我想很多人会假设：哦，如果我和他们以前的管理合伙人聊过、而他们"
+    },
+    {
+      "i": 123,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:56",
+      "en": "say are great, then that must be what it is. You never know if there's some agreement that, hey, the reason why they're going to seed is because they've made an agreement that they would not raise a competing stage firm to get a good, to even get their track record as well as to get a good",
+      "zh": "说他很棒，那事实就一定如此。你永远不知道是不是有什么约定——比如“我之所以给种子轮的钱，是因为我们约定了你不会去募一家同阶段的竞争公司”——既是为了拿到自己的业绩记录，也是为了换一句好"
+    },
+    {
+      "i": 124,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:19",
+      "en": "recommendation. So there's all these things that go into it. But there are lots of allocators that will only invest in spin-outs from brand name firms because it gets back to what I said earlier, which is you don't get fired for buying Apple, right? And so it's easier to communicate with the",
+      "zh": "推荐。所以里面有太多弯弯绕。但也有很多配置者只会投名牌机构出来的 spin-out，因为这回到我早先说的：买苹果（Apple）不会让你被开除，对吧？所以和你的"
+    },
+    {
+      "i": 125,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:40",
+      "en": "people in your board of directors, your investment committee. Oh, they came from Andrews and Horowitz, so they're fabulous. And then the point that you made about the being a fund manager versus being a GP, just a GP on the firm, right? Those are two different things where you have to be involved",
+      "zh": "董事会成员、投委会成员沟通起来更容易——哦，他们来自 Andreessen Horowitz，那肯定很棒。然后你说的那个关于“做基金经理”和“只做机构里的一个 GP”的区别，是两件不同的事：你得参与"
+    },
+    {
+      "i": 126,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:58",
+      "en": "in fundraising and branding. How do you create the trap to be able to get attention from founders and help them in different ways and get your hands dirty of acquisitions and stuff like that? So I've come to think of it now as it's a difference between a great uncle and a great dad. Those are",
+      "zh": "募资、参与品牌打造——怎么打造那个品牌去吸引创始人的注意、用各种方式帮到他们、把收购之类的脏活累活也亲自上手。所以我现在把它想成“很棒的叔叔”和“很棒的爸爸”之间的区别——那是"
+    },
+    {
+      "i": 127,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:17",
+      "en": "two very different things. Well said. So yeah, you're really on it. So for today's market in 2026, going into 2027, what other than those archetypes, what is needed, skills, momentum, whatever is needed from today's cohort of emerging managers that could match the success that you had in 2010's cohort?",
+      "zh": "两件很不一样的事。（嘉宾）说得好。（主持人）是啊，你真是门儿清。那对今天的 2026 年市场、走进 2027 年，除了那些原型，今天这一批早期管理人要复制你在 2010 年代那批人身上的成功，还需要什么——技能、势能、什么都行？"
+    },
+    {
+      "i": 128,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:43",
+      "en": "So one of the big challenges right now is the big firms can all hire a SWAT team of cyber security and AI experts to help make everyone more effective and more efficient, right? And still make them safe.",
+      "zh": "（嘉宾）眼下的一大挑战是，那些大机构都能雇一支网络安全和 AI 专家的特种部队，让每个人都更高效、更有产出，同时还保证安全。"
+    },
+    {
+      "i": 129,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:03",
+      "en": "It is really important that this next generation of managers is thoughtful about how they use AI, how they become more efficient and how they do it in a safe and a safe protected way. And it's expensive to do that. And yet it's so important. It's not just how you use AI for your",
+      "zh": "这一代新管理人非常重要的一点，是要审慎思考他们如何使用 AI、如何变得更高效、并且如何以安全、有保护的方式去做。而这么做很贵，却又如此重要。这不只是你为自己的业务如何使用 AI、"
+    },
+    {
+      "i": 130,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:27",
+      "en": "business or don't use AI for your business. It's about how is it going to affect the companies that you invest in? And is there going to be a disruption? Who's going to be left behind? These are hard questions. And yet they're very important questions today. And so I think that",
+      "zh": "或不使用 AI 的问题——更是它会如何影响你投资的那些公司？会不会有颠覆？谁会被淘汰？这些问题很难，但在今天又非常重要。所以我认为"
+    },
+    {
+      "i": 131,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:54",
+      "en": "the future is coming so quickly. And there might be bumps along the way for sure. And I'm not saying I'm this great oracle that I know exactly what's going to happen and what the impact is going to be on all industries. But I do think that GPs need to have a point of view on what the impact is going",
+      "zh": "未来来得太快，路上肯定会有磕磕绊绊。我不是说自己是什么神机妙算的先知、确切知道会发生什么、对各个行业会有什么影响。但我确实认为 GP 需要就“影响会是什么”有一个自己的观点——"
+    },
+    {
+      "i": 132,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:18",
+      "en": "to be. Because you could be investing today in businesses today that just are totally completely irrelevant and gone tomorrow. So that's the land mine, if you will. But I do think it's important. And there are some sectors that are going to be less impact in the near term.",
+      "zh": "因为你今天投的某些生意，可能明天就彻底无关紧要、烟消云散。所以那就像一颗地雷。但我确实认为这很重要，也确有一些行业在近期受到的冲击会比较小。"
+    },
+    {
+      "i": 133,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:40",
+      "en": "Does that affect what you're looking for when you're vetting managers? Are there some modes you consider more or some even investment areas that you think are less at risk of just being zeros? So I mean, part of it is me talking to these GPs and them making the argument in whatever",
+      "zh": "（主持人）这会影响你在评估管理人时的取舍吗？有没有某些赛道你觉得更重要，或者某些投资领域你认为更不容易直接归零？（嘉宾）嗯，这部分在于我和这些 GP 聊、由他们用各种方式去论证——"
+    },
+    {
+      "i": 134,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:03",
+      "en": "way the argument should be made. I'm not a guru in all these sub-sectors. I'm not. It's talking to managers and having them educate me. They just need to have a point of view on, I mean, right now, you know, what is it? Something like 50 percent of our 58 percent of all venture",
+      "zh": "无论该用什么方式论证。我不是所有这些细分领域的行家，真的不是。关键是与管理人对话、让他们来教我。他们只需要有观点——我是说现在，大概我们全部风投投资的——58%——"
+    },
+    {
+      "i": 135,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:23",
+      "en": "investments are AI investments in some way, right? My guess is the other 40 percent or 45 percent is in stuff that likely, hopefully, is going to be disrupted tomorrow, right? And so",
+      "zh": "某种意义都是 AI 投资，对吧？我猜另外那 40% 到 45%，多半投的是那些明天很可能——希望不至于——被颠覆的东西。所以当我想到那些监管严格、难度大的行业，"
+    },
+    {
+      "i": 136,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:42",
+      "en": "when I think about regulated industries that are hard, it's going to be, it's probably going to be a minute. I mean, maybe for operationally AI, we'll, can help them, but you know, there's hard science that goes into new drug development. And, you know, AI is being used for AI drug development,",
+      "zh": "那大概还得再等一会儿才能被撼动。我的意思是，也许在运营层面 AI 能帮到他们，但新药研发有其硬核科学，AI 虽然被用于 AI 制药，"
+    },
+    {
+      "i": 137,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:07",
+      "en": "but you could see different ways. If you were doing the guardrails of yours, you know, anyways, there's lots of different ways that you can, but the GP has to make the argument particularly about their space and their knowledge in the space. During our prep conversation,",
+      "zh": "但你也可能看到各种各样的路径——比如做 AI 护栏之类，总之有很多不同的角度——但 GP 必须就自己所处的赛道、以及自己在赛道里的认知做出论证。在我们节目前的准备对话里，"
+    },
+    {
+      "i": 138,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:25",
+      "en": "you know, throughout the years, you've picked up a number of insights that have helped GPs that you have emerging GPs that you've worked with. And one that stuck with me was this idea that 90 percent of the time an emerging manager gets a no, it has nothing to do with them. Could you elaborate",
+      "zh": "我印象很深的一点是：你说这么多年下来，你积累了一些能帮到早期管理人的心得，其中一条就是——早期管理人 90% 的情况下被说不，其实跟他们本身毫无关系。能否为我们的听众展开讲讲？"
+    },
+    {
+      "i": 139,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:40",
+      "en": "with our audience on that? Yes, I mean, there are so many reasons that allocators say no to managers. It could be that they're out of money. It could be that they're already overexposed to Fintech. It could be that they're busy working on their annual meeting slides and they don't have the",
+      "zh": "（嘉宾）是啊，配置者对管理人说不的原因实在太多了。可能是他们钱已经花完了，可能是他们对金融科技已经过度暴露了，可能是他们正忙着做年度大会的幻灯片、没精力也没心思"
+    },
+    {
+      "i": 140,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:57",
+      "en": "bandwidth or the energy to make a decision. They just need to get rid of you. It could be,",
+      "zh": "去做一个决定，只想赶紧把你打发走。也可能是——"
+    },
+    {
+      "i": 141,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:03",
+      "en": "so I mean, there's so many things that are they've met with 100 managers and you're not different than any of the 100 managers. So people are saying no more than they're saying yes. It is so hard as a GP because as an emerging manager, it's all about you. So it's very personal because",
+      "zh": "我是说，有太多情况——他们见过 100 个管理人，而你和其他 100 个没什么不同。所以人们说不的时候比说是多。做 GP 太难了，因为作为一个早期管理人，一切都关于你。所以这非常私人化，"
+    },
+    {
+      "i": 142,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:25",
+      "en": "your name's on the door and it's because of you, we all believe they're investing or not investing.",
+      "zh": "因为招牌上写的是你的名字，大家相信的是“因为你”才投、或者不投。"
+    },
+    {
+      "i": 143,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:32",
+      "en": "But the reality is if you can do it as you're fundraising, trying to separate your own identity with the nose because so often it has literally nothing to do with you. And the other thing that a lot of emerging managers get very frustrated with is they do not get feedback on why the",
+      "zh": "但现实是，如果你在募资时能试着把自己的身份和那些“不”分开就好了——因为很多时候它字面上就与你无关。还有很多早期管理人特别沮丧的一点是：他们根本得不到关于“为什么被拒”的反馈——"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:54",
+      "en": "know was given from the allocator. And I like to say sometimes it's just because it's a reason they don't want to say like I run out of money or I but the prop and I tell the managers this it's like it's the people that came before you that are the problem. Courtney, I really appreciate your",
+      "zh": "那个“不”是配置者给出的理由。我有时会说，也许原因只是他们不愿启齿的那种——比如我把钱花完了。但我总会告诉管理人：问题其实出在排在你前面的那些人身上。（主持人）Courtney，我真的很感谢你"
+    },
+    {
+      "i": 145,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "44:19",
+      "en": "stories today and your insights. Last question from me, I just wanted to know who are the right people that you want to reach out to you and Sarah about recast whether it's foundations, pension funds, emerging managers, who's the right types of people. So we've found that the right",
+      "zh": "今天分享的故事和洞察。我的最后一个问题是：哪些人才是应该来找你和 Sarah 谈 Recast 的合适对象——不管是基金会、养老基金还是早期管理人？谁是对的人？（嘉宾）我们发现合适的原型，"
+    },
+    {
+      "i": 146,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:41",
+      "en": "archetypes are really large public pensions that invest in venture and they recognize the outperformance that can come from this side of the market. They just can't write checks that small. So I'm happy to do a separate account for those types of individuals. And then also it is",
+      "zh": "真的是那些投资风投的大型公立养老基金——它们认可这一侧市场能带来的超额回报，只是它们没法开那么小额的支票。所以我很乐意为这类机构做独立账户。再就是"
+    },
+    {
+      "i": 147,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:01",
+      "en": "family offices that care about changing the demographic of who is a venture capitalist today while having outperformance. It also is high net worth individuals, women, women who care about getting more hands into women allocators as well as allies, male allies who also care maybe",
+      "zh": "那些既想要超额回报、又在乎改变当今风投人人口构成的家族办公室。还有高净值个人——女性，那些希望看到更多女性成为配置者的女性；以及盟友——男性盟友，他们也许"
+    },
+    {
+      "i": 148,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:24",
+      "en": "have daughters or a wife who also care about this part of the market. We also tend to mostly be US investors, although certainly a lot of those archetypes exist you know internationally as well and happy to have a conversation about the merits of having exposure to emerging managers",
+      "zh": "有女儿或妻子，同样在乎这一块市场。我们的投资人目前也主要以美国为主，当然这些原型在海外也一定存在，我们很乐意和任何人聊聊持有早期管理人敞口的好处。"
+    },
+    {
+      "i": 149,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:40",
+      "en": "with anyone if they want to invest in our fund of funds, have a separate account. Yes, if they're doing this on their own would love to get them involved with our emerging manager community and coming to some of our in-person events. What a very cool differentiated approach",
+      "zh": "（嘉宾继续）如果他们想投我们的基金中的基金、或者开独立账户——好。如果他们单打独斗在做这件事，我们很想让他们加入我们的早期管理人社区、来参加我们的一些线下活动。（主持人）这是一种"
+    },
+    {
+      "i": 150,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:56",
+      "en": "as a fund of funds and also incredibly qualified team to be doing what you're doing. So thank you Courtney for sharing all your insights over this impressive career. Thank you so much for having me and for doing this podcast. It was a pleasure talking to you both. Thank you. You later,",
+      "zh": "作为基金中的基金非常酷、非常差异化的打法，而且做这件事的团队也极其称职。所以谢谢你，Courtney，感谢你在这段令人敬佩的职业生涯里分享的所有洞察。（嘉宾）非常感谢你们邀请我、也感谢你们做这档播客。很高兴和你俩交谈。谢谢。（主持人）回见，"
+    },
+    {
+      "i": 151,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "46:14",
+      "en": "allocator. After portfolio tile investing with the smile.",
+      "zh": "allocator。（片尾口播）Investing with the smile."
+    }
+  ]
+}
