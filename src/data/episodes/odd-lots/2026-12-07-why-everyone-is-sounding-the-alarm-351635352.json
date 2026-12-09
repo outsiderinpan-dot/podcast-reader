@@ -1,0 +1,1338 @@
+{
+  "show": "odd-lots",
+  "kind": "transcript",
+  "id": "351635352",
+  "guid": "286e821c-2407-41ff-888c-b51900416d42",
+  "slug": "2026-12-07-why-everyone-is-sounding-the-alarm-351635352",
+  "date": "2026-12-07",
+  "title_en": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+  "title_zh": "为什么所有人都在为后量子密码学拉响警报",
+  "subtitle_zh": "量子计算会破解今天的加密吗？一位密码学家用传纸条的比喻，讲清量子威胁、比特币升级难题与P对NP问题。",
+  "summary_zh": "本期OddLots由Tracy Alloway与Joe Weisenthal主持，嘉宾是University of Maryland副研究科学家Gorjan Alagic。节目从比特币本周下跌切入：美国国家安全局（NSA）敦促加快采用能抵御量子计算机攻击的密码学，多家AI公司表态支持，Anthropic又披露其AI模型发现了一些加密协议数学基础的理论弱点。Alagic用课堂传纸条的比喻解释密码学：加密负责隐藏数据，数字签名负责验证真实性；对称加密需事先共享密钥，非对称加密则可公开加密密钥、私藏解密密钥。他指出RSA依赖大数因数分解的困难，而量子计算机自90年代初就已知能快速分解大数，因此非对称密码学风险最大；不过目前量子计算机仍噪声大、规模有限，尚不足以威胁密码学，但业界普遍预判未来几年会出现，因此应尽早对冲。他谈到「先窃取，后解密」的真实风险、企业迁移缓慢的原因，以及比特币因去中心化而难以升级密码协议的困境。他还讨论了P对NP问题、密码学须公开设计的原则、AI对纯数学与理论计算机科学的冲击，以及学术界教学与学生未来的变化。",
+  "description": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+  "duration": "49:38",
+  "duration_seconds": 2978,
+  "episode_url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography-351635352",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/286e821c-2407-41ff-888c-b51900416d42/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83&source=iheart",
+  "speakers": {
+    "1": "Tracy Alloway（主持）",
+    "2": "Joe Weisenthal（主持）",
+    "3": "Gorjan Alagic（嘉宾）",
+    "4": "片花/广告（旁白）"
+  },
+  "turn_count": 164,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:03",
+      "en": "Bloomberg Audio Studios. Podcasts.",
+      "zh": "Bloomberg Audio Studios。播客。"
+    },
+    {
+      "i": 1,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:06",
+      "en": "Radio. News.",
+      "zh": "广播。新闻。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:19",
+      "en": "Hello and welcome to another episode of the OddLots Podcast. I'm Traci Alloway.",
+      "zh": "大家好，欢迎收听新一期的 OddLots 播客。我是 Tracy Alloway。"
+    },
+    {
+      "i": 3,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:23",
+      "en": "And I'm Joe Weisenthal.",
+      "zh": "我是 Joe Weisenthal。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:25",
+      "en": "Joe, it's another one of those episodes where we need to start with the day and time of recording. It is December 4th at 1.08 p.m. Bitcoin currently trading, hovering around $ 50, 000. I feel sorry for Bitcoin.",
+      "zh": "Joe，这又是那种我们得先说清楚录制日期和时间的节目。现在是 12 月 4 日下午 1.08。比特币（Bitcoin）目前的交易价格，在 5 万美元上下徘徊。我真替比特币感到难过。"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:40",
+      "en": "I feel sorry for crypto people because like every time there's one of these big breakthroughs or basically it sort of feels like a short bet on AI, doesn't it?",
+      "zh": "我替玩加密的人感到难过，因为每次出现这种大突破，基本上感觉都像是做空 AI 的一笔赌注，不是吗？"
+    },
+    {
+      "i": 6,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:51",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:51",
+      "en": "Where every time there's some new thing in math specifically, Rimon hypothesis, whatever it is, it's like, oh, are they going to crack the encryption scheme? And so in addition to the fact that risky assets have been selling off for quite a while now, certainly since the middle of the summer, there's this extra kick in the pants for the crypto folks.",
+      "zh": "每次数学领域冒出点新东西，尤其是像黎曼假设（Riemann hypothesis）之类的，大家就会想：哦，他们会不会破解加密方案？所以，除了风险资产已经抛售了相当长一段时间——至少从夏天中段开始——之外，加密圈的人还被额外踹了一脚。"
+    },
+    {
+      "i": 8,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:13",
+      "en": "Yeah, this is what I've been saying. So Bitcoin's strength has always been its narrative flexibility, right? So it kind of flits from thing to thing. It's digital gold and it's an inflation hedge. And then it's going to be the rails of the payment system. And it's gone on to all these different narratives. But now it's kind of squarely up against one of the biggest narratives of them all, which is AI. So maybe the new use case for Bitcoin is it's an AI hedge.",
+      "zh": "对，这正是我一直说的。比特币的强大之处一直在于它叙事的灵活性，对吧？它总从一个概念跳到另一个概念。它是数字黄金，是抗通胀的对冲工具。然后它又要成为支付系统的轨道。它经历了所有这些不同的叙事。但现在它算是正面撞上了所有叙事中最大的那一个，也就是 AI。所以也许比特币的新用例是：它是一种对冲 AI 的工具。"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:38",
+      "en": "I don't know.",
+      "zh": "不好说。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:38",
+      "en": "Yeah, yeah, maybe. The other thing, too, is, look, we talk about the price of Bitcoin, but encryption is pretty core to the existence of the modern digital world. And encryption is important to everything. And I think about it all the time. Every time I, you know, I use my B unit to help me log into my Bloomberg or Google Auth on various third party services, etc. A lot depends on on a seems like some like premises that certainly people like you or I literally know nothing about how they work. Or I certainly don't.",
+      "zh": "嗯，嗯，也许吧。另外还有一点，你看，我们总在谈比特币的价格，但加密（encryption）对现代数字世界的存续其实相当核心。加密对一切都重要。我一直在想这件事。每次我，你知道，我用我的 B 单元帮我登录 Bloomberg，或者在各种第三方服务上用 Google Auth 等等。很多东西都依赖一些前提，而这些前提如何运作，像你或我这样的人其实完全不懂。至少我是完全不懂。"
+    },
+    {
+      "i": 11,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:16",
+      "en": "Right. So the proximate cause of Bitcoin selling off this week is because there's a lot of hand-wringing about the future of encryption, digital encryption online. And the basic series of events is the U.S. National Security Agency put out a statement urging operators of security systems to I guess, accelerate their adoption of cryptography that can withstand attacks by quantum computers. And then we had also statements from a bunch of the actual AI companies backing the call. And then separate to that, we also had Anthropic disclosing earlier this week that one of its AI models had identified theoretical weaknesses in the maths that underpin a bunch of these encryption protocols. And so we should try to get to the bottom of exactly what everyone's talking about here. And there's been a lot of confusion about what exactly is happening in the space. But also just generally, what does it mean when we talk about the threat from quantum computing to encryption? as we know it today. So I am very pleased to say that we do, in fact, have the perfect guest. We're going to be speaking with Gorian Alagic. He is an associate research scientist at the University of Maryland, someone who can explain quantum computing versus classical computing to us and a bunch of other stuff. So Gorian, thank you so much for coming on the podcast.",
+      "zh": "对。所以本周比特币抛售的直接原因，是大家对数字加密、在线加密的未来非常担忧。基本的经过是这样：美国国家安全局（NSA）发布了一份声明，敦促安全系统的运营方——我猜是——加快采用能够抵御量子计算机攻击的密码学。然后我们还看到一堆实际的 AI 公司发声支持这一呼吁。除此之外，还有另一件事，Anthropic 本周早些时候披露，它的一个 AI 模型发现了一系列这些加密协议所依赖的数学基础中存在理论上的弱点。所以我们应当设法弄清楚，大家在这里到底在谈论什么。关于这个领域到底发生了什么，一直有很多困惑。但更笼统地说，当我们谈论量子计算对我们今天所知的加密的威胁时，它到底意味着什么？所以我很高兴地说，我们确实请到了完美的嘉宾。我们将与 Gorjan Alagic 对话。他是 University of Maryland 的副研究科学家，能够给我们讲解量子计算与经典计算的区别，以及一堆其他内容。Gorjan，非常感谢你来上我们的播客。"
+    },
+    {
+      "i": 12,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:40",
+      "en": "Thank you for having me.",
+      "zh": "谢谢你们邀请我。"
+    },
+    {
+      "i": 13,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:41",
+      "en": "Why don't we start with, I guess, that first question. When people talk about quantum computing, what does that actually mean and how does it differ from computing as we know it? I guess classical computing.",
+      "zh": "我们不如就从，我猜，那第一个问题开始。当人们谈论量子计算（quantum computing）时，那到底是什么意思？它和我们所知的计算有什么不同？我猜也就是经典计算（classical computing）。"
+    },
+    {
+      "i": 14,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:54",
+      "en": "Yeah, that's right.",
+      "zh": "对，没错。"
+    },
+    {
+      "i": 15,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:54",
+      "en": "So that's a useful way to make the distinction. Classical computers are what we refer to, what we have today. You know, your laptops, your phones, and all the other kind of electronic computational devices that.",
+      "zh": "所以那是个有用的区分方式。经典计算机就是我们所说的、我们今天拥有的东西。你知道，你的笔记本电脑、你的手机，以及所有其他那类电子计算设备，"
+    },
+    {
+      "i": 16,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:07",
+      "en": "We have, those are classical computers. And they leverage... certain laws of.",
+      "zh": "我们拥有的那些，就是经典计算机。它们利用……某些"
+    },
+    {
+      "i": 17,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:11",
+      "en": "Physics to do computations at a certain speed and solve certain computational problems. And we've known since, I guess, the early 80s, that in principle, it's possible to build a different kind of computer that leverages quantum mechanics, kind of a different set of physical laws in a way that enables it to perform certain computations much faster and solve certain problems that current devices cannot.",
+      "zh": "物理学定律，以一定的速度进行计算，解决某些计算问题。而且我猜自 80 年代初以来，我们就已经知道，原则上可以造出另一种计算机，它利用量子力学——一套不同的物理定律——从而能够以快得多的方式执行某些计算，解决当前设备无法解决的某些问题。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:36",
+      "en": "So I don't really understand. Like, I'm just so confused by the events of this week. I didn't even think we really had quantum computers yet. Or I thought like quantum computers was this type of thing that was like, yes, they sort of theoretically kind of exist, but not at scale. And then all of a sudden we're talking about post-quantum. Like, I thought we hadn't even gotten to quantum yet.",
+      "zh": "所以我不太理解。我就是对本周发生的这些事特别困惑。我甚至不认为我们真的已经拥有了量子计算机。或者说，我以为量子计算机是那种——是的，它们理论上算是存在，但还没有规模化。然后突然之间我们就在谈论后量子（post-quantum）了。我以为我们连量子都还没到呢。"
+    },
+    {
+      "i": 19,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:02",
+      "en": "Yeah, I mean, I think all of the things you said are right from a certain point of view. So we do have certain kinds of quantum computers today, and we've had them for a few years now. Except these devices are somewhat limited. They're fairly noisy, kind of manipulating these quantum mechanical states at scale turns out to be a very hard engineering problem. And of course, also a hard scientific problem. And so at the moment, we do not have quantum computers that can threaten cryptography. That's kind of the main question that I guess is relevant to what we're talking about. But we're pretty sure we'll have them in the coming years. Now, how long exactly that will take is pretty unclear because, like I said, you know, it's kind of a hard engineering problem and it's not exactly clear when you'll be able to produce a solution. However, if you're worried about kind of protecting secure systems and you're worried about these devices breaking cryptography, then, you know, the right course of action is, of course, to hedge on that happening sooner rather than later, because even sort of a small chance of risking kind of everything to these devices is too high, too much is at stake.",
+      "zh": "是啊，我是说，从某个角度看，你说的这些都对。所以我们今天确实拥有某些类型的量子计算机，而且已经有好几年了。只不过这些设备还比较受限。它们噪声相当大——大规模地操纵这些量子力学态，结果是个非常难的工程问题。当然，也是个很难的科学问题。所以目前，我们还没有能够威胁到密码学的量子计算机。我想这是与我们讨论的话题相关的主要问题。但我们相当确定，未来几年内我们会有。至于究竟要花多长时间，就很不明确了，因为就像我说的，你知道，这是个挺难的工程问题，你什么时候能拿出解决方案并不清楚。不过，如果你担心的是保护安全系统，担心这些设备会破解密码学，那么，你知道，正确的做法当然是对这件事更早而非更晚发生做对冲，因为哪怕是把这些设备带来的一点点风险，全都押上去的代价也太高了，牵涉的东西太重要了。"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:12",
+      "en": "So I want to get into that later. But if I we don't do a lot of explain like I'm fives on this show. But in my explain like I'm five analogy in my head, if you think about cryptography, it's basically it's like a box. Oh, it's probably not a good reference for odd lots. It's a box with a lock on it.",
+      "zh": "所以这个我想稍后再深入。但如果……我们在这个节目里不太做那种「把我当五岁小孩来解释」的讲解。不过在我脑子里那个「把我当五岁小孩」的比喻中，如果你想加密这件事，它基本上就像一个盒子。哦，这对 OddLots 来说可能不是个好的指代。它是一个带锁的盒子。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:31",
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "i": 22,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:31",
+      "en": "And everyone uses the locks to keep their stuff safe, their information, their secrets, whatever.",
+      "zh": "每个人都用这些锁来保护自己的东西，他们的信息、他们的秘密什么的。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:37",
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:38",
+      "en": "And now we have a company like Anthropic using AI playing with the math puzzles that underlie those locks that make the locks on the box work. And now it says that it's found like one way to think about a lock, which might be vulnerable. if we have existing quantum computers or if we have superpowered quantum computers, but that way only works if you actually have the right quantum computer, which doesn't exist yet. So nobody's opening the lock right now, but we can see the problem on the horizon. Is that the right way of thinking about it?",
+      "zh": "而现在我们有像 Anthropic 这样的公司，用 AI 去摆弄那些让盒子上的锁得以运作的、锁底层的数学谜题。现在它说，它找到了思考锁的一种方式，这种方式可能是脆弱的——如果我们有现存的量子计算机，或者如果我们有超强大的量子计算机的话——但那种方式只有在你真正拥有那台合适的量子计算机时才奏效，而那台计算机还不存在。所以现在没人在开这把锁，但我们能看到地平线上出现的问题。这样理解对吗？"
+    },
+    {
+      "i": 25,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:17",
+      "en": "I mean, I think there's kind of a lot to unpack there. And the sort of locked box analogy, I think, is useful to an extent. But cryptography does a lot more than just sort of hide things behind something, some analog of a lock. You said sort of explain it like I'm five. I mean, so I'm not sure what age I was. Maybe I was a little bit older than five, but I do remember trying to pass notes to girls in class. And typically, you know, she's not sitting next to me, so I have to pass the note through somebody else, right? And if this is like a friend that I trust, and there's something very sort of embarrassing written in the note, maybe I can trust that this person will not open the note in transit and read what I said. And what cryptography does is it allows me to replace that kind of trust in the courier with mathematics. So I can apply some kind of scrambling procedure to my note so that only the girl can unscramble it and see what the message is, but anybody in between kind of doesn't know what was being sent. So that's kind of one way in which, and this is what people typically, so when people talk about encryption, that's what they mean, the sort of the ability to hide sensitive data from everyone other than the person you want to receive it.",
+      "zh": "我是说，我觉得这里面有很多东西要拆解。那个上锁盒子的比喻，我认为在一定程度上是有用的。但密码学做的事远不止是把东西藏在某个类似锁的东西后面。你说要「把我当五岁小孩来解释」。我是说，我不确定我当时几岁，也许比五岁大一点，但我确实记得上课时会试着传纸条给女生。通常呢，她并不坐在我旁边，所以我得通过别人把纸条传过去，对吧？如果这是个我信任的朋友，而纸条上写着很尴尬的内容，也许我可以相信这个人不会在传递途中打开纸条看我写了什么。而密码学所做的，就是让我用数学来取代对信使的这种信任。我可以对纸条应用某种打乱（scrambling）程序，这样一来只有那个女生能把它还原、看到信息内容，而中间任何人都不知道发的是什么。这是一种方式，也是人们通常所说——所以当人们谈论加密时，指的就是这个，即那种能把敏感数据对你想让其接收的人以外的所有人隐藏起来的能力。"
+    },
+    {
+      "i": 26,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:37",
+      "en": "So, you know, but that's, that's encryption.",
+      "zh": "所以，你知道，但那是，那是加密。"
+    },
+    {
+      "i": 27,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:39",
+      "en": "And there are kind of very other, there are, you know, encryption as a solution to the sort of secrecy problem, but there are many other kinds of trust that we care about. So, for example, if this friend later comes back to me and says.",
+      "zh": "而且还有非常不同的其他——你知道，加密是对保密问题的一种解决方案，但还有很多其他我们关心的信任类型。所以，举个例子，如果这个朋友后来回到我跟前说："
+    },
+    {
+      "i": 28,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:50",
+      "en": "Oh, hey, I gave her the note. She wrote a note back. Here's what it is. Right.",
+      "zh": "哦，嘿，我把纸条给她了。她回了张纸条。内容是这样的。对吧。"
+    },
+    {
+      "i": 29,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:55",
+      "en": "Like if you're five, you're probably going to be very excited. If you're a little bit older, you will probably immediately suspect your friend of forging this thing.",
+      "zh": "如果你才五岁，你大概会非常兴奋。如果你大一点，你多半会立刻怀疑你的朋友伪造了这东西。"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:03",
+      "en": "Right.",
+      "zh": "对。"
+    },
+    {
+      "i": 31,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:03",
+      "en": "So wouldn't it be great if you had some kind of mathematics that she could sort of attach to this note so that you can make some checks and then be sure that, yes, indeed, this could have only come from from the girl. And so, you know, so that's a different problem. That's verifying authenticity. And that's done using digital signatures. So I think, you know, it's important to distinguish these two very different tasks that we have cryptography do.",
+      "zh": "那么，如果你能有某种数学，让她可以把这东西附在纸条上，这样你就能做一些验证，然后确信，没错，这确实只可能来自那个女生，那不是很好吗？所以，你知道，这是另一个不同的问题。那是验证真实性（authenticity）。这是用数字签名（digital signatures）来完成的。所以我认为，重要的是要区分我们让密码学去做的这两项非常不同的任务。"
+    },
+    {
+      "i": 32,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:27",
+      "en": "One of them is hiding data and the other one is verifying authenticity.",
+      "zh": "其中一项是隐藏数据，另一项是验证真实性。"
+    },
+    {
+      "i": 33,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:32",
+      "en": "So on that note, what's the difference between symmetric encryption and asymmetric encryption? And maybe we can stick with the the note passing analogy here.",
+      "zh": "那么说到这个，对称加密（symmetric encryption）和非对称加密（asymmetric encryption）之间有什么区别？也许我们可以继续用传纸条的比喻。"
+    },
+    {
+      "i": 34,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:41",
+      "en": "Great question. Let's stick with just encryption and the node passing analogy. There's two ways that I can ensure that only the girl can decrypt.",
+      "zh": "好问题。我们就只用加密和传纸条的比喻。有两种方式可以确保只有那个女生能解密"
+    },
+    {
+      "i": 35,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:54",
+      "en": "The note that I sent.",
+      "zh": "我发出的那张纸条。"
+    },
+    {
+      "i": 36,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:56",
+      "en": "One way is that if I actually meet up with her somewhere in advance, and we exchange some very simple secret information, so not the message itself, because I want to be able to send the message later, we're going to.",
+      "zh": "一种方式是，如果我事先真的和她碰头，我们交换一些非常简单的秘密信息——不是信息本身，因为我想稍后再发信息——我们要"
+    },
+    {
+      "i": 37,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:09",
+      "en": "Exchange some secret key.",
+      "zh": "交换某个秘密密钥（secret key）。"
+    },
+    {
+      "i": 38,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:12",
+      "en": "I'll take the secret key to my desk, she takes the same secret key to her desk, And then that allows for me to both kind of scramble up the note and for her to unscramble it. And that's symmetric key encryption. The encryption key and the decryption key are the same, so it's symmetric. And we've known how to do that for a long time. The kind of major advance that happened in the 70s and that really kind of enabled the internet is that we now know how to do that asymmetrically. So what would that mean in this context? It would mean that this girl could, somewhere on the bulletin board, of the classroom posts some information that says, hey, if anybody wants to send me a secret message, here's how you do it, okay? And at the same time, she has some secret information that she keeps for herself. That's her decryption key. And now I don't have to meet with her in advance. I can just look at the bulletin board like everybody else, read her encryption key, which is public. It's safe to make that public. That encryption key tells me how to scramble the note. And the secret information that she has allows her to unscramble the note. So that's the sort of asymmetric part.",
+      "zh": "我把这个秘密密钥带回我的书桌，她把同一个秘密密钥带回她的书桌，这就让我既能把纸条打乱，也让她能把它还原。这就是对称密钥加密。加密密钥和解密密钥是同一个，所以它是对称的。这种做法我们已经知道怎么弄很久了。70 年代发生的那个重大进展——真正让互联网得以实现的进展——是，我们现在知道如何以非对称的方式来做了。那在这个情境里意味着什么呢？意味着这个女生可以在教室的公告板（bulletin board）上某处张贴一些信息，说：嘿，如果有人想给我发秘密信息，你就这么做，好吗？同时，她还有某样自己保密的信息。那就是她的解密密钥。这样一来我就不必事先和她碰头了。我可以像其他所有人一样看公告板，读到她的加密密钥，那是公开的。把它公开是安全的。那个加密密钥告诉我如何打乱纸条。而她掌握的秘密信息让她能还原纸条。所以那就是非对称的部分。"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:21",
+      "en": "When I see people talking about encryption, I see terms like elliptic curves. And I see lots of references to prime numbers and factoring prime numbers. And I do not know. I know what a prime number is. That's the one thing I do know in this conversation. I'm aware of what a prime number is. Why don't you tell us, I understand that there are multiple approaches to cryptography, but why don't you tell us some of the core mathematical premises that the encryption world has relied upon to sort of build out the technology that we use?",
+      "zh": "当我看到人们谈论加密时，我会看到像椭圆曲线（elliptic curves）这样的术语。我还看到大量提到质数（prime numbers）以及对质数做因数分解。而我并不懂。我知道什么是质数。那是这场对话里我唯一懂的东西。我知道什么是质数。你为什么不告诉我们——我理解密码学有多种途径——但你为什么不告诉我们，加密世界一直依赖的一些核心数学前提是什么，就是用来搭建我们所使用的这套技术的那些前提？"
+    },
+    {
+      "i": 40,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:59",
+      "en": "Yeah, so maybe we can continue with this example of sort of the classroom bulletin board where the girl can put some public information that allows her to unscramble messages that are sent to her, right? It allows other people to scramble notes to her, but only she can unscramble them. So then the natural question becomes, well, why can't I figure out by just looking at what she posted on the bulletin board, what her secret stuff is, right? Like, why can't I just, you know, and in fact, for a long time, people thought that that was always possible and kind of stuck with symmetric encryption and didn't even sort of bother trying to figure out the public key stuff. And that turns out to be a really tricky problem. How do I construct a scheme? What kind of mathematics should I use so that I can have exactly this property? I can make some information completely public, anybody can see it, anybody can use it, but there's still some secret associated with it that they can't get to. And it's great that you said prime numbers because that's one of the classic examples and one that's actually used in a very widespread way today.",
+      "zh": "好，那也许我们可以接着这个例子，就是教室公告板的例子，那个女生可以在上面放一些公开信息，让她能够还原发给她的信息，对吧？它让其他人能把给她的纸条打乱，但只有她能还原。那么自然的问题就变成了：嗯，为什么我不能仅仅通过看她在公告板上贴的东西，就弄清她的秘密内容是什么，对吧？就像，为什么我不能……事实上，很长一段时间里，人们都认为那总是可能的，于是就一直用对称加密，甚至懒得去研究公钥那套东西。而结果那是个非常棘手的问题。我要如何构造一个方案？我该用什么样的数学，才能让它恰好具备这个属性：我可以把某些信息完全公开，任何人都能看到、任何人都能使用，但其中仍然关联着某个他们无法触及的秘密？你提到质数非常好，因为那是经典例子之一，而且实际上今天被非常广泛地使用着。"
+    },
+    {
+      "i": 41,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:11",
+      "en": "And that's the RSA crypto system.",
+      "zh": "那就是 RSA 加密系统（RSA crypto system）。"
+    },
+    {
+      "i": 42,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:14",
+      "en": "And at a very high level in the RSA crypto system, the public thing on the bulletin board is a very large integer, is a very large number. And the private thing that the girl keeps for herself is two large prime numbers so that if you multiply those numbers, you get the one that's posted to the bulletin board. So multiplication is of course easy, So she can, from her prime numbers, figure out the public big number. But we believe that the other direction is hard. So it should be very difficult for somebody who just sees her number, her big number on the bulletin board, to figure out which primes she multiplied it in order to get that number. And that's the basis of RSA cryptography and.",
+      "zh": "在很高的层面上，在 RSA 加密系统里，公告板上那个公开的东西是一个非常大的整数，一个很大的数。而那个女生自己保密的私有东西，是两个大质数，也就是说如果你把这两个数相乘，就得到贴在公告板上的那个数。所以乘法当然是容易的，她可以从她的质数算出那个公开的大数。但我们相信反方向是难的。所以，对于一个只看到她的数、只看到公告板上那个大数的人来说，要弄清她是把哪两个质数相乘得到这个数的，应该非常困难。那就是 RSA 密码学的基础，也是"
+    },
+    {
+      "i": 43,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:58",
+      "en": "A lot of the crypto we use today.",
+      "zh": "我们今天使用的很多加密技术的基础。"
+    },
+    {
+      "i": 44,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:16",
+      "en": "So then my understanding would be that it's the asymmetric cryptography that seems to be most at risk from quantum computing. Is that right?",
+      "zh": "那么我的理解是，似乎最容易受到量子计算威胁的是非对称密码学。对吗？"
+    },
+    {
+      "i": 45,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:25",
+      "en": "Yeah, that's exactly right. So since the early 90s, we've known that if you could build a sufficiently powerful quantum computer, then there's a kind of a very very fast, very efficient algorithm you could run on that computer that would solve exactly this problem that we're talking about. You could just look at the bulletin board, get the big integer from that, plug it into your quantum computer, and it would produce the two prime factors, thereby allowing you to unscramble any note that's meant for the girl that posted this.",
+      "zh": "对，完全正确。所以自 90 年代初以来，我们就已经知道，如果你能造出一台足够强大的量子计算机，那么就有一种非常非常快、非常高效的算法，你可以在那台计算机上运行，它会恰好解决我们正在谈论的这个问题。你可以直接看公告板，从中得到那个大整数，把它输入你的量子计算机，它就会算出那两个质因数，从而让你能够还原任何发给那个张贴者的女生的纸条。"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:58",
+      "en": "Explain again, what is it about quantum computing per se that allows for this rapid factoring of the big number into the two primes? Is it the speed and power of the quantum computer, or is it something nature? Explain that further. What is it about the quantum computer?",
+      "zh": "再解释一下，量子计算本身究竟是哪一点，让它能够对那个大数进行这种快速的因数分解、分成那两个质数？是量子计算机的速度和算力，还是某种本性？再展开讲讲。量子计算机到底是怎么回事？"
+    },
+    {
+      "i": 47,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:20",
+      "en": "So it's really the latter.",
+      "zh": "所以其实是后者。"
+    },
+    {
+      "i": 48,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:21",
+      "en": "And this is kind of a very important thing to sort of make clear about how quantum computers work. They're not just sort of super-duper powerful, very fast computers. In fact, in some important sense, like let's say clock speed and the amount of data that they can store, they're far worse than the computers we have now. Their kind of incredible abilities come from certain kind of mathematical and physical laws that allow them to solve very specific problems much faster than is known how to solve on current computers. So there's sort of a special category of problems where if you have a quantum computer, even though it's noisy, even though the clock rate is terrible, and the storage is very small, it can use these laws of quantum mechanics to solve these specific problems dramatically faster. But for most other things, you know, kind of, I don't know, every sort of everyday use, at least for now, kind of classical computers, the devices we have now sort of blow.",
+      "zh": "而这正是关于量子计算机如何运作的一个非常重要的、需要讲清楚的点。它们并不只是超级强大、非常快的计算机。事实上，在某种重要意义上，比如说时钟频率（clock speed）和它们能存储的数据量，它们比我们现在拥有的计算机差远了。它们那种不可思议的能力，来自某些数学和物理定律，这些定律让它们能够以远快于当前计算机已知方法的速度，解决非常特定的问题。所以有那么一类特殊的问题，如果你有量子计算机，即便它噪声很大、即便时钟频率很糟、存储容量很小，它也能利用这些量子力学定律，把这些特定问题解决得快得多。但对大多数其他事情来说，你知道，就那些日常的用途而言，至少目前，经典计算机——也就是我们现在拥有的设备——把"
+    },
+    {
+      "i": 49,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:20",
+      "en": "Quantum computers out of the water.",
+      "zh": "量子计算机远远甩在身后。"
+    },
+    {
+      "i": 50,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:22",
+      "en": "So if we've known that this threat is coming for years and years and years, why is it that everyone seems to be freaking out about it? Now, in particular, and I saw one number that I thought was interesting, but there was a survey by DigiCert saying that only 7% of enterprises have deployed quantum-safe cryptography at a meaningful scale. Is this people just dragging their feet on a threat that everyone thought was going to be theoretical and now the timeline seems to be compressing?",
+      "zh": "那么，如果我们多年来一直知道这个威胁正在逼近，为什么现在大家似乎都在为它恐慌？我看到一个数字觉得很有意思：DigiCert 做了一项调查，说只有 7% 的企业在有意义的规模上部署了量子安全（quantum-safe）的密码学。这是不是大家在拖延一个所有人都以为会是理论上的威胁，而现在时间线似乎正在压缩？"
+    },
+    {
+      "i": 51,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:52",
+      "en": "I mean, it's something like that.",
+      "zh": "我是说，差不多就是这样。"
+    },
+    {
+      "i": 52,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:54",
+      "en": "Certainly, there has been a concerted effort over many years to try to prepare for this. However, especially in the early 90s when this factoring algorithm came out, at that point, the development of quantum computers was in its infancy. There was a lot of discussion about, are we even ever going to be able to scale these things up to a point where this algorithm can be run? At the same time, the amount of time and money needed to switch all the cryptography is enormous. So it was kind of a trade-off that one had to sort of think about carefully. At the same time, it also takes a long time to develop new cryptography, to figure out new mathematical methods that we could use to replace this old sort of like, let's say factoring based stuff. So part of it is absolutely that this just takes a really long time. Part of it is that maybe people were dragging their.",
+      "zh": "当然，多年来一直有齐心协力的努力想为此做准备。不过，尤其是在 90 年代初这个因数分解算法刚出来的时候，那时量子计算机的发展还处于起步阶段。人们大量讨论：我们究竟有没有可能把这些东西规模化到能运行这个算法的程度？与此同时，更换所有密码学所需的时间和金钱是巨大的。所以这是个需要仔细权衡的取舍。同时，开发新的密码学、想出我们可以用来替换这套旧的、比方说基于因数分解的东西的新数学方法，也需要很长时间。所以一部分原因绝对在于：这件事就是要花非常长的时间。还有一部分原因是，也许大家在拖"
+    },
+    {
+      "i": 53,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:51",
+      "en": "Feet a little bit. And part of the answer is that we've actually been trying.",
+      "zh": "延，有点没上心。而答案的一部分是，我们其实一直在尝试。"
+    },
+    {
+      "i": 54,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:55",
+      "en": "So, you know, people have been thinking about replacement cryptography basically since, Since that algorithm came out in the sort of research world in 2016, this started a process for actually selecting kind of new cryptographic systems that could resist quantum attack. These were announced a couple of years ago and people are kind of starting to deploy them now. Unfortunately, this is just an extremely difficult and expensive process that just takes.",
+      "zh": "所以，你知道，人们基本上从那个算法问世起就一直在思考替代性的密码学。在研究界，2016 年启动了一个流程，去实际挑选那些能够抵抗量子攻击的新密码系统。这些系统在几年前公布了，人们现在正开始部署它们。不幸的是，这只是一个极其困难、极其昂贵的过程，就是需要花"
+    },
+    {
+      "i": 55,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:22",
+      "en": "A long time.",
+      "zh": "很长时间。"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:22",
+      "en": "Just separate from the question of cryptography and maybe even separate from the question of quantum computing, Is the human mind naturally repelled by quantum physics? My dad is a physicist. I've known people who work in quantum. I've asked questions about quantum mechanics before. It never makes any sense to me. Is in day-to-day living in a sort of Newtonian world, am I a dummy or are most people just sort of repelled and unable to wrap their heads around quantum physics?",
+      "zh": "就先撇开密码学的问题，甚至也许撇开量子计算的问题——人类的头脑是不是天生就排斥量子物理？我爸是物理学家。我认识做量子的人。我以前问过关于量子力学的问题。它对我来说从来都讲不通。在一个牛顿式（Newtonian）的世界里过着日常生活，我是个笨蛋吗？还是说大多数人就是被排斥、就是没法理解量子物理？"
+    },
+    {
+      "i": 57,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:00",
+      "en": "I mean, my view is that there's no fundamental limitation to the human.",
+      "zh": "我是说，我的看法是，人类"
+    },
+    {
+      "i": 58,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:04",
+      "en": "Mind in this respect.",
+      "zh": "头脑在这方面没有任何根本性的局限。"
+    },
+    {
+      "i": 59,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:06",
+      "en": "I think we are perfectly capable of developing a lot of intuition and kind of in-depth understanding of quantum mechanics and how to use it and how to develop quantum algorithms and so on.",
+      "zh": "我认为我们完全有能力对量子力学、对它如何使用、如何开发量子算法等等，培养出大量的直觉和深入的理解。"
+    },
+    {
+      "i": 60,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:17",
+      "en": "But it is.",
+      "zh": "但它确实"
+    },
+    {
+      "i": 61,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:18",
+      "en": "Certainly harder and it certainly takes more time and you have more advanced mathematics than it does to maybe kind of sit down and learn how to program in an existing kind of programming language. where maybe some of the more kind of natural intuition that we get from kind of thinking about everyday problems is maybe a little more useful. So I don't think we're kind of fundamentally incapable.",
+      "zh": "更难，确实需要更多时间，也需要更高等的数学，相比之下，也许你坐下来学一门现成编程语言的编程要更容易些——在那种情况下，我们从思考日常问题中获得的那些更自然的直觉也许更有用一点。所以我不认为我们在根本上是无能为力的。"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:40",
+      "en": "All right, it's just a me problem.",
+      "zh": "好吧，那就是我个人的问题。"
+    },
+    {
+      "i": 63,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:43",
+      "en": "I think it's a lot of people's problem.",
+      "zh": "我觉得那是很多人的问题。"
+    },
+    {
+      "i": 64,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:45",
+      "en": "I mean, there's a lot of things with quantum mechanics that I still struggle with today. But you know, I also still struggle to this day with a lot of things with kind of classical computation.",
+      "zh": "我是说，量子力学里有很多东西我到今天还在费劲琢磨。但你知道，直到今天我对于经典计算的很多东西也仍然很费劲。"
+    },
+    {
+      "i": 65,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:53",
+      "en": "It's not like I somehow fully understand that either.",
+      "zh": "也并不是说我就完全理解了经典计算似的。"
+    },
+    {
+      "i": 66,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:56",
+      "en": "You got to talk to your dad more, Joe. You got to get him to give you a quantum physics course.",
+      "zh": "你得多跟你爸聊聊，Joe。你得让他给你上一门量子物理课。"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:03",
+      "en": "Anyway.",
+      "zh": "总之吧。"
+    },
+    {
+      "i": 68,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:03",
+      "en": "Well, we should have your dad on the podcast.",
+      "zh": "嗯，我们真该请你爸来上播客。"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:06",
+      "en": "I've invited him on. I would like to talk to him, actually.",
+      "zh": "我邀请过他了。其实我还挺想跟他聊聊的。"
+    },
+    {
+      "i": 70,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:09",
+      "en": "Yeah. OK, so one of the things I was reading before this episode, Barclays put out this big note on cybersecurity risks posed by quantum computing, which gives you a sense that this is something that's definitely on Wall Street's radar and it's something that they think could be quite profitable in the future for cybersecurity firms. But one of the things they were talking about is this idea of harvest now, decrypt later, which means that attackers can, they can already steal encrypted stuff today. And then all they need to do is wait for the quantum computer to actually exist. And then they can decrypt it, which I find really interesting and potentially worrying. Is this a thing?",
+      "zh": "对。好，那么这集之前我在读的东西里，有一件是 Barclays 发布了一大份关于量子计算带来的网络安全风险的报告，这让你感觉到，这绝对是 Wall Street 关注雷达上的东西，而且他们认为未来对网络安全公司来说可能相当有利可图。但他们谈到的一点，是这个「先窃取，后解密」（harvest now, decrypt later）的概念，意思是攻击者今天就已经可以窃取加密的东西。然后他们所要做的，就是等量子计算机真正出现。到时候他们就能解密了。我觉得这非常有意思，也可能令人担忧。这是真实存在的事吗？"
+    },
+    {
+      "i": 71,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:50",
+      "en": "Yeah, absolutely.",
+      "zh": "是的，绝对是。"
+    },
+    {
+      "i": 72,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:51",
+      "en": "So, you know, maybe we can keep going back to this, to the analogy of sort of note passing. I guess, you know, when you pass this even scrambled up note through your friend, you know, one thing the friend could do is, I guess, take a photo of the note and then pass it along as if nothing happened. And now they have all the time in the world to, you know, go home, study up this, you they could figure out how to unscramble it and then read the message that you were sending. And that's exactly the principle behind Harvest Now, Decrypt Later.",
+      "zh": "所以，你知道，也许我们可以继续回到传纸条这个比喻。我想，当你把这张已经打乱的纸条通过你的朋友传过去时，你知道，你朋友能做的一件事，我猜，就是给纸条拍张照，然后照常传过去，就好像什么都没发生。这下他们有充足的时间，回家慢慢研究，他们可以想办法把它还原，然后读到你正在发送的信息。而那正是「先窃取，后解密」背后的原理。"
+    },
+    {
+      "i": 73,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:26",
+      "en": "So people can just.",
+      "zh": "所以人们可以直接"
+    },
+    {
+      "i": 74,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:27",
+      "en": "Record encrypted communications by tapping into wires or monitoring wireless signals, store all of the encrypted data. It looks like complete nonsense to them now, but later when they have a quantum computer, they can look at this data stream and somewhere in this data stream will be that big number that we were talking about.",
+      "zh": "通过接入电线或监听无线信号来记录加密的通信，把所有加密数据存下来。现在这些数据在他们看来完全是天书，但以后他们有了量子计算机，就能查看这条数据流，而这条数据流里的某处，就会有我们之前谈到的那个大数。"
+    },
+    {
+      "i": 75,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:48",
+      "en": "From it, they can extract the two primes.",
+      "zh": "从中他们就能提取出那两个质数。"
+    },
+    {
+      "i": 76,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:50",
+      "en": "And then given those two primes, they have kind of a well-known method for basically decrypting the whole data stream.",
+      "zh": "然后有了这两个质数，他们就有一种众所周知的方法，基本上可以把整条数据流解密，"
+    },
+    {
+      "i": 77,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:55",
+      "en": "And getting all of the data out.",
+      "zh": "把所有数据都取出来。"
+    },
+    {
+      "i": 78,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:59",
+      "en": "Is it provable that there will always be difficult problems for computers to solve?",
+      "zh": "有没有办法证明，计算机永远会存在一些难以解决的问题？"
+    },
+    {
+      "i": 79,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:06",
+      "en": "That's a great question.",
+      "zh": "这是个好问题。"
+    },
+    {
+      "i": 80,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:07",
+      "en": "I mean, in some senses, yes, we do have problems that are kind of about information problems. where if I give you a piece of data where the information that you're asked to compute simply isn't present, and this does have some relevance to certain forms of encryption, then it somehow doesn't matter how advanced your computer or your algorithmic ideas are, you're just never going to be able to get the answer. So ultimately, yes, there are some things that computers, no matter how powerful or how clever or no matter how amazing your frontier AI is, that they're not going to be able to solve. When it comes to cryptography, the question is less clear. There are certain tasks in cryptography where we really don't know how to sort of fundamentally, ultimately prove that you will never be able to break this thing.",
+      "zh": "我是说，在某种意义上，是的，我们确实有一些问题，是关于信息的问题。如果我给你一份数据，而被要求你计算出的那个信息根本就不在其中——而这确实与某些形式的加密有关系——那么不知怎么的，无论你的计算机或你的算法思路多么先进，你就是永远得不到答案。所以归根结底，是的，有些事情是计算机无论多强大、多聪明，或者你的前沿 AI 无论多厉害，都无法解决的。而说到密码学，问题就没那么清楚了。密码学里有某些任务，我们真的不知道该如何从根本上、最终地证明你永远无法破解这个东西。"
+    },
+    {
+      "i": 81,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:58",
+      "en": "And public key cryptography is an example of that.",
+      "zh": "公钥密码学（public key cryptography）就是这样的一个例子。"
+    },
+    {
+      "i": 82,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:01",
+      "en": "Say more. Yeah.",
+      "zh": "再多说点。是的。"
+    },
+    {
+      "i": 83,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:02",
+      "en": "So I guess, you know, maybe you've heard about this famous P versus N conjecture. Maybe let's not go into the details of what it means exactly, but If you could prove that no matter what method I use to compute this public information that I'm going to put on the bulletin board, there will always be some way to take that public information and compute the secret de-scrambling key from it. Let's suppose you could prove a theorem like that. Then you would also resolve this per P versus NP question. You would show that it's P, that P isn't equal to NP.",
+      "zh": "所以我想，你知道，也许你听说过这个著名的 P 对 NP（P versus NP）猜想。也许我们就不细究它到底是什么意思了，但如果你能证明，无论我用什么方法来计算我要贴到公告板上的那个公开信息，总会有某种办法，能拿那个公开信息算出秘密的解扰密钥（de-scrambling key）。假设你能证明这样一个定理。那你也就解决了这个 P 对 NP 的问题。你会证明它是 P，证明 P 不等于 NP。"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:36",
+      "en": "We have a policy on odd lots of we don't let guests say, well, maybe it's too complicated for now. Why don't you at least take a stab, give 30 seconds, one minute. What is this P versus equals NP question all about?",
+      "zh": "我们 OddLots 有个规矩，我们不允许嘉宾说「嗯，也许现在讲太复杂了」。你为什么不至少试一下，给个 30 秒、一分钟。这个 P 是否等于 NP 的问题到底是怎么回事？"
+    },
+    {
+      "i": 85,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:53",
+      "en": "So one way to think about it is as a question about the distinction between being able to efficiently compute the solution to some problem and being able to efficiently verify that it's the correct solution. So let's take the example of something like factoring. So factoring is a problem where we don't know of an efficient way to start from a big number and compute the two primes that multiply to it. But there's definitely an efficient way to check whether a given answer is correct, right? Just like multiply the two prime numbers. Are they equal to the big number? So that's the sort of fundamental distinction. And this is exactly how it applies in cryptography, right? Like if I am able to, if somebody gives me a secret descrambling key, there's a very easy and efficient way to check that I have the right one, right? I just descramble the note. I see that it's plain English. I succeeded, right? But does that mean that because I can efficiently verify it, does that mean that I can also efficiently compute it given the public information? And that's basically the P versus NP question. P equals NP would mean that the answer is yes. Whenever you can efficiently verify, you can also efficiently compute.",
+      "zh": "所以一种理解方式，是把它看作一个关于区分的问题：能够高效地计算出某个问题的解，与能够高效地验证它是正确的解，这两者之间的区分。我们拿因数分解这样的例子来说。因数分解是这样一个问题：我们不知道有什么高效的办法，从一个大数出发算出相乘得到它的那两个质数。但确实有高效的办法来检验一个给定的答案是否正确，对吧？就是把那两个质数相乘，看它们是否等于那个大数。所以那就是这个根本的区分。而这正是它在密码学里的应用方式，对吧？就像，如果有人给我一个秘密的解扰密钥，有一个非常简单高效的办法来检验我拿到的是不是对的那个，对吧？我把纸条还原，看到它是通顺的英文，我就成功了，对吧？但这是否意味着，因为我能高效地验证，我也就能在给定公开信息的情况下高效地计算出来？那基本上就是 P 对 NP 的问题。P 等于 NP 将意味着答案是「是」：只要你能高效验证，你也能高效计算。"
+    },
+    {
+      "i": 86,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:07",
+      "en": "And P not equal NP would mean basically no.",
+      "zh": "而 P 不等于 NP 基本上就意味着「否」。"
+    },
+    {
+      "i": 87,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:09",
+      "en": "There are situations in which even though you can efficiently verify, you cannot efficiently compute.",
+      "zh": "存在一些情形，即便你能高效验证，你也无法高效计算。"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:15",
+      "en": "We're very much hoping that if it's proved, it's the latter.",
+      "zh": "我们非常希望，如果它被证明了，是后者。"
+    },
+    {
+      "i": 89,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:19",
+      "en": "Yes, yes.",
+      "zh": "是的，是的。"
+    },
+    {
+      "i": 90,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:22",
+      "en": "Because that's required to hold in order for a public key cryptography to even exist.",
+      "zh": "因为要存在公钥密码学，就要求这一点成立。"
+    },
+    {
+      "i": 91,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:27",
+      "en": "Do you think that's where we're actually heading or are we heading towards the unequal scenario?",
+      "zh": "你觉得我们实际上正朝哪个方向走，还是说我们在朝不相等的那个情形走？"
+    },
+    {
+      "i": 92,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:32",
+      "en": "Oh, I think P is not equal to NP, absolutely.",
+      "zh": "哦，我认为 P 不等于 NP，绝对的。"
+    },
+    {
+      "i": 93,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:34",
+      "en": "And I think, you know, with the amazing progress that AI is making, it's entirely possible that this will be resolved.",
+      "zh": "而且我认为，你知道，随着 AI 取得的惊人进展，这个问题完全有可能被解决。"
+    },
+    {
+      "i": 94,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:42",
+      "en": "Maybe even soon.",
+      "zh": "也许甚至很快。"
+    },
+    {
+      "i": 95,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:42",
+      "en": "I mean, if you had asked me a year ago, I would have said probably, you know, this will not be resolved in my lifetime. Now I can't even give you an educated guess as to whether it will be resolved next month or not.",
+      "zh": "我是说，如果你一年前问我，我大概会说，这个问题多半不会在我有生之年被解决。现在我甚至没法给你一个有根据的猜测，说它会不会在下个月就被解决。"
+    },
+    {
+      "i": 96,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:55",
+      "en": "Huh.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 97,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:55",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "i": 98,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:12",
+      "en": "So I know you're not a Bitcoin specialist per se, but I assume that you have some interest in it as a cryptographer. One of the responses I've seen this week is so people are freaking out because of the quantum computing risk to cryptography and Bitcoin uses asymmetric cryptography, which is exactly the thing that might be vulnerable to quantum. I see people making the case that like, oh, well, maybe it's not actually a big deal because we'll just upgrade Bitcoin's cryptography itself. And so when people say something like that, I'm always curious, like, who would actually make that decision? Bitcoin's supposed to be this, you know, decentralized thing that lives in the Internet. And how difficult would upgrading that cryptography actually be?",
+      "zh": "那么我知道你本身并不是比特币专家，但我猜作为一名密码学家，你对它应该有些兴趣。本周我看到的一种说法是——大家之所以恐慌，是因为量子计算对密码学的风险，而比特币用的正是非对称密码学，这恰恰是那种可能容易受到量子攻击的东西。我看到有人提出这样的论点：哦，其实也许没什么大不了，因为我们只要升级比特币自身的密码学就行了。所以当人们这么说时，我总是很好奇：究竟是谁来做那个决定？比特币本该是那个，你知道，去中心化的、存在于互联网上的东西。升级那套密码学究竟会有多难？"
+    },
+    {
+      "i": 99,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:00",
+      "en": "Yeah, I mean, I think what you said is exactly right. I mean, I think this is one of the big problems that Bitcoin and cryptocurrencies face generally is that, you know, the problem of kind of changing the protocol or sort of writing down a different protocol that uses a different method of digital signatures. And here, maybe we should actually back up to that point. I guess, you know, it's important that, you know, we distinguished earlier between encryption and and digital signatures, right? Like encryption keeps stuff secret, digital signatures verify authenticity. So for cryptocurrencies, big picture encryption is maybe not so important, but digital signatures are extremely important because they are what is used to verify the authenticity of a requested transaction. So that's really the relevant piece of cryptography. Yeah, so it's very easy to sort of sit down and write down a different, cryptocurrency protocol that uses a new kind of digital signature, maybe one that's not vulnerable against quantum computers. But in order to actually implement this, in order to kind of replace Bitcoin with that kind of new protocol, you kind of have to get a significant fraction of the actual network to agree and start using that. And that's where I think a lot of the difficulty comes in.",
+      "zh": "是啊，我是说，我认为你说的完全正确。我是说，我认为这是比特币和加密货币（cryptocurrencies）普遍面临的大问题之一，就是，你知道，更改协议、或者说写出一个使用不同数字签名方法的不同协议这件事。而在这里，也许我们确实应该退回到那一点。我想，你知道，重要的是，我们前面区分了加密和数字签名，对吧？加密让东西保密，数字签名验证真实性。所以对加密货币来说，从大局看，加密也许没那么重要，但数字签名极其重要，因为它们正是用来验证一笔请求交易的真实性的东西。所以那才是真正相关的密码学部分。是的，所以要坐下来写出一个使用新型数字签名的、不同的加密货币协议，也许是一种不易受量子计算机攻击的签名，那是非常容易的。但要真正落地实现，要用那种新协议来替换比特币，你就得让实际网络中相当大的一部分人达成一致并开始使用它。而那，我认为正是很多困难所在。"
+    },
+    {
+      "i": 100,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:16",
+      "en": "Well, just to be clear, even I mean, I think getting everyone in the network to agree is would be notoriously difficult, maybe just impossible. Who knows? But like, just from your understanding, like at the pace of quantum computing's own progression, setting aside AI, but the ongoing progression of quantum computing, would you say like without a change to its security approach, Bitcoin is clearly on some path towards serious vulnerability?",
+      "zh": "嗯，只是说清楚一点，即便——我是说，我觉得要让网络里的每个人都达成一致是出了名地难，也许根本不可能。谁知道呢？但就像，仅从你的理解出发，以量子计算自身进展的速度来看，先撇开 AI，就说量子计算持续的进展，你会不会说，在不改变其安全方式的情况下，比特币显然正走在某条通往严重脆弱性的路上？"
+    },
+    {
+      "i": 101,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "28:49",
+      "en": "I think it's sort of general public knowledge and sort of just an indisputable fact that if large enough quantum computers were available today, you could easily forge the digital signatures at the core of the Bitcoin protocol and execute whatever transaction you want, more or less. So, you know, for example, you could transfer Satoshi's coins to yourself by just forging the relevant digital signature. So in that sense, you know, Yes, ultimately, it is vulnerable. I guess one thing I would say is that, you know, you might also say in response, well, gee, like, aren't all of our financial transactions more or less.",
+      "zh": "我认为这算是公众普遍知晓的、基本上无可争辩的事实：如果今天就有可能获得足够大的量子计算机，你本可以轻易伪造比特币协议核心的那些数字签名，或多或少地执行任何你想要的交易。所以，你知道，举个例子，你可以只靠伪造相关的数字签名，就把中本聪（Satoshi）的币转给你自己。所以在那个意义上，你知道，是的，归根结底，它是脆弱的。我想我会说的一点是，你知道，你也许还会这样回应：哎呀，像我们所有的金融交易不也都或多或少是"
+    },
+    {
+      "i": 102,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:30",
+      "en": "Like that, too? Don't we use digital signatures for everything? And to an extent, that's true.",
+      "zh": "那样的吗？我们不是什么都用数字签名吗？在某种程度上，这是对的。"
+    },
+    {
+      "i": 103,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:35",
+      "en": "However, for other kinds of financial instruments, there's humans in the loop and there's institutions.",
+      "zh": "然而，对其他类型的金融工具来说，有人类参与其中，也有机构"
+    },
+    {
+      "i": 104,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:41",
+      "en": "In the loop.",
+      "zh": "参与其中。"
+    },
+    {
+      "i": 105,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:41",
+      "en": "So if some big announcement is made, a bank can, in principle, ask for additional methods of verification, can put a stop to transfers and so on. Whereas for cryptocurrencies, that seems much harder to do.",
+      "zh": "所以如果发布了某个重大公告，银行原则上可以要求额外的验证方法，可以叫停转账等等。而对加密货币来说，那似乎要难得多。"
+    },
+    {
+      "i": 106,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:53",
+      "en": "Where does the U.S. actually sit in terms of quantum expertise versus some other places in the world. I was surprised to see, again, in doing research for this, there was a ranking of sort of quantum expertise around the globe, and India seemed to come out on top versus the U.S. And again, I'm not exactly sure how they're ranking expertise per se, but that's surprising to me.",
+      "zh": "在量子专业能力上，美国相对于世界上其他一些地方究竟处在什么位置？我惊讶地看到，同样是在为这期节目做研究时，有一份关于全球量子专业能力的排名，印度（India）似乎排在最前面，超过了美国。同样，我不太确定他们究竟是怎么给专业能力排名的，但这让我很意外。"
+    },
+    {
+      "i": 107,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:18",
+      "en": "Yeah, I mean, there's a lot of really great research and amazing researchers across the entire world working on all aspects of quantum computation. in India, in China, in Europe, North America, I mean, all over the world, really, I think it's maybe a little bit difficult to sort of give an absolute ranking. However, I mean, my sense is that, you know, particularly because of the sort of kind of deep bench of kind of long-term expertise, you know, a lot of the kind of fundamental work in quantum mechanics and quantum computation and information has been going on mostly at American and European universities kind of over the last several decades. China has also made amazing strides. There's also kind of quite a lot of investment in the U.S. in terms of investment in companies that are trying to build quantum computers. And that absolutely helps, you know, when it comes down to solving sort of big engineering problems, that kind of investment can definitely make the difference.",
+      "zh": "是啊，我是说，全世界有非常多很棒的研究和了不起的研究者，在研究量子计算的方方面面。在印度、在中国、在欧洲、在北美，我是说，真的遍布全世界。我觉得要给出一个绝对的排名也许有点难。不过，我是说，我的感觉是，尤其因为那种深厚、长期的专业积累，量子力学、量子计算与信息领域很多基础性的工作，过去几十年主要是在美国和欧洲的大学里进行的。中国也取得了惊人的进展。在美国，对那些试图建造量子计算机的公司的投资也相当多。而那绝对有帮助，你知道，当要解决大型工程问题时，那种投资确实能起到决定性作用。"
+    },
+    {
+      "i": 108,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:21",
+      "en": "So over the last year, obviously, the AI companies have been solving one open math problem after another, and they sort of started small but rapidly got bigger. But it's, you know, theoretical math, and even the really impressive ones might not have very big consequential stakes, but there was a lot of anger or frustration or concern. Just within pure math of, well, what is the right way that we should be disseminating this information within the community, et cetera? But the stakes feel a little bit low. With cryptography breakthroughs, it feels very different, that we really need to think about what is the right way of disseminating this information when a lab or any other researcher makes a breakthrough, et cetera, because you want to give it to the good guys first, you want them to patch up, et cetera. Tell me what's going on and what's going on in your mind and how you're thinking and how your community is thinking about as the labs may uncover these breakthroughs in quantum, what is the state or just cryptography more generally, what is the state of, how communication is undertaken?",
+      "zh": "所以在过去一年里，显然，AI 公司一直在解决一个又一个开放的数学难题，它们起初规模很小，但迅速变大。但那是，你知道，理论数学，即便是那些真正令人印象深刻的，其后果攸关的利害可能也不大，而在纯数学界内部，有很多愤怒、沮丧或担忧：嗯，我们在学术圈内传播这些信息的正确方式应该是什么，等等。但那里的利害感觉有点低。而密码学的突破感觉很不一样，我们真的需要思考，当一个实验室或任何其他研究者取得突破时，传播这些信息的正确方式是什么，等等，因为你想先把它给好人，想让他们先打补丁，等等。告诉我现在正在发生什么，你脑子里在想什么，你是怎么思考的，以及当实验室可能揭示出量子领域——或者更笼统地说，密码学领域——的这些突破时，你的学术圈是怎么思考的：通信是如何进行的，这方面现状如何？"
+    },
+    {
+      "i": 109,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:41",
+      "en": "Yeah, wow, that's actually a pretty hard question because, I mean, things are changing so fast. I mean, probably if you asked me this question a week ago, I would have given a different answer from this week just because all these results are coming out. You know, people are trying to figure out, like, what does this mean for kind of the future of my science? What does it mean for my career? What does it mean for my students that, you know, I'm trying to train for the future? And then also, of course, you know, what are the consequences to sort of real world things in the present like cryptography. So, you know, I think it's a very difficult question to answer. My sort of instinct is to go back to kind of the fundamental principles of how we've done cryptography for a long time, because I think there's something about them that is in some sense timeless and holds even in the presence of AI. So for example, one principle is that when it comes to cryptography, you.",
+      "zh": "是啊，哇，这其实是个相当难的问题，因为，我是说，事情变化太快了。我是说，也许如果你一周前问我这个问题，我会给出和这周不同的答案，就因为所有这些结果正在层出不穷。你知道，大家在试图弄清：这对我这门科学的未来意味着什么？对我的职业生涯意味着什么？对我那些我正努力培养、面向未来的学生意味着什么？然后当然还有，对当下现实世界的东西——比如密码学——有什么后果。所以，你知道，我觉得这是个很难回答的问题。我的本能是回到我们长期以来做密码学的那些根本原则，因为我认为它们身上有某种在某种意义上是永恒的、即便在有 AI 的情况下也依然成立的东西。所以举个例子，一条原则是，说到密码学，你"
+    },
+    {
+      "i": 110,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:36",
+      "en": "Should first have a very clear.",
+      "zh": "首先应该非常清晰地"
+    },
+    {
+      "i": 111,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:39",
+      "en": "Separation between what you need to keep secret and what you're going to make public. And second, the thing that you keep secret should really just be your secret key. And you should make everything else public. We have kind of a long history of people trying to hide algorithms, people trying to sort of not divulge the underlying mathematics behind how their cryptography works. And what they end up getting is kind of an illusion of security rather than actual security.",
+      "zh": "把你需要保密的东西和你要公开的东西区分开来。其次，你保密的那样东西，应该真的就只是你的秘密密钥。而其他一切都应该公开。我们有一段很长的历史，人们总想隐藏算法，想不透露他们密码学背后运作的数学原理。而他们最终得到的，是一种安全的幻觉，而不是真正的安全。"
+    },
+    {
+      "i": 112,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:09",
+      "en": "Can you explain that a little bit more? Like, what do you mean by that?",
+      "zh": "你能再多解释一下吗？就像，你这么说是什么意思？"
+    },
+    {
+      "i": 113,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "34:13",
+      "en": "So maybe just to give some historical examples. So a Mary Queen of Scots was famously involved in this plot to overthrow the queen. And she was passing messages back and forth with her collaborators using this cipher that seemed like it was completely unbreakable. But it turned out that some years before, somebody had actually figured out an algorithm for breaking this thing. So the fact that they were using some very sophisticated looking and complicated scheme and they weren't telling anybody how to use it didn't really help them, right? Like the Queen's cryptographers were smart enough to say, okay, well, this looks like some complicated cipher. Let me try all the possible things. Let me study it this way and that way. Let me do some analysis. And pretty soon they figured out how to break the thing. So, you know, one upshot of that story I think is that selecting the best possible cryptographic methods is best done in the open where everybody can analyze them and try to understand, you know, is it a good idea?",
+      "zh": "那也许举一些历史上的例子。苏格兰女王 Mary（Mary Queen of Scots）就著名地卷入了一场推翻女王的阴谋。她用一种看起来完全无法破解的密码，与她的同谋来回传递信息。但结果是，早几年之前，其实已经有人想出了破解这东西的算法。所以，他们用某种看起来非常精密复杂的方案、又不告诉任何人如何使用，这其实并没有真正帮到他们，对吧？就像，女王的密码学家们足够聪明，会说：好，嗯，这看起来是某种复杂的密码。让我把所有可能的东西都试一遍。让我这样研究、那样研究。让我做一些分析。很快他们就弄清了如何破解这东西。所以，你知道，我认为那个故事的一个结论是：挑选最好的密码学方法，最好是在公开环境中进行，让每个人都能分析它们、试着理解，你知道，这是不是个好主意？"
+    },
+    {
+      "i": 114,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:17",
+      "en": "Is it a bad idea? Why, why not? What are the best possible attacks and so on.",
+      "zh": "是不是个坏主意？为什么，为什么不？最好的攻击方式是什么，等等。"
+    },
+    {
+      "i": 115,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:22",
+      "en": "And the more you kind of try to shelter it and kind of protect it in some isolated chamber, kind of the weaker.",
+      "zh": "而你越是想把它庇护起来、藏在某个与世隔绝的密室里保护，它就越"
+    },
+    {
+      "i": 116,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:27",
+      "en": "It ends up being because it just hasn't been exposed to enough analysis.",
+      "zh": "弱，因为它就是没有经历过足够多的分析。"
+    },
+    {
+      "i": 117,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:31",
+      "en": "I want to go back to something you said about the banks and the idea that the banks versus Bitcoin have potentially an additional layer of security where they can actually ask for additional verification. Does that mean we shouldn't be worried about quantum risks when it comes to like the existing financial system? Or do we also need to worry about those there?",
+      "zh": "我想回到你说的关于银行的那点，就是银行相对于比特币可能多了一层安全，它们实际上可以要求额外的验证。这是否意味着，对于现有金融系统，我们不该担心量子风险？还是说我们在那里也需要担心？"
+    },
+    {
+      "i": 118,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:54",
+      "en": "Well, I mean, there's you know, the kinds of things that I was talking about, I think, are more in the realm of.",
+      "zh": "嗯，我是说，你知道，我一直在谈的那类东西，我认为更多是属于"
+    },
+    {
+      "i": 119,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "36:00",
+      "en": "Sort of like, if we absolutely had to, we could take certain steps to mitigate this.",
+      "zh": "那种，如果我们绝对不得不，我们可以采取某些步骤来缓解的范畴。"
+    },
+    {
+      "i": 120,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "36:05",
+      "en": "And this is also the kind of setting.",
+      "zh": "而且这也属于那种情形。"
+    },
+    {
+      "i": 121,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:07",
+      "en": "But like what?",
+      "zh": "但要像什么？"
+    },
+    {
+      "i": 122,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:07",
+      "en": "Are we going to have to, you know, like make phone calls to the banks before we do a big transaction? Is everything just going to be dependent on two-factor verification? What would those actually look like?",
+      "zh": "我们是不是将不得不，你知道，在做一笔大额交易之前先给银行打电话？是不是一切都要依赖双因素验证（two-factor verification）？那些实际上会是什么样子？"
+    },
+    {
+      "i": 123,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "36:18",
+      "en": "Well, I think the most likely scenario and, you know, the thing we should do is, you know, we should follow the guidance of of the appropriate bodies to upgrade the cryptography and move to sort of these new methods of encryption digital signatures. And then we won't have to worry about this kind of eventuality where these things are broken and then we have to go to other methods. As far as what the other methods would look like, yeah, I mean, basically you're right. It might be phone calls, kind of two additional methods of authentication that don't depend on things that are broken. And yeah, that's kind of complicated, right? the modern world really depends on kind of seamlessly using this cryptography at a massive scale. So, you know, this is kind of, this is not really a scenario that we want to be in. We could maybe manage it, but it would be pretty, pretty annoying. So it's important that we avoid it as.",
+      "zh": "嗯，我认为最可能的情形，而且你知道，我们应该做的，是遵循相应机构的指引去升级密码学，转向这些新的加密、数字签名方法。那样我们就不必担心这种一旦这些东西被破解、就得转向其他方法的结局了。至于其他方法会是什么样子，是啊，我是说，基本上你说对了。可能是打电话，可能是两种不依赖于已被破解之物的额外认证方法。而且是的，那挺复杂的，对吧？现代世界真的依赖于无缝地、大规模地使用这套密码学。所以，你知道，这有点，这不是我们真想陷入的情形。我们也许能应付过来，但会相当、相当烦人。所以重要的是我们要尽"
+    },
+    {
+      "i": 124,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "37:08",
+      "en": "Best we can.",
+      "zh": "我们所能去避免它。"
+    },
+    {
+      "i": 125,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:08",
+      "en": "I just want to get back to this sort of core question. And maybe again, this is related to the P equals NP question. In your mind, do you have doubts about, that the premise of cryptography, that we'll always be able to find new methods of cryptography, that sure, there's going to be ketchup, et cetera, or is there a world potentially where somehow because AI gets strong enough in which the premise of cryptography as a working thing doesn't hold?",
+      "zh": "我只是想回到这个核心问题。也许同样，这与 P 等于 NP 的问题有关。在你心里，你会不会怀疑，密码学的那个前提——我们总能找到新的密码学方法，当然会有追赶之类的——还是说，有没有可能存在这样一个世界：因为 AI 变得足够强大，密码学作为一个可行东西的这个前提不再成立？"
+    },
+    {
+      "i": 126,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "37:42",
+      "en": "I think there's kind of two answers to the question.",
+      "zh": "我认为这个问题大致有两个答案。"
+    },
+    {
+      "i": 127,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "37:44",
+      "en": "Ultimately, there is always some cryptography available to us. Like I said at the beginning, not at the beginning, but earlier, there are methods that involve information theoretically hiding the information in such a way that no matter how much computation you have, you can't extract it. So in that case, it doesn't matter how smart your AI is or how capable of your computer is, the information is just not there. Imagine, for example, being asked about you know, some moon and some planet somewhere in some galaxy that we have not had a chance to even look at, right? You just don't know because it's not within your observable universe. And so the question doesn't even sort of make sense and how smart you are doesn't help you. So we do have that kind of cryptography. And interestingly, we also have new kinds of cryptography that leverage the laws of quantum mechanics now, which is kind of another, maybe less talked about application of kind of quantum information. And that cryptography is also immune to these arbitrarily powerful adversarial computers. Now, at the same time, the sort of functionality that you can achieve with this cryptography is a lot more restricted. So, for example, it's not public key, right? It relies on this sort of symmetric key thing where we have to share keys in advance. So, you know, even in the sort of worst possible world where kind of everything else is broken, I think we can build kind of a usable, pretty annoying, but usable system out of this kind of cryptography given, you know, enough time and effort. Now, do I think we're going to have to do that? No, I don't think so. I think fundamentally these advanced methods of cryptography exist and we'll be able to use them.",
+      "zh": "归根结底，总有某种密码学是我们可用的。就像我在开头说的——不是开头，是前面说的——有一些方法涉及从信息论（information theoretically）的角度把信息隐藏起来，隐藏到你无论有多少算力都无法提取的程度。所以在那种情况下，你的 AI 有多聪明、你的计算机有多强都无所谓，信息就是不在那里。想象一下，比如被问到某个星系里某颗行星的某颗卫星，而我们甚至还没机会去看它一眼，对吧？你就是不知道，因为它不在你可观测的宇宙之内。所以这个问题甚至都不太说得通，你有多聪明也帮不了你。所以我们确实有那种密码学。而且有意思的是，我们现在还有新型的密码学，利用量子力学定律，这算是量子信息的另一种、也许较少被谈论的应用。那种密码学同样能免疫于这些任意强大的敌对计算机。不过与此同时，你用这种密码学能实现的功能要受限得多。所以，举个例子，它不是公钥的，对吧？它依赖这种对称密钥的东西，我们必须事先共享密钥。所以，你知道，即便在那个最糟糕的可能世界里，其他一切都被破解了，我认为只要有足够的时间和精力，我们仍然可以用这种密码学搭建出一个可用的、相当烦人但可用的系统。那么，我是否认为我们将不得不那么做？不，我不这么认为。我认为从根本上，这些先进的密码学方法是存在的，我们将能够使用它们。"
+    },
+    {
+      "i": 128,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:24",
+      "en": "Do I worry about that? Yeah, absolutely.",
+      "zh": "我会不会为此担心？是啊，绝对会。"
+    },
+    {
+      "i": 129,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:25",
+      "en": "I worry about that. But, you know, part of that, part of the reason is that I, like a lot of other cryptographers, you know, we're kind of panicky.",
+      "zh": "我会为此担心。但，你知道，其中一部分原因是，我和很多其他密码学家一样，你知道，我们算是容易恐慌的、"
+    },
+    {
+      "i": 130,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:33",
+      "en": "Risk averse creatures. So you know, part of that is kind of the nature of the of the work.",
+      "zh": "厌恶风险的生物。所以你知道，这部分是这份工作的性质使然。"
+    },
+    {
+      "i": 131,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "39:40",
+      "en": "What P equals NP signals should we be watching out for? Like which anthropic announcement should really put us all into panic mode, I guess?",
+      "zh": "有哪些 P 等于 NP 的信号是我们应该留意的？就像，哪一个 Anthropic 的公告应该真正把我们全都推入恐慌模式，我猜？"
+    },
+    {
+      "i": 132,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:50",
+      "en": "Gosh, that's a hard one.",
+      "zh": "天哪，这个难。"
+    },
+    {
+      "i": 133,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:53",
+      "en": "I mean, it's so hard to speculate about what's going to happen even on Monday, let alone a week or two weeks from now. I mean, resolutions of these kinds of questions can come in various forms. And I guess maybe what I would say is that you probably shouldn't be looking for that because I think it's highly.",
+      "zh": "我是说，即便只是下周一会发生什么都很难推测，更别说一周或两周以后了。我是说，这类问题的解决可以有各种形式。我想也许我会说的是，你可能不该去等着看那个，因为我认为那种情况是"
+    },
+    {
+      "i": 134,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "40:11",
+      "en": "Unlikely that that will end up being the case.",
+      "zh": "非常不可能发生的。"
+    },
+    {
+      "i": 135,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "40:14",
+      "en": "I think maybe what we can actually hope for is the sort of opposite thing. I think now You know, one thing that AI seems to be able to do much better than kind of the community of human scientists could do is prove so-called lower bounds. Now, lower bounds are essentially statements of the form, well, if you want to solve some computational problem, you're going to have to work this hard. And no method that uses fewer than that many steps will work. So, you know, think about that example again of the bulletin board. Suppose I could prove a theorem to you that says, yeah, sure, in principle, you could take the public key and compute from it the secret key, but you're going to have to spend, you know, 10 billion years to do that. That would be a pretty satisfactory thing to base your cryptography on. And, you know, if you had asked me a year ago, whether it's in the realm of possibility that kind of human cryptographers can prove that kind of theorem, I would have said basically, no, I don't think we're going to see that in my lifetime.",
+      "zh": "我认为，也许我们真正可以期待的，是相反的那类东西。我想现在，你知道，有一件 AI 似乎能做得比人类科学家群体好得多的事，就是证明所谓的下界（lower bounds）。下界本质上是这种形式的论断：嗯，如果你想解决某个计算问题，你将不得不付出这么大的工作量。任何使用少于那么多步骤的方法都行不通。所以，你知道，再想想公告板那个例子。假设我能给你证明一个定理，说：是的，当然，原则上你可以拿公钥算出秘密密钥，但你得花，你知道，100 亿年才能做到。那将是一个相当令人满意的、可以作为你密码学基础的东西。而且，你知道，如果你一年前问我，人类密码学家有没有可能证明那种定理，我基本上会说，不，我不认为我们能在有生之年看到。"
+    },
+    {
+      "i": 136,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "41:17",
+      "en": "Now I'm not so sure.",
+      "zh": "现在我就没那么确定了。"
+    },
+    {
+      "i": 137,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "41:18",
+      "en": "Now, you know, maybe this is, you know, maybe this is kind of a very positive and exciting thing that we could hope to see from AI. And I think there are some signs of that. Like AI has been able to prove some amazing lower bounds in certain situations, like having to do with like multiplying integers, optimal algorithms for multiplying matrices and so on.",
+      "zh": "现在，你知道，也许这是，你知道，也许这是某种我们可以期待从 AI 那里看到的、非常积极而令人兴奋的东西。而且我认为已经有一些迹象。比如 AI 已经能够在某些情形下证明一些惊人的下界，像是与整数相乘有关、与矩阵相乘的最优算法等等。"
+    },
+    {
+      "i": 138,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:41",
+      "en": "I'm actually very interested in the sort of reality of academia right now. You mentioned the future of the field and preparing for your students. And I just can't imagine how different those conversations must be today than even they were two or three years ago. How does just a human being who has students, who has a job, who has people asking you for questions, how do you actually deal with that in practice? Someone wants to follow in your footsteps and they want to get a PhD and they want to learn all this stuff. What are you telling them today and how is pedagogy changing in academia given the existence of this technology?",
+      "zh": "我其实对当下学术界的现实非常感兴趣。你提到了这个领域的未来，以及为你的学生做准备。我简直无法想象，今天的这些对话与哪怕两三年前相比会有多大不同。作为一个有学生、有工作、有人向你提问的活生生的人，你在实践中究竟是怎么应对的？有人想追随你的脚步，想读博士，想学所有这些东西。你今天怎么跟他们说？在这项技术存在的情况下，学术界的教学法（pedagogy）正在如何改变？"
+    },
+    {
+      "i": 139,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "42:26",
+      "en": "Yeah, I mean, there's a lot going on there and it's also kind of changing from day to day. I mean, in terms of kind of teaching, obviously kind of I'm switching to different methods of not so much different methods of presenting things, but maybe.",
+      "zh": "是啊，我是说，那里面有很多东西在发生，而且也在一天天变化。我是说，在教学方面，显然我在转向不同的方法——倒不是那么多不同的呈现方式，而也许是"
+    },
+    {
+      "i": 140,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "42:40",
+      "en": "Different methods of evaluation.",
+      "zh": "不同的评估方式。"
+    },
+    {
+      "i": 141,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "42:42",
+      "en": "So, you know, going back to the tried and true oral examinations and written exams in class and so on, that kind of thing, that's absolutely something that's happening. In terms of, you know, kind of how I do science and how I talk to my, let's say, graduate students about doing science, AI is kind of an integral part of it now. And, you know, if I only think about the short term, it's extremely exciting and fun because, you know, like I'm able to figure out all these things that I wasn't able to before that are all sorts of, exciting surprises.",
+      "zh": "所以，你知道，重新回到那些经久可靠的口试、课堂笔试等等，那类事情，这绝对正在发生。而在，你知道，我如何做科学、我如何与我的、比如说研究生谈论做科学这方面，AI 现在算是其中不可分割的一部分。而且，你知道，如果我只考虑短期，那是极其令人兴奋和有趣的，因为，你知道，我能够弄清所有这些我以前弄不清的东西，它们带来各种令人兴奋的惊喜。"
+    },
+    {
+      "i": 142,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:11",
+      "en": "And that's intellectually stimulating for you.",
+      "zh": "而那对你在智识上是一种激励。"
+    },
+    {
+      "i": 143,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "43:13",
+      "en": "Yeah, it's amazing.",
+      "zh": "是啊，太棒了。"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:15",
+      "en": "Some people might say, oh, I don't. Yeah, I learn it now, but it was just a prompt and I didn't get my brain. But there's still a role for the human brain in applying and working alongside the AI.",
+      "zh": "有些人可能会说，哦，我不。是啊，我现在学会了，可那只是个提示词（prompt），我并没有动用我的大脑。但人类大脑在应用 AI、与 AI 并肩工作方面仍然有一席之地。"
+    },
+    {
+      "i": 145,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "43:27",
+      "en": "Yeah, absolutely.",
+      "zh": "是的，绝对的。"
+    },
+    {
+      "i": 146,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "43:28",
+      "en": "And, you know, honestly, I mean, even if even if there wasn't kind of a useful role for me, I still think it's exciting. Like I, you know, I'm part of the reason I do this is to learn new things and understand them not just because it's kind of a new thing that nobody else has done, but also because I like understanding complex concepts and figuring out how things really work, especially when something surprising happens that I thought was just not true before. As far as going back to talking to people and thinking about sort of the future of the science, I think that's really hard. I mean, I think at least right now, pure mathematics, theoretical computer science, and in particular cryptography are kind of really heavily affected by AI because they are fields where most of what we do is kind of just basically complex reasoning. Complex reasoning based on kind of the existing state of human knowledge and trying to advance it a bit further. And this is exactly what AI is absolutely amazing at. So, you know, we don't need to make some observations about some extrasolar planet or run some kind of physical experiment or run some interesting survey in the real world in order to do our science. It's really almost entirely about complex reasoning, at least in the sort of theory setting.",
+      "zh": "而且，你知道，老实说，我是说，即便对我来说没有一个有用的角色，我仍然认为这很令人兴奋。像我，你知道，我做这件事的一部分原因是为了学习新东西并理解它们，不只是因为它是一件别人都没做过的、某种新的东西，也因为我喜欢理解复杂的概念、弄清事物究竟如何运作，尤其是当发生某件我原以为根本不成立的、令人惊讶的事情时。至于回到与人交谈、思考这门科学的未来，我觉得那真的很难。我是说，我认为至少现在，纯数学、理论计算机科学，尤其是密码学，正受到 AI 非常沉重的影响，因为它们是这样一个领域：我们所做的大部分事情基本上就是复杂推理。基于人类知识现有状态、并试图把它往前推进一点的复杂推理。而这恰恰是 AI 极其擅长的东西。所以，你知道，我们不需要去观测某颗系外行星，或者做某种物理实验，或者在现实世界里做某种有意思的调查，才能做我们的科学。它几乎完全是关于复杂推理，至少在那种理论的语境下是这样。"
+    },
+    {
+      "i": 147,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "44:47",
+      "en": "So we're really getting affected kind of the most in some way, I would say.",
+      "zh": "所以可以说，在某种意义上，我们受到的影响真的是最大的。"
+    },
+    {
+      "i": 148,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "44:51",
+      "en": "And maybe AI will eventually be able to do all these other things too, but for now, that's where the biggest impact is happening. And yeah, you know, like I advise students absolutely to use it, to learn how to use it, to think about what's going to happen. And I also am very honest with it and straightforward with them when I say that I honestly don't know what kind of the future of these kinds of careers will look like. My hope is that there will still be a significant role for humans to play, at the very least in terms of understanding, interpreting, and applying these things to the real world.",
+      "zh": "也许 AI 最终也能做所有这些其他事情，但现在，最大的冲击正发生在这里。而且是的，你知道，我绝对建议学生去用它、学会如何用它、去思考将会发生什么。我也对他们非常坦诚、直率，我会说，老实讲，我不知道这类职业的未来会是什么样子。我的希望是，人类仍将有重要的一席之地可以扮演，至少是在理解、诠释，以及把这些东西应用到现实世界方面。"
+    },
+    {
+      "i": 149,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:26",
+      "en": "All right, Goriann, certainly a lot of things for us to learn here and for everyone, really, but really appreciate you coming on All Thoughts and explaining it to us.",
+      "zh": "好的，Gorjan，这里确实有很多东西要我们所有人去学习。但真的非常感谢你来上 OddLots，为我们讲解这一切。"
+    },
+    {
+      "i": 150,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:34",
+      "en": "Thank you so much for having me.",
+      "zh": "非常感谢你们邀请我。"
+    },
+    {
+      "i": 151,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:40",
+      "en": "It was great. All right, Joe, well, that was... Really interesting. I like the note passing analogy as one framework for trying to understand this. When I think about Bitcoin, I mean, I still think I think about like the fork previously and how like contentious that was before. And I just I don't know how upgrading the underlying cryptography would ever actually work. But it seems likely that we might be about to find out.",
+      "zh": "太棒了。好的，Joe，嗯，那真是……非常有意思。我喜欢传纸条那个比喻，把它当作尝试理解这件事的一个框架。当我想到比特币，我是说，我仍然会想到之前那次分叉（fork），以及它当时争议有多大。我真的不知道升级底层密码学究竟要怎么才搞得成。但看起来我们很可能即将见证分晓。"
+    },
+    {
+      "i": 152,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:14",
+      "en": "No, you know, it's really funny is that for a long time. One of the big perceived advantages of Bitcoin was its decentralization, that there was no one there who could make unilateral decisions, et cetera. And one thing that's interesting, if you look at just sort of at CoinGecko.com right now, if you look at the prices over the last week, it's actually got hit the hardest in many respects. in part because I think it's perceived that there is nobody who can make that unilateral decision, whereas these other more centralized coins, yes, of course, there's going to be security risks all across the crypto stack, but maybe there is an individual or a handful of individuals that can upgrade to a sort of post-quantum security, almost Bitcoin's biggest strength may eventually be its biggest weakness here. Yeah, exactly.",
+      "zh": "不，你知道，很有意思的是，长期以来，比特币被认为的一大优势就是它的去中心化，就是没有一个能单方面做决定的人，等等。而有意思的一点是，如果你现在就看 CoinGecko.com，看过去一周的价格，其实在很多方面它受到的打击最重。部分原因是，我认为，大家觉得没有一个能做出那个单方面决定的人；而那些其他更中心化的币，是的，当然，整个加密技术栈（crypto stack）都会有安全风险，但也许有某个个人或一小撮人能够升级到某种后量子的安全方案。几乎可以说，比特币最大的强项，最终可能正是它在这里最大的弱点。是啊，正是。"
+    },
+    {
+      "i": 153,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "47:08",
+      "en": "I also thought the harvest now, decrypt later is a pretty frightening concept in many ways, which also, I guess, compresses the timeline that everyone has to act on this, this idea that like, okay, well, people can harvest the data now. Maybe they don't have the quantum strength to actually decode it, but one day they certainly could.",
+      "zh": "我还觉得「先窃取，后解密」在很多方面是个相当吓人的概念，这我猜也压缩了每个人必须为此采取行动的时间线，就是这个想法：好吧，嗯，人们现在就可以收割数据。也许他们还没有那个量子算力去真正解码，但总有一天他们肯定能。"
+    },
+    {
+      "i": 154,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:28",
+      "en": "Yeah, that was super interesting. Also, this question of like, You know, I had seen people talk about P equals NP, but the sort of core question of do we always know that computers will be able to make complex problems that are going to be difficult to solve? You know, it's sort of, you know, there's the classic line, can God create a rock that's too heavy for him to lift? I sort of feel like we have to update it to, can Claude create a lock that's too complicated for Claude to pick? Yeah, I mean, that's where we're headed. That's the existential question of our time.",
+      "zh": "是啊，那超级有意思。还有这个问题，就像，你知道，我以前见过人们谈论 P 等于 NP，但那个核心问题——我们是否总能确定计算机将会制造出难以解决的复杂问题？你知道，这有点，你知道，有那句经典的话：上帝能不能造出一块连他自己都举不起来的石头？我总觉得我们得把它更新成：Claude 能不能造出一把连 Claude 都撬不开的锁？是啊，我是说，那正是我们要走的方向。那是我们这个时代的存在主义问题。"
+    },
+    {
+      "i": 155,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "48:09",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "i": 156,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "48:09",
+      "en": "Shall we leave it there for now?",
+      "zh": "我们要不就先聊到这儿吧？"
+    },
+    {
+      "i": 157,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:11",
+      "en": "Yeah, let's leave it there.",
+      "zh": "好，那就到这儿。"
+    },
+    {
+      "i": 158,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "48:11",
+      "en": "Okay. This has been another episode of the All Thoughts Podcast. I'm Traci Allaway. You can follow me at Traci Allaway.",
+      "zh": "好的。这是又一期的 OddLots 播客。我是 Tracy Alloway。你可以在 Tracy Alloway 这个账号关注我。"
+    },
+    {
+      "i": 159,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:17",
+      "en": "And I'm Joe Wiesenthal. You can follow me at The Stalwart. Follow our producers, Carmen Rodriguez at Carmen Ehrman, Dashiell Bennett at Dashbot, Cale Brooks at Cale Brooks, and Kevin Lozano at Kevin Lloyd Lozano. And you can chat about all of these topics 24-7 in our Discord, discord.gg slash oddlots. And Tracy and I write a newsletter, which you can find at bloomberg.com slash oddlots.",
+      "zh": "我是 Joe Weisenthal。你可以在 The Stalwart 这个账号关注我。关注我们的制作人：Carmen Rodriguez，账号 Carmen Ehrman；Dashiell Bennett，账号 Dashbot；Cale Brooks，账号 Cale Brooks；还有 Kevin Lozano，账号 Kevin Lloyd Lozano。你可以在我们的 Discord 里全天候（24-7）聊所有这些话题，discord.gg 斜杠 oddlots。Tracy 和我还写一份新闻简报（newsletter），你可以在 bloomberg.com 斜杠 oddlots 找到。"
+    },
+    {
+      "i": 160,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "48:41",
+      "en": "And if you enjoyed this conversation, if you like it when we talk about cryptography, then please leave us a positive review on your favorite podcast platform. And if you're watching on video, then please like or leave a comment, or better yet, subscribe. And.",
+      "zh": "而且如果你喜欢这期对话，如果你喜欢我们聊密码学，那么请在你最喜欢的播客平台上给我们留一个正面评价。如果你在视频上观看，那么请点赞或留言，或者更好的是，订阅。而且"
+    },
+    {
+      "i": 161,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:56",
+      "en": "If you're a Bloomberg subscriber, don't forget you can listen to all of our episodes absolutely ad-free. All you need to do is go to Apple Podcasts, find the Bloomberg channel, and follow the instructions there.",
+      "zh": "如果你是 Bloomberg 的订阅用户，别忘了你可以完全无广告地收听我们所有的节目。你要做的就是去 Apple Podcasts，找到 Bloomberg 频道，按照那里的说明操作。"
+    },
+    {
+      "i": 162,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:07",
+      "en": "Thanks for joining.",
+      "zh": "感谢收听。"
+    },
+    {
+      "i": 163,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:11",
+      "en": "So so",
+      "zh": "就到这里。"
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "show": "behind-the-ticker",
+  "kind": "transcript",
+  "id": "351577458",
+  "slug": "2026-12-06-own-the-s-p-500-without-351577458",
+  "date": "2026-12-06",
+  "title_en": "Own the S&P 500 Without Elon Musk | Dan Weiskopf, Subversive ETFs",
+  "title_zh": "不持有 Elon Musk 也能投资 S&P 500 | Dan Weiskopf，Subversive ETFs",
+  "subtitle_zh": "Dan Weiskopf 解读剔除 Musk 系公司的 S&P 500 与 Nasdaq-100 ETF，及追踪议员交易的 NANC 与 GOP 基金。",
+  "summary_zh": "本集由 Brad Roth 主持，嘉宾是 Tidal 旗下 Subversive ETFs 的基金经理 Dan Weiskopf。他回顾了 1999 年因公平披露条例（Reg FD）进入 ETF 行业的经历，并介绍 Tidal 从 2018 年约 8 人发展到约 250 人的历程。节目重点讨论 Subversive 于 10 月 8 日推出的 Redacted 系列：XXSP 与 XXQQ 分别复制 S&P 500 与 Nasdaq-100，但剔除与 Elon Musk 相关的公司（Musk 系公司在 Nasdaq-100 中约占 6%，在 S&P 500 中不足 2%），剔除的权重按市值加权重新分配，以降低关键人风险，并满足不愿涉足 Musk 的捐赠基金等机构的需求。两人还谈到国会议员交易基金 NANC 与 GOP：每日跟踪议员交易披露，以 50 到 75 个基点为步长调仓；Nancy Pelosi 退休后代码是否更改尚未确定。Weiskopf 认为这些基金理应带来 alpha，并分享了用 RSP 观察市场宽度、用 AGF 的 BTAL 观察 beta 动向的信号方法。",
+  "description": "Own the S&P 500 Without Elon Musk | Dan Weiskopf, Subversive ETFs",
+  "duration": "25:13",
+  "duration_seconds": 1513,
+  "episode_url": "https://www.iheart.com/podcast/269-behind-the-ticker-169761786/episode/own-the-s-p-500-without-elon-musk-dan-weiskopf-subversive-etfs-351577458",
+  "audio_url": "https://www.buzzsprout.com/2162961/episodes/20188079-own-the-s-p-500-without-elon-musk-dan-weiskopf-subversive-etfs.mp3?source=iheart",
+  "speakers": {
+    "1": "Brad Roth（主持）",
+    "2": "Dan Weiskopf（嘉宾）",
+    "3": "片花/广告（旁白）"
+  },
+  "turn_count": 81,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:00",
+      "en": "Today's episode is brought to you by GlobalX ETFs. The AI ecosystem reaches far beyond the most visible names. Invest in the full value chain from copper to data centers to cybersecurity with GlobalX ETFs. Explore funds at globalxetf.com. This is a paid advertisement for GlobalX.",
+      "zh": "本期节目由 GlobalX ETFs 赞助呈现。AI 生态系统远不止那些最显眼的名字。通过 GlobalX ETFs 投资从铜、数据中心到网络安全的完整价值链。欢迎到 globalxetf.com 了解旗下基金。这是 GlobalX 的付费广告。"
+    },
+    {
+      "i": 1,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:21",
+      "en": "GlobalX Management Company pays ETF.com and behind the ticker to promote its ETFs. Neither of us is a GlobalX client or investor and we have a business relationship with GlobalX through this sponsorship.",
+      "zh": "GlobalX Management Company 向 ETF.com 和 Behind the Ticker 付费以推广其 ETF。我们双方都不是 GlobalX 的客户或投资者，我们与 GlobalX 的关系仅限于本次赞助合作。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:39",
+      "en": "Welcome to Behind the Ticker. The podcast where we go beyond the symbol and into the strategy. I'm Brad Roth, founder and chief investment officer at Thor Funds. And in each episode, I sit down with ETF managers, CIOs, and industry leaders to break down how these funds are actually built, how they behave in real markets,",
+      "zh": "欢迎收听 Behind the Ticker，一档带你穿过代码、深入策略的播客。我是 Brad Roth，Thor Funds 的创始人兼首席投资官（CIO）。每一期节目，我都会与 ETF 基金经理、CIO 和行业领袖坐下来，拆解这些基金究竟是如何构建的、它们在真实市场中表现如何，"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:00",
+      "en": "and how advisors use them in real portfolios. Most people just see a ticker symbol, but we know much more goes on behind the ticker.",
+      "zh": "以及投资顾问如何在真实组合中使用它们。大多数人只看到一个交易代码，但我们知道，代码背后藏着太多东西。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:15",
+      "en": "Hey, Dan, welcome to the show. Thanks for having me, Brad, looking forward to the conversation here. So why don't you give everybody a bit about your background. You start on Wall Street, summer of 87, just in time for Black Monday, ran a hedge fund for a bet. You've been in the ETF world for over 20 years.",
+      "zh": "嘿，Dan，欢迎来到节目。谢谢邀请，Brad，很期待今天的对话。那你先给大家介绍一下你的背景吧。你 87 年夏天入行华尔街，正好赶上「黑色星期一」，还经营过一家对冲基金，在 ETF 领域已经深耕超过 20 年。"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:32",
+      "en": "Can you kind of walk us through how your path unfolded? Yeah, well, you know, back in 1999, I guess this is going to be a little bit about me being old, but back in 1999, you know, rule FD came about. And rule FD was all about full disclosure",
+      "zh": "能给我们讲讲你这一路是怎么走过来的吗？好的。说起来这有点暴露年龄了，但回到 1999 年，当时出台了公平披露条例（Regulation FD，即 Reg FD）。Reg FD 的核心就是全面披露"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:50",
+      "en": "around, you know, what's happening within a company, earnings, et cetera. And that brought me into the ETF universe because if I could capture a theme, capture a thought, capture, you know, a narrative using an ETF back then,",
+      "zh": "公司内部正在发生什么，比如盈利情况等等。这把我带进了 ETF 的世界，因为在当时，如果我能用一只 ETF 捕捉一个主题、捕捉一种想法、捕捉一个叙事，"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:07",
+      "en": "that was interesting to me, right? Of course, to your point, 99 also brought the dot com error, which is interesting given what's going on in the AI world right now or in space for that matter. So I like to ask everybody, what do you like to do outside of work when you're not working? All I do is work. It's kind of pathetic. I read a lot.",
+      "zh": "那对我来说非常有意思，对吧？当然，如你所说，99 年也开启了互联网（dot-com）时代，考虑到眼下 AI 领域正在发生的事，这段历史很有意思。我一般会问每位嘉宾：不工作的时候你喜欢做什么？我除了工作还是工作，说来有点可悲。我读很多书，"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:31",
+      "en": "I scan Twitter. I have a wonderful family. Two kids, they keep me busy. Of course, they're all grown, 26 and 23. And yeah, so I'm happy to be a family man. Anything you're reading right now or recently that, you know, we should be aware of or people listening should pick up?",
+      "zh": "刷刷 Twitter。我有一个很棒的家庭，两个孩子让我忙个不停，当然他们都长大了，一个 26 岁，一个 23 岁。所以我很乐意做个顾家的人。最近有什么你正在读或刚读过的书，觉得我们或者听众应该关注的吗？"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:56",
+      "en": "Well, you know, the interesting part of today, literally today, you could say this week, is all that's going on with NVIDIA.",
+      "zh": "嗯，今天——真的是就在今天，或者可以说这一周——最有意思的，就是 NVIDIA 正在发生的一切。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:07",
+      "en": "It's a very important moment in time, I think, on a lot of different levels.",
+      "zh": "我认为这是一个非常重要的时刻，在很多层面上都是。"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:16",
+      "en": "First, they report earnings today. And I had the privilege of meeting this CFO and I'm very impressed with her. Now she's the interim CEO. But what he's done,",
+      "zh": "首先，他们今天发布财报。我曾有幸见过他们的 CFO，她给我留下了深刻印象，现在她是临时 CEO。而他所做的事情，"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:33",
+      "en": "now longer being the CEO of NVIDIA, I mean, Jensen Wang, it's sad, but we'll see if she can carry it off on this earnings. And then of course, we've got Anthropic this week as well. So maybe, just maybe fingers crossed, we're looking at a pivot in AI and some stabilization in the marketplace.",
+      "zh": "就是不再担任 NVIDIA 的 CEO 了，我是说 Jensen Huang，这很令人惋惜，但我们要看这次财报她能不能撑住。当然，这周还有 Anthropic 的事。所以也许——祈祷一下——我们可能正迎来 AI 的一个转折点，以及市场的某种企稳。"
+    },
+    {
+      "i": 13,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:55",
+      "en": "So you joined title back in 2018. Back then it was like eight people. Now it's well over 100. What's it like being a part of that type of growth?",
+      "zh": "你是 2018 年加入 Tidal 的，那时候公司大概只有 8 个人，现在早就超过 100 人了。亲历这样的增长是什么感受？"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:07",
+      "en": "Yeah, I think I was number six or something like that. It's hugely challenging, very exciting. You know, we use AI a lot to increase our efficiencies and we're actually about 250 people at this point. Across some place, around 90, 95 different issuers",
+      "zh": "我应该是第六个员工左右。这非常具有挑战性，也非常令人兴奋。我们大量使用 AI 来提升效率，目前公司实际上已经有大约 250 人，服务着大概 90、95 家不同的发行商，"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:32",
+      "en": "and about 420, 440 different ETFs, you know, launching an ETF, I hope we make it seem easy, but it's not an easy thing. And it takes a lot of efforts and you've done that, right? Yourself and it's just an amazing product as I see it",
+      "zh": "以及大约 420、440 只不同的 ETF。发行一只 ETF，我希望我们让它看起来很容易，但这其实不是件容易的事，需要付出大量努力。而你们做到了，对吧？是你自己把它做起来的。在我看来，这是一种了不起的产品，"
+    },
+    {
+      "i": 16,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:54",
+      "en": "in offering a scope of investment choices that I think has changed the asset management industry. And that's what brought me into the ETF marketplace in general, right? It's just a better mouse trap.",
+      "zh": "它提供了如此广泛的投资选择，我认为它改变了资产管理行业。这也是把我带进整个 ETF 市场的原因，对吧？它就是一个更好的捕鼠夹。"
+    },
+    {
+      "i": 17,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:10",
+      "en": "Yeah, I would agree. Let's talk about submersive. Most people know the firm from the Congressional Trading ETFs, which I want to talk about a little bit later. We're here to talk about your newer issues first, but give us a quick high level on submersive and what the firm is trying to do.",
+      "zh": "是的，我同意。我们来聊聊 Subversive 吧。大多数人知道这家公司是因为国会议员交易 ETF，那个我们待会儿再谈。今天先聊你们新发行的产品。先给我们从大方向上介绍一下 Subversive，这家公司想做什么？"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:28",
+      "en": "Yeah, subversive is, you know, about offering different types of ideas, ideas that have an opinion. They're generally focused on the people with such opinions, whether as you pointed out, whether it's members of Congress, expressing their opinions as champions of their own portfolios or stocks individually, or of course,",
+      "zh": "好的。Subversive 的核心就是提供不同类型的想法，是那些带有观点的想法。它们通常聚焦于持有这类观点的人，正如你提到的，无论是国会议员——他们通过自己的持仓或个股来表达观点、为自己的组合代言——还是当然，"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:53",
+      "en": "a key man person like Elon Musk, right? Great entrepreneur. I mean, you've got to admire him, but there are different reasons why you might want to isolate that bucket in a different way, and that's what these ETFs do, whether it's XXSP or XXQQ. And obviously, the cues stand for the cues.",
+      "zh": "像 Elon Musk 这样的关键人物（key man），对吧？伟大的企业家，我是说，你不得不佩服他。但出于各种原因，你可能想把这一类资产单独隔离出来处理，而这些 ETF 做的就是这件事，无论是 XXSP 还是 XXQQ。显然，XXQQ 里的「QQ」对应的就是 QQQ（Nasdaq-100）。"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:22",
+      "en": "And the interesting part on the cues is it's about a 6% exposure that comes through Elon Musk in those cues. And of course, as an example, you also have a big waiting in the video in the cues too.",
+      "zh": "QQQ 有意思的地方在于，其中通过 Elon Musk 带来的敞口大约是 6%。当然，举个例子，QQQ 里 NVIDIA 的权重也很大。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:42",
+      "en": "And, you know, again, you know, we wish Jensen the best, but we also don't want to be hostage to one person's successes were failures, right, as a human being. And that's part of the reason why I think these funds make sense. Again, huge admirer of Elon Musk, but he's a bit of a wild card. Let's be honest, right?",
+      "zh": "我们祝福 Jensen 一切顺利，但作为人，我们也不想被一个人的成功或失败所绑架，对吧？这也是我认为这些基金有意义的原因之一。再说一次，我非常欣赏 Elon Musk，但他有点像个不确定因素（wild card），说实话，对吧？"
+    },
+    {
+      "i": 22,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:12",
+      "en": "So let's get into the funds here a little bit. We, as you mentioned them already, XXSP is the redacted ETF for the SP 500 XXQQ is the same thing only on the cues. You guys launched this October 8th. We've already kind of talked about the problem, maybe that they're trying to solve, but the concept is really simple.",
+      "zh": "那我们来具体聊聊这些基金。正如你刚才提到的，XXSP 是针对 S&P 500 的 Redacted ETF，XXQQ 是同样的东西，只不过针对 QQQ。你们是 10 月 8 日推出的。我们大概已经谈到了它们想解决的问题，但这个概念其实非常简单："
+    },
+    {
+      "i": 23,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:32",
+      "en": "You want to own the broad market, minus companies tied to Elon Musk. Like, where did this idea come from? Were you just like sitting around having a conversation or like, we should launch these? Like, can you talk about how this came to be? Well, I think, I think it comes from the founder, Michael Hauer back at Subversive, of course.",
+      "zh": "你想持有广泛市场，但剔除与 Elon Musk 相关的公司。这个想法是从哪来的？是你们坐在一起聊天时冒出来的，说「我们该发这个」吗？能讲讲它是怎么诞生的吗？我觉得，这个想法当然来自 Subversive 的创始人 Michael Hauer。"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:55",
+      "en": "I'm just a portfolio manager at Title, making sure that we stay in the scope of the funds. And I think, you know, listen, at the end of the day, the cues have about a 6% exposure to Elon Musk's companies. And, you know, they're going to maybe merge. We don't know, but it seems pretty clear that that's a goal, right?",
+      "zh": "我只是 Tidal 的基金经理，负责确保我们不超出基金的范围。说到底，QQQ 对 Elon Musk 旗下公司的敞口大约是 6%。而且这些公司可能会合并，我们不确定，但看起来这显然是个目标，对吧？"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:25",
+      "en": "Then, and with that comes, you know, a different attribution, I think, particularly with the XXQ versus the cues, because it's a higher weighting towards those companies.",
+      "zh": "随之而来的，我认为是不同的收益归因，尤其是 XXQQ 相对于 QQQ，因为它对那些公司的权重更高。"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:42",
+      "en": "The one that is focused on the SPY is only just sub 2% at this point. But we would expect over the next six months or sometime in 27 for those companies to also be added to the S&P 500. And what you end up having using the cues as an example is you end up having a greater exposure to the Apple,",
+      "zh": "而针对 SPY 的那只，目前敞口还不到 2%。但我们预计，在未来六个月内或 27 年的某个时候，那些公司也会被纳入 S&P 500。以 QQQ 为例，最终的结果是，你会对 Apple、"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:08",
+      "en": "to the Microsoft names as a result of removing the Elon companies.",
+      "zh": "对 Microsoft 这些名字有更大的敞口，这是剔除 Musk 系公司的结果。"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:16",
+      "en": "And that could be a good thing or a bad thing, depending on, you know, how they're performing. I would also just say that particularly with SpaceX, wonderful company, perhaps, but very capital intensive. So, you know, what happens when a company needs to raise a lot of money,",
+      "zh": "这可能是好事也可能是坏事，取决于它们的表现如何。我还想说，特别是 SpaceX，也许是家了不起的公司，但非常资本密集。所以当一家公司需要募集大量资金时会发生什么？"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:36",
+      "en": "or what happens when a company is integrating a big acquisition? These are risky situations that maybe you want to not be involved with. Also, another reason, there's certain endowments, frankly, that don't want to have anything to do with Elon Musk. These funds are an opportunity and access point for them",
+      "zh": "或者当一家公司在整合一笔大型收购时会发生什么？这些都是有风险的情形，也许你并不想参与其中。另外还有一个原因：坦率地说，某些捐赠基金（endowment）不想和 Elon Musk 有任何瓜葛。这些基金对它们来说就是一个机会和入口，"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:01",
+      "en": "if they want to invest in the S&P 500, but not have anything to do with Elon Musk. So the case really is around, like, founder concentration, right? Musk companies are now big enough that almost every index investor owns a meaningful piece as you point out, 6% in the cues. We have, I've had many other people on the show,",
+      "zh": "如果它们想投资 S&P 500，却不想和 Elon Musk 扯上关系。所以这个投资逻辑其实是围绕创始人集中度（founder concentration），对吧？Musk 系公司现在已经足够大，几乎每个指数投资者都持有相当大的一块，正如你指出的，QQQ 里占 6%。我请过很多人上这个节目，"
+    },
+    {
+      "i": 31,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:22",
+      "en": "like Michael Moynihan, who runs the founder fund, FFF, where their whole case is, they just want to own founder-led companies. So why, like, walk us through, you know, why this, like, single founder exposure is something investors maybe need to think through. I mean, we saw it with NVIDIA this week.",
+      "zh": "比如管理 Founders 100 ETF（FFF）的 Michael Monaghan，他们的整个逻辑就是只想持有创始人领导的公司。那么，为什么这种单一创始人的敞口是投资者可能需要仔细掂量的东西？给我们讲讲。我是说，这周我们在 NVIDIA 身上就看到了。"
+    },
+    {
+      "i": 32,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:39",
+      "en": "I know the show is airing in a couple of weeks, but case in point, NVIDIA is getting smoked over the last couple of, you know, days here because they've lost their founder.",
+      "zh": "我知道这期节目要几周后才播出，但现成的例子就是：NVIDIA 最近这几天被砸得很惨，就因为他们失去了创始人。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:49",
+      "en": "Yeah, there can be a big challenge when that founder is no longer there. It can take years to revive that company. And then you can also have a cultural shift or different turnover from engineers who were supporting the company for its mission that came from the founder. Ultimately, I think these companies have deep bases,",
+      "zh": "是的，当创始人不再掌舵时，可能会出现很大的挑战。一家公司可能要花好几年才能恢复元气。你还可能遇到文化转变，或者那些因为创始人赋予的使命而支持公司的工程师出现人员流失。不过归根结底，我认为这些公司有深厚的基础，"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:18",
+      "en": "deep benches, rather. You know, I watched how Apple was revived after Steve Jobs passed away.",
+      "zh": "或者说，深厚的人才储备。你看，我亲眼见证了 Apple 在 Steve Jobs 去世后是如何重新崛起的。"
+    },
+    {
+      "i": 35,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:26",
+      "en": "So, you know, I guess with these funds, what you're doing is you're avoiding that risk and that's arguably a benefit.",
+      "zh": "所以我想，这些基金所做的就是帮你规避那种风险，这可以说是一种好处。"
+    },
+    {
+      "i": 36,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:36",
+      "en": "So when you remove names like Tesla and SpaceX, that way has to go somewhere. Are you just re-weighting the entire index, keeping it market cap weighted and just allocating that across everything else? Spreading it around. Yeah, no, absolutely. It's market cap weighted. Yeah, just that simple. Great. And then why just Elon, right?",
+      "zh": "那么当你剔除 Tesla、SpaceX 这些名字时，那部分权重总得有地方去。你们是把整个指数重新加权，保持市值加权，然后把权重分摊到其它所有成分股上吗？均匀摊开？是的，完全正确，就是市值加权。对，就这么简单。很好。那为什么只针对 Elon？"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:00",
+      "en": "Like Elon, you know, we already talked about NVIDIA. There's other like heavily concentrated founder led companies. Maybe not as big as the exposure of SpaceX and Tesla, but why just Elon? Is that just part of it? It is Elon, right? Let's be open and honest about it, right? You know, I think because of the size and scope",
+      "zh": "说到 Elon，我们已经谈过 NVIDIA 了。还有其它高度集中的创始人领导型公司，也许敞口没有 SpaceX 和 Tesla 那么大，但为什么只针对 Elon？这只是原因之一吗？就是针对 Elon，对吧？我们打开天窗说亮话。我认为，因为他参与的公司体量和范围，"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:25",
+      "en": "of the companies that he's involved with, they're overweighted in portfolios too, right? So we're removing that issue with these funds. Now, other people may want to be more overweight, you know, Elon. And that's fine, but then they might want to trade around that position because it's a very volatile category.",
+      "zh": "这些公司在组合里的权重也过高了，对吧？所以我们在用这些基金消除这个问题。当然，也有人可能想要超配 Elon，那也没问题，但他们可能得围绕这个仓位做交易，因为这是一个波动性非常高的类别，"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:49",
+      "en": "Again, in part because of Elon.",
+      "zh": "而这在一定程度上也是因为 Elon。"
+    },
+    {
+      "i": 40,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:53",
+      "en": "Well, let's talk about your other funds real quick. So you started out with Nance and GOP as launched these in 2023. Like how are those launches going? These things caught fire on social media when you launched them. I remember when they came out, how's it going? What's, are you guys raising assets? How are they performing like,",
+      "zh": "那我们快速聊聊你们的其它基金。你们最早推出的是 NANC 和 GOP，2023 年发行的。这些产品现在怎么样？我记得它们推出的时候在社交媒体上火得一塌糊涂，我还记得当时的情形。现在进展如何？你们在吸引资金吗？业绩表现怎么样？"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:14",
+      "en": "just tell me about that whole lineup? Yeah, I think the long-term track record for Nance is very solid.",
+      "zh": "给我讲讲整个产品线吧。好的，我认为 NANC 的长期业绩记录非常扎实。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:22",
+      "en": "But having said that of late with the midterm election",
+      "zh": "但话虽如此，最近随着中期选举，"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:28",
+      "en": "we're overweight technology, not surprisingly, right? And now with new members of Congress in office, we're going to have to make a lot of changes. We also have Nancy Pelosi retiring, right? Sorry, but she can retire in a very comfortable way",
+      "zh": "我们超配了科技股，这一点也不意外，对吧？现在新一届国会议员上任，我们得做很多调整。另外 Nancy Pelosi 也要退休了，抱歉这么说，但她可以非常宽裕地退休，"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:52",
+      "en": "after so many years making big investments.",
+      "zh": "毕竟这么多年她做了那么多大手笔的投资。"
+    },
+    {
+      "i": 45,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:56",
+      "en": "And so what we're seeing between Nance and GOP is a re-weighting of the portfolios over the next couple of months as new members of Congress come into play. And that's really an exciting period of time, I think, because they're going to be champions the same as they are today of their own portfolios. Listen, at the end of the day,",
+      "zh": "所以现在我们看到的是，随着新议员入场，NANC 和 GOP 未来几个月都会对组合进行重新加权。我认为这真的是一段令人兴奋的时期，因为新议员会像现在的议员一样，为自己的组合表现代言。说到底，"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:22",
+      "en": "what are we really trying to highlight? And this is an evolution of ETF wrapper, I think, because now people can see how their members or Congress are investing and where the conflicts of interest are. It's, you know, can you imagine? And I know this is going to happen. If Jensen is in front of some of our members of Congress",
+      "zh": "我们真正想凸显的是什么？我认为这是 ETF 外壳（wrapper）的一种进化，因为现在人们可以看到自己选区的国会议员是怎么投资的，利益冲突在哪里。你能想象吗？而且我知道这一定会发生：如果 Jensen 站在某些持有他股票的国会议员面前，"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:47",
+      "en": "who are long-his-stock, you know, what happens then? Do they really challenge him? You know, it'll be interesting to watch. Let's just put it that way. And with these funds, we've got a whole list of who's long what? So I'll be watching to see who really cranks down on him and who's passive on the questioning.",
+      "zh": "那会发生什么？他们真的会质询他吗？到时候看会有意思，就这么说吧。有了这些基金，我们手上有完整的持仓名单，知道谁做多了什么。所以我会盯着看，谁真的会对他穷追猛打，谁在提问时会手下留情。"
+    },
+    {
+      "i": 48,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:12",
+      "en": "So we bring up two interesting points here, follow questions I have. So, all right, Nancy Pelosi is retiring. Like, do you find your next darling in the Democratic Party to rename the fund or have you even thought that far? Have you guys thought that far down the road? You know, yes, you have.",
+      "zh": "这里引出了两个有意思的点，我有两个追问。好，Nancy Pelosi 要退休了，那你们会在民主党里找下一个「心头好」来给基金改名吗？你们想到那么远了吗？你知道的，想过。"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:27",
+      "en": "And Nancy, you know, listen, at the end of the day,",
+      "zh": "至于 Nancy，你知道，说到底，"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:34",
+      "en": "it goes back to kind of, the fund is recognized for that ticker for Nancy Pelosi. But yeah, we're looking for lots of darlings, lots of champions. Will the ticker change? It's possible, but it's always gonna reflect the grift. That's the truth. That's the truth of the matter. So we're not anxious to change the ticker,",
+      "zh": "这只基金的那个代码之所以被大家记住，就是因为 Nancy Pelosi。不过是的，我们在寻找很多「心头好」、很多冠军选手。代码会改吗？有可能，但它永远都会反映这种「捞钱」行为（grift）。这是事实，实话实说。所以我们并不急于改代码，"
+    },
+    {
+      "i": 51,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:57",
+      "en": "but it's definitely something to consider. And how often are these indexes being re-weighted? I mean, Congress is moving stuff around all over the place. Like, how often are you looking at it? Oh gosh, every day, these are truly active funds.",
+      "zh": "但这绝对是要考虑的事。那这些指数多久重新加权一次？我是说，国会议员的持仓到处在变。你们多久看一次？天哪，每天都在看，这些是真正的主动型基金。"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:11",
+      "en": "Because every day, there's a filing out about one of the members of Congress making an investment, you know, whether it's buying or selling, right? We have to be constantly looking. And, you know, depending on who that member of Congress is, it can move the stock as well. Like, when Nancy Pelosi trades,",
+      "zh": "因为每天都有国会议员投资交易的申报文件披露，不管是买入还是卖出，我们必须时刻盯着。而且，取决于这位议员是谁，交易本身还能撼动股价。比如 Nancy Pelosi 交易的时候，"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:32",
+      "en": "because of the way she trades with leaps and conviction. And, you know, she was early on NVIDIA, as an example, right? People follow her, but there are other members of Congress who, I think, frankly, are as smart or smarter in how they make their investments. Dave McCormick is on the banking committee, right?",
+      "zh": "因为她用长期期权（LEAPS）重仓押注，非常有信念感。举个例子，她很早就介入了 NVIDIA，对吧？大家都会跟着她操作。但坦率地说，还有其他议员在投资上同样聪明甚至更聪明。Dave McCormick 在银行委员会，对吧？"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:59",
+      "en": "And he was president of Radalios from Bridgewater. I guess he's got a lot of experience in investing. And back in January, February, he was a big Bitcoin buyer, right? In the spot ETFs. Like, not once, not twice, but like 18 times. It was continual, right? So it showed a lot of conviction.",
+      "zh": "他曾在 Ray Dalio 的 Bridgewater 担任总裁，我想他在投资方面经验非常丰富。今年 1 月、2 月的时候，他是 Bitcoin 的大买家，对吧？买的是现货 ETF。不是买一次两次，而是买了差不多 18 次，持续不断地买，对吧？这显示出很强的信念。"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:22",
+      "en": "And of course, that's part of the reason why GOP is long, I bet. Yeah, it's funny. I said, next we want to play in flying into Denver one time out of Pittsburgh.",
+      "zh": "当然，我猜这也是 GOP 做多它的原因之一。是啊，有意思的是，我说过，下次我们得在从 Pittsburgh 飞 Denver 的航班上聊这个。"
+    },
+    {
+      "i": 56,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:33",
+      "en": "But it's Nancy, obviously, it's the rap that she gets, but you're right, it's on both sides. There's darlings of both sides. One, I guess one additional follow-up question because you got my head turning here a little bit. Are there certain weights on certain trades based on how good that member of Congress has been with their win rate?",
+      "zh": "但名气最大的显然是 Nancy，她背了这个「锅」，不过你说得对，两党都有，两边都有自己的「心头好」。我还有一个追问，因为你把我的思路也带跑了。基金的权重会不会根据某位议员的历史胜率来决定？"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:58",
+      "en": "Yeah, I mean, we consistently make moves in 50 to 75 basis point increments.",
+      "zh": "会的。我们一贯以 50 到 75 个基点（basis point）为步长进行调仓。"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:07",
+      "en": "But in certain cases, especially when they're repeated buys by that individual, it can get to like a one and a half percent position.",
+      "zh": "但在某些情况下，特别是当某位议员反复买入时，仓位可以达到 1.5% 左右。"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:19",
+      "en": "And then we'll add to it as the clusters built when other members of Congress buy another 50 basis points, right, it's the conviction that I think matters most. And that's where we can have more concentrated positions. Generally, at the top right now, the top holdings are around 4%, I think at the high end on GOP.",
+      "zh": "然后当出现集群效应、其他议员也买入时，我们再加 50 个基点，对吧？我认为最重要的是信念，那是我们可以持有更集中仓位的地方。目前一般来说，最大持仓大概在 4% 左右，GOP 的高端持仓差不多就是这个水平。"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:45",
+      "en": "And a little bit higher in Nance with the video being one of the top holdings as well as Microsoft being even above that. So that's how we move. But every day we're reviewing these are active funds. So these seem to be more, these funds, the redacted series as well as these are, I would say geared a little bit more towards retail,",
+      "zh": "NANC 里还要略高一点，NVIDIA 是最大持仓之一，Microsoft 的权重甚至比它还高。这就是我们的操作方式，我们每天都在复盘，这些是主动型基金。这些基金，包括 Redacted 系列和这两只国会交易基金，我觉得更多是面向散户的，"
+    },
+    {
+      "i": 61,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:13",
+      "en": "but the base listener of the show is the advisor. So if an advisor is thinking about these particular funds and want to implement them inside of a model portfolio, let's talk about redacted first. Is that, would you view those as kind of like a replacement or a complement satellite if people have certain beliefs",
+      "zh": "但这档节目的核心听众是投资顾问。所以如果一位顾问在考虑这些基金，想把它们放进模型组合（model portfolio）里，先说 Redacted 系列吧：你会把它看作一种替代品，还是说如果客户对 Elon 有某种看法，它更像是一个补充性的卫星仓位？"
+    },
+    {
+      "i": 62,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:37",
+      "en": "of around Elon, right? It's almost like ESG, right? There was a lot of people who didn't want to invest purely in the S&P 500 because they had certain beliefs. I mean, there's a lot of people who hate Elon. And if you want S&P pure exposure, XElon, this is the way to get it. Well, I think you just nailed it on the head, right?",
+      "zh": "也就是围绕 Elon 的看法，对吧？这几乎有点像 ESG：当年有很多人因为某些理念而不想纯粹投资 S&P 500。我是说，有很多人讨厌 Elon。如果你想要「S&P 500 减去 Elon」的纯粹敞口，这就是途径。我觉得你说得一针见血，对吧？"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:56",
+      "en": "Is there some people who just don't want to have anything to do with him, right? Well, yeah, I see it on the bumper stickers, right? I bought this Tesla before Elon went crazy. Yeah, exactly, no. And for that reason, I think these funds, particularly if you're on fidelity platform or Schwab platform can work very well for an advisor.",
+      "zh": "就是有些人根本不想跟他有任何瓜葛，对吧？是啊，我在车贴上都见过：「这辆 Tesla 是我在 Elon 发疯之前买的」。对，一点没错。正因如此，我认为这些基金，特别是如果你在 Fidelity 或 Schwab 平台上，对顾问来说会非常好用。"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:19",
+      "en": "And in the case of Nance and GOP,",
+      "zh": "至于 NANC 和 GOP，"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:25",
+      "en": "it's a whole different issue. Some people just want to align their portfolios because they're Democrats or Republicans, you know, how they invest. And frankly, they do complement each other where Nance is a little more growthy and GOP is a little more financial and industry weighted. So it's, and frankly, GOP is outperformed of late.",
+      "zh": "那完全是另一回事。有些人就是想让投资组合和自己的党派立场保持一致——民主党人或共和党人，用投资来表达。而且坦率地说，两只基金确实互补：NANC 更偏成长，GOP 在金融和工业板块的权重更高。说实话，GOP 最近表现更好，"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:54",
+      "en": "This year, Nance, maybe just purely coincidental, you know.",
+      "zh": "今年它跑赢了 NANC，也许纯属巧合，你知道的。"
+    },
+    {
+      "i": 67,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:00",
+      "en": "But you know, too, just knowing what we know about how well these people have done, you could argue that it might be an alpha play.",
+      "zh": "不过话说回来，既然我们都知道这些议员的投资业绩有多好，你可以说这也许是一个 alpha 策略（alpha play）。"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:10",
+      "en": "Well, I hope so, otherwise I'm not doing a job. Yeah, no, it should be an alpha play, right? Because you're not paying free bips, you know, so it should be an alpha play. And, you know, at different points in time, we've delivered that over long term Nance as outperforming the S&P and of this year, GOP as outperforming the S&P as well.",
+      "zh": "哈，我希望如此，不然我这活儿就白干了。是啊，它就应该是一个 alpha play，对吧？因为你付的费率可不是零，所以它应该带来 alpha。在不同的时间点我们都做到过：长期来看 NANC 跑赢了 S&P，而今年 GOP 也跑赢了 S&P。"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:34",
+      "en": "And, you know, here's the thing. Something that people don't really consider when they're looking at these funds, who are these portfolios constructed for? Is part of the question, right? Well, guess what? Yeah, average member of Congress is about 58 years old, thinking about retiring, you know. So why aren't those portfolios a good fit",
+      "zh": "还有一点：人们在审视这些基金时，往往没有认真考虑一个问题——这些组合是为谁构建的？这也是问题的一部分，对吧？猜猜看？国会议员的平均年龄大约是 58 岁，正考虑着退休。那么，为什么这些组合不适合"
+    },
+    {
+      "i": 70,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:56",
+      "en": "for that kind of age group? Happens to be my age, but that's besides the point. No, I love it. So I've been starting to ask this question to guess outside of your four ETFs here, any didn't launch as new launches, or just ETFs out in the marketplace in general, you've seen all of it that you like,",
+      "zh": "那个年龄段的人呢？碰巧就是我的年纪，不过这跑题了。不，我很喜欢这个观点。所以我最近开始问嘉宾这个问题：在你们自己这四只 ETF 之外，不管是新发行的，还是市场上已有的，有没有你喜欢的、"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:17",
+      "en": "that you think are cool, that you think are innovative, that maybe just aren't from your firm. Well, they could be from title, they could be on the title lineup. That's, you know, a couple of funds that I look at",
+      "zh": "觉得酷的、觉得创新的 ETF——哪怕不是你们公司发行的？嗯，它们也可能来自 Tidal，可能在 Tidal 的产品线上。有那么几只基金，我会拿来看"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:34",
+      "en": "for signals, like RSP is one, that's broadly equally weighted, S&P 500. It has a lot of small caps in there, it's outperforming SPY this year. Is that signaling a breath of the market getting better? Maybe, which would be great. Okay, now you counter that to AGF's fun betal, right?",
+      "zh": "市场信号，比如 RSP，它是一只宽基等权重 S&P 500 基金，里面有很多小盘股，今年跑赢了 SPY。这是否意味着市场宽度（breadth）在改善？也许吧，那会是好事。好，再把它和 AGF 的 BetaBuilder 基金 BTAL 对照来看，对吧？"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:01",
+      "en": "Which is focused on beta, short, high beta, long, low beta, right?",
+      "zh": "那只基金聚焦于 beta：做空高 beta，做多低 beta，对吧？"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:08",
+      "en": "So I think people forget is that ETFs actually communicate ideas,",
+      "zh": "我觉得人们常常忘记，ETF 其实在传递信息，"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:16",
+      "en": "and as factors fall into ETFs, I think they tell you something. And unfortunately, if you do the analysis with those two, and then you also look at the VIX, you can have a different kind of dynamic as a signal. So anyway, but there isn't a great fix ETF as far as I can tell. Well, Dan, this has been fun, super fun conversation.",
+      "zh": "当各种因子落进 ETF 里时，我认为它们在告诉你一些东西。如果你把这两只基金放在一起分析，再结合 VIX 来看，你会得到另一种动态的信号。总之，据我观察，目前还没有一只很好的固收（fixed income）ETF。好了，Dan，这次聊得非常开心，超级开心。"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:48",
+      "en": "Before I can let you go, though, where can people learn more about your ETFs over at Subversive? Like Google Subversive and find the website, they can also reach out to me as the ETF professor on Twitter or on LinkedIn for that matter. And yeah, I'm always willing to answer questions. So thanks very much for having me.",
+      "zh": "不过在我放你走之前：大家去哪里可以了解更多 Subversive 的 ETF？比如直接 Google 搜索 Subversive，找到官网；也可以在 Twitter 或 LinkedIn 上联系我，我的网名是 ETF Professor。是的，我一直很乐意回答问题。非常感谢邀请我上节目。"
+    },
+    {
+      "i": 77,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:14",
+      "en": "Yeah, Dan, this is great. Thanks for being here.",
+      "zh": "Dan，这期节目太棒了，谢谢你的到来。"
+    },
+    {
+      "i": 78,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:26",
+      "en": "Today's episode is brought to you by GlobalX ETFs. GlobalX knows that investing in AI doesn't just mean investing in the household names. That's why their experts look beyond the headlines to uncover opportunities across the entire AI ecosystem, from foundational resources like copper and uranium to structural and digital infrastructure,",
+      "zh": "本期节目由 GlobalX ETFs 赞助呈现。GlobalX 深知，投资 AI 不只是投资那些家喻户晓的名字。因此他们的专家超越头条新闻，在整个 AI 生态系统中发掘机会——从铜、铀等基础资源，到实体与数字基础设施，"
+    },
+    {
+      "i": 79,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:48",
+      "en": "to robotics and cybersecurity. Broaden your exposure and explore conviction led thematic ETFs at GlobalX ETFs.com. This is a paid advertisement for GlobalX. GlobalX Management Company pays ETF.com and behind the ticker to promote its ETFs. Neither of us is a GlobalX client or investor,",
+      "zh": "再到机器人和网络安全。在 GlobalX ETFs.com 拓宽你的投资敞口，探索以信念驱动的主题 ETF。这是 GlobalX 的付费广告。GlobalX Management Company 向 ETF.com 和 Behind the Ticker 付费以推广其 ETF。我们双方都不是 GlobalX 的客户或投资者，"
+    },
+    {
+      "i": 80,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:08",
+      "en": "and we have a business relationship with GlobalX through this sponsorship.",
+      "zh": "我们与 GlobalX 的关系仅限于本次赞助合作。"
+    }
+  ]
+}

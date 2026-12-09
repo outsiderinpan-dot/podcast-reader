@@ -1,0 +1,1336 @@
+{
+  "show": "monetary-matters",
+  "kind": "transcript",
+  "id": "monetary-matters-cfab6bf41d",
+  "guid": "524f3f04-f0ff-11f1-bb8e-835a1f913c67",
+  "slug": "2026-12-05-gpu-prices-continue-to-rise-despite-cfab6bf41d",
+  "date": "2026-12-05",
+  "title_en": "GPU Prices Continue To Rise, Despite Headwinds From Southeast Asia: The Real Data, with Carmen Li of Silicon Data",
+  "title_zh": "尽管遭遇东南亚逆风，GPU 价格仍在上涨：来自 Silicon Data 的 Carmen Li 解读真实数据",
+  "subtitle_zh": "Carmen Li 用真实成交数据解读 GPU 定价：东南亚折价只是局部现象，全球租价不跌反涨。",
+  "summary_zh": "本集主持人 Jack Farley 对话 Silicon Data 与 Compute Exchange 创始人 Carmen Li，围绕英伟达（NVIDIA）GPU 租金大跌的报道展开。Carmen 指出，Silicon Data 发布的是全球归一化指数，东南亚低价只是区域性局部现象，无法代表全球供需；在她的数据里，全球 GPU 租金不跌反涨。她解释，亚洲按需（on-demand）租价通常比美国低 10% 至 15%，而美国新规限制东南亚数据中心向中国出售算力，主要造成需求冲击而非供给冲击。她强调单笔成交价不等于对整个市场有意义的价格，并以 OPEC、俄罗斯原油折价和霍尔木兹海峡为例。Carmen 还介绍 Compute Exchange 在 GTC 完成的双边标准化 GPU 拍卖：B200 成交价为每 GPU 每小时 5 美元、B300 为 6.5 美元，一年期合约、20% 首付、2027 年 4 月 1 日起租。两人还讨论了算力期货与实物交割、token 支出指数（开源与闭源分化），以及 DRAM、HBM 等内存价格。本集主张以真实数据而非耸动标题判断 GPU 与算力市场走势。",
+  "description": "GPU Prices Continue To Rise, Despite Headwinds From Southeast Asia: The Real Data, with Carmen Li of Silicon Data",
+  "duration": "53:18",
+  "duration_seconds": 3198,
+  "episode_url": "http://524f3f04-f0ff-11f1-bb8e-835a1f913c67",
+  "audio_url": "https://traffic.megaphone.fm/EWWMN1043046421.mp3",
+  "speakers": {
+    "1": "Jack Farley（主持）",
+    "2": "Carmen Li（嘉宾）"
+  },
+  "turn_count": 164,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "This episode is brought to you by Sarmaya Partners, who manages the Return to Tangibles ETF, LENS, ticker L-E-N-S, the Sarmaya Thematics ETF, built for Return to Tangibles. Learn more at SarmayaETF.com and see the show notes for disclosures. Let's get into it. I am joined today by Carmen Lee of Silicon Data and Compute Exchange.",
+      "zh": "本集节目由 Sarmaya Partners 赞助播出，他们管理着 Return to Tangibles ETF，也就是 Sarmaya Thematics ETF，代码 L-E-N-S（LENS），专为「回归实物资产」（Return to Tangibles）而打造。想了解更多信息，请访问 SarmayaETF.com，并查看节目备注中的披露声明。我们这就开始。今天做客节目的是 Silicon Data 和 Compute Exchange 的 Carmen Li。"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:20",
+      "en": "Carmen is very plugged in into what the prices of AI chips, GPUs are, how much they cost, how much they rent for. So this is an extremely important topic. Carmen, welcome to Monetary Matters. Thank you so much for having me. This is where I see you a second time this month. You too, Carmen. So there was a report in a publication,",
+      "zh": "Carmen 对 AI 芯片、GPU 的价格了如指掌——它们售价多少、租金多少。所以这是一个极其重要的话题。Carmen，欢迎来到 Monetary Matters。——非常感谢你们的邀请。——这已经是我这个月第二次见到你了。——我也是，Carmen。此前有一份刊发在某媒体上的报道，"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:39",
+      "en": "the information about how NVIDIA's GPU rental rates are down quite sharply. And that is, that headline came out alongside the very weak market in semiconductor stocks. So what did you make when you read that headline and to what degree does it match or not match what you're seeing on the ground? So it's been quite fascinating.",
+      "zh": "就是 The Information 关于英伟达（NVIDIA）GPU 租金大幅下跌的报道。而那个标题恰好是在半导体股票行情非常疲弱的背景下出炉的。那么当你读到这个标题时，你怎么看？它在多大程度上与你实地观察到的情况相符或不相符？——嗯，这其实挺有意思的。"
+    },
+    {
+      "i": 3,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:03",
+      "en": "We got pinned left and right because the article came out. So there's a few nuances to this, right? The instances we published for Silicon Data, it is normalized a global number, right? So meaning you can have a very disruptive regional number, but because the weight we assign to that particular region",
+      "zh": "报道一出，我们就被各方追问个不停。这里面有几个细微之处。我们在 Silicon Data 发布的指数，是一个经过全球归一化处理（normalized global number）的数字。也就是说，某个区域的价格可能出现很大的扰动，但由于我们分配给那个特定区域的权重，"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:20",
+      "en": "may or may not reflect in our number, right? So our number as a global normalized number didn't really change if the price is pretty sturdy, if some of them increase that actually quite a bit, right? So number one, we don't see that in disease. Number two, there's a duration, right? So the differences between a regional number,",
+      "zh": "它未必会反映到我们的数字里。所以作为一个全球归一化的数字，如果价格相当坚挺、其中一些甚至还涨了不少，那我们的数字其实并没有真正变化。第一，我们在数据里没看到那种下跌。第二，还有一个期限（duration）的问题。区域数字之间的差异，"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:42",
+      "en": "so can be rental or resale value, it may or may not reflect the current status. So Asia in general, the rental prices are treating 10 to 15% below US prices. They're just in general, right? For rental prices and for what term? On demand. On demand, meaning like hourly?",
+      "zh": "可能是租赁价，也可能是转售价，它未必反映当前的真实状况。总的来说，亚洲的租赁价格比美国价格低 10% 到 15%。这只是普遍情况。——租赁价，那是什么期限的？按需（on-demand）吗？——按需，就是按小时计费的意思？"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:03",
+      "en": "Hourly weight, correct. Hourly weight usually 10, 15% cheaper than the US rental rate. So this particular new regulation, we don't know the percentages of how much Chinese company can actually access, but definitely create a lot of stress locally in South Asia particularly, right? So what I've seen is some resale",
+      "zh": "——按小时计费，没错。按小时的租用价格通常比美国租金便宜 10%、15%。所以这次这个新规，我们并不清楚中国公司实际能拿到多少比例，但它确实在当地、尤其是在南亚地区造成了很大压力。我看到的是，一些服务器正在进行二手转售（resale）。"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:24",
+      "en": "been going on for some servers. So however, if it was a resale servers, they may or may not be plucking right now, so they might not be the current supply curve. If they're not part of the current supply curve, they're not even, just by moving, something is not even around, you're not changing the supply curve. Does that make sense?",
+      "zh": "不过，如果是转售的服务器，它们现在未必已经上线（plugging），所以可能不属于当前的供给曲线。如果它们不在当前供给曲线里，那么仅仅是把它们搬来搬去、东西还没真正到位，你是没有改变供给曲线的。这个说法讲得通吗？"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:45",
+      "en": "So they're not even live cluster to begin with. They are the future supplies, the near future supply Asia will have, right? So those servers, they are getting sold because those providers in the long run have the confidence they can resell and they can use them for their businesses. So what can be interesting is whoever",
+      "zh": "它们一开始甚至还不是已上线的集群（live cluster）。它们属于亚洲在不久的将来才会有的供给。所以这些服务器之所以被卖出，是因为那些供应商从长远看有信心能把它们转售出去、用于自己的业务。有意思的地方在于，无论谁"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:04",
+      "en": "purchase those resale chips, they may or may not cancel their existing purchase order from the video. The translate too, if you think about today, you want your cloud provider in North America somewhere, you have purchase ordering within the video at six months ahead, right? So you have to wait for six months translate too.",
+      "zh": "买了这些转售芯片，他们都可能取消、也可能不取消自己原先向英伟达下的采购订单。换句话说，如果你想想今天的情况：你想在北美的某个地方用你的云服务商，你已经向英伟达下了订单，要等六个月。所以你得等六个月。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:25",
+      "en": "Now you get to this particular cluster, it's available now, you can get them, maybe similar, not a little cheaper prices, you will take them, because you have to wait for six months, but if you have land powers already. So then what things you logically will do is, you will cancel your purchase order and you will get those available",
+      "zh": "现在你碰到这个特定的集群，它现在就有货，你能拿到，也许价格相似、稍微便宜一点，你会要，因为你本来就得等六个月——前提是你已经有了电力（land power）。那么合乎逻辑的做法就是：你会取消原来的采购订单，转而拿下这些现成的"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:44",
+      "en": "resale B2B3GBs, right? And then put them in your existing land power shelf facility. So then what you're really changing for the supply side is you're moving the near term supply from one region to the other, and then you're canceling the longer, slightly longer dated supply, right? So then shouldn't change on demand prices,",
+      "zh": "转售 B200、B300，然后把它们放进你已有的、通电就绪的机房设施里。这样一来，你在供给侧真正改变的，是把近期供给从一个区域挪到另一个区域，同时取消掉期限稍长一些的那部分供给。所以它不应该改变按需（on-demand）价格，"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:09",
+      "en": "may change what the median term supply, that's the supply prices. However, what's another interesting thing is, in the longer term, because of the concern people will have in that region is, I have no idea what kind of regulation we'll face, I don't want to build data centers anymore,",
+      "zh": "但可能改变中期供给，也就是供给价格。不过，另一个有意思的地方是：从更长期看，由于那个区域的人们会有顾虑——我根本不知道未来会面临什么样的监管，我不想再建数据中心了，"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:27",
+      "en": "I don't want to be a new cloud provider anymore, right? So that may impact longer term supply curve for that particular region. So in the long tail, you might create more constraint for the supply side. So GPU as a commodity, have a very clear term structure. So whatever is happening on demand, right?",
+      "zh": "我不想再做新的云服务商了——这可能会影响那个特定区域更长期的供给曲线。所以在长尾端，你可能会给供给侧制造更多约束。GPU 作为一种大宗商品，有着非常清晰的期限结构（term structure）。所以当前按需市场上发生的情况，"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:47",
+      "en": "Currently may not reflect the longer term. So there's a lot of things that I have to nuance this. This is one, the second piece is getting even more complicated. People assume every single transaction prices has a meaning, it's meaningful to everyone else. It is really not. So think about today, all your market, right?",
+      "zh": "未必反映更长远的走势。这里面有很多需要细说的地方，这是第一点。第二点则更复杂。人们以为每一笔成交价格都有意义、对其他人也有意义，其实真的不是这样。想想今天的整个市场，"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:07",
+      "en": "If you're OPEC, I'm sure you do deal with China, US directly all the time, right? And then you have your own prices and arrangements with them. Those prices have absolutely no value to you and me.",
+      "zh": "如果你是 OPEC，我相信你一直在直接跟中国、美国打交道。你有你自己的价格和跟他们的安排。但那些价格对你我来说完全没有价值。"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:22",
+      "en": "As enterprises, as company and individuals, because you and me were never able to get those terms of prices from any providers, oil providers, right? They're real transaction prices. Doesn't mean those prices are meaningful to the global economy as a whole, because it's one price, no one else can actually get that price.",
+      "zh": "作为企业、公司和个人，因为你和我从来都无法从任何供应商、石油供应商那里拿到那样的价格条款。它们是真实的成交价，但并不意味着这些价格对整个全球经济有意义，因为那只是一个别人根本拿不到的价格。"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:44",
+      "en": "So what happened at a commodity is you can, you have derivatives trading in the future exchange, which is very liquid. You and me can go buy a futures account, buy and sell those prices that both young brands anytime. Those are representing what's liquid in market. Separately, the always bilateral deals going on,",
+      "zh": "所以在大宗商品市场上，你可以在期货交易所（futures exchange）交易衍生品，那里流动性非常好。你和我随时都可以去开一个期货账户，买卖那些价格，随时成交。那些价格代表的才是市场上有流动性的部分。与此相独立的，是始终在发生的双边交易（bilateral deals），"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:02",
+      "en": "they can be very good price, can be very bad prices. Either way, they may or may not be meaningful to the markets. Give an example, just because something traded doesn't mean it cannot be manipulative or cannot be wrong. You are a new corporate provider, Jack. I'm a enterprise, a startup. We just happen to be great friends.",
+      "zh": "价格可能很好，也可能很差。无论如何，它们对市场未必有意义。举个例子：仅仅因为某笔交易成交了，并不代表它不能被操纵、不会出错。假设你是一家新的云服务商，Jack；我是一家企业、一家初创公司，我们恰好是好朋友。"
+    },
+    {
+      "i": 19,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:21",
+      "en": "You give me huge discount. It's a real transaction, right? It just tools an innovation, let's say away from the average norm, but it's really transacted. I get a special deal because of who I am as a person to you, but that price has no meaning to someone else, kind of, your cloud providers, right? Just because something trade happened",
+      "zh": "你给我一个巨大的折扣。这是一笔真实的交易，只不过它偏离了平均水平（away from the average norm），但它确实成交了。我因为对你而言的这层个人关系而拿到了特殊优惠，但那个价格对别人、对你的其他云客户来说没有任何意义。仅仅因为发生了一笔交易，"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:39",
+      "en": "doesn't mean that prices has any implication to the market as a whole. So the broad thing is in Southeast Asia, these discounts of GPU prices going down by 10% or as much as 30% per the article, that you're saying that happened, but that is a localized event and it does not capture the global conditions for GPUs,",
+      "zh": "并不代表那个价格对整个市场有任何含义。——所以概括来说：东南亚这些 GPU 价格折扣——按那篇报道说的下跌 10%、甚至多达 30%——你说那确实发生了，但那是一个局部性事件，并不能反映 GPU 的全球状况；"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:06",
+      "en": "which actually in your data, not only have those rental prices not gone down, but they've actually gone up. Is that correct? I'm often a go-go, yeah. And another really good point is we literally just finished our GPU auction yesterday at GTCBC. So this is the world's first double-sided, standardized auction, translated to,",
+      "zh": "而在你的数据里，这些租赁价格不但没有下跌，实际上还上涨了。我说得对吗？——完全正确，是的。还有一个很好的点是：我们昨天刚刚在 GTC 完成了我们的 GPU 拍卖。这是全球第一场双边（double-sided）标准化拍卖，也就是说，"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:29",
+      "en": "we have one, two pools, actually. Two pools, one is for B2, one is for B300 GPUs, with standardized specs, SLAs, payment terms. And there are multiple providers for each pool, multiple buyers for each pool, and it's double-sided auction for six hours and mid-price settled. For the B200, we trade at $5 per GPU per hour.",
+      "zh": "我们有一个、其实是两个池子（pool）。两个池子，一个是 B200、一个是 B300 GPU，都有标准化的规格、SLA、付款条款。每个池子都有多个供应商、多个买家，是一场持续六小时、以中间价（mid-price）结算的双边拍卖。B200 的成交价是每 GPU 每小时 5 美元。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:54",
+      "en": "For the B3s, we trade at 6.5 per GPU per hour. One year on contract, 20% down payment, starting April 1st, 2027. So those are, I would say, pretty solid, we know what within my expectation, stable prices. So if whatever the whole overbuilds is, it's true, then I would expect lower prices. Again, you should see a lot more providers,",
+      "zh": "B300 的成交价是每 GPU 每小时 6.5 美元。一年期合约，20% 首付，从 2027 年 4 月 1 日起。所以这些价格我要说，是相当扎实的、稳定的，符合我的预期。因此，如果所谓全面过度建设（overbuild）的说法是真的，那我本应预期更低的价格。同样，你本该看到更多供应商"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:20",
+      "en": "try to sell, you should move more people, try to get out of the GPU contracts, right? So it's really not happening in even the auction, double-sided auction, which was literally just closed yesterday at 3 p.m. So first of all, I want to lay out the broad principle you're saying of that, just because some,",
+      "zh": "争相出售、更多人试图退出 GPU 合约。但即便在这场昨天下午 3 点刚刚收盘的双边拍卖里，这种情况也根本没有发生。——那么首先，我想把你讲的那个大原则梳理一下：仅仅因为在某些市场里"
+    },
+    {
+      "i": 25,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:39",
+      "en": "there were some transactions in certain markets doesn't matter to the entire market. It's a whole, like for example, when the price of oil was $90, there were people buying Russian oil at 50 or $60. That was a localized condition, and that doesn't mean that the actual price of oil was at $50. Likewise, during the Iran conflict,",
+      "zh": "发生了一些成交，并不代表它对整个市场有意义。这就好比，当油价是 90 美元时，有人以 50 或 60 美元买俄罗斯原油。那是一种局部状况，并不意味着原油的实际价格就在 50 美元。同样，在伊朗冲突期间，"
+    },
+    {
+      "i": 26,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:56",
+      "en": "inside the Strait of Hormuz, oil was trading at a massive discount to outside of the Strait of Hormuz. So I totally am with you on that general principle. Here's my question for you, is to what degree does do the conditions in the local markets, the Southeast Asian markets, where prices of GPUs are declining,",
+      "zh": "霍尔木兹海峡（Strait of Hormuz）内部的原油，相对海峡外部的原油有着巨大的折价。所以在那个大原则上我完全同意你。我想问的是：那些本地市场、也就是 GPU 价格正在下跌的东南亚市场的状况，在多大程度上"
+    },
+    {
+      "i": 27,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:14",
+      "en": "impact global markets that we're gonna be seeing in your data at Silicon data going forward? Because basically my understanding, my, you know, of what happened is that per the new US rules taking effect basically in Southeast Asia, so Singapore, Malaysia, other places that were, the data centers were not in China.",
+      "zh": "会影响我们今后在你的 Silicon Data 数据里看到的全球市场？因为据我理解，事情的经过是这样的：按照即将在东南亚生效的美国新规——也就是新加坡、马来西亚等地——那些数据中心并不在中国，"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:34",
+      "en": "They were in Southeast Asia, not China, but they were selling compute into China. That is either no longer allowed or heavily frowned upon, and they're gonna have to apply to do that. And as a result, a huge source of demand, Chinese demand for that Southeast Asian compute is no longer permissible under US rules.",
+      "zh": "而是在东南亚，不在中国，但它们一直在向中国出售算力。这要么不再被允许，要么被强烈反对，它们将不得不提出申请才能这么做。结果就是，中国对东南亚算力的这一大需求来源，在美国规则下不再被允许。"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:51",
+      "en": "And as a result, there's, you know, not a supply shock, but there's a demand shock. So there's lots of chips that are finding new, that need to find new buyers. One, did I roughly capture that somewhat accurately? And number two is to what degree are those, you know, Southeast Asian chips that need to find buyers,",
+      "zh": "因此，这不是供给冲击（supply shock），而是需求冲击（demand shock）。所以有大量芯片正在、也需要寻找新买家。第一，我这样概括大体准确吗？第二，那些需要找买家的东南亚芯片，在多大程度上"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:10",
+      "en": "are they going to affect the broad data that Silicon data captures? So the narrative is correct. Well, what's missing really the nuances of this? So BIS haven't really published, I don't think, at least to my knowledge, how much you can really rent it out, right? To the Chinese clients, it's not absolutely zero.",
+      "zh": "会影响 Silicon Data 采集的整体数据？——这个大叙述是对的。真正缺失的是其中的细微之处。BIS（美国商务部工业与安全局）其实还没有、至少据我所知没有公布，你到底能把多少算力租给中国客户。它并不是绝对的零，"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:32",
+      "en": "I don't think so at this point, but to what degree we have no idea. I think that's the number one. Number two is when, right? Is it tomorrow, is next week, next month? I don't think we have clarity on that. So all those nuances, actually a big implication on supply side, right? If that's say, okay, the new rules coming out,",
+      "zh": "我目前不认为是零，但究竟能到多少，我们完全不知道。我认为这是第一点。第二点是什么时候（when），是明天、下周，还是下个月？我觉得我们对此并不清楚。所有这些细微之处，其实对供给侧有很大影响。假如说，好，新规出来了，"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:50",
+      "en": "you have the registered BIS, and then now the permits is you have to online in next, I don't know, six months. Okay, the current six months, you should see pretty still, same similar supply and demand, right? Continuous BAU for at least a couple of months. What's going to happen if it's possible later,",
+      "zh": "你在 BIS 注册，然后现在许可证要求你必须在线上办理，比方说未来六个月内。好，那当前的这六个月，你应该会看到供需大体仍然相似，至少几个月内是照常运转（BAU）。如果之后真的可以办了，会发生什么呢？"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:04",
+      "en": "all those contracts going to be sort of, okay, what's going to happen? You probably see a big inflow for the term structure while it's six months ahead, right? Those prices might drop regionally, right? Because they can no longer sell to Chinese companies. So it depends how much we're talking about is 10% less, 20% less, 100% less.",
+      "zh": "所有那些合约会怎么样？你大概会看到，在六个月这一期限上，期限结构会出现大量涌入。那些价格可能在区域上下跌，因为它们不能再卖给中国公司了。所以这取决于我们说的是少 10%、少 20%，还是少 100%。"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:25",
+      "en": "So that will change the supply curve. That's not number one. Number two is the demand side forecasting. Let's just say, right? The demand side from American companies, or European companies as a whole, the permanent ones. If that's whole still, we all know the shortage. And now they have sudden supply, a new pool of GPUs they can buy.",
+      "zh": "那会改变供给曲线。这是第一点。第二点是需求侧的预测。就这么说吧：来自美国公司、或者整体上欧洲公司这些长期玩家的需求侧。如果那部分需求依然存在，我们都知道存在短缺。而现在他们突然有了供给，有了一个可以购买的新 GPU 池子。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:48",
+      "en": "Number one, they can be excited. They can move some of the workflows from more expensive regions to Asia if they can. Sometimes the latency, they might not be able to take advantage of prices. Maybe they can, they need to move some of the workflow or hand from hyper-skiller, right, to new clouds. So they all can happen, surprise my job.",
+      "zh": "第一，他们可能会很兴奋。如果条件允许，他们可以把一部分工作负载从更贵的区域转移到亚洲。有时候由于延迟（latency），他们可能无法利用这些价格优势；也许可以，他们需要把一部分工作负载，从超大规模云厂商（hyperscaler）转移到新的云上。这些都可能发生，这取决于我的工作。"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:09",
+      "en": "Or some people will believe everyone just will double their consumption to begin with. Then the prices are supposed to double because of the supply demand curve. Now you have this rule. You have something relief coming in, essentially, from the Chinese companies. You're able to tampen the prices a little bit better,",
+      "zh": "也有人会认为，大家干脆一开始就把消耗量翻倍。那么按供需曲线，价格本应翻倍。现在你有了这条新规，本质上从中国公司那里获得了一些供给上的宽慰。你就能把价格压制得稍微好一点，"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:27",
+      "en": "translate to the price might not go as high as it could be without particular supply freedom from Chinese companies. So this all can happen. So for our indices, again, it's a globalized, it's a global normalized number, heavily skilled to the US, right? So the Asia number will have an impact on our indices,",
+      "zh": "也就是说，价格可能不会涨到「如果没有来自中国公司的这部分供给自由」时所能达到的高点。所以这些都可能发生。对我们的指数而言，我再说一次，它是一个全球归一化的数字，重度偏向美国。所以亚洲的数字会对我们的指数有影响，"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:46",
+      "en": "but not to that crazy degree, right? So it really depends on how severe the impact will be and then how big the impact is for Asia community and how much workflow you can really shift from the US to Asia, from Europe to Asia, right? And then third, people might just move in servers to your point, right, for the resale quality.",
+      "zh": "但不会到那种夸张的程度。所以这真的取决于影响有多严重、对亚洲群体的影响有多大、你能真正把多少工作负载从美国转到亚洲、从欧洲转到亚洲。第三，正如你所说，人们可能干脆就把服务器搬进来，用于转售。"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:08",
+      "en": "Moving in servers, physical servers, so Asia to North America or somewhere else, then it's become a part of US supply. Then you will see different from a reaction, right, locally. So we'll see how that whole thing will shake up. So you think it's not a crazy proposition that there will be a lot of supply coming from Southeast Asia",
+      "zh": "把服务器、物理服务器搬进来，从亚洲搬到北美或其他地方，那它就变成了美国供给的一部分。这样一来，你就会在当地看到不同的反应。所以我们且看整件事会如何收场。——所以你认为，「会有大量供给从东南亚涌入"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:27",
+      "en": "into Western compute markets that could cause some declines in compute prices. You know, all things being equal. You don't think that's a crazy idea? What's happening? Depends how much Chinese company are using GPU right now. If they consume 20% of global GPU, that's pretty big impact, or they currently only consume 10%.",
+      "zh": "西方算力市场，从而可能导致算力价格出现一些下跌」，这并非一个离谱的假设，在其他条件相同的情况下。你不觉得这是个离谱的想法？——会发生什么，取决于中国公司现在到底用了多少 GPU。如果他们消耗了全球 GPU 的 20%，那影响就相当大；或者他们目前只消耗了 10%，"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:46",
+      "en": "Okay, that's less impact. You do five, 50% of 10%, it's not that much, right? But do we have a good sense how much they're using? I don't think I do. So that's another number, you know, we're going to have, but essentially what we don't see, see how the whole price will change. The only thing we can do is monitoring",
+      "zh": "好，那影响就小一些。就算在 10% 里再占个 50%，也没那么多。但我们对他们到底用了多少有清晰的把握吗？——我不认为有。所以那是我们还得去弄清楚的另一个数字。但本质上，我们看不到整体价格会怎么变。我们唯一能做的，就是持续监测"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:01",
+      "en": "the regional differences, right? So in the sub-indices of silicon data, we have regional numbers. So keep monitoring is the Asian number, keep diverging, right? Now we will tell you about 10, 15% discount. Is it getting to 20% discount, right? So that will be, that's more telling. And then do we see a lot more servers transacted",
+      "zh": "区域之间的差异。所以在 Silicon Data 的分项指数（sub-indices）里，我们有分区域的数字。持续监测亚洲的数字是否在持续分化：现在我们告诉你的折价大约是 10%、15%，它会不会扩大到 20% 的折价？那会更有说明性。然后我们是否看到有更多服务器在美国成交、"
+    },
+    {
+      "i": 43,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:18",
+      "en": "in US and more servers get built up? Do we see a lot of purchase order get canceled? Because people buy in Asia, right, GPU servers, and put them back in somewhere else, right? So then you're probably going to see purchase order get canceled from the media. Hey everyone, hope you're finding value in my questions.",
+      "zh": "更多服务器被搭建起来？我们是否看到大量采购订单被取消？因为人们在亚洲买 GPU 服务器，再把它们搬到别处。这样你大概就会看到，向英伟达下的采购订单被取消。——各位好，希望你们觉得我的提问有价值。"
+    },
+    {
+      "i": 44,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:36",
+      "en": "I've got a quick question for you. How much of your portfolio actually depends on the physical world? If you own the S&P 500, more than a third is tech. Energy, materials, and precious metals, about 5%. Sarmaya Partners believes the next cycle belongs to tangibles. The energy and metal sectors have been underinvested",
+      "zh": "我想先问你一个问题：你的投资组合里，究竟有多大比例依赖于物理世界？如果你持有标普 500（S&P 500），其中超过三分之一是科技股。而能源、材料和贵金属大约只占 5%。Sarmaya Partners 相信下一个周期属于实物资产（tangibles）。能源和金属板块在过去十年里一直"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:55",
+      "en": "and underloved for a decade. They call it a return to tangibles and lens ticker LENS, the Sarmayar ETF, is an actively managed ETF that they manage to express this view. And active is the point. The team follows the theme across sectors, market caps, and borders as the cycle evolves, adding where they see opportunity",
+      "zh": "投资不足、不受青睐。他们称之为「回归实物资产」（return to tangibles），而代码为 LENS 的 Sarmaya ETF，正是他们为表达这一观点而管理的一只主动管理型 ETF。主动管理正是重点所在。随着周期演变，团队会跨板块、跨市值、跨地域地追踪这一主题，在他们看到机会的地方加仓，"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:15",
+      "en": "and trimming themes that look overextended. Miners, energy, precious metals, critical metals, all in one actively managed ticker, LENS. When inflation runs, stocks and bonds can fall together. LENS adds real asset exposure with the potential to diversify both the stock side and the bond side against inflation and geopolitical risk.",
+      "zh": "并减持那些看起来过度扩张的主题。矿业股、能源、贵金属、关键金属，全都集中在一个主动管理的代码里——LENS。当通胀来袭时，股票和债券可能一起下跌。LENS 增加了实物资产敞口，有潜力在股票端和债券端同时对冲通胀和地缘政治风险。"
+    },
+    {
+      "i": 47,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:35",
+      "en": "Learn more about the LENS ETF and their full data and comparison, including performance at SarmayaETF.com. Investing involves risk, including possible loss of principal. The fund's investment objectives, risk charges, and expenses must be considered carefully before investing. This and other important information",
+      "zh": "想进一步了解 LENS ETF，以及他们完整的数据和对比（包括业绩表现），请访问 SarmayaETF.com。投资涉及风险，包括可能损失本金。在投资之前，必须仔细考虑基金的投资目标、风险、费用和开支。这些以及其他重要信息"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:49",
+      "en": "is contained in the prospectus, which may be obtained at SarmayaETF.com. Please read the prospectus carefully before investing. Thanks for listening. Let's get back to today's interview. So your reaction to reading that article is not that the article is wrong, but just that it's lacking context and that your data on global markets",
+      "zh": "都载于招募说明书（prospectus），可在 SarmayaETF.com 获取。请在投资前仔细阅读招募说明书。感谢收听。让我们回到今天的访谈。——所以你读到那篇报道后的反应，并不是说报道错了，而是它缺乏背景，而你在全球市场上的数据"
+    },
+    {
+      "i": 49,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:06",
+      "en": "does not conform with that. That's right. So I think, as I said, all the transaction numbers they talking about, observation might be all true, but doesn't translate to a global phenomenon, a global impact, or actually meaningful to you and me or other participants' ecosystem, right? Mm-hmm. That makes sense.",
+      "zh": "并不与之相符。——没错。所以就像我说的，他们谈到的所有成交数字、那些观察可能都是真的，但它并不等同于一个全球性现象、一种全球性影响，或者说对你我、对生态系统里的其他参与者真正有意义。——嗯。这说得通。"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:29",
+      "en": "What are you seeing or hearing in terms of Southeast Asian compute markets? Just how kind of strained and desperate are these folks to get the compute and find new customers for them? I mean, even before the whole regulation, I think financing has always been, I find it's been very challenging for everybody globally,",
+      "zh": "你在东南亚算力市场看到或听到了什么？这些人到底有多紧张、多急切地想拿到算力、并为它们找到新客户？——我的意思是，即便在这次监管之前，我认为融资一直以来都——我发现它对全球每个人来说都非常有挑战性，"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:53",
+      "en": "particularly for Southeast Asia data centers, right? So in the U.S., we just have in general, a lot more capital, a lot more financial institutions on the stand GPUs and the first movers, a lot more tooling, right, race management, or hijacked, procured for different, you know, different long-time.",
+      "zh": "对东南亚的数据中心尤其如此。所以在美国，我们总体上拥有多得多的资本、多得多的金融机构来支持 GPU，作为先行者，还有多得多的工具，比如风险管理，或是为不同……不同的长期需求而采购的能力。"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:12",
+      "en": "The issue in general, the pool is smaller and people are, you know, later in terms of the option curve. So having diversification in terms of clientels has always been, should be important to them. So getting access to clients now from that specific region from particularly the U.S. is always being attractive to Southeast Asia, right?",
+      "zh": "问题总体上在于，池子更小，而且大家在期权曲线（option curve）上处得更靠后。所以在客户群方面实现多元化，对他们来说一直都很重要、也应该很重要。因此，能接触到那个特定区域、尤其是美国的客户，对东南亚一直很有吸引力。"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:33",
+      "en": "So now the urgency even stronger, right? They want ideally like everybody else, IG clients, can they get them? I have no idea, right? All depends on the prices. It's number one. Number two is really think through once you have better quality clients, American clients, how can you help them finance?",
+      "zh": "所以现在这种紧迫感更强了。他们理想上想要——就像其他所有人一样——投资级（IG）客户，他们能拿到吗？我不知道，这全看价格。这是第一点。第二点是，一旦你有了更优质的客户、美国客户，你要怎么帮他们融资，这一点得认真想清楚。"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:52",
+      "en": "And then that's also generally not a conversation. Can the local financial capital markets community, right, be supportive of building the local clusters? And also, sovereign cloud is a thing. In Europe and also in Southeast Asia, in Australia, everyone else, they wanna build up their own GPU, AI infrastructure",
+      "zh": "而这通常也不只是一个对话层面的问题。本地的金融资本市场群体，能不能支持本地集群的建设？另外，主权云（sovereign cloud）也是一件正在发生的事。在欧洲、也在东南亚、在澳大利亚，以及所有其他地方，大家都想建立自己的 GPU、AI 基础设施，"
+    },
+    {
+      "i": 55,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:11",
+      "en": "for their own local startups, for their own use cases. So we may see some, you know, back and forth going on, but financing is definitely still a big pain in diversification. It's good for the financing side as well. So, you know, what is your view on compute pricing?",
+      "zh": "供自己本地的初创公司、自己的应用场景使用。所以我们可能会看到一些来回拉锯，但融资和多元化仍然是一大痛点。多元化对融资这一侧也有好处。——那么，你对算力定价的看法是什么？"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:30",
+      "en": "You know, were you a mega bull a month ago, but now that there's all the supply coming from Asia, you're only a modest bull, or were you neutral and now you're bearish? Or, you know, what's kind of your view on this? I was never a bull or bear. I think my temperament is perfect for an index provider to be transparent, right?",
+      "zh": "你知道，一个月前你是不是个超级多头（mega bull），但现在既然亚洲来了这么多供给，你只是个温和多头？还是说你原本是中性的，现在转空（bearish）？你对此大致是什么看法？——我从不是多头，也不是空头。我觉得我的性情非常适合做一个透明的指数提供商，"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:50",
+      "en": "So what I always found fascinating is people always feel like it's one way. So last year, the price were all coming down across all chips. And people are very bearish. I will tell you, people is fine, normal. All the prices up so far, V100 to A100, it's always come out to be high for the leaders and greatest.",
+      "zh": "所以我一直觉得很有意思的是，人们总觉得事情只朝一个方向走。去年，所有芯片的价格都在往下走，大家非常看空。我告诉你，人们这样很正常。到目前为止，所有价格都在上涨，从 V100 到 A100，对最领先、最强大的芯片来说，价格总是要更高。"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:09",
+      "en": "But number one, you are the best chip. You're supposed to trade higher prices. Number two, supply. Not many people have support these chips, right? They have evidence support, meaning the supply is limited, the price will be high. As the more supply coming online, the price should job and will job.",
+      "zh": "但第一，你是最好的芯片，你本就该以更高的价格交易。第二，供给。没多少人拥有这些芯片的供给，也就是说供给有限，价格就会高。随着更多供给上线，价格应该会下跌、也一定会下跌。"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:26",
+      "en": "So you should see a job of the GPU prices and it stabilizes as the time goes on, everything should be cheaper and then come down to pretty low, right? Eventually you can no longer be used. So you should see like a Z shape kind of curve for all those chips. That's normal in my mind. And people seem to freaking out",
+      "zh": "所以你应该会看到 GPU 价格下跌，然后随着时间推移趋于稳定，一切都应该变得更便宜，然后降到相当低的水平，最终它们就无法再被使用了。所以你应该会看到所有这些芯片呈现出一条类似 Z 形的曲线。在我看来这很正常。而人们似乎在这条"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:46",
+      "en": "about this particular curve like that, right? And then when we're talking about last year's term structure was always downward sloping. Translate to the longer term you sign, the cheaper will be purged to power. So if you sign a three year long contract, A100, I sign a one year long contract, you will expect lower cheaper rate",
+      "zh": "曲线上惊慌失措。去年我们谈到的期限结构总是向下倾斜（downward sloping）的。也就是说，你签的期限越长，购买算力的价格就越便宜。所以如果你签一份三年期合约、我签一份一年期合约，你会预期更低、更便宜的费率，"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:03",
+      "en": "because the number one you commit is three years. Number two, the expectation, the implied consensus is, we all think in the future, your this particular chip will get cheaper, right? So that's why you demand a discount. So downward sloping curve was always sort of was the case last year. And the market was freaking out.",
+      "zh": "因为第一，你承诺的是三年。第二，那种预期、那种隐含的共识是：我们都认为未来这款特定芯片会变得更便宜。所以你会要求一个折扣。因此向下倾斜的曲线去年一直就是常态。而市场当时就慌了，"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:24",
+      "en": "The market is like, why do we need to hash the price always come down to zero? And my point back then was no, no, no, no one knows it's commodity price can go up, can go down. We don't know, I don't know. You shouldn't be so committed. No, no one knows, right? So again, this year all the price been going up.",
+      "zh": "市场在问：为什么我们非要假设价格总会跌到零？我当时反驳的观点是：不不不，没人知道——它是大宗商品价格，可涨可跌，我们不知道，我不知道，你不该如此笃定。不，没人知道。所以同样，今年所有价格都在上涨，"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:42",
+      "en": "Now people seem to think the only way for price is to go up. It's not true, right? The price supposed to come down for our chips because number one, new chips will come out, all the chips will get cheaper. Number two, more supply coming life will get cheaper. We should expect Z-Shift. It's abnormal, we're getting abnormal cycle right now.",
+      "zh": "现在人们似乎认为价格唯一的走向就是上涨。这不是真的。这些芯片的价格本应下跌，因为第一，新芯片会问世，所有芯片都会变得更便宜；第二，更多供给上线，价格会变便宜。我们本应看到 Z 形走势。现在是不正常的，我们正处在一个异常的周期里。"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:01",
+      "en": "The A100, U100 shouldn't come up. To be more expensive than last year. This is weird. It's almost telling you, hey, you drive a car to wait a year later. They actually treat it premium like two years ago. It's not depreciating, but appreciates. From a machine point of view, it doesn't kind of make sense. But they think about COVID times.",
+      "zh": "A100、H100 不该涨起来、不该变得比去年更贵。这很奇怪。它几乎是在告诉你：嘿，你把一辆车开了一年之后，它反而像两年前一样被当成溢价品来交易。它不是在贬值，而是在升值。从机器的角度看，这讲不通。但你想想新冠（COVID）时期，"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:21",
+      "en": "Secondhand car tuning at a premium as MSRP. Well, in that phase, this is agony by mind. It's not normal. We should not expect the price keep going up, right? So in general, I think no one, the problem is no one knows. We would, you know, the any prices is where supply demand crosses. We all think we can predict supply.",
+      "zh": "二手车以高于厂商建议零售价（MSRP）的溢价成交。在那个阶段，这在我看来是很反常的、不正常的。我们不该指望价格一直往上涨。所以总的来说，我认为——问题在于没人知道。任何价格都是供给与需求相交的地方。我们都以为自己能预测供给，"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:42",
+      "en": "We know how many GPU people have, and their centers can do calculation. But how do we know how much demand we will have in six months? Do you know how many tokens you'll be using in six months? I don't know, at least I don't know how many tokens I will be using in six months, right? It'll be hard to really extrapolate",
+      "zh": "我们知道人们有多少 GPU、数据中心能做什么计算。但我们怎么知道六个月后会有多少需求？你知道你六个月后会用掉多少 token 吗？我不知道，至少我不知道我六个月后会用掉多少 token。要真正外推出"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:59",
+      "en": "every single country, don't forget that. How much adoption they will be seeing in six months. How do you predict demand? You can't predict demand. You cannot predict prices. It's where the thing crosses, right? So only thing we can do is number one, monitoring the term structure, monitoring the longer term contracts.",
+      "zh": "每一个国家——别忘了这一点——它们六个月后会看到多少采用量，这很难。你怎么预测需求？你没法预测需求。你也没法预测价格。价格就在那个交叉点上。所以我们唯一能做的：第一，监测期限结构、监测长期合约，"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:16",
+      "en": "So that's market consensus view. Collectively, what do we think about the future? So based on the longer term contract signed, you can have expectation that the price will go up and down in the next few years. But again, market consensus doesn't mean it was right. Last year, money consensus was wrong.",
+      "zh": "因为那代表市场的共识观点：整体而言，我们对未来怎么看。所以根据签订的长期合约，你可以预期未来几年价格是涨还是跌。但同样，市场共识并不意味着它是对的。去年，市场共识就是错的，"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:34",
+      "en": "Money think it's gonna go up, go down, but it's going up, right? But looking at the curve, it's become contango to flatten the downward sloping. So monitor the curve, shifting up, shifting down. So that will give people signal, right? Where we are at in general, an auction. Auction in the most transparent way.",
+      "zh": "市场以为会涨涨跌跌，但它一路往上。不过看这条曲线，它从向下倾斜变得平坦、进入了期货升水（contango）。所以要监测这条曲线在上移还是下移，那会给人信号，告诉你我们大致处在什么位置。而拍卖，是最透明的方式。"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:51",
+      "en": "Because auction should be regular, so we're gonna do monthly starting January and then starting weekly very soon after, right? So give you indicator. But we have auction of forward capacity at reserve one, two, three year contracts. So those double-seated auction, based on the pool of GPU in each region,",
+      "zh": "因为拍卖应该是定期举行的，所以我们要从一月开始做月度拍卖，之后很快再做成每周一次。这会给你一个指标。但我们要拍卖的是远期产能（forward capacity），也就是一、两、三年期的合约。所以这些双边拍卖，会基于每个区域的 GPU 池，"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:11",
+      "en": "and then you will see clear regional differences, right? And then things are standardized, meaning it's comparable. And for the same contract as the auction of today, and then we can transact again in a secondary market, right, for the standardized, then you will see the price might go up and down and then you see my expectation",
+      "zh": "你就能看到清晰的区域差异。而且因为东西是标准化的，就意味着它可比。对于与今天这场拍卖相同的那份合约，我们之后可以在二级市场（secondary market）再次交易——因为是标准化的——你就会看到价格可能上下波动，你也会看到我对"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:28",
+      "en": "for this particular contract might go up and down. Because then you will come down in prices, because we're thinking that cheaper prices, right? So just monitoring all the transactions, I think that would be the only way. So in general, I'm not a poor, a better person. So as we record here in early December, you just had an auction.",
+      "zh": "这份特定合约的预期可能上下波动。因为价格会往下走，我们都认为会更便宜。所以就是持续监测所有的成交，我认为那是唯一的办法。总的来说，我不是一个多头或空头的人。——既然我们是在十二月初录制的，你刚做了一场拍卖，"
+    },
+    {
+      "i": 73,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:45",
+      "en": "Can you tell us what were the results of those auctions? What was it, just spot rates? Was it one year, two year, three year, and in what direction were kind of those rates trending? Yes, so the auction is for one year long contract starting April 1st, so recording December, so basically four months, five months ahead of time,",
+      "zh": "你能告诉我们那些拍卖的结果吗？是现货价（spot rates）吗？是一年期、两年期、三年期？那些费率大致朝哪个方向走？——是的，这场拍卖是一年期合约、从 4 月 1 日开始，我们在十二月录制，所以基本上是提前四个月、五个月，"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:05",
+      "en": "for one year long contract. 20% nonpayment, one pull is for B200 US delivery, what is B300 US delivery? The B200 crossed at $5 per GPU per hour, right? The B300 crossed at $6.50 per GPU per hour. So SLA is at 9.5%, you can see the specs online. So those are two pull-up contracts. We have over 70, 70 registered parties.",
+      "zh": "拍一年期合约。20% 首付，一个池子是 B200 美国交付，另一个是 B300 美国交付。B200 的成交价是每 GPU 每小时 5 美元，B300 的成交价是每 GPU 每小时 6.50 美元。SLA 定在 99.5%，你可以在网上看到规格。所以这是两个池子的合约。我们有超过 70、70 家注册方。"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:35",
+      "en": "So when we're registered, meaning people have gone over KYC, KYB, they're proven, they use a font, meaning if you're a startup, you have to basically give us financial statements. We know how much money you have in the bank account. We require 20% nonpayment, so we do the math, right? How much you can rate before,",
+      "zh": "所谓注册，意味着他们通过了 KYC、KYB（了解你的客户／了解你的企业）审核，他们是经过验证的、有资金的。也就是说，如果你是一家初创公司，你基本上得给我们提供财务报表。我们知道你银行账户里有多少钱。我们要求 20% 首付，所以我们会算这笔账：在你"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:50",
+      "en": "you can lump it for more than you can afford, right? So meaning people actually went through the KYC, and then they are able to participate. We do not accept workings. So you can just say, hey, today's auction day, let me sign up, you can do that. Yeah, yeah. Yeah, yeah, yeah, so that's one of the answers. So for the auctions,",
+      "zh": "租用的量超出你承受能力之前，你能租多少。也就是说，人们确实通过了 KYC，然后才有资格参与。我们不接受临时进来的人（walk-ins）。——所以你不能就说「嘿，今天是拍卖日，让我报名」，你不能那样做。——对对，没错没错。所以这是其中一个回答。就这些拍卖而言，"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:07",
+      "en": "we see tremendous activity for both contracts, but more for B300s, which, but again, we are not the market, right? If we are CME, if we auction every single day, we know the liquidity, and I can tell you we are the market. This is the one market wants B3, one and B2s, but unfortunately, we are just starting.",
+      "zh": "我们看到两个合约都有极其活跃的交易，但 B300 更多。不过，我们并不是整个市场。如果我们是 CME、如果我们每天都拍卖，我们了解流动性，那我就能说「我们就是市场」。这只是一个想要 B300 和 B200 的市场，但很遗憾，我们才刚起步。"
+    },
+    {
+      "i": 78,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:29",
+      "en": "We see, I think, a really healthy segment of markets, but we're not the market. But based on what we see, seems like B300 is more liquid, at least the country we have, than B200. But still, you see tremendous activity in both pools, and obviously both cleared, so you know, there's definitely need for both.",
+      "zh": "我们看到的是一个我认为非常健康的市场细分，但我们不是整个市场。不过根据我们所见，至少在我们覆盖的范围里，B300 比 B200 更有流动性。但即便如此，你在两个池子里都能看到极其活跃的交易，而且显然两个都清算成交了，所以两者肯定都有需求。"
+    },
+    {
+      "i": 79,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:46",
+      "en": "But yeah, it's been quite exciting in the price, the range for the B200, I can double check, I'm not giving the wrong number, the B200 range throughout the day was trading between $5 to 6.84, but the B, sorry, for B2 is trading between 351 to 644, for the B3 trading between $5 to 684. So this is a healthy range of the price change.",
+      "zh": "是的，价格区间相当令人兴奋。B200 的区间，我可以再核对一下，别报错数字——B200 全天的交易区间在 5 到 6.84 美元之间。抱歉，B2 的区间在 5.51 到 6.44 之间，B3 的交易区间在 5 到 6.84 美元之间。所以这是一个健康的价格波动区间。"
+    },
+    {
+      "i": 80,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:08",
+      "en": "And so I would say those prices are quite high, but they are lower than the spot rate that I can see on silicondata.com, indicating that that part of the curve is still in backwardation, meaning shorter-term prices are higher than further-out prices. That's right, that's right. And it's 20% down payment.",
+      "zh": "所以我要说，那些价格相当高，但它们低于我在 silicondata.com 上看到的现货价，表明曲线的那一段仍处于现货溢价（backwardation）状态，也就是短期价格高于更远期价格。——没错，没错。而且是 20% 首付。"
+    },
+    {
+      "i": 81,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:27",
+      "en": "So in today's world, sadly, it's lower end, which you'll probably know that, right, 20% of the down payment is lower end in today's environment. So the rate, essentially, should be higher, because your down payment is lower, and then you do a higher down payment, the rate might be lower, essentially. That makes sense.",
+      "zh": "所以在当今的世界里，遗憾的是，20% 首付算是偏低的，你大概也知道这一点，在当今环境下 20% 首付偏低。所以本质上费率应该更高，因为你的首付更低；如果你付更高的首付，费率本质上可能就更低。——这说得通。"
+    },
+    {
+      "i": 82,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:47",
+      "en": "So to tell us the market for compute, I imagine a lot of it is what you call OTC. I mean, it's more than just OTC, it's like an executive team from Amazon meeting with the team from Anthropoc. And then I guess there could be futures trading on them, which you're involved with, then you're running these auctions.",
+      "zh": "跟我们讲讲算力市场吧。我猜想其中很大一部分是你所说的场外交易（OTC）。我是说，它不只是 OTC，更像是 Amazon 的高管团队和 Anthropic 的团队坐下来谈。然后我猜可能还有它们的期货交易，你也参与其中，你还在运营这些拍卖。"
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:06",
+      "en": "Maybe some other folks are doing some auctions. Other than like Anthropoc sitting down with Amazon, or those types of folks in the world, how are these transactions typically done now, and how do you see them evolving? So I think you're spot on. Majority transactions do happen in the reserve space, and in the reserve space,",
+      "zh": "也许还有其他人也在做一些拍卖。除了像 Anthropic 和 Amazon 坐下来谈、或世界上那类公司之外，这些交易如今通常是怎么完成的？你又如何看待它们的演变？——我觉得你说得很准。大多数交易确实发生在这个场外（OTC）领域，而在场外领域里，"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:26",
+      "en": "majority transacted at hyperscalers, so AWS and GCP, Azure. So that's, yeah, that's Amazon, Google, and Microsoft. That's right. So in the future, because right now, the options are pretty limited, if you want to lock in prices, and then there's no other tooling for you, but then just have to sign a long term contract, right?",
+      "zh": "大多数成交发生在超大规模云厂商（hyperscalers），也就是 AWS、GCP、Azure。——所以那就是 Amazon、Google 和 Microsoft。——没错。所以在未来，因为现在选项相当有限，如果你想锁定价格，又没有别的工具可用，那就只能签一份长期合约。"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:45",
+      "en": "Once we have standardized futures being trading at CME, even cash settle indices that translate to, you can hedge some portion of your long-term risk volatility away. So you should be more open to do a short-term contract on, even on demand, because you know you can hedge your volatility away. So then you will probably see people",
+      "zh": "一旦我们有了在 CME 交易的标准化期货，甚至现金结算的指数，也就意味着你可以对冲掉你长期风险波动的一部分。这样你就应该更愿意签短期合约、甚至按需合约，因为你知道自己能把波动对冲掉。所以你大概会看到人们"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:05",
+      "en": "sign shorter reserve contracts, essentially, or sign less in terms of quantity, and then using a long, more shorter term, or even on demand capacity, right? Because they can hedge. Separately, if you have physically delivered futures, meaning actual specs listed, there's no indices, specs listed,",
+      "zh": "签更短的场外合约，或者在数量上签得更少，转而使用更短期的、甚至按需的产能，因为他们可以对冲。另外，如果你有实物交割（physically delivered）的期货，也就是有实际的规格挂牌——不是指数规格挂牌，"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:27",
+      "en": "just like ours and I's contract at ComputeChange, this can be similar, specs listed at CME, you can trade that, and then ComputeChange will be delivery hot for that. So you actually procure through a future exchange, and you get delivered at a deliverable time through a delivery hub. The good thing about this is,",
+      "zh": "就像我们在 Compute Exchange 的合约一样，这可以有类似的、在 CME 挂牌的规格，你可以交易它，然后 Compute Exchange 会成为它的交割枢纽（delivery hub）。这样你实际上就通过期货交易所进行采购，并在一个可交割的时间点、通过一个交割枢纽拿到交付。这样做的好处是，"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:46",
+      "en": "they took away the counterparty risks. I'm explaining. In auction today, conclusion draws auction, you are, we're not taking away the counterparty risks. At the end, the match made, I'm in the new lab, check your startups, if you go bankrupt tomorrow, I'm still in trouble. If I go away tomorrow,",
+      "zh": "它们消除了交易对手风险（counterparty risk）。我来解释一下：在今天的拍卖里——在 Compute Exchange 的拍卖里——我们并没有消除交易对手风险。到最后撮合成交，我是那家新云、你是那家初创公司，如果你明天破产了，我还是有麻烦；如果我明天消失了，"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:09",
+      "en": "your down payment might not come back to you, right? So we, ComputeChange cannot take away the counterparty risks. We help limit it, right? Some portion of that, but we're not taking it away. But trading in the future exchange, the margins accounts is the one managing, the home account is managing that. If the markets start moving",
+      "zh": "你的首付可能就回不到你手里。所以我们 Compute Exchange 无法消除交易对手风险，我们帮助限制它、限制其中一部分，但我们并没有把它消除。而在期货交易所交易，是保证金账户（margin account）在管理、是清算账户在管理这件事。如果市场开始波动、"
+    },
+    {
+      "i": 90,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:28",
+      "en": "and things are going against you, you post margins for that, right? So if your provider goes away, the exchange will take over the margin account, and then give to delivery hubs, so we can procure a PEO bag and then the different regulations around that, right? So physical delivery futures",
+      "zh": "走势对你不利，你就为此追加保证金。所以如果你的供应商消失了，交易所会接管那个保证金账户，然后交给交割枢纽，这样我们就能采购到相应的产能，还有围绕此的各种规定。所以实物交割期货"
+    },
+    {
+      "i": 91,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:46",
+      "en": "is really the best mechanism available for people, for commodity procurement today. So once that starts trading, I will see tremendous volume going to that, versus, you know, just go straight to reserve contracts, bilateral contracts, negotiation. On top of this, right? As I found all those things, I think what's even more interesting is,",
+      "zh": "真的是当今人们进行大宗商品采购时可用的最佳机制。一旦它开始交易，我会看到巨量成交涌向它，而不是直接去签场外合约、双边合约、谈判。除此之外，正如我发现的这一切，我觉得更有意思的是，"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:08",
+      "en": "if you look at all your market today,",
+      "zh": "如果你看看今天的所有市场，"
+    },
+    {
+      "i": 93,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:11",
+      "en": "I'm pretty sure, right? Everybody, you know, all packs are regulated as supply and demand, right? All supply side, right? All the time, monitor, they do their own adjustments, you have Shell, you got market online, you're still buying doing counter-extra, right? Your own Jefffields and everything else. But then you hedge, right?",
+      "zh": "我敢肯定，对吧？大家知道，所有的 OPEC 都由供给和需求来调节，全是供给侧，一直在监测、做自己的调整。你有 Shell，你有 American Airlines，你仍在做那种逆周期的采购，买你自己的航空煤油等等。但你会去对冲，对吧？"
+    },
+    {
+      "i": 94,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:28",
+      "en": "You look at market online and you're running online, they hedge at least minimum 50% of their price fluctuation in the near term loss. Because they know how much they need for next month, right? You know, how many flights are going to do. What American online is not sure about is, three years later, how many routes they're going to have,",
+      "zh": "你看 American Airlines，它们在运营，它们至少会对近期 50% 的价格波动做对冲。因为它们知道下个月需要多少，知道要飞多少航班。American Airlines 不确定的是，三年后它们会有多少条航线，"
+    },
+    {
+      "i": 95,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:48",
+      "en": "and then a cold fit, right? They're not going to hedge out, because they don't know how much they need. They don't want to over-hedge. It's expensive to hedge, because it's insurance policy, right? So they will hedge a little bit. They'll hedge like 10, 20%. And as time goes on, they will roll their contracts, they will hedge more, right?",
+      "zh": "到那时，它们不会去对冲，因为它们不知道需要多少，不想过度对冲。对冲很贵，因为它是一份保险单。所以它们只会对冲一点点，比如 10%、20%。随着时间推移，它们会滚动合约，会对冲更多，"
+    },
+    {
+      "i": 96,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:04",
+      "en": "Using futures contracts. So I probably would expect the natural short, meaning the startups, people consuming GPUs, while using these similar mechanisms to manage exposures, right? As well. Natural short, they want to buy those future contracts. If you're a new cloud, you're naturally long, you have those GPUs, you want a short future.",
+      "zh": "用期货合约来对冲。所以我大概会预期，天然的空头（natural short）——也就是那些消耗 GPU 的初创公司、人们——会用类似的机制来管理敞口。天然空头，他们想买那些期货合约。如果你是一家新云，你天然是多头，你持有那些 GPU，你就想做空期货。"
+    },
+    {
+      "i": 97,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:25",
+      "en": "It's all the pull options. So in the future, we'll have pull options on the contracts as well. I see, I see. That makes sense. Physical delivery is interesting. So obviously in the copper market, you better have your truck ready to pick up the copper. Yeah, you have deliver. What is delivery mean for compute?",
+      "zh": "还有全部的看涨期权（call options）。所以未来我们也会有针对这些合约的看涨期权。——我明白了，明白了。这说得通。实物交割很有意思。所以显然在铜市场里，你最好准备好卡车来把铜拉走。——对，你得交割。那么对算力来说，交割意味着什么？"
+    },
+    {
+      "i": 98,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:43",
+      "en": "Is it just you connecting the two parties and making sure they have it? Or what does that actually entail? It's actually very similar to the auctions, right? So we, as April, we do the auction. We onboard everybody. We verify what you have. You say you have our 20 nodes in Iceland, and those are the B200s, the CPU of this run, right?",
+      "zh": "只是你把两方连接起来、确保他们拿到货吗？还是说这实际上包含些什么？——其实和拍卖非常相似。比如说四月，我们做拍卖，我们把所有人接入（onboard），我们核实你拥有什么。你说你在冰岛有 20 个节点，是 B200，跑的是这样的 CPU，"
+    },
+    {
+      "i": 99,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:03",
+      "en": "And then we had to verify that, the UIDs, the machine IDs, the CPU, even to retract, we had to verify everything you have. And then come to April 1st, we had to manage the deliver, meaning benchmark GPUs, making sure it's the same UID, the benchmark service, the Buena, and the API transfers, and then we monitor SLAs.",
+      "zh": "然后我们得去核实那些东西——UID、机器 ID、CPU，甚至要去反查，我们得核实你拥有的一切。然后到了 4 月 1 日，我们得管理交割，意思是对 GPU 做基准测试（benchmark），确保是同样的 UID、基准服务、以及 API 的转移，然后我们监测 SLA。"
+    },
+    {
+      "i": 100,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:22",
+      "en": "Because remember, as assumed, it's one year contracts, then your SLA can all fail below 99.5% as example, right? So continuous monitoring and delivery management. SLA is a service-level agreement? That's right. Okay. So that translates to, we are not actually deliver a machine to you, right? Unlike copper and oil, it's no storage,",
+      "zh": "因为记住，正如假设的那样，这是一年期合约，那么你的 SLA 不能跌破比如 99.5%。所以要持续监测和交割管理。——SLA 是服务等级协议（service-level agreement）？——没错。——好。所以这意味着，我们其实并不是把一台机器交割给你，不像铜和石油，它没有仓储，"
+    },
+    {
+      "i": 101,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:45",
+      "en": "but then there's ongoing monitoring, service deliveries, and other aspects of this particular trade. So that auction is interesting because you actually have the term prices, not just spot prices, the one year- It's exactly, it's a forward price. It's a forward price, right? Starting April 1st for a year. So it's a forward reserve price,",
+      "zh": "而是有持续的监测、服务交付，以及这笔特定交易的其他方面。——所以那场拍卖很有意思，因为你实际上有期限价格（term prices），而不只是现货价，那个一年期的——它就是期货价（forward price）。——正是一个期货价，对吧？从 4 月 1 日起一年。所以它是一个远期的场外价格，"
+    },
+    {
+      "i": 102,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:03",
+      "en": "which is very different than second data existing prices. Everything we have is what happened today. What happened today, all the reserve contracts don't demand prices, right? And this is a forward looking. It should be a different curve, right? It will be a different curve. That makes sense.",
+      "zh": "这和 Silicon Data 现有的价格非常不同。我们现有的一切都是「今天发生了什么」——所有的场外合约价、按需价。而这是一个前瞻性的价格。它应该是一条不同的曲线。——它会是一条不同的曲线。——这说得通。"
+    },
+    {
+      "i": 103,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:20",
+      "en": "So there is a report out that SpaceX cut its spot price on small Blackwell clusters from like $15 to $12 or $10. Do those types of transactions, if they happened, they're reported, do they show up in your index? And if so, when? So it depends. So we do their licensing agreement. For example, we don't disclose our providers",
+      "zh": "有一份报告说，SpaceX 把小型 Blackwell 集群的现货价从大约 15 美元下调到了 12 或 10 美元。这类交易——如果发生了、被报道了——会出现在你的指数里吗？如果会，什么时候出现？——这要看情况。我们有它们的授权协议（licensing agreement）。比如，我们不会披露我们的供应商，"
+    },
+    {
+      "i": 104,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:43",
+      "en": "with over 150 of them, unless they want to go public with us, we don't go public with that early. For example, maybe it's a public and then we have to go public with them, right? And then just announce nuances. Just because someone is my data provider, doesn't translate to their data is used in my index calculation.",
+      "zh": "我们有超过 150 家供应商，除非他们愿意跟我们一起公开，否则我们不会早早公开。比如说，也许它是公开的，那我们就得跟他们一起公开，然后只是公布一些细微差别。仅仅因为某人是我的数据供应商，并不代表他们的数据就被用于我的指数计算，"
+    },
+    {
+      "i": 105,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:02",
+      "en": "It's a very different thing. Usually translate to I have the right to use your data for my index, but I don't have to, it's not guaranteed. And then you won't get notified if I'm using your data because to prevent manipulation. So you don't know if you can manipulate yourself, nor other people will know,",
+      "zh": "这是两回事。它通常意味着：我有权把你的数据用于我的指数，但我不必用，这不是保证的。而且如果我用了你的数据，你也不会收到通知，这是为了防止操纵。所以你不知道自己能不能操纵，别人也不知道——"
+    },
+    {
+      "i": 106,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:21",
+      "en": "hey, you know, let me manipulate Jack and manipulate in Silicon data, right? It's very important. So we don't disclose that. Let's assume SpaceX is a provider, right? If our contract with them is, hey, I licensed all data from you. So that would definitely have their prices in. If our license agreement is saying that,",
+      "zh": "嘿，让我去操纵 Jack、去操纵 Silicon Data，对吧？这非常重要。所以我们不披露这一点。假设 SpaceX 是一家供应商，如果我们跟他们的合约是「嘿，我获得了你全部数据的授权」，那他们的价格肯定会被纳入。如果我们的授权协议说的是"
+    },
+    {
+      "i": 107,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:39",
+      "en": "hey, I want license 80% of your data. So that may or may not be in, right? If the data is in our data pool and it depends, if the data is a few centimeters away from my prices to begin with, it's not gonna be included in calculation. It's a lot of nuance to this. So yes and no, right?",
+      "zh": "「嘿，我只想授权你 80% 的数据」，那它可能被纳入、也可能不被纳入。如果数据在我们的数据池里，那还要看情况——如果这条数据一开始就偏离我的价格几个百分点，它就不会被纳入计算。这里面有很多细微之处。所以答案是「是也不是」。"
+    },
+    {
+      "i": 108,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:59",
+      "en": "That actually applied to all every other data provider we have.",
+      "zh": "这其实适用于我们所有的其他数据供应商。"
+    },
+    {
+      "i": 109,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:05",
+      "en": "That makes sense. So the long-term contract rates, what is happening to that? Cause I could see the spot rates have been going up. We talked about that, B300, B200. Those rates that you talked about in your auction, how do those compare to previous measures of long-term rates on your service or that you can see in another deal?",
+      "zh": "这说得通。那么长期合约费率呢，它现在是什么情况？因为我能看出现货费率一直在上涨，我们谈到了那个——B300、B200。你在拍卖里谈到的那些费率，和你们服务上以往衡量的长期费率、或你能在其他交易里看到的相比如何？"
+    },
+    {
+      "i": 110,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:26",
+      "en": "How is like five to $6 in that range? Definitely going up a little bit. So we see the price come down for the near 24 months versus on-demand prices. So people expect things get cheaper. Market consensus, the next 12, 24 months, but then the become contentable, meaning people think in 36 months price can go up.",
+      "zh": "像 5 到 6 美元那个区间的走势如何？——确实在小幅上涨。所以我们看到，相较按需价格，未来 24 个月的价格是下降的。也就是说，人们预期东西会变便宜，市场共识是未来 12、24 个月。但之后就变成了期货升水（contango），意味着人们认为 36 个月后价格会涨。"
+    },
+    {
+      "i": 111,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:49",
+      "en": "Not higher than on-demand, but still going up, right? Then the 24 months term. So that shows you a lot of certainties people will have in 2028, 2029, right? 2029 really. So I guess it's all a guess at this point with the midterm, right? Post midterm, new regulations, who knows? So three years is a long time in the temperature world.",
+      "zh": "不会高过按需价，但仍在上涨，高于那个 24 个月的期限。所以这向你表明，人们对 2028、2029——其实是 2029——会有多大的确定性。所以我想，考虑到中期选举，这目前全是猜测，中期选举之后、新监管出台，谁知道呢？所以在期限的世界里，三年是很长的时间。"
+    },
+    {
+      "i": 112,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:16",
+      "en": "So in the recently released Leopold, Ashen Brenner, situational awareness LP letter, he talked about how Elon kind of invented this the spot market for compute or was a pioneer in that space. Do you see a higher percentage of compute going into the spot market? And are there players right now who have that strategy of actually being like,",
+      "zh": "在 Leopold Aschenbrenner 最近发布的那封 Situational Awareness（LP）信里，他谈到 Elon 差不多是发明了算力现货市场、或是那个领域的先驱。你是否看到有更高比例的算力进入现货市场？现在有没有玩家真的抱着这样的策略，就是说，"
+    },
+    {
+      "i": 113,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:42",
+      "en": "hey, I don't just want to like sell into a 15-year contract, you know, to anthropic? Like where's the juice in that? Like I want it rolling in every hour. It's all based on finance ability, right? It sometimes is not to a commercial decision completely. All in demand have higher prices. Everyone knows this, but not everybody has IG",
+      "zh": "「嘿，我不想只是卖一份 15 年的合约给 Anthropic，那有什么油水？我要它每小时都在滚动进账。」——这全都基于可融资性（financeability），有时候它并不完全是一个商业决策。按需的价格更高，人人都知道，但不是每个人都有投资级（IG）评级，"
+    },
+    {
+      "i": 114,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:01",
+      "en": "or have Elon's balance sheet or prior rating, like his capital, right? Meaning you have to have a long, unfortunately, have to have a long-term contract to finance. Meaning you have to be locked in for, unfortunately. So that's the whole quarterly boxes are, right? The downside for this is sometimes can be",
+      "zh": "或者有 Elon 那样的资产负债表、那样的信用评级、那样的资本。这意味着你不得不——很不幸——签一份长期合约来融资。也就是说，你不得不被锁定，很遗憾。这就是那些「盒子」（box，指套利结构）的全部意义所在。它的下行风险在于，有时候可能是"
+    },
+    {
+      "i": 115,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:18",
+      "en": "in construction box, not say quarterly, but someone else, right? Design box poorly, meaning your revenue is fixated, you enter long-term contract. So translate, you're not going to get any benefit. You're not going to get any benefit when price goes up like this year, but that if your cost is floating,",
+      "zh": "在这个结构里，不是「季度」，而是别人，把结构设计得很差，意味着你的收入被固定了、你签了长期合约。所以，你得不到任何好处。当价格像今年这样上涨时，你得不到任何好处；但如果你的成本是浮动的，"
+    },
+    {
+      "i": 116,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:35",
+      "en": "meaning interest rate goes up, you're paying up, you're getting squeezed, right? So that's the problem with those boxes. You need to be fixed, both has to be fixed. You can't fix one end, top end, and don't fix the bottom end, right? Then the math will not work. So the important thing is number one, obviously only man has higher prices,",
+      "zh": "意味着利率上涨、你的付出上涨，你就被两头挤压了。这就是那些「盒子」的问题。你需要两头都固定，不能只固定一端、固定上端却不固定下端，那样这笔账就算不通。所以重要的是：第一，显然按需价格更高，"
+    },
+    {
+      "i": 117,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:54",
+      "en": "but can you really pull the financing game off? Do you have the edge? If I can argue, sure, you know, hyper-skillers have the edge, telecom has the edge. If you and me start a new call tomorrow, we absolutely will not have the edge, right? We better go and find long-term contracts, right? That's all for treat as a whole capital market",
+      "zh": "但你真能把融资这盘棋下赢吗？你有那个优势吗？如果我来论证的话，当然，超大规模云厂商有优势，电信公司有优势。如果你和我明天新开一家云，我们绝对不会有那个优势，我们最好去签长期合约。这全都是把它当作一个整体的资本市场、"
+    },
+    {
+      "i": 118,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:17",
+      "en": "and you know, risk hedging, you know, people have to do. So for the commercial side, only man keep people with flexibility also translate to you better make sure the utilization is high, right? How do you make sure of that? I don't know, marketing, go-to-market, you have like a services or token.",
+      "zh": "以及风险对冲来看待的，人们必须这么做。所以在商业这一侧，按需要让人们保有灵活性，但也意味着你最好确保利用率（utilization）很高。你怎么确保这一点？我不知道——市场营销、市场开拓（go-to-market），你得有某种服务或 token。"
+    },
+    {
+      "i": 119,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:35",
+      "en": "I've been trying to figure out maybe token is a better way because essentially you're not limited by GPUs. If you think you're really good at orchestration, software, layer, model service layer, you can squeeze more token out of GPU, then your compilers, then your compute crump spread works, right? So what's compute crump spread?",
+      "zh": "我一直在琢磨，也许 token 是更好的方式，因为本质上你不再受限于 GPU。如果你认为自己在编排（orchestration）、软件层、模型服务层上真的很强，你就能从一块 GPU 里榨出更多 token，然后是你的编译器，然后你的算力压榨价差（compute crush spread）就成立了。——那么，什么是算力压榨价差？"
+    },
+    {
+      "i": 120,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:56",
+      "en": "How many tokens you can squeeze out from one GPU every given hour, that's your revenue? How much you pay in per GPU power, that's your cost? And that's in between those prices, that's your margin. If you think you can get this price down because you're very good at procuring GPUs at good prices and even get this squeeze out more,",
+      "zh": "就是每小时你能从一块 GPU 里榨出多少 token，那是你的收入；你为每 GPU 每小时支付多少，那是你的成本；而这两者之间的差额，就是你的利润。如果你认为你能把成本这一头压下来——因为你很擅长以好价格采购 GPU——甚至还能从这头榨出更多，"
+    },
+    {
+      "i": 121,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:15",
+      "en": "now your margin is higher, right? So that's what the trades people are working on. Or what you can do is you can do dedicated deployment, translate it to I am enterprises, I don't want you to help me host particular over source models, but I don't want to pay you API, I don't want to access API,",
+      "zh": "那你的利润就更高了。这就是那些做交易的人正在努力的方向。或者你可以做的是专属部署（dedicated deployment），也就是说：我是一家企业，我不想让你帮我托管某些开源模型，但我不想按 API 付费、不想去调用 API，"
+    },
+    {
+      "i": 122,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:33",
+      "en": "I want my GPU instances, so I'm paying you per GPU power, but on top of I'm paying you like a SaaS support fee for deploying the models, right? And that would mostly be inference, that would be like if I'm a startup and I'm running a lot of tokens, but I want to save money, so I'm using open-weight models, some of which are from America,",
+      "zh": "我想要我自己的 GPU 实例，所以我按每 GPU 每小时付你钱，但在此之上，我还要付你一笔类似 SaaS 支持费的钱，用来部署模型。而且那大多会是推理（inference）。——那会是这样一种情况：如果我是一家初创公司，我跑很多 token，但我想省钱，所以我在用开放权重模型，其中一些来自美国，"
+    },
+    {
+      "i": 123,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:53",
+      "en": "but you have a lot of which are Chinese and I'm running that through inference, so I'm renting the compute from a provider. One provider, that's right, and then you can decide, hey, I want to use deployed at this particular model and pay you extra for this, so I'm not getting charged per million tokens, right?",
+      "zh": "但很多是中国的，我把它们通过推理来跑，所以我是在从一家供应商那里租算力。——一家供应商，没错。然后你可以决定，嘿，我要部署这个特定模型，为此额外付你钱，所以我不是按每百万 token 被收费，"
+    },
+    {
+      "i": 124,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:12",
+      "en": "So it can use, to me is I have to make sure I use those GPUs all the time because they're gonna get charged by per GPU power still as a unit, right? Versus how many tokens I use. So you've got a lot of data on the indices for compute pricing, chip rental pricing, what about token pricing? We have a lot of token data as well,",
+      "zh": "所以对我来说，我必须确保我一直在用那些 GPU，因为它们仍然是按每 GPU 每小时这个单位来收费的，而不是按我用了多少 token。——所以你在算力定价、芯片租赁定价这些指数上有很多数据，那 token 定价呢？——我们也有很多 token 数据，"
+    },
+    {
+      "i": 125,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:36",
+      "en": "and then we have a few viral token indices, one of them called LM, token expenditure indices. It is actually really poorly named by me. So that may be poorly named. Your company, though, Silicon Data, that's a great name and that's what matters. It's very straightforward, yeah, I appreciate that too. It's very straightforward,",
+      "zh": "然后我们有几个 token 指数，其中一个叫 LLM token 支出指数（token expenditure index）。它其实是被我起得很糟糕的名字。——所以那个名字可能起得不好。不过你的公司 Silicon Data，那是个很棒的名字，而这才是要紧的。它非常直白。——是的，我也很感激这一点。它非常直白，"
+    },
+    {
+      "i": 126,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:54",
+      "en": "but then that token name just like, it's a mess. What I was trying to do was, right, like we talked about last year, October, right? It's when we started developing token indices, is I don't think I need to tell you how much you're spending per million token on the model you use, but you know that. You receive the bill you have, right?",
+      "zh": "但那个 token 的名字就……简直一团糟。我当时想做的是——就像我们去年十月谈到的，那正是我们开始开发 token 指数的时候——我认为我不需要告诉你，你在所用的模型上每百万 token 花了多少钱，那个你自己知道，你收到账单就知道了，"
+    },
+    {
+      "i": 127,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:14",
+      "en": "You know how much you spend. What was interesting to me intellectually is so much as a society, we are spending per million token, right? And it's a behavior question and pricing question. So it's a volume weighted average across all 300 plus class open source, open waste, closed source models. So our minuses will go up",
+      "zh": "你知道自己花了多少。真正在智识上让我感兴趣的，是作为一个社会，我们整体每百万 token 花了多少钱。这既是一个行为问题，也是一个定价问题。所以它是跨全部 300 多个类别的开源、开放权重、闭源模型的一个成交量加权平均（volume weighted average）。因此，如果所有模型都变贵，我们的指数就会上涨，"
+    },
+    {
+      "i": 128,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:36",
+      "en": "if all of the models gets more expensive, right? Yeah, the price will go up. Or we all choose to use the most expensive model, shifting from cheap models to more expensive models. So that will go up. Vice versa. If all models get cheaper, the price will come down. Or we all decide to ditch the expensive ones",
+      "zh": "对，价格会涨。或者，如果我们都选择去用最贵的那个模型，从便宜的模型转向更贵的模型，那它也会涨。反之亦然。如果所有模型都变便宜，价格就会下来。或者如果我们都决定抛弃那些贵的、"
+    },
+    {
+      "i": 129,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:55",
+      "en": "who use the cheapest open source models, then the price will come down. It will come down. So what happened with this composition indices is when the rally up, right? Since early this year, sort of reflection of the token maxing era, and it crashed all the way to 63 cents per million token right now. And if double click,",
+      "zh": "去用最便宜的开源模型，那价格就会下来、会下来。所以这个构成型指数（composition index）发生的情况是：今年年初以来它一路冲高，在某种程度上反映了「token 最大化」（token maxing）时代，然后一路崩到现在的每百万 token 63 美分。如果你深入拆解（double click），"
+    },
+    {
+      "i": 130,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:15",
+      "en": "so people was like freaking out, they think, you know, Adobe Storm, Dome, and Open AI is Dome because there's no pricing. It's actually not true. If you double click that indices, we have two sub-indices. When's open source models? When's closed source models? The open source indices, the price even compare last year this time",
+      "zh": "人们当时很恐慌，他们以为——你知道——Adobe Storm、Dome、OpenAI 都完蛋了，因为没有定价权。其实并非如此。如果你深入拆解那个指数，我们有两个分项指数：一个是开源模型，一个是闭源模型。开源指数，即便和去年这个时候比，"
+    },
+    {
+      "i": 131,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:34",
+      "en": "and now the same around same prices, all 33 cents per million token. So they didn't change. So imagine if you're hosting open source models, your unit or per million token for open source didn't really change price. The closed source models, it was very fluctuating. The price went up and it came down and now went up quite again.",
+      "zh": "现在也大体在同一价位，都在每百万 token 33 美分左右。所以它们没有变化。想象一下，如果你在托管开源模型，你每百万 token 的开源单位价格其实并没有变。而闭源模型则波动很大，价格先涨后跌，现在又涨了不少。"
+    },
+    {
+      "i": 132,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:57",
+      "en": "But we're still probably 84% more expensive for the closed source models than a year before. So closed source models are now getting cheaper. So with- On their AI index, I am seeing Open AI and Anthropic, the closed models token prices going down. So compared to when? So I'm talking about compared to December last year,",
+      "zh": "但闭源模型可能仍然比一年前贵 84%。——所以闭源模型现在正在变便宜。——所以在他们的 AI 指数上，我看到 OpenAI 和 Anthropic 这些闭源模型的 token 价格正在下降。——那你是和什么时候比？——我说的是和去年十二月比，"
+    },
+    {
+      "i": 133,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:21",
+      "en": "the effective prices for per million dollar token is around $1.14 per million token. And today it's turning at $2.45 per million token. Even compared to June 11th this year, came down from $3.93 to $2.45.",
+      "zh": "那时每百万 token 的有效价格大约是 1.14 美元。而今天它的成交是每百万 token 2.45 美元。即便和今年的 6 月 11 日比，也从 3.93 美元降到了 2.45 美元。"
+    },
+    {
+      "i": 134,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:41",
+      "en": "So we compare a year, if you can double check right now. Yeah. The price actually went up.",
+      "zh": "所以我们是拿一年前比——你现在就可以核对一下。对，价格其实是涨上来的。"
+    },
+    {
+      "i": 135,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "43:49",
+      "en": "Okay. This is token, right? So prop token. So this number, whatever second, I guess, right? It's $1.20, this is closed source models. $1.23. And it came all the way up to $4. And it came back down quite a bit. And then now the past whatever days been going up, it's going to $2.48.",
+      "zh": "好。这是 token，对吧？所以是每 token 的价格。所以这个数字，不管 Silicon Data 怎么算，我猜是 1.20 美元，这是闭源模型，1.23 美元。它一路涨到 4 美元，然后又回落了不少，然后过去这些天又开始上涨，涨到了 2.48 美元。"
+    },
+    {
+      "i": 136,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:09",
+      "en": "Okay. So this chart looks way more bullish and less bearish than the one from Ramp. And yeah, that shows the token maxing era from December into June, just incredibly, you know, a bull market in token pricing. And then the waning, but then from September to now, it's still slightly up. I wonder just the differences in methodology",
+      "zh": "好。所以这张图看起来比 Ramp 那张要 bullish（看涨）得多、bearish（看跌）得少。是的，那张图显示了从十二月到六月的「token 最大化」时代，简直就是 token 定价的一轮大牛市，然后是回落，但从九月到现在，它仍然略微上涨。我很好奇方法论上的差异，"
+    },
+    {
+      "i": 137,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:33",
+      "en": "between, you know, like Ramp versus Silicon data. So what we do is we have token factories as well as certain token factories, as well as API routers. We do not have, we do not have Hyperskiller. We do not have on-premise. We do not have chat-based app. So we're skewed, right? If they have Hyperskillers,",
+      "zh": "就是 Ramp 和 Silicon Data 之间的差异。——我们所做的，是我们有 token 工厂（token factories）、某些特定的 token 工厂，以及 API 路由器（API routers）。我们没有超大规模云厂商（hyperscaler），没有本地部署（on-premise），也没有基于聊天的应用。所以我们的样本是有偏向的。如果他们纳入了超大规模云厂商，"
+    },
+    {
+      "i": 138,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "44:55",
+      "en": "then I would assume the number will look very differently from us. The number should be higher than us, that's my assumption. Because it's more expensive in there. Got it, got it. People shouldn't be freaking out. So in my mind, why price higher? That translates to me is you have pricing power.",
+      "zh": "那我猜想那个数字看起来会和我们的很不一样，那个数字应该比我们的更高，这是我的假设，因为那里更贵。——明白了，明白了。人们不该恐慌。所以在我看来，为什么价格更高？对我来说那就意味着你有定价权（pricing power）。"
+    },
+    {
+      "i": 139,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:11",
+      "en": "With that pricing power, you can not increase the price. So if you think the open source model keep lagging further, you chose Chinese token no longer use GPUs, right? So this industry should be keep going up. You will see keep widening. It kind of showed a story in a way is the open source models you look at like, right?",
+      "zh": "有了那种定价权，你可以选择不提价。所以如果你认为开源模型会继续落后下去、你选用的中国 token 不再用 GPU，那么这个产业就应该会继续往上走，你会看到价差持续扩大。它在某种意义上讲了一个故事：你看那些开源模型，"
+    },
+    {
+      "i": 140,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:29",
+      "en": "Back then, they are getting better. So they slowly inching out of the price. That the price doubled, freaking doubled, right? And they stabilized and then came down. Maybe this will go up because the whole, the new model come out will be great. Because the Amazon model is to consider open source models, right? Yes.",
+      "zh": "当初它们在变得更好，所以它们慢慢地把价格顶了上去，价格翻倍、见鬼地翻倍，然后它们稳定下来、再回落。也许这还会再涨，因为新出的模型会很棒。因为 Amazon 的模型也算是开源模型，对吧？——是的。"
+    },
+    {
+      "i": 141,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:46",
+      "en": "So we're lagged, we're 14 days lag. Meaning if you have new model comes out and it gets shut down the next day, your volume added with the average of 14 days is not going to change much. So we're all lagged essentially. So we'll see how that price change. So in my mind, if the cable is very close,",
+      "zh": "所以我们有滞后，我们滞后 14 天。意思是，如果有一个新模型问世、第二天就被砍掉，你那按 14 天平均加权的成交量不会有太大变化。所以我们本质上都是滞后的。我们且看价格怎么变。所以在我看来，如果这个价差收得很紧，"
+    },
+    {
+      "i": 142,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:03",
+      "en": "then you're probably going to see a lot of people shifting to open source models. Open source models, you know, they're okay, more expensive because there's market economy, right? And then I don't know, this might offset each other a little bit. Okay, so this chart of open LLM token pricing,",
+      "zh": "那你大概会看到很多人转向开源模型。开源模型，你知道，因为存在市场经济，它们会更贵一些。然后我不确定，这两者也许会相互抵消一点。——好，所以这张开放 LLM token 定价的图，"
+    },
+    {
+      "i": 143,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:18",
+      "en": "it does show a sharp decline over the past few weeks. I wonder to what degree that is because anthropic stopped distillation. So open weight Chinese models have not been able to get as good based with the frontier. But that's just my speculation. Okay, so that's the open, we've seen the proprietary close weight.",
+      "zh": "确实显示过去几周出现了急剧下跌。我在想这在多大程度上是因为 Anthropic 停止了蒸馏（distillation），所以开放权重的中国模型没能像以前那样贴近前沿（frontier）。但那只是我的推测。好，所以那是开放权重（open weight）的，我们已经看过专有闭权重（closed weight）的，"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:39",
+      "en": "Now we've seen the open weight. Now go to the LLM token index, which this chart has declined sharply since May, 2026, which as you referenced, has caused a lot of the AI bears to show that pricing power is collapsing. You're saying that that interpretation is somewhat incorrect because of what reason?",
+      "zh": "现在也看了开放权重的。现在来看这个 LLM token 指数，这张图自 2026 年 5 月以来急剧下跌，正如你提到的，这导致很多 AI 空头拿它来证明定价权正在崩塌。你是说那种解读在某种程度上是不正确的，理由是什么？"
+    },
+    {
+      "i": 145,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:58",
+      "en": "Because number one, people are shifting, right? If you look at open source models, the price are still higher than last year at this time. If you look at this chart, so the downward pressure really from number one, they are lowering their prices from the highs, but a lot of shifting because people transfer workflow from close to open.",
+      "zh": "因为第一，人们正在转移（shifting）。如果你看开源模型，价格仍然高于去年这个时候。如果你看这张图，所以下行压力真正来自：第一，它们在从高点降价，但更多是因为转移——人们把工作负载从闭源转到开源。"
+    },
+    {
+      "i": 146,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "47:23",
+      "en": "The pricing power for close are still there. They're still 2.45 versus 30 cents, still meaningful diff. We're talking about what, you know, 7X, right? 7, 8X, I would say it's very strong diff, right? Between open and close weight models. The back to GPU, right? The GPU, new cloud hyper-skiller diff is around two to three X.",
+      "zh": "闭源的定价权依然存在。它们仍然是 2.45 美元对 30 美分，仍是有意义的差距。我们说的可是大约 7 倍，对吧？7、8 倍，我会说这是开放权重和闭权重模型之间非常强的差距。回到 GPU，新云和超大规模云厂商之间的差距大约是两到三倍。"
+    },
+    {
+      "i": 147,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:52",
+      "en": "The hyper-skiller, the pricing power is two to three X, new clouds, but in token, we're talking about 8X differences. I would say it shows that, you know, you're willing to pay a huge premium to use close source models and open source models.",
+      "zh": "超大规模云厂商的定价权是新云的两到三倍，但在 token 上，我们说的是 8 倍的差距。我会说这表明，你愿意为使用闭源模型、而非开源模型，支付一笔巨大的溢价。"
+    },
+    {
+      "i": 148,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "48:07",
+      "en": "And so just to finish, so the LLM token index that has gone down, part of the reason it's gone down so much is because the composition of the LLM token index, which is all tokens, has gone way more to open weight models, but that doesn't mean that pricing power for close weight models has gone down. That's right.",
+      "zh": "所以收尾一下：那个已经下跌的 LLM token 指数，它跌这么多的部分原因，是因为 LLM token 指数（也就是全部 token）的构成，已经大大转向了开放权重模型，但这并不意味着闭权重模型的定价权下降了。——没错。"
+    },
+    {
+      "i": 149,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:29",
+      "en": "And also, it doesn't mean that people using less. Just means that I'm shifting on workloads. As aggregates, do use a more token, right? I use 5,000, and I'll use 5,000, and then all the 5,000 is a lot more open source, but I'm still using a lot more close than before, right? That makes sense. If we can, can we see the RAM index?",
+      "zh": "而且，这也不意味着人们用得更少了。只是意味着我在转移工作负载。从总量看，确实用了更多 token。比如我用 5,000，我会用 5,000，然后这 5,000 里开源的占比大得多，但我用的闭源其实仍然比以前多得多。——这说得通。如果可以的话，我们能看看那个 RAM（内存）指数吗？"
+    },
+    {
+      "i": 150,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:50",
+      "en": "Yeah, of course. So there's another discussion we have to have. So the RAM is interesting. Memory. GDR6, we originally have GDR6, we recently published GDR5. So they're actually measuring very different part of the memory markets. GDR6 is a close store benchmark to HPN. GDR5 is a close store to our consumer grade.",
+      "zh": "好，当然。所以我们还有另一场讨论要进行。RAM（内存）这块很有意思。内存方面，GDDR6——我们原本有 GDDR6，最近又发布了 GDDR5。它们其实在衡量内存市场中非常不同的部分。GDDR6 是接近 HBM（高带宽内存）的基准，GDDR5 是接近我们消费级的基准。"
+    },
+    {
+      "i": 151,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:18",
+      "en": "They actually can be produced by different VAPs. They can have a different supply demand curves when it can be more speculative than the other ones. So GDR6 is close to the HPN, so that's my proxy for HPN markets because the HPN price is not observable, at least right now to us. GDR5, it's a step removed from HPNs,",
+      "zh": "它们实际上可能由不同的供应商（vendor）生产，可能有不同的供需曲线，其中一个可能比另一个更具投机性。所以 GDDR6 接近 HBM，那是我对 HBM 市场的代理指标（proxy），因为 HBM 价格目前至少对我们来说是不可观测的。GDDR5 则比 HBM 隔了一层，"
+    },
+    {
+      "i": 152,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:41",
+      "en": "but it's an indicator, essentially, right? For different aspects of this particular trade. Right, and so DRAM is Dynamic Random Access Memory and HPN is High Bandwidth Memory, and then there's the consumer NAND, which is something else. But that GDR5, that decline, you're seeing prices went up a lot this year,",
+      "zh": "但它本质上是一个指标，反映这笔特定交易的不同方面。——对，DRAM 是动态随机存取存储器（Dynamic Random Access Memory），HBM 是高带宽内存（High Bandwidth Memory），然后还有消费级的 NAND，那是另一回事。但那个 GDDR5 的下跌——你看到今年价格涨了很多，"
+    },
+    {
+      "i": 153,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:00",
+      "en": "which is very rare for memory prices, but from October to December of this year, they declined just a little bit. And so when you and I, Carmen, we're at the Tomorrow X conference in November in Austin, when I will speak for myself, not you, when I encountered exceptionally bearish investors,",
+      "zh": "这对内存价格来说非常罕见，但从今年十月到十二月，它们略微下跌了一点。所以当我和你，Carmen，十一月在奥斯汀参加 Tomorrow X 大会时——我只代表我自己说，不代表你——当我遇到那些极度看空的投资者时，"
+    },
+    {
+      "i": 154,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:17",
+      "en": "many of which were from Asia, South Korea, Taiwan and Singapore, I think the reason that, and not to mention China, that they were so bearish is because memory prices had gone down. So even though on the chart that GDR5 price decline looks like a little nothing burger, it looks tiny, that is why we had the panic, at least in memory.",
+      "zh": "他们很多来自亚洲，韩国、台湾和新加坡，我想还有中国——他们如此看空的原因，就是因为内存价格下来了。所以即便在图上，那个 GDDR5 的价格下跌看起来像是无关痛痒的小事、看起来微不足道，但那正是我们出现恐慌的原因，至少是在内存这一块。"
+    },
+    {
+      "i": 155,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:37",
+      "en": "I think memory has a lot more, at the end, right? People want a healthy, they look at GPE rental prices, almost like they kicked or two, right? So there's a lot more volatile, sensitive to market sentiments, right, at this point. So that's what GDR came down, at least it's not going up, people freaking out with it, it's not going up,",
+      "zh": "我认为内存这一端还有更多东西。归根结底，人们想要一个健康的……他们看 GPU 租赁价格，几乎像是把它们当成了风向标（barometer）。所以此刻它们波动性更大、对市场情绪更敏感。所以那就是 GDDR 下来了，至少它没有上涨，人们就为此恐慌——它没有上涨，"
+    },
+    {
+      "i": 156,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:56",
+      "en": "even though it's normal to go to come down, right? And then for GDR6, if you look at last six months, has always been inching up, but they obviously they came down a little bit, right, from the high, a little bit around like, what, March, April timeframe.",
+      "zh": "即便下跌其实是正常的。然后对于 GDDR6，如果你看过去六个月，它一直在缓慢上行，但显然它们从高点稍微回落了一点，大概是在三月、四月那个时间段。"
+    },
+    {
+      "i": 157,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:14",
+      "en": "So memory is an interesting product. We think that they represent a very important supply chain factor, right, for this trade, was of a CPU, which we think. We don't have enough time to talk about this, but, you know, we'll have to do another session about different components. So you don't have to talk about any GPUs, right?",
+      "zh": "所以内存是一个有意思的产品。我们认为它们代表了这笔交易中一个非常重要的供应链因素，对于——比如 CPU 来说，我们认为……我们没有足够的时间谈这个，但我们得再做一期，专门聊不同的组件。所以你不一定非要谈 GPU，"
+    },
+    {
+      "i": 158,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "51:31",
+      "en": "There's so many components that need to be alive and enables and connected, right? So we have different metrics and indicators, you know, to measure what our next star. Well, Carmen, we will leave it there. That's been a fascinating tour into the world of compute prices, token prices. People could find you on X at Carmen Lee.",
+      "zh": "有太多组件需要上线、被启用、被连接起来。所以我们有不同的指标和度量，来衡量下一步会是什么。——好吧，Carmen，我们就聊到这里。这是一趟非常精彩的旅程，带我们走进了算力价格、token 价格的世界。大家可以在 X 上通过 Carmen Li 找到你。"
+    },
+    {
+      "i": 159,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:48",
+      "en": "Tell us, where can people find silicon data? Where can people find compute exchange, your other company, as well as the differences between those two companies? Great, so silicon data can find us at silicondata.com, which is silicondata.com. Compute change is compute.exchange. So very easy, hopefully very easier name",
+      "zh": "告诉我们，大家能在哪里找到 Silicon Data？在哪里找到你的另一家公司 Compute Exchange，以及这两家公司之间的区别？——好，Silicon Data 可以在 silicondata.com 找到我们，也就是 silicondata.com。Compute Exchange 是 compute.exchange。所以很好记，希望名字很好记，"
+    },
+    {
+      "i": 160,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:05",
+      "en": "for people to check us out. So if you need actual physical resources, GPUs, tokens, land power, shell, everything is compute change, think about it as the NASDAQ for compute, you can actually get, you can sell or buy resources at compute change. Silicon data is a bloomer for compute, so you can get data, information, indices.",
+      "zh": "方便大家来了解我们。如果你需要实际的物理资源——GPU、token、通电就绪的机房（land power shell）——一切都在 Compute Exchange，把它想象成算力界的纳斯达克（NASDAQ），你可以在 Compute Exchange 上真正地买到或卖出资源。Silicon Data 则是算力界的彭博（Bloomberg），所以你可以在那里获取数据、信息、指数。"
+    },
+    {
+      "i": 161,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:28",
+      "en": "Our clients usually can be the enterprises in the same industries, can be in financial service providers, can be individual traders, have long-shore exposures with seven industries, anything related to compute. So yeah, find me at Carmen Lee. I actually joined X before Elon, but I have no followers that tells you I'm such an uncle person.",
+      "zh": "我们的客户通常是同行业的企业，可以是金融服务提供商，可以是个人交易员，对这些行业持有多空敞口——任何与算力相关的东西。所以，是的，在 Carmen Li 找到我。其实我比 Elon 还早就加入了 X，但我没什么粉丝，这说明我是个多么不会社交的人。"
+    },
+    {
+      "i": 162,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "52:49",
+      "en": "We'll change that. We'll hope we can, I'm calling on you guys. Thank you, Carmen. Thank you everyone for watching. Until next time. Hope you enjoyed that. Wanna say a big thank you to today's sponsor, Lens, ticker LENS, the Sarmaya Thematic ETF, which gives real asset exposure and the potential to diversify a 60-40 portfolio.",
+      "zh": "——我们会改变这一点的。我们希望可以，我在指望你们大家了。谢谢你，Carmen。感谢各位的收看。下期再见。希望你们喜欢这期节目。我要向今天的赞助商表达衷心的感谢——代码 LENS 的 Sarmaya Thematic ETF，它提供实物资产敞口，并有潜力让一个 60/40 的投资组合更加多元。"
+    },
+    {
+      "i": 163,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "53:07",
+      "en": "Read the prospectus at SarmayaETF.com. Disclosures in the show notes. Thanks for watching.",
+      "zh": "请在 SarmayaETF.com 阅读招募说明书。披露信息见节目备注。感谢收看。"
+    }
+  ]
+}
