@@ -1,7 +1,10 @@
 name: publish
 
 # 方案 B · 第三段：每周日 12:00 UTC（= 北京 20:00，排在 QoderWork 翻译之后）
-# 从飞书队列取回 QoderWork 翻译好的单集 → 写进仓库 → 构建 → 部署到 GitHub Pages。
+# 两条内容来源在此汇合后一起构建部署到 GitHub Pages：
+#   1) 从飞书队列取回 QoderWork 翻译好的单集（需 Whisper/翻译的节目）；
+#   2) 直接摄入 qiaomu.ai 系列「中文精读」RSS（all-in-zh / lex-zh，已带完整中文稿，免翻译）。
+# 两者都写入 src/data/episodes/ → 提交回仓库 → 构建 → 部署。
 # 也可在 Actions 页手动触发（workflow_dispatch）。
 on:
   schedule:
@@ -45,6 +48,13 @@ jobs:
           FEISHU_BITABLE_TOKEN: ${{ secrets.FEISHU_BITABLE_TOKEN }}
           FEISHU_TABLE_ID: ${{ secrets.FEISHU_TABLE_ID }}
         run: node scripts/dequeue.mjs
+
+      # qiaomu.ai 系列「中文精读」源（all-in-zh / lex-zh）已自带完整中文稿，无需 Whisper/翻译/飞书，
+      # 直接拉 RSS 摄入 src/data/episodes/，交给下面的 commit + build 一并发布。已存在集自动跳过（幂等）。
+      # continue-on-error：第三方源偶发不可用时不阻断主翻译发布流程。
+      - name: Ingest qiaomu RSS (no translation needed)
+        continue-on-error: true
+        run: node scripts/ingest-qiaomu-rss.mjs
 
       # 把新单集 JSON 提交回仓库（让仓库成为内容的唯一真源）
       - name: Commit new episodes (if any)
