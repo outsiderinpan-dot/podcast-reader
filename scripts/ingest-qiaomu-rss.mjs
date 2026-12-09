@@ -1,19 +1,32 @@
-// ingest-allin-rss.mjs — 直接摄入 All-In 中文精读 RSS feed（已有完整中文内容，无需 Whisper/翻译）
-// 用法: node scripts/ingest-allin-rss.mjs [--dry]
-// 产出: src/data/episodes/all-in-zh/<slug>.json + _index.json
+// ingest-qiaomu-rss.mjs — 直接摄入 qiaomu.ai 系列的「中文精读」RSS feed（已有完整中文稿，无需 Whisper/翻译）
+// 用法:
+//   node scripts/ingest-qiaomu-rss.mjs                 # 摄入全部配置的 feed
+//   node scripts/ingest-qiaomu-rss.mjs --slug=lex-zh   # 只摄入指定 show
+//   node scripts/ingest-qiaomu-rss.mjs --dry           # 只打印，不落盘
+// 产出: src/data/episodes/<slug>/<ep-slug>.json + _index.json
 //
-// feed: https://allin.qiaomu.ai/feed.xml
-// 格式: content:encoded 为结构化 HTML（h2/p/blockquote），解析为 ArticleBlock[]
+// feed 结构（all-in / lex 等一致）: content:encoded 为结构化中文 HTML（p/h2/blockquote/li），
+// blockquote 结尾常带「（人名）」归属。解析为 ArticleBlock[]，写成 kind=article 的 episode。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const SHOW_SLUG = 'all-in-zh';
-const FEED_URL = 'https://allin.qiaomu.ai/feed.xml';
-const OUT_DIR = path.join(ROOT, 'src', 'data', 'episodes', SHOW_SLUG);
+
+// ===== 可摄入的 qiaomu 系列 feed（新增源在此登记，并在 shows.json 加对应 show 条目）=====
+const FEEDS = [
+  { slug: 'all-in-zh', feedUrl: 'https://allin.qiaomu.ai/feed.xml' },
+  { slug: 'lex-zh', feedUrl: 'https://lex.qiaomu.ai/feed.xml' },
+];
+
 const DRY = process.argv.includes('--dry');
+const slugArg = (process.argv.find((a) => a.startsWith('--slug=')) || '').slice(7);
+const TARGETS = slugArg ? FEEDS.filter((f) => f.slug === slugArg) : FEEDS;
+if (slugArg && !TARGETS.length) {
+  console.error(`未知 slug: ${slugArg}（可选: ${FEEDS.map((f) => f.slug).join(', ')}）`);
+  process.exit(1);
+}
 
 // ===== HTML → ArticleBlock[] =====
 function stripTags(html) {
@@ -47,7 +60,7 @@ function htmlToBlocks(html) {
     if (tag === 'h2') blocks.push({ type: 'h2', text });
     else if (tag === 'h3') blocks.push({ type: 'h3', text });
     else if (tag === 'blockquote') {
-      // attribution in trailing（人名）
+      // 结尾「（人名）」抽为引用归属
       const attrM = text.match(/（([^）]+)）\s*$/);
       if (attrM) {
         blocks.push({ type: 'quote', text: text.replace(/（[^）]+）\s*$/, '').trim(), attr: attrM[1] });
@@ -71,9 +84,9 @@ function parseFeed(xml) {
       return m ? m[1].trim() : '';
     };
     const getCdata = (tag) => {
-      const raw = get(tag);
-      const m = raw.match(/<!\[CDATA\[([\s\S]*?)\]\]>/);
-      return m ? m[1] : raw;
+      const r = get(tag);
+      const m = r.match(/<!\[CDATA\[([\s\S]*?)\]\]>/);
+      return m ? m[1] : r;
     };
     const title = getCdata('title');
     const guid = get('guid') || get('link');
@@ -87,16 +100,26 @@ function parseFeed(xml) {
   return items;
 }
 
-// ===== slug =====
+// ===== id / slug =====
+// 不同源标题风格：all-in「第 299 期 · ...」+ guid .../ep/e299/；lex「#506 ...」+ guid .../ep/<guest>/。
+function shortId(guid, title) {
+  const hash = (title || '').match(/#(\d+)/);           // lex: #506
+  if (hash) return hash[1];
+  const ep = (guid || '').match(/\/(e\d+)/i);           // all-in: /e299/
+  if (ep) return ep[1];
+  return (guid || '').split('/').filter(Boolean).pop() || 'x';
+}
+
 function slugify(title, date, id) {
-  const s = title
-    .replace(/^第\s*\d+\s*期\s*[·•]\s*/, '') // strip "第 N 期 · "
+  const s = (title || '')
+    .replace(/^第\s*\d+\s*期\s*[·•]\s*/, '') // strip all-in「第 N 期 · 」
+    .replace(/^#\d+\s*/, '')                 // strip lex「#NNN 」
     .replace(/[^\w\u4e00-\u9fff]+/g, '-')
     .replace(/^-|-$/g, '')
     .toLowerCase()
     .slice(0, 50);
-  const hash = id.slice(-6);
-  return `${date}-${s}-${hash}`;
+  const tail = String(id).slice(-6);
+  return `${date}-${s}-${tail}`;
 }
 
 function dateFromPubDate(pubDate) {
@@ -105,38 +128,30 @@ function dateFromPubDate(pubDate) {
   return isNaN(d) ? new Date().toISOString().slice(0, 10) : d.toISOString().slice(0, 10);
 }
 
-function shortId(guid) {
-  // extract e299 or last path segment
-  const m = guid.match(/\/(e\d+)/i);
-  if (m) return m[1];
-  return guid.split('/').filter(Boolean).pop() || 'x';
-}
-
-// ===== main =====
-async function main() {
-  console.log(`Fetching ${FEED_URL} ...`);
-  const res = await fetch(FEED_URL, { headers: { 'User-Agent': 'Mozilla/5.0 podcast-reader' } });
+// ===== 单个 feed =====
+async function ingestFeed({ slug, feedUrl }) {
+  const OUT_DIR = path.join(ROOT, 'src', 'data', 'episodes', slug);
+  console.log(`\n[${slug}] Fetching ${feedUrl} ...`);
+  const res = await fetch(feedUrl, { headers: { 'User-Agent': 'Mozilla/5.0 podcast-reader' } });
   if (!res.ok) throw new Error(`HTTP ${res.status} fetching feed`);
   const xml = await res.text();
   const items = parseFeed(xml);
-  console.log(`Parsed ${items.length} items from feed`);
+  console.log(`[${slug}] Parsed ${items.length} items`);
 
-  if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
+  if (!DRY && !fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
 
   const index = [];
   let created = 0, skipped = 0;
 
   for (const item of items) {
     const date = dateFromPubDate(item.pubDate);
-    const id = shortId(item.guid || item.link);
-    const slug = slugify(item.title, date, id);
-    const outFile = path.join(OUT_DIR, `${slug}.json`);
+    const id = shortId(item.guid || item.link, item.title);
+    const slugEp = slugify(item.title, date, id);
+    const outFile = path.join(OUT_DIR, `${slugEp}.json`);
 
     if (fs.existsSync(outFile)) {
       skipped++;
-      // still add to index
-      const existing = JSON.parse(fs.readFileSync(outFile, 'utf8'));
-      index.push(existing);
+      index.push(JSON.parse(fs.readFileSync(outFile, 'utf8')));
       continue;
     }
 
@@ -147,21 +162,17 @@ async function main() {
       continue;
     }
 
-    // summary: first 2-3 paragraphs, truncated to ~300 chars
-    const paras = blocks.filter(b => b.type === 'p').slice(0, 3).map(b => b.text).join('');
+    const paras = blocks.filter((b) => b.type === 'p').slice(0, 3).map((b) => b.text).join('');
     const summary_zh = paras.length > 300 ? paras.slice(0, 297) + '…' : paras;
-
-    // word_count (Chinese chars)
-    const allText = blocks.map(b => b.text).join('');
-    const word_count = allText.length;
+    const word_count = blocks.reduce((n, b) => n + (b.text || '').length, 0);
     const read_minutes = Math.max(1, Math.round(word_count / 400));
 
     const ep = {
-      show: SHOW_SLUG,
+      show: slug,
       kind: 'article',
       id,
       guid: item.guid || item.link,
-      slug,
+      slug: slugEp,
       date,
       title_en: '',
       title_zh: item.title,
@@ -178,18 +189,20 @@ async function main() {
     if (!DRY) fs.writeFileSync(outFile, JSON.stringify(ep, null, 2), 'utf8');
     index.push(ep);
     created++;
-    console.log(`  ✓ ${slug} (${blocks.length} blocks, ${word_count} chars, ${read_minutes}min)`);
+    console.log(`  ✓ ${slugEp} (${blocks.length} blocks, ${word_count} chars, ${read_minutes}min)`);
   }
 
-  // sort index by date desc
   index.sort((a, b) => b.date.localeCompare(a.date));
-
   if (!DRY) {
     fs.writeFileSync(path.join(OUT_DIR, '_index.json'), JSON.stringify({ episodes: index }, null, 2), 'utf8');
-    console.log(`\nDone: ${created} created, ${skipped} skipped (existing/empty). Index: ${index.length} episodes.`);
+    console.log(`[${slug}] Done: ${created} created, ${skipped} skipped. Index: ${index.length} episodes.`);
   } else {
-    console.log(`\n[DRY] Would create ${created}, skip ${skipped}.`);
+    console.log(`[${slug}] [DRY] would create ${created}, skip ${skipped}.`);
   }
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+async function main() {
+  for (const feed of TARGETS) await ingestFeed(feed);
+}
+
+main().catch((e) => { console.error(e); process.exit(1); });
