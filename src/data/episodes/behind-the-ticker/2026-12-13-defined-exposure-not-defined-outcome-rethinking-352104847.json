@@ -1,0 +1,840 @@
+{
+  "show": "behind-the-ticker",
+  "kind": "transcript",
+  "id": "352104847",
+  "slug": "2026-12-13-defined-exposure-not-defined-outcome-rethinking-352104847",
+  "date": "2026-12-13",
+  "title_en": "Defined Exposure, Not Defined Outcome: Rethinking Buffered ETFs | Erik Ogard, Buffer Labs",
+  "title_zh": "定义敞口，而非定义结果（Defined Exposure, Not Defined Outcome）：重新思考缓冲 ETF",
+  "subtitle_zh": "BufferLABS 联合创始人 Erik Ogard 谈 BFLB 如何用“定义敞口”的动态设计，破解传统缓冲 ETF 僵化重置与被动上限的痛点。",
+  "summary_zh": "本集 Behind the Ticker 由 Thor Funds 创始人兼首席投资官 Brad Roth 主持，嘉宾为 BufferLABS 联合创始人兼 CEO、CFA 持证人 Erik Ogard。Erik 回顾了三十余年资管生涯：从 Russell Investments 实习起步，历任研究分析师、组合经理、对冲基金母基金研究总监，并与两位教授合伙创办 CTA，最终于 2024 年联合创办 BufferLABS。核心话题是缓冲 ETF。他指出行业普遍采用“定义结果”（defined outcome）的僵化设计：固定 12 个月周期、每年仅在一个随机重置日调仓、上限被动接受，可能使产品长期只有下行敞口而几乎没有上行空间。BufferLABS 的 BFLB 则主打“定义敞口”（defined exposure）：期限灵活（4 至 9 个月），缓冲区间与上限可主动调整，借助期权建模与 gamma 动态再平衡。BFLB 首年捕获比约 1.5，波动率约 7.5%（同期标普 500 约 17.5%），捕获标普约 85% 涨幅。他还谈到缓冲 ETF 需求源自结构化票据与指数挂钩年金的资金迁移，并将其定位为股票配置中更具防御性的一环。",
+  "description": "Defined Exposure, Not Defined Outcome: Rethinking Buffered ETFs | Erik Ogard, Buffer Labs",
+  "duration": "33:47",
+  "duration_seconds": 2027,
+  "episode_url": "https://www.iheart.com/podcast/269-behind-the-ticker-169761786/episode/defined-exposure-not-defined-outcome-rethinking-buffered-etfs-erik-ogard-buffer-labs-352104847",
+  "audio_url": "https://www.buzzsprout.com/2162961/episodes/20235823-defined-exposure-not-defined-outcome-rethinking-buffered-etfs-erik-ogard-buffer-labs.mp3?source=iheart",
+  "speakers": {
+    "1": "Brad Roth（主持）",
+    "2": "Erik Ogard（嘉宾）",
+    "3": "片花/广告（旁白）"
+  },
+  "turn_count": 102,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:00",
+      "en": "Today's episode is brought to you by GlobalX ETFs. The AI ecosystem reaches far beyond the most visible names. Invest in the full value chain from copper to data centers to cybersecurity with GlobalX ETFs. Explore funds at globalxetf.com. This is a paid advertisement for GlobalX.",
+      "zh": "今天这期节目由 GlobalX ETFs 赞助播出。AI 生态系统远远不止那些最显眼的名字。用 GlobalX ETFs 投资从铜、数据中心到网络安全的完整价值链。欢迎到 globalxetf.com 探索相关基金。这是一则 GlobalX 的付费广告。"
+    },
+    {
+      "i": 1,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:21",
+      "en": "GlobalX Management Company pays ETF.com and behind the ticker to promote its ETFs. Neither of us is a GlobalX client or investor and we have a business relationship with GlobalX through this sponsorship.",
+      "zh": "GlobalX Management Company 向 ETF.com 和 Behind the Ticker 付费以推广其 ETF。我们双方都不是 GlobalX 的客户或投资者，只是通过本次赞助与 GlobalX 存在商业合作关系。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:39",
+      "en": "Welcome to Behind the Ticker. The podcast where we go beyond the symbol and into the strategy. I'm Brad Roth, founder and chief investment officer at Thor Funds. And in each episode, I sit down with ETF managers, CIOs, and industry leaders to break down how these funds are actually built, how they behave in real markets,",
+      "zh": "欢迎收听 Behind the Ticker。在这档播客里，我们会越过那个代码符号，深入背后的策略。我是 Brad Roth，Thor Funds 的创始人兼首席投资官。在每一期节目中，我都会坐下来和 ETF 管理人、CIO 以及行业领袖聊一聊，拆解这些基金究竟是怎么构建的、在真实市场里如何表现，"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:00",
+      "en": "and how advisors use them in real portfolios. Most people just see a ticker symbol, but we know much more goes on behind the ticker.",
+      "zh": "以及顾问在真实的投资组合里如何使用它们。大多数人只看到一个代码符号，但我们知道，在这个代码背后发生的事情远不止于此。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:15",
+      "en": "Hey Eric, welcome to the show. Thank you Brad, good to be here. So why don't you start by giving everybody a bit about your background, your CFA. You've got more than 30 years in asset management as an analyst, as a PM and research, as a CIO. But then in 2024, you co-founded Buffer Labs. So if you kind of walk us through your career",
+      "zh": "嘿，Erik，欢迎上节目。——谢谢你，Brad，很高兴来到这里。——那不妨先跟大家讲讲你的背景。你是 CFA 持证人，在资产管理行业有超过 30 年经验，做过分析师、基金经理、研究，也当过 CIO。然后在 2024 年，你联合创办了 Buffer Labs。所以能不能带我们走一遍你的职业生涯，"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:34",
+      "en": "and tell me a little bit about Buffer Labs. Yeah, I think it's been an interesting career trajectory and I'll just tell you kind of how I got here and what I was thinking at the times that I made the moves that I made.",
+      "zh": "再跟我讲讲 Buffer Labs。——好，我觉得这一路走来是一段很有意思的职业轨迹。我就讲讲自己是怎么走到今天这一步的，以及在做出每一次跳槽时我在想些什么。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:47",
+      "en": "So I got my foray into the industry in 1990 as an intern at Russell Investments. And I was going to get a lot of agree. And I had a professor that pulled me aside while I was getting my MBA. And he said, Eric, you know, I've known a lot of lawyers and he goes, you're not a lawyer, you're a business guy.",
+      "zh": "我入行是在 1990 年，当时在 Russell Investments 做实习生。我本来打算去读法学院，后来有一位教授在我读 MBA 期间把我叫到一边。他说：“Erik，你知道吗，我认识很多律师。”他说：“你不是当律师的料，你是做生意的人。”"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:05",
+      "en": "Like don't even bother get a really good internship for the summer. See, if you like it. And if you do, just bail on law. That's basically what he told me. And so I did my internship. I loved it. I got a vision about getting the CFA becoming a subject matter expert. And so I think early in my career, I made this choice.",
+      "zh": "他说：“别去折腾法学院了，先争取一份特别好的暑期实习，看看自己喜不喜欢。如果喜欢，就直接放弃法律这条路。”他基本上就是这么跟我说的。于是我做了那份实习，我爱上了它。我心里萌生了一个念头：去考 CFA，成为一个领域专家。所以在职业生涯早期，我做了这个选择。"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:26",
+      "en": "Like I always tell young people that are looking at the industry. You can approach it two ways. You can get paid in this industry for your industriousness. Like if you're persuasive and you can raise assets, that's a good career. You have to know something about yourself. Or you can get paid for what you know",
+      "zh": "我一直跟想进入这个行业的年轻人说，你有两种入行方式。你可以靠你的勤勉在这个行业里赚钱——如果你能说会道、能募集到资产，那也是一条不错的职业道路，但你得对自己有清醒的认识。或者，你可以靠你的知识、"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:45",
+      "en": "and what you learn and your thoughts and your perspective. And I decided personally to go down route too. So I was like, I'm going to learn everything I can, be a student, study hard, see if I can come up with a unique view on things. And so I spent probably the first at, I had a couple of different moves,",
+      "zh": "你学到的东西、你的思考和你的视角来赚钱。我个人决定走第二条路。所以我想：我要把能学的一切都学到，当一名学生，刻苦钻研，看看自己能不能对事物形成独特的见解。于是我大概花了头几年的时间，中间换了几份工作，"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:06",
+      "en": "but I ended up back at Russell in 1995 as a research analyst. And the whole time I was just like learn, learn, learn, gain perspective, get better, develop an edge. Just develop an edge. And that was my entire focus. And that took me through research analysts covering managers all over the country for Russell investments.",
+      "zh": "但 1995 年我最终还是回到了 Russell，做研究分析师。那段时间我一直想着：学、学、学，积累视角，不断进步，培养出自己的优势。就是培养优势，这是我全部的重心。这让我从为 Russell Investments 在全国各地评估基金经理的研究分析师，"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:27",
+      "en": "To portfolio manager, being a prospective stickered PM at the age of 34. And you know, they handed me three and a half billion bucks to run when I was a young kid. And so I did that. We were on a tarot Russell raising assets. And so it ended up that fun when I finished that role had seven and a half billion in it.",
+      "zh": "一路做到组合经理，34 岁就成了一个前景被看好的基金经理。他们把 35 亿美元交给我这个年轻人来打理。我就这么干了。我们在 Russell 这边不断募集资金，所以我卸任那个职位时，那只基金已经有 75 亿美元的规模了。"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:51",
+      "en": "And then I moved on to director of research, the hedge fund team, fund of funds with limited partnership stakes across, you know, 65 holdings. And then eventually ended up in the chair as the financial crisis hit. And we were winding that thing down. And it was a profound learning experience.",
+      "zh": "后来我转任研究总监，带对冲基金团队，做的是有限合伙权益的母基金（fund of funds），持有大约 65 个仓位。最终金融危机爆发时，我坐上了那个位置，我们在逐步清算这项业务。那是一次极其深刻的学习经历。"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:11",
+      "en": "And then I did some multi-strategy talking head stuff for Russell, then I launched my own CTA with a couple of professors, a professor from Stanford, with a degree in operations research, and one from Yale with a degree in computer science. And so they had built a model forecasting basically daily moves and markets",
+      "zh": "之后我为 Russell 做了一些多策略的门面工作，然后和两位教授一起创办了自己的 CTA，一位是 Stanford 的教授，拥有运筹学学位，另一位来自 Yale，拥有计算机科学学位。他们构建了一个基本上预测市场每日波动的模型，"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:32",
+      "en": "with it in very advanced math. And I was the guy that built the company around it. And we were training Long Short SP, S&P futures and VIX futures, kind of in combination. And that was extremely, that was a great learning experience. Just as an example, in August of 2015, I don't know if you remember one that,",
+      "zh": "用的是非常先进的数学。而我是那个围绕这个模型把公司搭建起来的人。我们做多空 S&P 期货和 VIX 期货的组合。那是一次非常棒的学习经历。举个例子，2015 年 8 月，我不知道你还记不记得那一次，"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:56",
+      "en": "when there was a big China Fiasco in the Remindy was an issue and we were up 30% in that month. And you know, it was a bloodbath in the market, much like the one we just kind of went through for different reasons obviously. But anyway, that kind of informed me about what it means to have a very aggressive,",
+      "zh": "当时出现了一场中国相关的大风波，人民币贬值成了问题，而我们那个月涨了 30%。市场血流成河，和我们刚刚经历的那次很相似，尽管原因显然不同。总之，那段经历让我理解了，采取非常激进的路线意味着什么——"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:17",
+      "en": "you know, we were taking the most aggressive line you could in the markets with that strategy. And it was really fun for a while. But then we had a drawdown and we were carried interest only to no management fee, which, you know, we were eating our own cooking, but with a big drawdown, you go through",
+      "zh": "我们用那个策略在市场里采取了你能采取的最激进路线。它一度非常有趣。但后来我们经历了一轮回撤，而我们只收业绩提成、不收管理费，也就是说我们自己也在吃这锅饭，但一旦出现大幅回撤，你就要经历"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:35",
+      "en": "a very prolonged period of not making any money. We recovered the whole drawdown, but then gave it back in four days and at the beginning of 2018, so I said not. I can't, I cannot spend two years recovering from a drawdown and then watch it vanish in four days. Like that was a, that was a hard fought two-year recovery",
+      "zh": "很长一段赚不到钱的时期。我们把整轮回撤都收复了，但随后在 2018 年初的四天里又全部亏回去，所以我说：不行，我没法再花两年时间从一轮回撤里恢复过来，然后眼睁睁看着它在四天里蒸发掉。那是一场艰苦卓绝、打了整整两年的翻身仗，"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:56",
+      "en": "and just watch a goat move was very rough. So then I had a couple of different moves ended up at this wealth plan group where I inherited the strategy of buffer ETFs. And it was during the time that I was coming up the curve on buffers, how they trade, why they trade the way they trade, that I realized there was just this massive gap",
+      "zh": "却在一瞬间化为乌有，这太难熬了。之后我又换了几份工作，最终加入了一家财富管理集团，在那里接手了缓冲 ETF（buffer ETF）的策略。正是在我逐步摸清缓冲产品这条曲线——它们怎么交易、为什么这样交易——的过程中，我意识到存在一个巨大的断层："
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:20",
+      "en": "in the way the industry presented them and talked about them and what they actually were. And not only was there a gap in the way they were discussed, but there was a huge gap in the way they behaved relative to what people expected based on what they were told. And so it looked right for an analytical engine.",
+      "zh": "行业呈现和谈论这些产品的方式，与它们实际的样子之间存在巨大落差。不仅讨论方式上有断层，它们的实际表现与人们基于所听到的介绍而产生的预期之间，也有巨大落差。所以看起来，我们需要一个分析引擎。"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:39",
+      "en": "We built that analytical engine. And then so our original vision was research boutique, the morning star of buffer ETFs, rank them all, have a view. We have a scenario forecasting tool in there it's based on, you know, Ringer's mathematics and modeling.",
+      "zh": "我们构建了那个分析引擎。我们最初的愿景是做一家研究精品店，成为缓冲 ETF 界的 Morningstar，把它们全都排名，形成自己的观点。我们里面有一个情景预测工具，它基于严谨的数学和建模。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:57",
+      "en": "And then we got to the point where wealth plan was making a change strategically in the way they manage assets. And they were not going to have some, they were in outsource everything basically. And then they weren't going to have any eyeballs on the buffers or how to trade those. And that's when I decided we can just go directly",
+      "zh": "后来我们走到了这样一个节点：那家财富管理公司在资产管理方式上进行战略性调整，基本上要把所有东西都外包出去。这样一来，就没人会盯着这些缓冲产品、没人研究该怎么交易它们了。就在那时，我决定我们可以直接"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:16",
+      "en": "the options market, launch our own ticker and have what we call a dynamic market path responsive buffer ETF that is, we call it dynamic exposure as opposed to or intentional or defined exposure versus defined outcome. So if you're looking for like a big distinction between us and what's out there in buffer ETFs already",
+      "zh": "进入期权市场，推出自己的代码，做一只我们所说的“动态市场路径响应型”缓冲 ETF。我们把它叫作动态敞口，或者说“有意的敞口”，以区别于“定义的敞口”与“定义的结果”。所以，如果你想找我们和市面上已有缓冲 ETF 之间一个很大的区别，"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:41",
+      "en": "from the big providers, we're focused on that defined exposure, the rest of the industry is focused on defined outcome. Yeah, we're going to get into that, you know, in detail and specifically about your funds and how they're different because they are unique compared to the rest of the industry. I always ask people at this point, though,",
+      "zh": "——来自那些大发行商的缓冲 ETF——我们聚焦的是那种“定义的敞口”，而行业里其他所有人都聚焦于“定义的结果”。——对，我们待会儿会详细聊这一点，特别是你的基金、以及它们有何不同，因为相比行业里的其他产品，它们确实很独特。不过到了这个环节我总是会问一句："
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:00",
+      "en": "any hobbies, what are you like doing when you're not working?",
+      "zh": "你有什么爱好吗？不工作的时候你喜欢做些什么？"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:04",
+      "en": "Well, I like to try to stay fit because I'm fighting the aging curve. And so I'm usually at the gym four to six days a week. In the winter months, I like to ski but downhill skier like that very much. And yeah, mostly just time of family and my dog Griffey who's getting up there, he's 11 now, golden retriever.",
+      "zh": "嗯，我喜欢尽量保持身材，因为我在跟衰老曲线作斗争。所以我通常每周去健身房四到六次。冬天我喜欢滑雪，是那种下坡滑雪，我非常喜欢。除此之外，主要就是陪伴家人和我的狗 Griffey，它也上岁数了，现在 11 岁，是只金毛。"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:27",
+      "en": "So, you know, pretty standard, basic, you know, I'm all about markets and work and I probably will be for a long time. It's, it happens to be what I do for fun. So. You and me both, I was at, you know, you bring up something most people don't have experience in a prior life. You know, I ran one for three years with two PhDs",
+      "zh": "所以，你知道的，挺普通、挺基本的。我满脑子都是市场和工作，估计很长一段时间都会是这样。这恰好也是我觉得有意思、当成乐趣去做的事。——你我彼此彼此。你提到的一些经历，是大多数人在上一段人生里没有体验过的。你也知道，我曾经和两位博士、"
+    },
+    {
+      "i": 27,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:51",
+      "en": "and academics, which is running along short fund. How's the, how's the gut? How's the stress in those days? That's, it is not a, it is not for the faint of heart. Well, so just for context around that, not only, you know, academics can be very like, well, it's the math and it's the model and the daily gyrations cancel out.",
+      "zh": "两位学者一起管理过一只基金，跑了三年，那是一只多空基金。那段日子心里是什么滋味？压力有多大？——那真不是，真不是心理脆弱的人能扛得住的。——这么说吧，就那段经历补充点背景：不仅是，你知道的，学者们可能会说“没关系，都是数学、都是模型，每天的剧烈波动会相互抵消。”"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:11",
+      "en": "And yeah, that was a bad event, but it was a tail event and we'll get one on the other side. But we were up to six times long, the S&P. So just think about that on a down five day. If you were, if you had all chips on the table. So it was at times just like profoundly gut, gut wrenching. And what I said to people is I still think",
+      "zh": "“是啊，那是一次糟糕的事件，但它是尾部事件，我们会在另一头赚回来。”但我们当时做多 S&P 的杠杆高达六倍。所以你想想，在一个下跌 5% 的日子里，如果你把所有筹码都押在桌上会是什么感觉。所以有些时刻真的让人肝肠寸断。我跟人们说，我至今仍觉得"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:32",
+      "en": "I have PTSD for those moments of being just massively levered and having this huge, you know, it was euphoric on the way up when you got it right. And it was just excruciating on the way down when you were wrong and to see those, like especially in forced liquidation moments when the, when interactive brokers",
+      "zh": "那些时刻给我留下了创伤后遗症（PTSD）——那种巨大杠杆压身的时刻，那种……当你做对时，一路上涨令人狂喜；当你做错时，一路下跌又痛苦不堪。尤其是那些被迫平仓的时刻，Interactive Brokers"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:51",
+      "en": "was just knocking your positions out from underneath because there was margin, you know, like, they didn't even ask, there was no phone call. And it was a, they were doing that across the market and you could just watch the trading on, on, you know, on the screen and just seeing the volume. It was like catastrophic.",
+      "zh": "会直接把你的仓位从底下砍掉，因为保证金不够了。他们甚至都不问一声，没有电话，直接动手。而且他们在全市场范围内都这么干，你就那么盯着屏幕上的成交，看着成交量，那场面简直是灾难性的。"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:09",
+      "en": "It was the digital financial equivalent of like an earthquake, a tsunami and an avalanche all at once. Like it was just unbelievable. I said to one of my colleagues, I said, you know, unlucky, I didn't end up fetal, crying, vomiting and worse after some of those most pronounced days. Yeah. So yeah. Okay.",
+      "zh": "那是数字金融版的地震、海啸加雪崩同时来袭，简直难以置信。我跟一位同事说，你知道的，在那几个最惨烈的日子里，我没当场蜷成一团、哭天抢地、上吐下泻甚至更糟，已经算走运了。——嗯。——是啊，好吧。"
+    },
+    {
+      "i": 32,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:33",
+      "en": "So it's funny because you and I ran it probably around the same time. We obviously, we didn't push the leverage like you pushed it, but there's were like weird years where you'd have these random 18, 20% like drawdowns out of nowhere and then it just ripped, ripped right back in your face. That's when like all these V shape recoveries",
+      "zh": "有意思的是，你和我差不多是同一时期在管这类策略的。显然，我们没像你那样把杠杆推到那么高，但确实有些奇怪的年份，会莫名其妙地突然冒出 18%、20% 这样的回撤，然后又“唰”地一下当面反弹回去。那些 V 型复苏"
+    },
+    {
+      "i": 33,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:53",
+      "en": "like really started happening. And when you're running, like you said, when you're running automated CTA daily trading, you know, you're either really right or you're really wrong. And so I appreciate the experience there because it is definitely not for the faint of heart. But let's get back to what is important,",
+      "zh": "就是从那时开始真正频繁上演的。就像你说的，当你在跑自动化的 CTA、做日内交易时，你要么错得离谱，要么对得离谱。所以我很感激那段经历，因为它绝对不适合心理脆弱的人。不过我们还是回到正题吧，"
+    },
+    {
+      "i": 34,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:14",
+      "en": "but also, you know, maybe not as sexy, which is buffer ETFs. So you mentioned you did a bunch of research into buffer ETFs. So what did that show you that made you want to like, what made you want to build your own? Yeah. I can give a couple of use cases, which probably is really helpful. So after we had built the research engine,",
+      "zh": "这个话题虽然重要，但可能没那么“性感”，那就是缓冲 ETF。你提到你做了大量关于缓冲 ETF 的研究。那这些研究让你看到了什么，促使你想自己打造一只呢？——好，我可以举几个使用案例，这应该很有帮助。在我们建好研究引擎之后，"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:34",
+      "en": "but I was still managing a suite of other people's buffer ETFs.",
+      "zh": "我当时仍在管理别人的一整套缓冲 ETF。"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:42",
+      "en": "You know, we had a sales guy from PJM call and say, hey, we'd really like you to buy one of our, one of our months. And I said, yeah, I'd be glad to do that. Certainly a strong case for it from a cost perspective. And you're doing all the things that you need to do in terms of engineering of offer. So yeah, let's take a look at it.",
+      "zh": "有一天，PJM 的一个销售打电话来说：“嘿，我们很希望你能买我们其中一只月份的产品。”我说：“行啊，我很乐意。从成本角度看确实很有说服力，而且你们在期权的工程构建上也把该做的都做了。那就看看吧。”"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:00",
+      "en": "And this was in May of 25. So we ended up doing the work, looking at the 12 from inside of their ladder series and we picked August. So this was, you know, three, three months before expiration, something like that.",
+      "zh": "那是 2025 年 5 月。于是我们做了功课，研究了他们梯度系列（ladder）里的 12 只产品，选中了 8 月那只。也就是说，大约是到期前三个月的样子。"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:15",
+      "en": "And after we made the buy, you know, they called us and say, hey, we saw you made, you made the buy. And it's interesting to us because nobody else in the country is buying August. Our sales force is reporting that everybody's buying January. So why did you do that? And I said, well, when we looked at our scenario tables,",
+      "zh": "我们买入之后，他们打电话来说：“嘿，我们看到你买入了。很有意思，因为全国没别人在买 8 月。我们的销售团队反馈说所有人都在买 1 月。你为什么要那么做？”我说：“是这样的，当我们查看我们的情景表时，"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:36",
+      "en": "you know, we have a, if the market goes up 6, 9, 12 over 30, 60, 90 days or down 6, 9, 12, what is the actual package of options inside this ticker going to do? And, you know, you can model that. There are tools available to model that. And so we looked at all of them on those terms.",
+      "zh": "我们有这样一张表：如果市场在 30 天、60 天、90 天内上涨 6%、9%、12%，或者下跌 6%、9%、12%，这个代码里面的那一整套期权会怎么表现？这是可以建模的，市面上有工具能建模。所以我们就按这些条件把所有产品都看了一遍。”"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:57",
+      "en": "And what we saw was August had identical downside protection to everything else. But it had like significantly more upside amplitude if the market were to go up. And if you go back to the summer of 25, remember the market was moving up during that time. And so we ended up with 120 basis points over that January issue by the end of July.",
+      "zh": "我们看到的是，8 月的下行保护和其他所有月份都一模一样，但如果市场上涨，它的上行幅度明显更大。回想 2025 年夏天，记得那段时间市场一直在涨。所以到 7 月底，我们比那只 1 月的产品多赚了 120 个基点。"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:21",
+      "en": "And then we looked at it again. And what did our work show? Well, October was now looking a lot like August was in May. So we bought October again. Remember the rest of the country was still sitting in their January issue. And October, by October, we had done the same thing. Added another 120 basis points in upside amplitude,",
+      "zh": "然后我们又研究了一遍。我们的分析显示什么呢？10 月现在看起来很像 5 月时的 8 月。于是我们又买了 10 月。记住，全国其他地方的人还都坐在他们的 1 月产品里没动。到了 10 月，我们做了同样的事，又增加了 120 个基点的上行幅度，"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:44",
+      "en": "knowing that we had basically identical downside protection. So you just ask yourself, you know, you've been in this a while. What do you want? The one with the same downside protection and more upside? Like, why wouldn't you take the free option? And so it's just common sense. But people don't have the tool. They don't have the tool.",
+      "zh": "而且我们知道下行保护基本是一样的。所以你只要问问自己，你入行这么久了，你想要什么？你想要那个下行保护相同、上行更多的。你为什么不拿这个免费的期权呢？这就是常识。但人们没有这个工具，他们没有工具。"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:05",
+      "en": "And so the hard part, and I told my son, he's my partner when we started this, we have to model the options. And he's like, Dad, there's no way to get the options except for like very laborious, you know, tedious collection of data. And I said, welcome to ownership grant. This is what you get to do. And so he did all that really hard work",
+      "zh": "所以难的地方在于，我跟我儿子说——他是我创业时的合伙人——我们得对这些期权建模。他说：“爸，除了非常费力、繁琐地收集数据之外，根本没办法拿到这些期权数据。”我说：“欢迎来到当老板的世界，这就是你要干的活。”于是他就做了所有这些非常辛苦的工作，"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:27",
+      "en": "and developed a scraping algorithm, which we use. And so now we just have this thing in motion. And we still, we kind of tabled it to launch our ETF, but we still have the tool. And I guess the other use case, I can say just about that question, we ran for a while about 500,000 bucks against the BUSR ladder.",
+      "zh": "开发了一个爬虫算法，我们一直在用。所以现在这套东西就运转起来了。我们暂时把它搁在一边，先推出了我们的 ETF，但这个工具我们还留着。我想关于这个问题，我还可以说另一个用例：我们有一段时间拿大约 50 万美元对标 BUFR 梯度进行操作。"
+    },
+    {
+      "i": 45,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:51",
+      "en": "And the idea was we're only gonna own the four or five of them at any time, not 12. And we're gonna pick the four or five based on our model. And so we ran that right up until we launched our ETF. And we were ahead of the ladder by quite a bit. And you don't have to look too far like,",
+      "zh": "我们的思路是：任何时候只持有其中的四五只，而不是全部 12 只，并且根据我们的模型来挑选这四五只。我们就一直这么做，直到推出我们自己的 ETF。我们跑赢了那个梯度相当多。你不用往远处看，"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:11",
+      "en": "if you go inside that ladder and model the different months, just like pull them up on Y charts and look at July versus August, those things are 20% points apart back there for a while. All it had to do with was the reset date. They were otherwise identical. And you know, you'd ask say a retail investor,",
+      "zh": "只要深入那个梯度内部，对不同的月份建模，就像在 YCharts 上把它们调出来，看 7 月和 8 月，那段时间这两者相差 20 个百分点。而原因完全在于重置日不同，其他方面它们是一模一样的。你要是去问一个散户投资者，"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:30",
+      "en": "why do you think July is so much better than August? And they'd say, well, there must be a PM or somebody must be really skilled or somebody must have made a mistake. Or no, those things are rules based reset one day a year on it. And so to me, that 20% is point gap is just a commercial for why you gotta do it our way.",
+      "zh": "“你觉得为什么 7 月比 8 月好这么多？”他们会说：“那肯定是有个基金经理技术特别高超，或者肯定是有人犯了错。”不，这些都是基于规则的，每年只在某一天重置一次。所以在我看来，那 20 个百分点的差距，就是一则活生生的广告，告诉你为什么必须按我们的方式来做，"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:51",
+      "en": "Why you have to look at the underlying options and use the math and model them. So let's get right into BFLB. It's your buffer labs, US equity dynamic buffer ETF. Just past it's one year anniversary in October at a high level. You've already kind of explained what the fund is solving. But can you just tell us, I guess,",
+      "zh": "为什么你必须查看标的期权、用数学方法、对它们建模。——那我们就直接进入 BFLB 吧。这是你们 Buffer Labs 美国股票动态缓冲 ETF，刚在 10 月过了一周年。在宏观层面上，你其实已经大致解释了这只基金在解决什么问题。但能不能讲讲，"
+    },
+    {
+      "i": 49,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:14",
+      "en": "what this fund does that's different than other buffers? Yeah, so a lot of it has to do with the setup and the construction and what's in the perspectives. Pretty boring things. A lot of people don't want to read a perspective. But that gives clues about what we've done with the design and why we did what we did with the design.",
+      "zh": "这只基金和其他缓冲产品相比，做的有什么不一样？——好，其中很大一部分关系到基金的设立、结构构造，以及招股说明书里的内容。都是些挺枯燥的东西，很多人不愿意读招股书。但那里面藏着线索，能看出我们在设计上做了什么、为什么这么设计。"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:33",
+      "en": "So for us, it's about being empiricist, looking at data, understanding what the limitations are of the way they're currently doing it. And so just to help people understand the limitations, even a little more, we've talked about how important that reset date is and how random it is to be a very good reset day or bad reset day,",
+      "zh": "对我们来说，关键是要做实证主义者，看数据，理解他们现在这种做法的局限性在哪里。所以，为了帮大家再多理解一点这些局限，我们已经谈过重置日有多重要，以及碰上一个好重置日或坏重置日是多么随机，"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:53",
+      "en": "that sets the course for a year.",
+      "zh": "而那一天就为一整年定下了基调。"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:56",
+      "en": "But they can, if the market's really ripping, those buffers can be capped out. You know, they'll have, if they run to the cap or really in their cycle, say in the first six months, you can be looking at an instrument with extremely limited upside participation. And yet, a lot of downside exposure. So all they can do is lose money.",
+      "zh": "但如果市场真的在猛涨，这些缓冲产品可能会触及上限（cap out）。也就是说，如果它们在周期里很早就冲到上限——比如头六个月就冲到了，那你手里可能就是一个上行参与空间极其有限、但下行敞口却依然很大的工具。于是它能做的只有亏钱，"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:19",
+      "en": "They can't make any money for several months. So who in their right mind sits in one of those? Just because, I guess the only reason might be taxes, you don't want to pay tax. But really, it's an awfully inefficient way to do this. To have to be sitting in something that's debt money with only downside. Like, I can't think of a person",
+      "zh": "好几个月都赚不到钱。那么，哪个神智正常的人会坐在这样的产品里不动呢？我猜唯一的原因可能是税务，你不想缴税。但说真的，这是一种极其低效的做法：不得不守着一个只能亏钱、只有下行的东西。我实在想不出有哪个人"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:39",
+      "en": "who wouldn't want to just sell a ticker and buy a money market fund and be done with it. You know, so like, that to me is just conceptually why you might want to be active. And then when you decide to go active, it's then a question of design parameter. And so, you know, when we looked at it, all of these things by perspective say,",
+      "zh": "不愿意干脆把那只产品卖掉、买一只货币市场基金了事。所以对我来说，这就是你在概念上可能想要主动管理的原因。而一旦你决定走主动路线，接下来就是一个设计参数的问题。所以，当我们审视这些东西时，所有这些产品的招股书都写着，"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:01",
+      "en": "we're in it for 12 months. So we reset it on this day. There's 252 trading days in a year. We're only gonna trade it on the last one. And we're gonna decide in advance that that's the day. And so like, what are the chances that's a good day or bad day? It's totally random. We do have some ideas for research",
+      "zh": "“我们持有 12 个月，所以我们在这天重置。”一年有 252 个交易日，我们只在最后一个交易日调仓，而且我们提前决定就是那一天。那么，那天是好日子还是坏日子，概率有多大？这完全是随机的。我们确实有一些研究思路，"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:19",
+      "en": "for actually rating the reset day. So we get to rate them all using math and you know, 30 years of VIX history to kind of say or 20 years to kind of say, this is how good a day this was on a historical basis. Like this was a really good day or not a good day. So that's one thing we can do. But just choosing one day to seems to us",
+      "zh": "可以真正给重置日打分评级。所以我们能用数学，加上 30 年（或 20 年）的 VIX 历史，给它们全部打分，从历史角度来看这一天有多好。比如“这是个非常好的日子”，或者“这不是个好日子”。这是我们能做的一件事。但在我们看来，只选定一天，"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:42",
+      "en": "to be kind of ludicrous. And so we can trade on any day of the year in our buyer of perspectives. There's not a day to determine. Then if you turn your attention from that reset day and ask yourself, what do they put in the perspective on the buffer itself? They specify the buffer size explicitly.",
+      "zh": "有点荒唐。所以在我们的招股书里，我们可以在一年中的任何一天交易，不必固定在某一天。如果你把注意力从那个重置日移开，问一句：他们把什么写进了关于缓冲本身的招股书里？他们会明确指定缓冲区间的大小。"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:01",
+      "en": "It starts here where it is underneath the market at the day and then it goes to here and then it stops. The kind of the unknown secret is that they're a, you don't get to specify a cap. Your price taker on the cap. And so if the options conditions are such, you might have a great cap or an inferior cap based on that day,",
+      "zh": "它从设定日市场下方的某个位置开始，然后到某个位置，然后就停住。而那种不太为人知的秘密是：上限由不得你指定，你在上限上是个价格接受者。所以如果期权条件就是那样，基于那一天，你可能得到一个很棒的上限，也可能得到一个较差的上限，"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:24",
+      "en": "but you have to engineer the protection. And so when we looked at it, we thought, ah, we just need massive flexibility around those things. Oh, the other thing, the one year seems quite rigid to us. And it's not in the sweet spot where you pick up some return amplifying factors which are gamma. We get deep into the Greeks,",
+      "zh": "但你必须去构建那份下行保护。所以当我们审视这一点时，我们想：“啊，我们就是需要围绕这些东西有极大的灵活性。”另外还有一点，那个一年期在我们看来相当僵化。而且它并不处在那个甜蜜点上——在那里你能收获一些收益放大因子，也就是 gamma。我们会深入讲讲希腊字母（the Greeks），"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:48",
+      "en": "but it's the gamma exposure. And we're looking for this dynamic as the market shifts, like we're in this right now in our ticker. When the market goes up, our participation goes up. When the market goes down, our participation drops. And it's because of the curvature of the gamma. We're just in this really nice sweet spot right now.",
+      "zh": "但关键是 gamma 敞口。我们要的是这种动态特性：随着市场变动——我们现在这只代码就正处于这种状态——当市场上涨时，我们的参与度上升；当市场下跌时，我们的参与度下降。这都是因为 gamma 的曲率。我们现在就处在这个非常不错的甜蜜点上。"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:12",
+      "en": "And the way you get that is not, it shows up in the later months of one of these foot spread callers that's inside of a buffer. So we like the shorter tenor because that gives us more options to have that positive gamma. And so when we set these things, we don't go for 12 months. We go, our perspective says,",
+      "zh": "获得这种特性的方式并不是……它出现在缓冲产品内部那种四腿价差看涨结构（four-spread caller）的较后月份里。所以我们偏好较短的期限，因为这能让我们有更多期权来拥有那种正 gamma。所以在设定这些东西时，我们不选 12 个月，我们的招股书写的是，"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:37",
+      "en": "we do it between four and nine months. So we have some leeway and some flexibility there. And then we have flexibility on the buffer sides. We can start at zero right below the market. We can start at minus five. So there's a 5% differential between where we can start it. Then we can make it as small as 5% wide or as big as 15% wide.",
+      "zh": "我们在四到九个月之间操作。所以我们在那里有一些余地和灵活性。然后在缓冲区间的大小上我们也有灵活性。我们可以从零开始、正好贴着市场下方；也可以从负 5 开始。所以我们起始点之间有 5% 的差值。然后我们可以把区间做得窄到 5%，也可以宽到 15%。"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:59",
+      "en": "So huge flexibility in the design of the downside buffer. And then finally, we don't have to be a price taker on cap. We can spend NAV to buy a cap if we think it's appropriate. So all this comes together for us, managing dynamically what we call that defined exposure. We want the Greeks to express in a very specific way.",
+      "zh": "所以在下行缓冲的设计上有极大的灵活性。最后，我们不必在上限上做价格接受者，如果觉得合适，我们可以动用净值（NAV）去买一个上限。所有这些结合起来，让我们能够动态地管理我们所说的“定义的敞口”。我们希望希腊值以一种非常具体的方式来表达，"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:22",
+      "en": "That's the exposure. And it's exposure to the market that we want intentionally at the time we set it. And how much tolerance we're willing to put around that exposure before we recast our options package. And all of that depends, it's all rules based and it all depends on market path as it manifests, which nobody knows until it happens.",
+      "zh": "这就是敞口。它是我们设定它那一刻有意持有的市场敞口，以及我们愿意在这个敞口周围放多大的容忍度，才会去重构我们的期权组合。所有这些都取决于——它全都是基于规则的，全都取决于市场路径的实际走势，而这在发生之前没人知道。"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:45",
+      "en": "So for the advisors listening to this show because that's kind of the main audience here, one of the reasons they sell buffers or define outcomes is because their clients get very comfortable with what that will look like in three months, six months a year, whatever it may be. So since your buffer and cap aren't fixed,",
+      "zh": "那么对于正在收听这档节目的顾问们来说——因为他们算是这里的主要受众——他们之所以卖缓冲产品或者“定义的结果”，是因为他们的客户会对三个月、六个月、一年后（不管多久）会是什么样子感到非常安心。既然你的缓冲区间和上限都不是固定的，"
+    },
+    {
+      "i": 66,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:06",
+      "en": "like how are you having these conversations with investors? Like they're going to reset, as you said, depending on when you do it. So like is there some sort of expectation they have of a range of where it could and should be every time you are going to rebalance this fund? Yeah, so very, very likely the buffer size itself",
+      "zh": "那你是怎么和投资者进行这些沟通的？就像你说的，它们会重置，取决于你什么时候做。那么，每次你打算再平衡这只基金时，他们对它可能、也应该落在什么范围里，是不是有某种预期？——是的，很可能缓冲区间的大小本身，"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:28",
+      "en": "is we have a lot of leeway, but the way the math works and where we get pointed on reset is typically a buffer at nine to 12 in width and typically somewhere between zero and one below the market, maybe two. But we don't really want to take bait hits there. And because we're not setting ourselves with a 12-month experience,",
+      "zh": "我们有很大的余地，但数学原理的运作方式、以及我们在重置时被指向的位置，通常是一个宽度在 9 到 12 之间的缓冲区间，通常位于市场下方零到一之间，也许是二。但我们并不想在那里承受太重的打击。而且因为我们不是用 12 个月的体验来设定自己，"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:52",
+      "en": "you have to do that mental adjustment and say, well, it's a shorter time frame here. So whatever the cap is, you have to understand the cap in months and resets a number of times a new cap is entering the picture per year. So we end up with more velocity than trading. And I think a really important thing is that we don't pay,",
+      "zh": "你就得做那个心理上的调整，心想：“好，这里是一个更短的时间框架。”所以不管上限是多少，你得用月份来理解这个上限，它每年会重置若干次，一个新的上限会不断进入画面。所以我们最终拥有更高的交易换手率。我认为一件非常重要的事是，我们不支付、"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:13",
+      "en": "we don't pass along any tax to the investor owing to the ETF structure. So we can be super dynamic. If you were trading these buffering ETFs on your own and you were taxable, you'd be paying that I call it the tax toll every time you trade, you're paying a tax toll which really adds up. But the key thing here is we've learned",
+      "zh": "也不向投资者转嫁任何税负，这要归功于 ETF 结构。如果你自己去交易这些缓冲 ETF，而且是应税账户，你每次交易都在缴一笔税——我称之为“税收过路费”，这会不断累积，数额可观。但这里的关键是，我们已经学会"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:34",
+      "en": "to speak in analogy and metaphor. And what we like, what we tell advisors is, talk to your client in terms that they can understand. So we like them to hear this. Think about when you're going to take a bath. You set the water temperature, exactly the temperature that feels good, you get in, it's feeling good",
+      "zh": "用类比和隐喻来表达。我们喜欢……我们告诉顾问的是：用客户能听懂的语言和他们沟通。所以我们希望他们听到这个：想想你要泡个澡的时候。你把水温调到恰到好处，调到那个感觉舒服的温度，你泡进去，感觉很舒服，"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:55",
+      "en": "and it's time passes through the entropy law. It's getting colder and colder and not very comfortable. So what do we do? We let water out, we add more hot in. So it's staying warm on that constant temperature that you want in the first place. So I think that's a useful analogy for people to understand what we're doing.",
+      "zh": "然后时间流逝，出于熵定律，水越来越凉，不太舒服了。那我们怎么办？我们放掉一些水，再加一些热水进去。这样它就一直保持在你最初想要的那个恒定温度上。所以我认为，这是一个很有用的类比，能帮大家理解我们在做的事。"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:20",
+      "en": "And it seems to get traction with people early. Yeah, that makes a lot of sense. So buffering ETFs have gotten really big. I mean, it's one of the fastest growing categories in the ETF industry. What do you think is driving that demand? And where do you see this category going? As it obviously is going to mature",
+      "zh": "而且它似乎一开始就获得了人们的认同。——对，这很说得通。缓冲 ETF 已经变得非常火了，我是说，它是 ETF 行业里增长最快的类别之一。你认为是什么在驱动这种需求？随着这个类别走向成熟，你觉得它会往哪个方向发展？毕竟它还是个相当新的类别。"
+    },
+    {
+      "i": 73,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:37",
+      "en": "as it's fairly newer category? Yeah, I think it's Wall Street probably doesn't like to talk about this. But I think the source of funds for these buffers is probably a combination of structured notes, which are, those are lucrative for advisors because the ones that can take commission,",
+      "zh": "——是的，我想华尔街大概不太愿意谈这个。但我认为这些缓冲产品的资金来源，很可能是结构化票据（structured notes）和注册指数挂钩年金（RILA）的组合。结构化票据对顾问来说很赚钱，因为那些能收佣金的，"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:57",
+      "en": "they pay nice commissions, Ryla's index linked annuities. Those are, I think, a source. And those two together are like $3 trillion plus dollars. That's a huge pool of capital. And you ask yourself, why are buffering ETFs taking share from those gaps? Well, the buffering ETF has an expense ratio under a percent.",
+      "zh": "它们支付可观的佣金，还有 RILA、指数挂钩年金。我认为这些都是资金来源。而这两者加起来超过 3 万亿美元，那是一个巨大的资金池。你不妨问问自己，为什么缓冲 ETF 在从这些产品那里抢份额？嗯，缓冲 ETF 的费率低于 1%，"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:20",
+      "en": "So lower expense, they have daily liquidity. So way better liquidity. They have transparency in the holding so you can see what they're doing. It's just a better mouse trap. And so it's going, those things are going to continue to take share from those two sources. And then to a degree, they could be taking share",
+      "zh": "所以费用更低；它们有每日流动性，所以流动性好得多；它们持仓透明，你能看到它们在做什么。这就是一个更好的捕鼠器。所以这些东西会持续从那两个来源那里抢占份额。然后在一定程度上，它们可能也在抢份额——"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:40",
+      "en": "at a little blog a year and a half ago,",
+      "zh": "我大概一年半前写了一篇博客，"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:44",
+      "en": "rebutting AQRs, they completely took a negative position",
+      "zh": "反驳 AQR，他们当时对缓冲 ETF 持完全的负面立场。"
+    },
+    {
+      "i": 78,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:50",
+      "en": "on buffering ETFs. But then you look at their, the asset flows out of their fund and you look at the asset flows into first trust BUFR. And it's like that and that. Like, I think some firms like AQR are probably losing some business to the buffering ETFs. And I think maybe even some hedge funds because people, what they learn",
+      "zh": "但你去看他们基金的资金流出，再看 First Trust BUFR 的资金流入，那就是这样一个对比、那样一个对比。就像……我觉得像 AQR 这样的公司，可能在把一些业务输给缓冲 ETF。我甚至觉得一些对冲基金也是如此，因为人们从"
+    },
+    {
+      "i": 79,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:12",
+      "en": "about those limited partnership structures is that when you need your money or want your money and you can't have your money, is there is no greater commercial for a daily liquid instrument that gets you most of the way there. I mean, I think about this often, like if I was, if I was going to start an RIA today",
+      "zh": "那些有限合伙结构中学到的是：当你需要你的钱、想要你的钱却拿不到你的钱时，没有什么比一个能带你走完大部分路程的每日流动性工具更有说服力的广告了。我经常想，如果我要在今天创办一家 RIA，"
+    },
+    {
+      "i": 80,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:34",
+      "en": "with knowing the boomer rotation coming out of 401Ks at IRAs, like selling an optimized buffer strategy to all of them seems like something they would absolutely eat up. You know, they're so scared of the volatility having living through what they've lived through. I think that's just a great story. And I also think that's part of the man",
+      "zh": "知道婴儿潮一代正从 401(k) 和 IRA 里轮动出来，向他们所有人推销一套优化过的缓冲策略，似乎是他们会绝对买账的东西。你知道的，经历过他们所经历的一切之后，他们对波动性怕得要命。我觉得那是个很棒的故事。我也认为，这正是你在 RIA 端和零售端开始看到越来越多的那部分需求。"
+    },
+    {
+      "i": 81,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:57",
+      "en": "you're starting to see a little bit more on the RIA side and retail side. But the last question about BFLB, like again, sitting down on an advisor, they like to talk in buckets, where are you putting this? Where do you, where do you just satellite it? Is it core equity, like what do you like?",
+      "zh": "但关于 BFLB，最后一个问题：作为坐下来面对的顾问，他们喜欢按“桶”来谈论，你会把它放在哪个桶里？你把它放在哪儿？你会把它当卫星配置吗？它是核心股票吗？你……你会怎么定位它？"
+    },
+    {
+      "i": 82,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:15",
+      "en": "So I like to think of it as a more defensive expression of an equity allocation. And it has to sit somewhere along the investor utility preference curve. And so it's not for everyone, right? Some people are young and they can take risks and not worry about downside protection. But people in or nearing retirement",
+      "zh": "——我喜欢把它看作是股票配置中一种更具防御性的表达。它必须落在投资者效用偏好曲线上的某个位置。所以它并不适合每一个人，对吧？有些人年轻，可以承担风险，不用担心下行保护。但那些已经退休或临近退休的人，"
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:39",
+      "en": "that have a full equity exposure, especially to indices that are cap weighted down, like we just saw what the cap weighted industries offer up in a down taper or sell off. And it's, it's true. And so, you know, for people that can't or don't want to take that ride, it can sit in an equity allocation as a more defensive equity allocation.",
+      "zh": "如果持有满仓的股票敞口，尤其是对那些按市值加权的指数，就像我们刚刚看到的，市值加权的指数在一轮下跌或抛售中能给你端上什么。这是事实。所以，对于那些承受不了、或者不愿意坐那趟过山车的人来说，它可以坐在股票配置里，作为一种更具防御性的股票配置。"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:02",
+      "en": "Just to give you some sense for like how we did in our first year, we participated in 60% of the up moves in the strategy and 40% of the down market moves. And so, you know, that 1.5, if you divide 0.6, 60% by 0.4, 40% participation, you get a 1.5 capture ratio. That's good. That's about what our back test shows.",
+      "zh": "给你点概念，说说我们第一年做得怎么样：在这个策略里，我们参与了上涨行情的 60%，参与了下跌行情的 40%。所以那个 1.5——如果你用 0.6（60%）除以 0.4（40%）的参与度，你会得到 1.5 的捕获比。这很好，这大致就是我们回测所显示的、"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:26",
+      "en": "We should be getting from these things by doing it dynamically over time. And we did it with a vol of like seven and a half versus the S&P vol of 17.5 over the period. And we captured about 80, when you go end to end, beginning to end, 85% of the S&P move. And so to us, that's a commercial for yes, it's still equity, but it's hedge equity",
+      "zh": "我们通过随时间动态操作应当从这些东西里得到的结果。而且我们做到这一点时的波动率大约是 7.5%，而同期 S&P 的波动率是 17.5%。当我们从头到尾、开始到结束地看，我们捕获了 S&P 走势的大约 85%。所以对我们来说，这就是一则广告：是的，它仍然是股票，但是是对冲过的股票，"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:53",
+      "en": "or it's downside managed equity. And it's for investors, it's a really, for many investors, it's a nice trade off. And, you know, if you've read any of the literature, volatility in the return stream is an enemy of compounding wealth. And so if you can minimize volatility, reduce volatility, it becomes a really good tool for compounding.",
+      "zh": "或者说，是下行受管理的股票。对许多投资者来说，这是个不错的取舍。而且，如果你读过任何相关文献，就会知道：收益流中的波动性是复利积累财富的敌人。所以如果你能把波动性降到最低、减少波动性，它就成了一个非常好的复利工具。"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:18",
+      "en": "And so we just think it belongs right alongside equities and an equity allocation to get a smoother, better compounding and then probably a larger weight for retirees or people moving to return. Yeah, it makes sense to me. So as we kind of conclude here, let's pivot a little bit. There's been like 4,000 ETF launches in rather short order.",
+      "zh": "所以我们就觉得，它应该紧挨着股票、放在股票配置里，以获得更平滑、更好的复利，然后对退休人士或正转向收益的投资者来说，可能要配更大的权重。——嗯，这在我听来很合理。那么，在我们差不多要收尾的时候，稍微换个话题。短时间内出现了大约 4000 只新 ETF。"
+    },
+    {
+      "i": 88,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:42",
+      "en": "Anything outside of your lineup doesn't have to be a buffer, can be anything that you got your eyes on. Do you think is either cool or interesting or unique or whatever?",
+      "zh": "在你自己的产品线之外——不一定是缓冲产品，任何东西都行——有没有你盯上的、觉得要么很酷、要么有意思、要么独特，或者随便怎么说的？"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:52",
+      "en": "You know, I'm tempted to say return stack, but they're so popular and everybody's doing it that I don't want to say that. That's too predictable. But I do like this ticker managed by one of my ETF architect,",
+      "zh": "——你知道，我很想说 Return Stack，但它们太火了，人人都在做，所以我不想说那个，太可预测了。不过我确实喜欢这只由 ETF Architect 旗下的姊妹基金管理的产品，"
+    },
+    {
+      "i": 90,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:10",
+      "en": "sister funds, which is chaos, CAOS. I don't know if you've heard of that one, but I kind of like it for its plot-along producer return and then spike mightily in sell-offs, doing the opposite of everything else. So it's kind of like that, it's long convexity, which is cool. Yeah, I love that. And then anything you're reading,",
+      "zh": "代码是 CHAOS（CAOS）。我不知道你有没有听说过那一只，但我挺喜欢它的：它平时慢慢地提供正回报，然后在市场大跌时猛涨，跟其他所有东西反着来。所以它有点像……它是做多凸性（long convexity）的，这很酷。——是啊，我很喜欢那个。那么，有没有你在读的东西，"
+    },
+    {
+      "i": 91,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:35",
+      "en": "any podcast right now, if you say, hey, this is interesting.",
+      "zh": "现在在听的播客？如果你觉得“嘿，这个有意思”，可以分享一下。"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:41",
+      "en": "So the things that I'm thinking about, which are a little borderline conspiracy oriented. So I don't want to make too much of them. But I do think about the US dollar as the world's reserve currency. And I wonder, is there a world where that is no longer the dominant paradigm? And if it isn't, then what comes next?",
+      "zh": "——我一直在想的一些东西，有点偏向阴谋论的边界，所以我不想说得太过头。但我确实会思考美元作为世界储备货币的地位。我会想，会不会存在一个世界，那里它不再是主导范式？如果不再是，那接下来会是什么？"
+    },
+    {
+      "i": 93,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:08",
+      "en": "And I think about the Fed money printing machine and how they're able to print money through non-standard channels. And like if you look at M2 right now, it's in an upward move that's pretty dramatic. And clearly it's to help pay the debt like and the interest expense at the federal level. How do you engineer that?",
+      "zh": "我也会想美联储那台印钞机，想他们是怎么通过非标准渠道印钞的。如果你看现在的 M2，它正处于一个相当剧烈的上升趋势。显然，这是为了帮着偿还债务、以及联邦层面的利息支出。这是怎么操作出来的？"
+    },
+    {
+      "i": 94,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:31",
+      "en": "I'm not seeing the Fed balance sheet move. So it's not there. And those, the people that manage our economy and manage the Fed are very clever. And so I think they can manage these things for a long, long time. But I do kind of wonder,",
+      "zh": "我没看到美联储的资产负债表在动，所以答案不在那里。而那些管理我们经济、管理美联储的人非常聪明。所以我认为他们能把这些事情管理很久很久。但我确实有点好奇，"
+    },
+    {
+      "i": 95,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:50",
+      "en": "to me it's not a question of if it's a question of when. And so I'm always in the back of my mind thinking about when is the better mouse trap built and released and finally announced.",
+      "zh": "对我来说，这不是“会不会”的问题，而是“什么时候”的问题。所以我脑子里总在想着：那个更好的捕鼠器什么时候会被造出来、被发布、最终被官宣。"
+    },
+    {
+      "i": 96,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:04",
+      "en": "In the meantime, it's just the same as it's ever been. Well, Eric, this has been super fun. I really appreciate you spending some time with me before I can let you go. Where can people learn more about buffer labs in your ETF? Yes, so we have two websites. One is directly dedicated to our ETF. It's bflbetf.com, bflbetf.com.",
+      "zh": "在那之前，一切还是老样子，一如既往。——好，Erik，这次聊得超级开心。非常感谢你花时间陪我。在我放你走之前，大家可以在哪里了解更多关于 Buffer Labs 和你这只 ETF 的信息？——好的，我们有两个网站。一个是专门介绍我们这只 ETF 的，是 bflbetf.com，bflbetf.com。"
+    },
+    {
+      "i": 97,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:26",
+      "en": "And then the other one where we do some research and blogging and that kind of thing is bufferlabsetf.com. And we try to stay active in the blog and try to provide perspective that is not just focused on our ticker, but like helpful for understanding the world. Well, Eric again, thanks for spending some time with me today.",
+      "zh": "另一个是我们做一些研究和写博客之类的网站，是 bufferlabsetf.com。我们努力在博客上保持活跃，努力提供不只聚焦于我们自己那只代码、而是有助于理解这个世界的视角。——好，Erik，再次感谢你今天抽时间跟我聊。"
+    },
+    {
+      "i": 98,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:46",
+      "en": "Well, you bet, Brad. Thank you.",
+      "zh": "——当然，Brad，谢谢你。"
+    },
+    {
+      "i": 99,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:02",
+      "en": "Today's episode is brought to you by GlobalX ETFs. GlobalX knows that investing in AI doesn't just mean investing in the household names. That's why their experts look beyond the headlines to uncover opportunities across the entire AI ecosystem. From foundational resources like copper and uranium to structural and digital infrastructure",
+      "zh": "今天这期节目由 GlobalX ETFs 赞助播出。GlobalX 深知，投资 AI 并不仅仅意味着投资那些家喻户晓的名字。这就是为什么他们的专家会超越头条新闻，去发掘贯穿整个 AI 生态系统的机会。从铜和铀这样的基础资源，到结构与数字基础设施，"
+    },
+    {
+      "i": 100,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:22",
+      "en": "to robotics and cybersecurity, broaden your exposure and explore conviction-led thematic ETFs at globalxetf.com. This is a paid advertisement for GlobalX. GlobalX Management Company pays ETF.com and behind the ticker to promote its ETFs. Neither of us is a GlobalX client or investor and we have a business relationship",
+      "zh": "再到机器人技术和网络安全，拓宽你的敞口，到 globalxetf.com 探索以信念为主导的主题 ETF。这是一则 GlobalX 的付费广告。GlobalX Management Company 向 ETF.com 和 Behind the Ticker 付费以推广其 ETF。我们双方都不是 GlobalX 的客户或投资者，只是存在商业合作关系，"
+    },
+    {
+      "i": 101,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:44",
+      "en": "with GlobalX through this sponsorship.",
+      "zh": "通过本次赞助与 GlobalX 合作。"
+    }
+  ]
+}

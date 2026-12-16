@@ -1,0 +1,1609 @@
+{
+  "show": "rational-reminder",
+  "kind": "transcript",
+  "id": "351894094",
+  "slug": "2026-12-10-how-fidelity-builds-its-factor-etfs-351894094",
+  "date": "2026-12-10",
+  "title_en": "How Fidelity Builds its Factor ETFs (Bobby Barnes) | #439",
+  "title_zh": "Fidelity 如何构建其因子 ETF（Bobby Barnes）| #439",
+  "subtitle_zh": "Ben Felix 与 Cameron Passmore 对话 Fidelity 量化指数主管 Bobby Barnes，拆解因子投资逻辑、规模因子之争与组合构建艺术。",
+  "summary_zh": "本集是 Rational Reminder 播客第 439 集，主持为 PWL Capital 的 Ben Felix 与 Cameron Passmore，嘉宾是 Fidelity Investments 量化指数解决方案主管、前 NASA 工程师 Bobby Barnes。他讲述了自己从电气工程转向资管的路径，指出量化与基本面并非对立，而是日益趋同且互补：量化客观、可规模化（六人团队管理约 120 个策略），基本面则能捕捉模型忽略的洞见。Fidelity 的因子聚焦价值、质量、动量、低波动与高股息；对规模因子持保留态度，认为真正的溢价来自中盘而非微盘。Bobby 反对把因子溢价单纯视为风险溢价，主张因子有效是因为它们在经济周期不同阶段把投资者带入未来更可能出现盈利修正的股票，价值在衰退后表现最佳。价值的四种衡量口径源自量化与基本面团队历时两年、覆盖 11 个 GICS 行业的协作；权重可等权，组合构建应力求规模与行业中性、明确自己的押注。相较 Avantis、Dimensional 等学术导向机构，Fidelity 持仓更集中、更重有形账面价值。",
+  "description": "How Fidelity Builds its Factor ETFs (Bobby Barnes) | #439",
+  "duration": "53:10",
+  "duration_seconds": 3190,
+  "episode_url": "https://www.iheart.com/podcast/256-the-rational-reminder-podc-30926926/episode/how-fidelity-builds-its-factor-etfs-bobby-barnes-439-351894094",
+  "audio_url": "https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/secure/rationalreminder/RRP_-_EP._439_Bobby_Barnes_-_AUDIO_V1.mp3?dest-id=763774&source=iheart",
+  "speakers": {
+    "1": "Ben Felix（主持）",
+    "2": "Cameron Passmore（主持）",
+    "3": "Bobby Barnes（嘉宾）",
+    "4": "片花/广告（旁白）"
+  },
+  "turn_count": 198,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "Welcome to episode 439 of the Rational Reminder Podcast. I'm Ben Felix, President and Chief Investment Officer at PWL Capital. And I am Cameron Pasmor, Chief Executive Officer at PWL Capital. Today we are joined by Bobby Barnes and ex-NASA engineer and current head",
+      "zh": "欢迎来到 Rational Reminder 播客第 439 集。我是 Ben Felix，PWL Capital 的总裁兼首席投资官。我是 Cameron Passmore，PWL Capital 的首席执行官。今天我们请到了 Bobby Barnes，他曾是 NASA 的工程师，目前担任"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:20",
+      "en": "of quantitative index solutions of fidelity investments. Let's hear what Bobby has to say. And just real quick, these intros are not AI-generated. No, no. Some would say that in a comment, we're testing shorter introductions and seeing how it works in the analytics for the episodes so far it seems to be helping. So stick around to the",
+      "zh": "Fidelity Investments 量化指数解决方案（quantitative index solutions）的主管。我们来听听 Bobby 怎么说。先快速说明一下，这些开场白不是 AI 生成的。不，不是。有人在评论里这么说了。我们在尝试更短的开场，看看从数据分析上效果如何，目前为止似乎有帮助。所以请留到"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:40",
+      "en": "end to hear our comments that used to be in the intro but are now in the outro. All original intro.",
+      "zh": "最后，听听我们以前放在开场、现在挪到结尾的点评。全都是原创开场。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:51",
+      "en": "Bobby Barnes, welcome to the Rational Reminder Podcast. Great, thanks for having me. Good beer. Really excited to be talking to you Bobby. So to kick things off and maybe just to give our listeners a bit of context for who you are, how did you end up making the move from NASA",
+      "zh": "Bobby Barnes，欢迎来到 Rational Reminder 播客。太好了，谢谢你们邀请我。很好。真的很高兴能和你聊聊，Bobby。那我们先开个场，也许给听众一点背景，介绍一下你是谁——你当初是怎么从 NASA"
+    },
+    {
+      "i": 4,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "01:05",
+      "en": "into asset management? That's a great question. I mean, I certainly had a very non-traditional path into asset management. By way of training, I am an engineer by initial training in undergrad. I studied electrical engineering. And then as you referenced, I started my engineering career at NASA",
+      "zh": "转行进入资产管理行业的？这是个好问题。我进入资管的路径确实非常不传统。从专业训练上讲，我本科是工程师出身，学的是电气工程。后来正如你提到的，我在 NASA 开始了我的工程职业生涯，"
+    },
+    {
+      "i": 5,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "01:22",
+      "en": "where at the time I was focused on robotics, actually, at the time. And then left there and went to Motorola where I was in their advanced technology group with a specialty on statistical signal processing, which is a mouthful. And it was actually at that time that I first started to get",
+      "zh": "当时我其实专注于机器人技术。之后我离开去了 Motorola，进入他们的先进技术团队，专长是统计信号处理（statistical signal processing），这名字挺拗口。也正是在那段时间，我第一次开始接触"
+    },
+    {
+      "i": 6,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "01:38",
+      "en": "exposure into finance and just kind of investing personally. And ironically, it was my roommate while I was giving my graduate degree in electrical engineering. He left and his first job out of school was actually becoming a quant at a local investment shop here in Boston. And so it was",
+      "zh": "金融，也开始自己做点投资。有意思的是，是我读电气工程研究生时的室友带来的启发。他离开后，第一份工作就是在波士顿本地一家投资机构做量化分析师（quant）。所以正是"
+    },
+    {
+      "i": 7,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "01:56",
+      "en": "through him that I learned that a lot of the skills that I was applying as a engineer at Motorola were very applicable to stock selection. And I started reading the papers that all of us quants read, pharma, French, and etc. And eventually decided I really would like to pivot my career",
+      "zh": "通过他，我才了解到我在 Motorola 做工程师时用到的很多技能，其实非常适用于选股。我开始读我们所有量化人都会读的那些论文，比如 Fama、French 等等。最终我决定真的要转型，"
+    },
+    {
+      "i": 8,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "02:13",
+      "en": "and use these skills within asset management. How do you think your background in engineering influences your approach, Bobby, to investment management? In a very biased way, I think that engineering teaches you to be a very good problem solver. And I think that that's a skill that is",
+      "zh": "把这些技能用到资产管理里。你觉得你的工程背景对你投资管理的方法有什么影响，Bobby？以一种非常有偏向性的看法来说，我认为工程能教会你成为一个很出色的问题解决者。我觉得这是一项"
+    },
+    {
+      "i": 9,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "02:29",
+      "en": "very useful and applicable to investments. It's a constantly evolving problem. And so being able to kind of distill the problem into smaller pieces and think through how to solve each of them, I think is very helpful within asset management. Can you relate, Ben? As a fellow engineer by training,",
+      "zh": "非常有用、也非常适用于投资的技能。投资是一个不断演变的问题。能够把问题拆解成更小的部分，再逐一思考如何解决，我认为在资产管理中非常有帮助。你能感同身受吗，Ben？作为同样工程出身的你，"
+    },
+    {
+      "i": 10,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:47",
+      "en": "I will indulge you by us and agree with you completely. There you go. How is quantitative investing? And I'm super curious in your perspective on this being at fidelity. How is quantitative investing different from traditional fundamental active management? So that's a very interesting",
+      "zh": "我就顺着你的话，完全同意你。这就对了。量化投资是怎样的？我特别好奇你在 Fidelity 的视角。量化投资与传统的基本面主动管理有何不同？这是个很有意思的"
+    },
+    {
+      "i": 11,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:04",
+      "en": "question because historically, Quant was always thought of as very independent and different from fundamental. But I've been doing this for 17 years now. And I would argue that there are much more similar than a lot of people will give appreciation to. So at the end of the day, we're",
+      "zh": "问题，因为从历史上看，量化（quant）一直被认为非常独立、与基本面截然不同。但我做这行已经 17 年了，我认为两者的相似之处远比很多人认可的要大。说到底，我们"
+    },
+    {
+      "i": 12,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:21",
+      "en": "simply trying to identify stocks that are going to outperform. But in all fairness, we are getting there in different ways. And so on the quant side, we're generally looking at a lot of data to find a signal that is predictive of future stock price performance. Then fundamental, they're",
+      "zh": "都只是在努力识别那些未来会跑赢的股票。但公允地说，我们到达目标的方式不同。在量化这边，我们通常会分析大量数据，去寻找能预测未来股价表现的信号。而基本面那边，他们"
+    },
+    {
+      "i": 13,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:38",
+      "en": "meeting with management, forecasting, financials in order to come up with forecasts for those stocks moving forward. But a lot of Quant, having said all that, because I spent a lot of time working along with Quant's and fundamental people, I would argue that a lot of Quant these days",
+      "zh": "会与管理层会面、预测财务数据，从而对这些股票未来的走势做出预判。但话虽如此，由于我花了大量时间与量化和基本面的人一起共事，我认为如今很多量化"
+    },
+    {
+      "i": 14,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:52",
+      "en": "is actually fundamental where the data that I referenced, we're looking at things like credit card data in order to figure out which companies are going to surprise on sales. And our fundamental analysts are also looking at that same data. That's the similarity that I would",
+      "zh": "其实也是基本面——我提到的那些数据，比如我们在看信用卡数据，来判断哪些公司的销售额会带来惊喜，而我们的基本面分析师也在看同样的数据。这就是我会"
+    },
+    {
+      "i": 15,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:05",
+      "en": "draw between the two. What would you say are the benefits of quant investing relative to the traditional active management? So the benefits, first of all, this scale. Traditional active management, I always like to say that you got to have fundamental analysts covering your",
+      "zh": "在两者之间找到的相似之处。你会说量化投资相比传统主动管理有哪些优势？说到优势，首先是规模。传统主动管理，我总说你得有基本面分析师去覆盖你的"
+    },
+    {
+      "i": 16,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:19",
+      "en": "stocks. And there's only so many hours in a day. And so our fundamental analysts can only really cover about 20 to 30 stocks. And so if you want to be a global traditional asset manager, you need to hire a few hundred fundamental analysts in order to cover these global stocks.",
+      "zh": "股票。而一天只有那么多小时。所以我们的基本面分析师其实只能覆盖大约 20 到 30 只股票。因此如果你想做一家全球化的传统资产管理机构，你需要雇佣几百名基本面分析师来覆盖这些全球股票。"
+    },
+    {
+      "i": 17,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:35",
+      "en": "You contrast that with Quant. My team is example, we manage about 120 different strategies. And there's six of us. Quant is very highly scalable. And so given that you can do a lot with a much smaller footprint. Do you think there are any drawbacks to Quant investing relative to",
+      "zh": "你把它和量化对比一下。以我的团队为例，我们管理着大约 120 个不同的策略，而我们只有 6 个人。量化的可扩展性非常高。所以凭借这一点，你能用小得多的投入做很多事。你觉得量化投资相比"
+    },
+    {
+      "i": 18,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:51",
+      "en": "traditional fundamental active management? There are pros and cons to both. And I would actually submit that they are very complimentary to each other to kind of give you some examples for my own career. So I start with the advantage. I mean, the Quant is objective. So we have a",
+      "zh": "传统基本面主动管理有什么缺点吗？两者各有优缺点。我其实认为它们非常互补。举一些我自己职业生涯中的例子。先说优势。量化是客观的。我们有一个"
+    },
+    {
+      "i": 19,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:06",
+      "en": "signal and it says these thoughts are attractive. There's really no discretion where you're saying, okay, well, let me override these one or two. And so just kind of taking that objective view to make it more concrete. There was a time when I was working with our healthcare analyst and our",
+      "zh": "信号，它说这些股票有吸引力。基本没有什么自由裁量让你去说，好吧，让我推翻这一两只。所以就是采取这种客观的视角。说得具体一点，有一段时间我在和我们的医疗保健分析师以及我们的"
+    },
+    {
+      "i": 20,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:22",
+      "en": "quant model. So all quant models have value in them. Free casual yield is one of our favorites. And so I went to this fundamental healthcare portfolio manager and said, hey, this is my best idea because it's cheap on our quant models. Through that conversation, I learned that the fundamental",
+      "zh": "量化模型一起工作。所有量化模型都包含价值因子，自由现金流收益率（free cash flow yield）是我们最喜欢的之一。于是我找到这位基本面医疗保健组合经理，说，嘿，这是我最好的想法，因为在我们的量化模型上它很便宜。通过那次谈话，我了解到基本面"
+    },
+    {
+      "i": 21,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:38",
+      "en": "analysis that well, the only reason that company is cheap is because they actually have been in secular decline and they haven't been investing in cap X like their peers. And so that's the pushback and that's why the two will work well together because they're blind spots on both sides.",
+      "zh": "分析得出的结论是，这家公司之所以便宜，唯一的原因是它其实一直处于长期衰退中，而且没有像同行那样在资本开支（capex）上投入。这就是反面的意见，也正因如此两者能很好地配合，因为双方都有盲点。"
+    },
+    {
+      "i": 22,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:53",
+      "en": "The Quant is objective and scalable as I mentioned, but it doesn't necessarily capture all that's going on with the company. Whereas the fundamental side, it's more subjective. And so doesn't necessarily have the breadth of insights, but there are oftentimes some very insightful things that aren't captured",
+      "zh": "如我所说，量化是客观且可扩展的，但它不一定能捕捉到公司发生的全部情况。而基本面这边更主观，所以不一定有那种广度洞见，但常常有一些非常有洞察力的东西是模型没有捕捉到的。"
+    },
+    {
+      "i": 23,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:11",
+      "en": "by the models. And so for that reason, I think from where we stand today, to be in a world class asset manager, you need to have both skill sets. And how does fidelity decide when to use quant and when to use fundamental approaches in portfolio construction?",
+      "zh": "正因如此，我认为以我们今天所处的位置，要成为一家世界级的资产管理机构，你需要同时具备这两种技能。那么 Fidelity 在构建组合时，如何决定何时用量化、何时用基本面方法呢？"
+    },
+    {
+      "i": 24,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:28",
+      "en": "Well, it kind of depends on the product. So I always say that so you mentioned portfolio construction. Let me just first pull on that thread because I do have a strong view there. Traditional asset managers are really good at picking stocks. I found very few that are good at",
+      "zh": "这要看具体产品。我总会这么说——你提到了组合构建，让我先顺着这个话头讲，因为我在这方面有一个很强的观点。传统资产管理机构非常擅长选股，但我发现很少有人擅长"
+    },
+    {
+      "i": 25,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:42",
+      "en": "portfolio construction. And the reason that is is that portfolio construction is far more nuanced than most traditional active managers appreciate. A lot of them come at it and say, here are my 50 best ideas. Equally weight them. And they think that that's a reasonable approach.",
+      "zh": "组合构建。原因在于，组合构建远比大多数传统主动经理所认识到的要微妙得多。他们中很多人一上来就说，这是我最好的 50 个想法，等权重配置，并认为这是合理的做法。"
+    },
+    {
+      "i": 26,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:58",
+      "en": "Really not cognizant of some of the unintended risks that might be embedded within their portfolio when they do that. And so I do find that Quants are much better at constructing portfolios because we take much more into account. So we will construct the portfolio to maximize the exposure to",
+      "zh": "却全然没有意识到这样做时组合里可能嵌入了哪些意料之外的风险。所以我确实发现量化更擅长构建组合，因为我们考虑的因素要多得多。我们会构建组合，以最大化对那些"
+    },
+    {
+      "i": 27,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:15",
+      "en": "the stocks that are likely to outperform. But then we will minimize unexpected risks which are many dimensional. It could be country. It could be sector. It could be risk factors like liquidity. Like there's a lot more that feeds into a way that a quant would construct a portfolio as opposed",
+      "zh": "可能跑赢的股票的敞口。但同时我们会最小化意外风险，而这些风险是多维的，可能是国家、可能是行业，也可能是像流动性这样的风险因子。相比传统主动经理，量化在构建组合时纳入的东西要多得多。"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:30",
+      "en": "to a traditional active manager. Is there any like internal competition within fidelity between the folks running quant strategies and traditional active managers? I think there's always a little bit of healthy competition, especially when you've got two mandates that are the outcome",
+      "zh": "在 Fidelity 内部，跑量化策略的人和传统主动经理之间有没有内部竞争？我认为总会有一点良性的竞争，尤其是当你有两个结果相似的授权（mandate）时。"
+    },
+    {
+      "i": 29,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:46",
+      "en": "is similar. So an example would be income. And so we've got income strategies that I myself design and run. And they're all quantitatively built and run. Whereas we have some other income strategies that are run by our fundamental portfolio managers. Naturally, if I win an award,",
+      "zh": "举个例子就是收益型（income）策略。我们有一些收益型策略是我自己设计并运作的，它们全都是用量化方式构建和运行的。而我们还有一批收益型策略是由基本面组合经理运作的。自然，如果我拿了一个奖，"
+    },
+    {
+      "i": 30,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:03",
+      "en": "I'm sure that they're seething a little bit. But again, we're all in the same team and a little bit of healthy competition is a good thing. Super interesting. Competition on one side. But I'm assuming you guys kind of chat about what's working and what's not working as well. Yes, yes, we do.",
+      "zh": "我相信他们心里会有点不是滋味。但话说回来，我们都在同一个团队里，一点良性竞争是好事。非常有意思。一方面是竞争，但我想你们彼此也会聊聊什么奏效、什么不奏效吧。是的，是的，我们会。"
+    },
+    {
+      "i": 31,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:17",
+      "en": "And that's where I think actually quant has a strength in that because we're good at seeing the forest from the trees. That example I gave were that portfolio construction question you asked. Given our view is so broad, a lot of times a fundamental manager might be underperforming and",
+      "zh": "而这正是我认为量化的一个优势所在，因为我们善于见林又见木。回到你问的那个组合构建问题的例子。由于我们的视角非常宽，很多时候一位基本面经理可能表现不佳，却"
+    },
+    {
+      "i": 32,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:34",
+      "en": "not really understand why. But then because our aperture is so big, someone like me or someone else on our team will analyze that same portfolio. Oh, you're underperforming because you're underweight AI. And that's a theme that's outperforming right now. And it's expressing itself in a lot of",
+      "zh": "并不真正理解原因。但因为我们的视野足够大，像我或团队里的其他人会去分析同一个组合，然后说，哦，你跑输是因为你低配了 AI，而这是当下正在跑赢的一个主题，它正以很多"
+    },
+    {
+      "i": 33,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:49",
+      "en": "different ways outside of tech, which may not be appreciated. So that's kind of what the push and pull sometimes looks like. We've been talking about quant just broadly speaking, but more specifically, how do you describe factor investing? So I always try to demystify factor investing by simply saying",
+      "zh": "科技行业之外的不同方式表现出来，这一点可能没被充分认识到。所以这大致就是那种推拉有时呈现的样子。我们一直在泛泛地谈量化，但更具体地说，你会如何描述因子投资（factor investing）？我总是试图用一句简单的话来揭开因子投资的神秘面纱，"
+    },
+    {
+      "i": 34,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:06",
+      "en": "it's buying stocks based off of characteristics. Now, we've said that there are some characteristics that have been found out before we're time. But I always like to frame it that way because I would argue that every active manager is buying off of characteristics of some sort.",
+      "zh": "就是基于特征来买股票。我们说过，有些特征早在我们这个时代之前就已经被发现了。但我总喜欢这样来表述，因为我认为每一位主动经理其实都在基于某种特征买股票。"
+    },
+    {
+      "i": 35,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:23",
+      "en": "They're here at Fidelity. If you ask the fundamental manager, they're all required to state what their investment philosophy is. And when they state it, it oftentimes looks and sounds like a quant philosophy. Like I say, I like investing in companies that have high barriers to entry",
+      "zh": "在 Fidelity 这里，如果你去问那些基本面经理，他们都被要求陈述自己的投资理念。而当他们陈述时，那往往看起来、听起来就像一套量化理念。比如说，我喜欢投资那些拥有高进入壁垒、"
+    },
+    {
+      "i": 36,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:37",
+      "en": "that are misprice. That's just a fundamental way of saying that I like high quality and cheap companies. How does Fidelity choose factors? So we choose factors based off of research, I mentioned analyzing various data sets. The categories don't really change per se. You know,",
+      "zh": "且被错误定价的公司。这其实只是用基本面的方式在说，我喜欢高质量又便宜的公司。那么 Fidelity 如何选择因子？我们基于研究来选择因子，我提到过分析各种数据集。这些大类本身其实并不怎么变，你知道，"
+    },
+    {
+      "i": 37,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:54",
+      "en": "you've got the broad buckets of value, quality, momentum. We sometimes talk about sentiment, but oftentimes sentiment is just another expression of momentum. The buckets don't really change, or the categories don't change, but underneath that, you can obviously have very new signals",
+      "zh": "有价值（value）、质量（quality）、动量（momentum）这些大类。我们有时会谈情绪（sentiment），但情绪往往只是动量的另一种表达。这些大类或者说分类并不怎么变，但在其之下，你显然可以有非常新的信号，"
+    },
+    {
+      "i": 38,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:11",
+      "en": "that kind of fall within one of those buckets. I mentioned credit card data, for example, from that you can derive say, fundamental momentum for sales and that sort of thing. It's a journey of curiosity and thought. You're always looking at what data sets can give you",
+      "zh": "落入其中某个大类。比如我提到的信用卡数据，从中你可以推导出销售的基本面动量之类的东西。这是一场好奇与思考的旅程。你总是在观察哪些数据集能给你带来"
+    },
+    {
+      "i": 39,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:28",
+      "en": "a unique edge. We also say very abreast with academic research and what's the latest academic literature is for what might be a net new signal that could provide an investible edge. Do you do a lot of your own sort of out of sample testing when you're looking at a factor to see",
+      "zh": "独特的优势。我们也会紧跟学术研究，关注最新的学术文献中是否有可能带来可投资优势的全新信号。当你在考察一个因子、想看它历史上表现如何时，你们会做大量的样本外（out of sample）测试吗？"
+    },
+    {
+      "i": 40,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:44",
+      "en": "kind of how it's worked historically? We do, yes. And I think every quant will do this. Even during your testing phase, a lot of times I keep mentioning data sets. We've got a very big budget for investing in new data. I think we spend about 10 million per year. And so when we acquire a new",
+      "zh": "会，是的。我认为每个量化人都会这么做。即使在测试阶段，我一直提到数据集——我们有一笔很大的预算用于投资新数据，我想我们每年大约花 1000 万美元。所以当我们获得一个新的"
+    },
+    {
+      "i": 41,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:00",
+      "en": "data set, we'll split it in half and say, okay, we'll do testing on the first half and then find a signal and then test whether or not that worked on the second half as a kind of an out of sample test. But then if you fast forward to production, we're actually using these signals live.",
+      "zh": "数据集时，我们会把它一分为二，说，好，我们在前半部分做测试，找到一个信号，然后在后半部分测试它是否奏效，作为一种样本外测试。但如果快进到生产环节，我们其实在实盘使用这些信号。"
+    },
+    {
+      "i": 42,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:16",
+      "en": "It's the same process. We constantly monitor on a live basis whether or not these signals are delivering upon the expectations that were established when we were looking at the data from a back test only perspective. Makes sense. You mentioned a couple examples just in passing there,",
+      "zh": "流程是一样的。我们会持续在实盘基础上监控这些信号是否达到了我们当初仅从回测角度观察数据时所确立的预期。说得通。你刚才顺带提到了几个例子，"
+    },
+    {
+      "i": 43,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:31",
+      "en": "but which factors is fidelity actually using to build portfolios or products? We're using all the key categories, value quality momentum. We use low-vol, but usually for the strategies that use low-vol, it's more so those that are designed to be defensive specifically.",
+      "zh": "但 Fidelity 实际用哪些因子来构建组合或产品？我们用所有关键的类别，价值、质量、动量。我们也用低波动（low-vol），但通常用低波动的策略，更多是那些专门设计成防御性的策略。"
+    },
+    {
+      "i": 44,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:49",
+      "en": "I make that nuance because low-vol is an alpha factor. If you're trying to outperform over a course of an economic cycle, it doesn't outperform, but it does help very well minimizing your drawdowns. So value quality momentum, low-vol, not as much on small size. I actually have very strong views",
+      "zh": "我之所以强调这个细微差别，是因为低波动是一个 alpha 因子。如果你想在整个经济周期中跑赢，它并不会跑赢，但它确实能很好地帮你最小化回撤。所以价值、质量、动量、低波动，小盘规模（size）用得不多。我其实对"
+    },
+    {
+      "i": 45,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:06",
+      "en": "about whether or not that's a factor or not. And then high dividend, which is very correlated with value, but that kind of gets you some of us a low-vol, you're mostly doing that because you've got an income-focused objective rather than traditional value factors, you'll use high dividend yield",
+      "zh": "它到底算不算一个因子有很强的看法。然后是高股息（high dividend），它与价值高度相关，但它也能给你带来一点低波动的特性，你用高股息多半是因为你有一个以收益为目标的目的，而不是传统的价值因子——你会用高股息率"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:20",
+      "en": "to deliver that income. Okay, interesting. I've got a question about that later, so we might come back to that. But since you mentioned just strong views, I know our listeners are going to be dying to hear your views on the size factor. Here's what's very interesting about size. If you go back to",
+      "zh": "来提供那份收益。好，有意思。这个我稍后有个问题，我们可能会回到它。不过既然你提到有强烈的看法，我知道我们的听众会很渴望听听你对规模因子的观点。关于规模，非常有意思的一点是，如果你回到"
+    },
+    {
+      "i": 47,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:37",
+      "en": "how that was discovered, so if I'm a French, you can pull the data right off the website. The provocative thing that I'll share with you right now is that the data was analyzed incorrectly. And what I mean by that is that it suggests that the smaller you go down in market",
+      "zh": "它是如何被发现的——比如我是 Fama、French，你可以直接从网站上拉取数据。我现在要分享的一个颇具挑衅性的观点是：这些数据被错误地分析了。我的意思是，它暗示市值越往小走，"
+    },
+    {
+      "i": 48,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:52",
+      "en": "cap, the higher the returns. If you pull that data right off the website, that is what you will see at first blush. The reason why I say it's wrong is because that outcome was actually created by an outlier in the data right at the beginning, called it like 1970 or so. There's a big outlier.",
+      "zh": "回报就越高。如果你直接从网站上拉那份数据，乍一看确实会是这样。我之所以说它是错的，是因为那个结果实际上是由数据最开头的一个异常值造成的，大概在 1970 年前后，有一个很大的异常值。"
+    },
+    {
+      "i": 49,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:09",
+      "en": "Now we get a little technical here. If instead of doing geometric compounding of that data, and you just simply look at the median return per year, you actually don't find that the smallest companies have the highest return, what you actually find is that it's the mid cap companies,",
+      "zh": "现在我们讲得技术一点。如果你不对那份数据做几何复利，而只是简单地看每年的中位数回报，你其实并不会发现最小的公司回报最高，你真正会发现的是中盘（mid cap）公司，"
+    },
+    {
+      "i": 50,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:25",
+      "en": "it's the middle of the distribution that have the highest return. It's a bit of a fallacy to believe that being smaller and smaller market cap is going to be helpful. In fact, if you look at out of samples, if you look at, say, from 1985 to present, just look at how microcaps",
+      "zh": "是分布中间的那些公司回报最高。所以相信市值越小越好其实是一种谬误。事实上，如果你看样本外的数据，比如从 1985 年到现在，看看微盘股（microcaps）"
+    },
+    {
+      "i": 51,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:40",
+      "en": "have done relative to pretty much any other part of the marketplace. That's pretty much been the worst place to be over the last three decades. So that just speaks to that bit of fallacy in the size factor. I do believe that there is a size effect. My refinement is to call it a mid cap effect.",
+      "zh": "相对于市场几乎任何其它部分的表现如何，那基本上是过去三十年里最糟糕的地方。这恰好说明了规模因子中的那点谬误。我确实相信存在规模效应，但我的修正说法是把它称为中盘效应。"
+    },
+    {
+      "i": 52,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:55",
+      "en": "Using that same data is the middle size companies that have done the best. But even there, we've been in a very different environment over the last call it decade and a half, where it's been a winner take most environment. So it's all been about scale. If you think about the Amazon's",
+      "zh": "用同样的数据看，是中等规模的公司表现最好。但即便如此，过去大概十五年我们处在一个非常不同的环境里，那是一个赢者通吃（winner take most）的环境，所以一切都关乎规模。如果你想想世界上那些 Amazon"
+    },
+    {
+      "i": 53,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:13",
+      "en": "of the world and building a platform that gives you a competitive advantage, that's actually been a headwind to mid cap companies because they haven't had the scale of the mega cap companies. And so that kind of begs into question again, even with my slight refinement on the size factor,",
+      "zh": "以及构建一个能给你带来竞争优势的平台，这其实成了中盘公司的逆风，因为它们没有超大盘（mega cap）公司的规模。所以这又引出一个问题，即便我对规模因子做了那点小小的修正，"
+    },
+    {
+      "i": 54,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:29",
+      "en": "whether or not you believe that there's, say, a premium there that's structural. Yeah, super interesting. The first paper is by Ralph Bonds, I think, in 1981. I hadn't heard the outlier criticism, but there was another paper in 1997 by Tyler Shumway, where he basically found",
+      "zh": "你是否相信那里存在一个结构性的溢价。是的，非常有意思。我想第一篇论文是 Rolf Banz 在 1981 年发表的。我没听说过那个异常值的批评，但 1997 年还有另一篇论文，作者是 Tyler Shumway，他基本上发现"
+    },
+    {
+      "i": 55,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:44",
+      "en": "there's a delisting bias that had a very similar effect to what you're talking about. Where if you go revisit that original sample using the current Chris database, which has been corrected for that delisting bias now, you actually don't find the same effect that was found in the original paper,",
+      "zh": "存在一种退市偏差（delisting bias），其效果与你所说的非常相似。如果你用现在的 CRSP 数据库去重新审视最初的样本，而这个数据库已经对那种退市偏差做了修正，你其实并不会发现原始论文中所发现的同样效应，"
+    },
+    {
+      "i": 56,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:59",
+      "en": "which is pretty interesting. And I think that the more interesting discussion about small caps is how strong other factors are in small caps versus stocks of other sizes. I mean, I've seen some research showing that the value factor or any other factor is more pronounced in small caps",
+      "zh": "这相当有意思。我认为关于小盘股更有意思的讨论，是其它因子在小盘股中相对于其它规模股票有多强。我看到过一些研究显示，价值因子或任何其它因子在小盘股中"
+    },
+    {
+      "i": 57,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:14",
+      "en": "than it is in large caps, but mid caps could still be explaining a lot of that difference as well. Yeah, I think that speaks to market efficiencies. The way I would frame that, frankly speaking, there are more eyes looking at large cap companies. The more eyes that are paying attention,",
+      "zh": "比在大盘股中更为显著，但中盘股可能也解释了其中很大一部分差异。是的，我认为这谈到了市场有效性。坦白说，我会这样表述：盯着大盘公司看的眼睛更多。关注的眼睛越多，"
+    },
+    {
+      "i": 58,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:30",
+      "en": "the harder it is to get an edge or to know something that's not already known by the masses. And for that reason, that's why I think you see smaller factor performance in large caps, as you do say in small caps, but then you can extend that even further because the US market is",
+      "zh": "就越难获得优势，或者说越难知道一些大众还不知道的东西。正因如此，我认为你会看到因子表现如你所说，在大盘股中较弱、在小盘股中较强。但你还可以把这个逻辑进一步延伸，因为美国市场"
+    },
+    {
+      "i": 59,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:47",
+      "en": "very efficient. But if you go to a less efficient market like emerging markets, you've got much higher outperformance to quantitative factors there. And I think it's mostly because of less efficiency. I want to go back, Bobby, to your comment about using academic research. And I'm curious how",
+      "zh": "非常有效。但如果你去一个效率较低的市场，比如新兴市场，那里量化因子的超额表现要高得多。我认为这主要是因为效率更低。我想回到你关于使用学术研究的评论，Bobby，我很好奇"
+    },
+    {
+      "i": 60,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:03",
+      "en": "fidelity decides when to use academic research and when to use your own research before pursuing a factor. We'll use everything. We're going to use everything at our disposal and evaluate it very objectively to one, identify if there's a signal there. But then as it pertains to academic",
+      "zh": "Fidelity 如何决定何时用学术研究、何时用自己的研究来推进一个因子。我们会用一切。我们会利用手上一切可用的东西，并非常客观地评估它，一是判断那里是否有信号。但就学术"
+    },
+    {
+      "i": 61,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:21",
+      "en": "in particular, the thing that you need to be most concerned about is the persistence of that signal. Now that it's been broadcast to the world, I think it's very well documented that academics will publish on one day. And then, you know, you look fast forward a year or two,",
+      "zh": "研究而言，你最需要担心的是那个信号的持续性。既然它已经被广播给全世界，我认为有非常充分的记录表明，学术界的规律是某一天发表，然后你往后看一年、两年、"
+    },
+    {
+      "i": 62,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:35",
+      "en": "three, five, the signal has much less efficacy, not surprisingly, because you now told everybody what to do and how to do it. And that kind of gets beginning going back to my efficiency statement. The market is going to become more efficient in its price discovery, which all things being equal,",
+      "zh": "三年、五年，那个信号的效力就小得多了，这并不令人意外，因为你现在已经告诉了每个人该做什么、怎么做。这又回到我关于有效性的说法。市场在价格发现上会变得更有效，而在其它条件相同的情况下，"
+    },
+    {
+      "i": 63,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:50",
+      "en": "reduces the alpha opportunity. You're touching on this now. I'm really curious how you or you end fidelity view factor premiums, whether they're mispricings, which is kind of what we were just talking about with less efficient parts of the market or whether they're risk premiums. Do you",
+      "zh": "这会减少 alpha 机会。你现在正好触及这一点。我很好奇你或者 Fidelity 如何看待因子溢价——它们究竟是错误定价（mispricings）（也就是我们刚才谈的市场中效率较低的部分），还是风险溢价（risk premiums）。你们"
+    },
+    {
+      "i": 64,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:05",
+      "en": "guys have a view on that? Yes. So there are a couple of things I'll say there. There are certainly quants here at fidelity that will view it in the way that you just framed it as being a risk premium as an example. The provocative thing that I'll share is that I think that that's the",
+      "zh": "对此有观点吗？有。关于这点我说几件事。Fidelity 这里当然有一些量化人会用你刚才表述的那种方式来看待，比如把它当作风险溢价。我要分享的一个颇具挑衅性的观点是，我认为那是"
+    },
+    {
+      "i": 65,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:19",
+      "en": "wrong way to look at it. The reason why is my very first assignment when I joined it 17 years ago was to determine what drive stocks. We called it a perfect foresight analysis. So if you could know anything, what should you know? The punchline from that research was that stocks follow earnings,",
+      "zh": "错误的看法。原因在于，我 17 年前加入时的第一个任务，就是搞清楚是什么在驱动股票。我们称之为完美预见分析（perfect foresight analysis）。也就是说，如果你能知道任何事，你应该知道什么？这项研究的结论是，股票跟随盈利，"
+    },
+    {
+      "i": 66,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:38",
+      "en": "but more specifically within that statement, it's the part of earnings that are unexpected, which is what drive stocks. So that will manifest itself either call it a surprise or revision. And it works 100% at times. So if you create a portfolio with perfect foresight revision,",
+      "zh": "但更具体地说，是盈利中出人意料的那部分在驱动股票。所以它会表现为一个惊喜（surprise）或修正（revision）。而且它 100% 奏效。如果你用完美预见的修正来构建一个组合，"
+    },
+    {
+      "i": 67,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:54",
+      "en": "there's never been a year that it's underperform. And so with that statement, if you work backwards, what I found through my research is that factors work because at different parts of the economic cycle, they're putting you into those stocks that are likely to have future earnings revisions. And what's",
+      "zh": "从来没有任何一年它跑输过。基于这个论断往回推，我通过研究发现，因子之所以奏效，是因为在经济周期的不同阶段，它们会把你带入那些未来更有可能出现盈利修正的股票。有意思的是，"
+    },
+    {
+      "i": 68,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:12",
+      "en": "interesting about that is when you look at when factors don't work, it's precisely because of that reason where taking value as an example, someone say, Hey, value didn't do well in whatever particular year. If you actually lift the hood up open and look at the earnings revisions of your",
+      "zh": "当你观察因子什么时候不奏效，恰恰也是因为这个原因。以价值为例，有人说，嘿，价值在某一年表现不好。如果你真的掀开引擎盖，去看那些你以为是便宜的公司的盈利修正，"
+    },
+    {
+      "i": 69,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:27",
+      "en": "what you thought were cheap companies, if value is a factor as a category didn't work, it's because relative to the broader market, it had less exposure to earning revisions on a go forward basis. So for that reason, that's why I think about factors differently than as a risk premium. When I",
+      "zh": "如果价值作为一个因子类别没有奏效，那是因为它相对于更广泛的市场，在未来对盈利修正的敞口更小。正因如此，我对因子的思考方式不同于把它当作风险溢价。当我"
+    },
+    {
+      "i": 70,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:42",
+      "en": "think back to my time as an engineer and as a scientist, I think about risk premium is almost being like physics. Like if I throw ball up in the air, it's going to come back down at 9.81 meters per second squared. And every time I throw it up, that's what's going to happen. But risk premium",
+      "zh": "回想我做工程师和科学家的那段时光，我觉得风险溢价几乎就像物理学。就像我把一个球抛向空中，它会以每秒平方 9.81 米的加速度落回来，每次我把它抛上去都是如此。但风险溢价"
+    },
+    {
+      "i": 71,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:57",
+      "en": "talks about factors as if you're going to get paid in that way. Like just because I have that exposure, I'm always going to get it. And the real wise experience has not been that. And so if those are the two reasons why I provocatively think about factors and talk about them differently",
+      "zh": "谈论因子时，就好像你会以那种方式获得回报，仅仅因为我有那个敞口，我就总能得到它。而现实世界的经验并非如此。所以这就是我为什么会以颇具挑衅性的方式去思考因子、并以不同于"
+    },
+    {
+      "i": 72,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:11",
+      "en": "than a lot of my peers do. Yeah, really interesting. How does fidelity measure value for the value factor? So we measure value for different ways at a high level, because there are a lot of different ways you can measure it. Before that I'm about to share, we chose them for diversity reasons.",
+      "zh": "很多同行的方式来谈论它们的两个原因。是的，非常有意思。Fidelity 如何为价值因子衡量价值？在高层面上，我们用不同的方式来衡量价值，因为衡量它的方式有很多种。在我接下来要分享之前，我们选择它们是出于多样性的原因。"
+    },
+    {
+      "i": 73,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:29",
+      "en": "What I mean by that is for every factor, we look for diverse expressions of that factor, with the reason being that when you combine diverse expressions of a certain factor, you end up with a more consistent return over time. For value, what we chose for diversity reasons,",
+      "zh": "我的意思是，对每一个因子，我们都会寻找该因子多样化的表达方式，原因是当你把某个因子的多样化表达组合起来时，你会得到随时间更一致的回报。对于价值，我们出于多样性原因选择的，"
+    },
+    {
+      "i": 74,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:45",
+      "en": "is to divine value from the various financial statements, one for each. And so free casual yield as one enterprise value to EBITDA is another price to tangible book as a third. And then the fourth, which is actually not derived from my financial statement. But again,",
+      "zh": "是从各类财务报表中推导出价值，每张报表对应一个。所以自由现金流收益率是一个，企业价值对 EBITDA（EV/EBITDA）是另一个，价格对有形账面价值（price to tangible book）是第三个。然后第四个其实不是从财务报表推导出来的，但同样"
+    },
+    {
+      "i": 75,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:01",
+      "en": "as to diversity is price to next 12 months earnings. And so that one is the one out of the four that is actually forward looking and ascertaining whether or not there's value versus the future fundamentals. How do those measures get chosen? For those factors, we've got more that we look at internally.",
+      "zh": "出于多样性考虑，是价格对未来 12 个月盈利（price to next 12 months earnings）。所以这四个当中，它才是真正前瞻性的那一个，用来判断相对于未来基本面是否存在价值。这些衡量方式是怎么选出来的？对那些因子，我们内部看的其实更多。"
+    },
+    {
+      "i": 76,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:19",
+      "en": "But the way that we arrived at those four was actually due to a collaboration between our quantitative analysts and our fundamental analysts. It was a two year process earlier on in my career, where we were collaborating with our quantum fundamental to define value for every single sector.",
+      "zh": "但我们最终选定那四个，实际上是因为我们量化分析师和基本面分析师之间的一次协作。那是在我职业生涯早期的一个为期两年的过程，我们量化和基本面一起协作，为每一个行业定义价值。"
+    },
+    {
+      "i": 77,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:38",
+      "en": "And so we actually have value models that are different for all 11 gig sectors based off that process. Having said that for our value factor ETF, it will be quite complicated to have 11 different definitions of value. And so what happened then is we chose the four factors that were the most",
+      "zh": "所以我们其实有价值模型，基于那个过程，对全部 11 个 GICS 行业各不相同。话虽如此，对于我们的价值因子 ETF，要同时用 11 种不同的价值定义会相当复杂。于是接下来发生的是，我们选择了那四个"
+    },
+    {
+      "i": 78,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:55",
+      "en": "common across those four sectors so that it's easier for the in-clients understand what they're getting when you're defining value in a consistent way. Wow, yeah. The collaboration idea is super interesting to define what value means. That's got to be a very unique to fidelity type thing.",
+      "zh": "在这四个行业中最通用的因子，这样当你以一种一致的方式定义价值时，客户更容易理解他们得到的是什么。哇，是啊。用协作来定义价值的含义，这个想法非常有意思。这一定是 Fidelity 独有的一种做法。"
+    },
+    {
+      "i": 79,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:12",
+      "en": "It is. And having a different definition for every sector is also very unique. You touch on this briefly when we're talking about academic research. Why do you think investors should expect factor premiums, many of which we've just talked about to persist once the market knows about them?",
+      "zh": "确实如此。而且为每个行业采用不同的定义也非常独特。你在谈学术研究时简要提到过这一点。你认为为什么投资者应该期待因子溢价——我们刚谈过的很多——在市场知道它们之后仍然持续？"
+    },
+    {
+      "i": 80,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:30",
+      "en": "So this is an interesting question. And I will have a couple of takes there. I would first state that as an expectation, your starting point should not necessarily be that it's going to persist. And the reason why I say that is to my prior comment I made about if you tell the world how to do",
+      "zh": "这是个有意思的问题，我有几个看法。我首先会说，作为一种预期，你的出发点不应该一定是它会持续。我这么说的原因是回到我之前的评论：如果你告诉全世界该怎么"
+    },
+    {
+      "i": 81,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:46",
+      "en": "it and you make it easy to do, I would actually take the other side of your question and say you should not expect it to persist or not persist at the same magnitude as what was in the paper. Now having said that was interesting about market efficiency is that sometimes things persist",
+      "zh": "做，而且你让它变得容易做，我其实会站在你问题的反面说，你不应该期待它持续，或者说不应该期待它以论文中那样的同等幅度持续。话虽如此，关于市场有效性有意思的一点是，有时候一些东西会持续，"
+    },
+    {
+      "i": 82,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:04",
+      "en": "because of either structural or behavioral reasons that prevent investors from arbitraging away that particular signal, whatever it is. For example, value obviously has had struggles, but I don't see value as a factor going away because value is not glamorous. And people are drawn to glamour",
+      "zh": "是因为存在结构性或行为性的原因，阻止投资者把那个特定信号套利掉，不管它是什么。举个例子，价值显然一直有挣扎，但我并不认为价值作为一个因子会消失，因为价值不光鲜，而人们被光鲜的"
+    },
+    {
+      "i": 83,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:23",
+      "en": "stocks. That's going to create opportunity for value to shine. I take issue with calling it a premium because that implies you're going to get it all the time. I don't believe that at all, but I do think it in very specific parts of the economic cycle, you're going to get paid",
+      "zh": "股票所吸引。这就会为价值创造闪耀的机会。我对把它称为溢价有异议，因为那暗示你会一直得到它。我完全不相信这一点，但我确实认为在经济周期非常特定的阶段，你会从价值上"
+    },
+    {
+      "i": 84,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:36",
+      "en": "very well from value. And it's mostly just a decision point of when that's going to be. You mentioned trouble's Bobby. What's your view on the supposed death of the value premium? I think that what did Mark Twain say? The rumors of my death have been overly exaggerated.",
+      "zh": "得到非常好的回报。这基本上只是一个何时会发生的决策点。你提到了麻烦，Bobby。你怎么看所谓价值溢价的消亡？我觉得，Mark Twain 是怎么说的来着？关于我死亡的传言被过度夸大了。"
+    },
+    {
+      "i": 85,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:53",
+      "en": "I would say that for value. I think that it's still alive and well, but my view is that, and actually, this is true for all factors. I believe that all factors are cyclical. There are parts of the economic cycle that are tailwinds as well as headwinds for the factor.",
+      "zh": "对于价值，我会说它仍然活着并且好好的。但我的观点是——其实这对所有因子都成立——我相信所有因子都是周期性的。经济周期中有些阶段对某个因子是顺风，也有些阶段是逆风。"
+    },
+    {
+      "i": 86,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:07",
+      "en": "Value as a factor tends to put you into stocks that are more economically sensitive. And so when you're in an economic slowdown, you shouldn't expect value to outperform because during that period, you're less likely to get an earning surprise on cheap stocks.",
+      "zh": "价值作为一个因子，往往会把你带入那些对经济更敏感的股票。所以当处于经济放缓期时，你不应该期待价值跑赢，因为在那段时间，你更不可能在便宜的股票上获得盈利惊喜。"
+    },
+    {
+      "i": 87,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:22",
+      "en": "Particularly, if you're going to get a surprise at all, it's usually to the downside because the economic prospects have come in lower than what was expected. The converse of that, however, like the best time that I found in my research to be in value is coming out of recession. And that's because the stocks have gotten so beaten down,",
+      "zh": "特别是，如果你真的会得到惊喜，那通常是向下的，因为经济前景比预期的要低。然而反过来，我在研究中发现持有价值的最佳时机，是走出衰退的时候。那是因为股票已经被打压得很惨，"
+    },
+    {
+      "i": 88,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:41",
+      "en": "oftentimes what happens is a stock will be selling or making this up, selling t-shirts. They've got one dollar of earnings potential on average selling t-shirts. But in recession, consumers cut back what they usually earn maybe goes from one dollar per share to 50 cents per share.",
+      "zh": "常常发生的情况是，打个比方，一只股票在卖 T 恤，它平均卖 T 恤有 1 美元的盈利潜力。但在衰退中，消费者削减开支，它通常的盈利可能从每股 1 美元降到每股 50 美分。"
+    },
+    {
+      "i": 89,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:58",
+      "en": "When you come out of recession, the economy kind of renormalizes. And so as you get back to the normal propensity of buying a shirt, that company now has a one dollar earnings potential from 50 cents, a depressed 50 cents. And so for that reason, that's when you look over time,",
+      "zh": "当你走出衰退时，经济会重新正常化。所以当你回到买一件衬衫的正常倾向时，这家公司现在就有了从被压抑的 50 美分回到 1 美元的盈利潜力。正因如此，当你纵观历史，"
+    },
+    {
+      "i": 90,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:14",
+      "en": "the highest returns to value have actually been coming out of the COVID recession. Similar thing happened there out of the GFC. Those ended up being fantastic at times to be in a value factor. That makes sense whether you take a position on them being mispricings",
+      "zh": "价值最高的回报其实出现在走出新冠衰退的时候。走出全球金融危机（GFC）时也发生了类似的情况，那些时候最终都是持有价值因子的绝佳时机。这说得通，无论你把它们定位成错误定价"
+    },
+    {
+      "i": 91,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "24:30",
+      "en": "or risk premiums. There's a logical explanation with either lens to what you just said. You mentioned this earlier and I said I would come back to it. Why is dividend yield a factor? And to really put a point on the question, aren't differences in expected returns related to dividend yield subsumed by other factors like quality and value?",
+      "zh": "还是风险溢价，对你刚才所说的，用任何一种视角都有合乎逻辑的解释。你早前提到这一点，我说过会回到它。为什么股息率（dividend yield）是一个因子？把问题问得更尖锐一点，与股息率相关的预期回报差异，难道不是已经被质量和价值等其它因子所包含了吗？"
+    },
+    {
+      "i": 92,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:48",
+      "en": "I agree. I mean, it's dividend yield is interesting. You kind of hit the nail on the head. It kind of sits somewhere between value and quality. It gives you something slightly different than value mostly because, well, first of all, you've got price and denominator. So anytime you do",
+      "zh": "我同意。我是说，股息率很有意思，你算是说到点子上了。它某种程度上处在价值和品质之间。它给你的东西与价值略有不同，主要是因为，首先，你的分母里有价格。所以任何时候你这样"
+    },
+    {
+      "i": 93,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:03",
+      "en": "that, you're going to be correlated with value. But the interesting thing about dividend yield as a valuation factor is the only valuation factor that has some management judgment in there. So what I mean by that is corporate management, they decide what the dividend is going to be.",
+      "zh": "做，你都会与价值相关。但股息率作为一个估值因子有意思的地方在于，它是唯一一个包含了一些管理层判断的估值因子。我的意思是，公司管理层决定股息会是多少。"
+    },
+    {
+      "i": 94,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:18",
+      "en": "And so for that reason, they have the ability to, in a bit of a way, manufacture what the yield is going to be. Or you don't have that with other expressions of value like free cash for yield. I mentioned earlier, it can just decide I'm going to have a whole lot more free cash for yield.",
+      "zh": "正因如此，他们有能力在某种程度上制造出收益率会是多少。而价值的其它表达方式，比如我之前提到的自由现金流收益率，你就没有这一点。一家公司不能只是决定我要有多得多的自由现金流收益率，"
+    },
+    {
+      "i": 95,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:33",
+      "en": "That's more so driven by the prospects of the business. But then you mentioned quality, there's a correlational quality there because you don't normally pay out cash if you're having rough times economically for your company. And so that kind of gives you this quality profile as well,",
+      "zh": "那更多是由业务前景驱动的。但你提到了质量，那里也存在与质量的相关性，因为如果公司经济状况艰难，你通常不会派发现金。所以这也给了你这种质量特征，"
+    },
+    {
+      "i": 96,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:50",
+      "en": "bit of a defensiveness. Having said all that, if I nerd out and just say, okay, well, what happens if I put it into a multifactor regression and see whether or not there's some residual coefficient there, even though it's correlated with the value and with the quality, it doesn't get completely",
+      "zh": "还有一点防御性。话虽如此，如果我较真一下，说，好，那我把它放进一个多因子回归里，看看那里是否有一些残差系数会怎样——即便它与价值和品质相关，如果你做一个多因子回归并把股息放进去，它并不会被那两者完全"
+    },
+    {
+      "i": 97,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:05",
+      "en": "subsumed by the two of those if you do a multifactor regression and include dividend in there. How much weight should these factors be given in portfolio construction? That's very nuanced. There are a couple of ways I've seen it done. One way to do it would be to",
+      "zh": "吸收，那里会有一些残差系数。在构建组合时，这些因子应该被赋予多大权重？这非常微妙。我见过几种做法。一种做法是"
+    },
+    {
+      "i": 98,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:20",
+      "en": "weight factors by their efficacy, which I think is intuitive, whereas if you have a factor that earns double the alpha over time of another, then you might consider giving it twice the amount of weight. And so that's a fair and reasonable approach. Having said that, there are many other",
+      "zh": "按因子的效力来加权，我认为这很直观，也就是说，如果你有一个因子随时间赚取的 alpha 是另一个的两倍，那你或许可以考虑给它两倍的权重。这是一种公平合理的方法。话虽如此，还有很多其它"
+    },
+    {
+      "i": 99,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:38",
+      "en": "sensible things to do as well. And some of it depends on what your investment objective is. And so as an example, if you're wanting to have the highest risk of adjusted return, you might include say low volatility, which on average doesn't have alpha to it, but it does very",
+      "zh": "同样明智的做法。其中一些取决于你的投资目标是什么。举个例子，如果你想要最高的风险调整后回报，你或许会纳入低波动，它平均而言没有 alpha，但它在"
+    },
+    {
+      "i": 100,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:54",
+      "en": "good at minimizing your downside. And so you'll have that along with what your other quote-unquote alpha factors are. Similarly, I mentioned running personally some income strategies. And so obviously in those, I'm giving much more weight to dividend yield as opposed to a quality",
+      "zh": "最小化你的下行方面做得非常好。所以你会把它和你其它所谓的 alpha 因子一起持有。类似地，我提到我个人运作一些收益型策略，所以在那些策略里，我显然给股息率的权重要远高于质量、"
+    },
+    {
+      "i": 101,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:11",
+      "en": "or value or momentum, because the whole investment objective is to generate yield in a reasonable and consistent way. And then the final way that I was share is that there's a bit of elegance and simplicity. I've seen it work very well, simply equally waiting your factors. You still want to",
+      "zh": "价值或动量，因为整个投资目标就是以合理且一致的方式产生收益。然后我要分享的最后一种方式是，这里有一种优雅和简洁。我见过它运作得非常好，就是简单地对你的因子等权重。你仍然想要"
+    },
+    {
+      "i": 102,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:27",
+      "en": "account for correlation. So if you've got two factors that are highly correlated, equally waiting, you're basically just double counting the one factor. But assuming that you've got some array of factors and they're not too correlated with each other, I've seen it work very well, just simply equally",
+      "zh": "考虑相关性。所以如果你有两个高度相关的因子，等权重基本上就是在对同一个因子重复计算。但假设你有一组因子，它们彼此之间相关性不太高，我见过只是简单地等权重"
+    },
+    {
+      "i": 103,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:41",
+      "en": "waiting them. And out of sample, you get a fairly good outcome. That makes a lot of sense for waiting. I agree, equal waiting is pretty nice as a simple solution. And often an effective one. How does federally approach combining the factors and portfolio construction, though? Like if we say",
+      "zh": "就能运作得非常好。在样本外，你会得到一个相当不错的结果。对于加权，这很有道理。我同意，等权重作为一个简单的解决方案相当不错，而且往往很有效。不过 Fidelity 在组合构建中如何处理因子的结合呢？比如说"
+    },
+    {
+      "i": 104,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:56",
+      "en": "we're going to equal weight two factors, there's a lot of different ways you can actually do that combination. How do you guys approach it? So on our active business, we do an equally waiting, but it's more so we want the exposure on the back end to be equal. So the subtle nuance here is on the",
+      "zh": "我们要对两个因子等权重，其实有很多不同的方式来真正做那种结合。你们是怎么做的？在我们的主动管理业务上，我们做等权重，但更多是我们希望后端的敞口是相等的。所以这里微妙的差别在于"
+    },
+    {
+      "i": 105,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "28:14",
+      "en": "front end, how you do stock selection. If you combine your factors and say, I'm going to equally wait value and momentum and quality. And then you construct your portfolio using that equally weighted signal on the back end, your exposure to those factors might not be equal. The fine new",
+      "zh": "前端，也就是你如何做选股。如果你把因子结合起来，说我要对价值、动量和质量等权重，然后你用那个等权重的信号在后端构建组合，你对那些因子的敞口可能并不相等。我想在这里"
+    },
+    {
+      "i": 106,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "28:31",
+      "en": "on some trying to draw here is that oftentimes what happens is the front end signal gets tweaked in such a way so that the back end exposures are all equal. And the reason that's sensible to do is that in terms of your risk and return and what your drivers are, you're basically saying I want",
+      "zh": "试图点出的微妙之处是，通常发生的情况是，前端信号会被调整，使得后端的敞口全都相等。这样做之所以合理，是因为就你的风险、回报以及驱动因素而言，你基本上是在说，我想要"
+    },
+    {
+      "i": 107,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "28:48",
+      "en": "diversity or equal representation in terms of the contributions to the return on the back end. That's the way that we do it most commonly within our active who manage business. And then how do you treat company size in the multi factor strategies? Size is something that we're normally trying to mitigate. We don't too often bet on size",
+      "zh": "后端对回报贡献的多样性或均等的代表性。这就是我们在主动管理业务中最常采用的做法。那么你们在多因子策略中如何处理公司规模？规模是我们通常试图去中和的东西。我们不太经常明确地押注规模，"
+    },
+    {
+      "i": 108,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:10",
+      "en": "explicitly. And so what happens is in practice for us, we try to mean size neutral. So what that means is we want the final portfolio to have the same weighted average market cap as the broader market. It basically means that we have the same or similar representation across market cap as say the",
+      "zh": "所以在实践中，对我们来说，我们努力做到规模中性（size neutral）。这意味着我们希望最终组合拥有与更广泛市场相同的加权平均市值。基本上就是说，我们在各个市值区间上拥有与"
+    },
+    {
+      "i": 109,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:28",
+      "en": "TSX or the S&P 500, whatever the underlying benchmark is. Because we very strongly believe that any bet you make should be intentional. The worst case that I've actually seen is if I take a value strategy, for example, if you're not very thoughtful in your portfolio construction, you'll be in",
+      "zh": "TSX 或 S&P 500（无论标的基准是什么）相同或相似的代表性。因为我们非常坚信，你做的任何押注都应该是有意为之的。我实际见过的最糟糕的情况是，如果我拿一个价值策略举例，如果你在组合构建上不够深思熟虑，你会持有"
+    },
+    {
+      "i": 110,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:43",
+      "en": "cheap stocks. But in addition to being in cheap stocks, you'll also be in small stocks. And so the question that I often ask is, well, did you want to make both of those bets? If you did, that's great. That's perfect. More often than not, you have investors that only wanted to make one of those",
+      "zh": "便宜的股票。但除了持有便宜的股票，你还会持有小盘股。所以我常常问的问题是，那么，这两个押注你都想做吗？如果你想，那很好，那很完美。但更多时候，你面对的投资者只想做其中"
+    },
+    {
+      "i": 111,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "29:56",
+      "en": "bets, the value one. And then they ended up with an unintentional small size bet in addition to that. Interesting. Yeah. So you're kind of controlling for the exposure, but not targeting it. Yes, yes, controlling it, but not targeting. One of the things I noticed, at least with the",
+      "zh": "一个押注，也就是价值那个。然后他们最终除了那个之外，还有一个无意间的小盘规模押注。有意思。是的。所以你是在控制那个敞口，而不是以它为目标。是的，是的，控制它，但不以它为目标。我注意到的其中一件事，至少对于我们"
+    },
+    {
+      "i": 112,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:10",
+      "en": "Canadian listed factor products that we have available to us, is that a lot of them are single factor, at least my name, like it's a value factor fund, a momentum factor, and so on. Why does fidelity have single factor funds instead of a single multifactor strategy?",
+      "zh": "在加拿大能买到的上市因子产品来说，是它们很多都是单因子的，比如它是一只价值因子基金、一只动量因子基金等等。为什么 Fidelity 有单因子基金，而不是一个单一的多因子策略？"
+    },
+    {
+      "i": 113,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:26",
+      "en": "Very question. I think that there are use cases for both and pros and cons to prove. We offer single factor because we found that asset allocators really like to have exposure to the building blocks and then deciding for themselves how much value do I want right now as opposed to quality",
+      "zh": "好问题。我认为两者都有用武之地，也各有优缺点。我们提供单因子，是因为我们发现资产配置者真的很喜欢拥有对这些基础模块（building blocks）的敞口，然后由他们自己决定，此刻我想要多少价值、相对于质量"
+    },
+    {
+      "i": 114,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:43",
+      "en": "and how that might change, depending on where I am within the economic cycle. When you have the building blocks, that still affords you the opportunity to create a multifactor solution, just buying them all or some combination of them, if that's what you want. I mean, said that, if I pivot and talk about",
+      "zh": "又如何，以及这可能会如何随我处于经济周期的哪个位置而变化。当你拥有这些基础模块时，它仍然给了你创建一个多因子解决方案的机会，就是把它们全买了，或者按你想要的某种组合来买。话虽如此，如果我转过来谈谈"
+    },
+    {
+      "i": 115,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:58",
+      "en": "multifactor solutions and the pros and cons to that, where you're basically combining all the factors within a single portfolio, so one key reason why that is helpful is that that actually gives you the highest exposure to all the factors. And so if you say to me, Bobby, give me one portfolio",
+      "zh": "多因子解决方案及其优缺点，也就是你基本上把所有因子结合进一个单一的组合里，这样做之所以有帮助的一个关键原因是，它其实给了你对所有因子最高的敞口。所以如果你对我说，Bobby，给我一个组合，"
+    },
+    {
+      "i": 116,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "31:14",
+      "en": "and you maximize exposure to everything, I can do that most effectively in a one portfolio wrapper than I can if I have to buy all the building blocks separately. Having said that, there are drawbacks, one of which being when it comes time to attribution, it's harder to",
+      "zh": "让你对所有东西的敞口最大化，那么用一个单一的组合外壳来做这件事，比我不得不分别购买所有基础模块要更有效。话虽如此，也有一些缺点，其中之一是当需要做归因（attribution）时，更难去"
+    },
+    {
+      "i": 117,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "31:30",
+      "en": "attribute, not impossible, but harder to attribute the performance, what drove your portfolio over the last quarter. That's never a problem when you're outperforming. People don't really worry about attribution when we outperform. When you're underperform, however, having difficulty explaining",
+      "zh": "归因——不是不可能，而是更难——去归因上个季度是什么在驱动你的组合表现。当你跑赢时，这从来不是问题，人们跑赢时并不太担心归因。然而当你跑输时，难以解释"
+    },
+    {
+      "i": 118,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "31:46",
+      "en": "how and why you underperform is something that gets you fired. How should an investor's objectives affect the factors they target? I oftentimes talk about investment outcomes. Fidelity, our investors typically want one of three outcomes. First being capital appreciation, the second being capital",
+      "zh": "你如何以及为何跑输，是会让你被解雇的事。投资者的目标应当如何影响他们所瞄准的因子？我常常谈投资结果。在 Fidelity，我们的投资者通常想要三种结果之一。第一是资本增值，第二是资本"
+    },
+    {
+      "i": 119,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:05",
+      "en": "preservation, and then the third being using equities for income. And so each of those three use cases has a very different factor prescription to achieve that outcome. So if I start with the first capital appreciation, value quality momentum, all three do a good job at creating that outcome,",
+      "zh": "保值，第三是用股票来获取收益。这三种用途中的每一种，都有一套非常不同的因子处方来实现那个结果。如果我从第一个资本增值开始，价值、质量、动量，这三者都能很好地创造那个结果，"
+    },
+    {
+      "i": 120,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:24",
+      "en": "but low-vol doesn't help you. I've said it several times. It doesn't outperform over time. So you probably don't want very much allocation to low-vol if any, if your objective is capital appreciation. Capital preservation, however, is almost the opposite of that, where someone who wants",
+      "zh": "但低波动帮不了你。我说过好几次了，它随时间不会跑赢。所以如果你的目标是资本增值，你大概不会想要太多低波动的配置，如果有的话。然而资本保值几乎与之相反，一个想要"
+    },
+    {
+      "i": 121,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:40",
+      "en": "to grow their portfolio, but do so and the least risky way, they're going to want a lot of low-vol and their portfolio. And then similarly, income, which we've talked about before, the one factor that you should certainly have a large allocation to if your focus on income is dividend yield,",
+      "zh": "增长组合、但以风险最小的方式去做的人，会想要组合里有大量低波动。类似地，收益——我们之前谈过——如果你专注于收益，你当然应该大比例配置的那一个因子就是股息率，"
+    },
+    {
+      "i": 122,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:56",
+      "en": "but then complementing that with say like a momentum actually is very useful because it helps get you out of the dividend traps. If the investor states what outcome that they're interested in, you oftentimes can work back into what that should look like from a factor allocation perspective.",
+      "zh": "但再用比如动量来补充它其实非常有用，因为它能帮你避开那些股息陷阱（dividend traps）。如果投资者说清楚他们感兴趣的是哪种结果，你往往就能倒推出从因子配置角度看它应该是什么样子。"
+    },
+    {
+      "i": 123,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:11",
+      "en": "It's really interesting. On the income piece, our listeners are going to have their interest peaked because we've talked a lot about, at least on the theoretical side, the irrelevance of dividends and how you don't need dividends to create income. But I just want to note that I was",
+      "zh": "这真的很有意思。在收益这块，我们的听众会被勾起兴趣，因为我们谈论过很多——至少从理论层面——股息的无关性，以及你不需要股息来创造收益。但我想指出的是，我"
+    },
+    {
+      "i": 124,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:23",
+      "en": "speaking with someone who runs a larger than PWL wealth management firm in the United States, shares a very similar investment philosophy and they do run an income portfolio and income strategy because there are some investors that need income. Like there are some investors who want",
+      "zh": "曾与一位在美国经营着比 PWL 更大的财富管理公司的人交流，他们有着非常相似的投资理念，而他们确实运作一个收益型组合和收益策略，因为有一些投资者需要收益。就像有一些投资者想要"
+    },
+    {
+      "i": 125,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:37",
+      "en": "to income and behaviorally that can be good, but there are some investors like trusts in some cases where you actually need income. So I'm just saying that because listeners might have heard income strategies and been like, well, that's just a behavioral bias or whatever, but some investors",
+      "zh": "收益，从行为上看这可能是好事，但也有一些投资者，比如某些情况下的信托，是真的需要收益。我之所以这么说，是因为听众可能听过收益型策略，然后心想，嗯，那不过是一种行为偏差什么的，但有些投资者"
+    },
+    {
+      "i": 126,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:49",
+      "en": "need income. It's a real thing. You mentioned performance through the economic cycle earlier, Bobby, and how your research has shown that factors deliver their opinions at different times. Does that imply that investors should time their exposure to different factors throughout the economic cycle?",
+      "zh": "需要收益，这是真实存在的事。你早前提到了整个经济周期中的表现，Bobby，以及你的研究显示因子在不同时点兑现它们的观点。这是否意味着投资者应该在整个经济周期中择时调整他们对不同因子的敞口？"
+    },
+    {
+      "i": 127,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "34:05",
+      "en": "It's certainly an option, but the way that I like to talk about it to our clients is that you need to pick the sandbox you want to play in. And so if you believe in factors and believe that they provide value over time, one approach to getting those benefits, you don't need to be able to",
+      "zh": "这当然是一个选项，但我喜欢对客户这样讲：你需要挑选你想玩的那个沙坑。所以如果你相信因子、相信它们随时间提供价值，获得那些好处的一种方法，是你并不需要能够"
+    },
+    {
+      "i": 128,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "34:20",
+      "en": "time. You can just take what I call a structural buy and hold approach. And when you do so, you will participate in those long-term performance benefits over the course of, call it a 10-year economic cycle. So that's one way to implement and use factors. But you don't",
+      "zh": "择时。你可以只采取我所说的结构性买入并持有（structural buy and hold）的方法。当你这样做时，你会参与那些长期表现的好处，横跨大概一个 10 年的经济周期。所以这是实施和使用因子的一种方式。但你"
+    },
+    {
+      "i": 129,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "34:35",
+      "en": "have to stick to that. An alternative or the other side of the coin is to take a cyclical approach where because they all have their own unique performance profile, depending on where we are within the economic cycle, to those who are inclined to try to take advantage of that, you can then rotate",
+      "zh": "不必拘泥于此。另一种做法，或者说另一面，是采取周期性的方法，因为它们各自都有独特的表现特征，取决于我们处于经济周期的哪个位置，对于那些倾向于尝试利用这一点的人，你就可以"
+    },
+    {
+      "i": 130,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "34:52",
+      "en": "in and out of those factors that are receiving tailwinds. But the thing I always like to say with that option is it requires you to keep your hands on the wheel. If I talk about that first buy and hold approach, that's almost like cruise control. You can set in and forget it and that works",
+      "zh": "轮换进出那些正获得顺风的因子。但关于这个选项我总是喜欢说的一点是，它要求你把手一直放在方向盘上。如果我谈第一种买入并持有的方法，那几乎就像定速巡航（cruise control），你可以设定好然后忘掉它，那也行得"
+    },
+    {
+      "i": 131,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:05",
+      "en": "right. But if you take the cyclical approach, you need to be paying attention being more reactive. And so you have to choose whether or not that's the sandbox where you want to put your time and attention into. Do you have a viewer in opinion on whether time makes sense? I think it does. If you",
+      "zh": "通。但如果你采取周期性方法，你就需要一直关注、更加主动反应。所以你必须选择那是不是你想投入时间和精力的那个沙坑。你对择时是否有意义有自己的观点吗？我认为有意义。如果你"
+    },
+    {
+      "i": 132,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:20",
+      "en": "have the tools, I certainly have access to tools that help me calibrate where we are within the economic cycle. At a minimum, I think you should have access to that if you're deciding to be more cyclical. But that being said, I also would share that I don't view those two use cases as mutually",
+      "zh": "有工具的话。我当然能用到一些工具，帮助我校准我们处于经济周期的哪个位置。至少，如果你决定要更偏周期性，我认为你应该能用到那些工具。但话虽如此，我也要分享，我并不把这两种用途看作互相"
+    },
+    {
+      "i": 133,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:37",
+      "en": "exclusive. I've seen people kind of take a core and explore approach where you've got your structural allocation to whatever factors you like. And then with maybe 10 or 20% of your portfolio, you might overweight a factor because you feel like over the next 12 or 18 months value might do well.",
+      "zh": "排斥。我见过有人采取一种核心加探索（core and explore）的方法，你对你喜欢的任何因子有一个结构性的配置，然后也许用你组合的 10% 或 20%，你可能会超配某个因子，因为你觉得未来 12 到 18 个月价值可能表现不错。"
+    },
+    {
+      "i": 134,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:54",
+      "en": "Yeah. Send a little as I think cliff-assness from AQR is called it. How well can the momentum factor be captured in live portfolios? So momentum can be captured very well. The thing to be mindful about momentum is that it's much higher turnover than all the other factors. And so what you want to do then is to moderate",
+      "zh": "是的。正如我想 AQR 的 Cliff Asness 是这么叫它的。动量因子在实盘组合中能被多好地捕捉到？动量可以被捕捉得非常好。关于动量需要留意的一点是，它的换手率远高于所有其它因子。所以你接下来想做的是去节制"
+    },
+    {
+      "i": 135,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "36:14",
+      "en": "momentum unconstrained will have about 600% turnover per year. If you let it buy what it wants to buy every single month, nobody does that because you're going to quickly or road away all of your gains via transaction costs. Any implementation of momentum generally throttles that back. And so",
+      "zh": "动量。不受约束的动量每年会有大约 600% 的换手率。如果你让它每个月都买它想买的东西，没有人会那样做，因为你会很快通过交易成本把所有收益侵蚀掉。任何动量的实施通常都会把它往回压。所以"
+    },
+    {
+      "i": 136,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "36:31",
+      "en": "the sweet spot for momentum in order to capture the outperformance without eating it all the way with transaction costs, you want to be at about 150% turnover annually or less. And so we've got a variety of momentum strategies that we run. Some is high as 150, but you can actually get as low as",
+      "zh": "动量的甜蜜点，为了在不被交易成本全部吃掉的情况下捕捉超额表现，你要处在每年大约 150% 或更低的换手率。我们运行各种各样的动量策略，有的高达 150，但你其实也能低到"
+    },
+    {
+      "i": 137,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "36:47",
+      "en": "about 60% annual turnover that kind of gets you on par with many active managers. A lot of traditional active managers are also turning their portfolios in about 50 to 60% a year. And so you're able to capture momentum even at that level. We've kind of touched on this theme for the conversation,",
+      "zh": "大约 60% 的年换手率，那大致让你与许多主动经理持平。很多传统主动经理每年的组合换手率也在大约 50% 到 60%。所以即使在那个水平，你也能够捕捉动量。我们在整场对话中一直多少触及这个主题，"
+    },
+    {
+      "i": 138,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:03",
+      "en": "but I want to bring it into focus with a question. What effect does Fidelity's long history and traditional active management have on its capabilities in fact are investing? Fidelity haven't been around for as long as it has. It started in the early 60s. It's an incredible place to learn.",
+      "zh": "但我想用一个提问把它聚焦起来。Fidelity 在传统主动管理上的悠久历史，对其在因子投资上的能力有什么影响？如果 Fidelity 没有存在这么长时间——它始于 60 年代初——它真是一个令人难以置信的学习之地。"
+    },
+    {
+      "i": 139,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "37:20",
+      "en": "We have people here. So if I give you a concrete example coming out of COVID, inflation spike to the highest levels that any of us had ever seen most of us in our investing lifetime. There are people here who were investing in the 70s and then we went to say, hey, what was",
+      "zh": "我们这里有一些人。给你一个具体例子，走出新冠后，通胀飙升到我们中大多数人在投资生涯里前所未见的最高水平。这里有一些在 70 年代就在做投资的人，于是我们过去问，嘿，那时候的"
+    },
+    {
+      "i": 140,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "37:35",
+      "en": "the playbook? How should we think about investing in this type of environment? And so there's a deep history there that helps inform both fundamentally and quantitatively what we think works over time. One of the other interesting things I'll add to that is that strikingly, Fidelity's actually",
+      "zh": "剧本是什么？在这种类型的环境里我们应该如何思考投资？所以那里有一段深厚的历史，帮助我们从基本面和量化两方面印证我们认为随时间奏效的东西。我要补充的另一件有意思的事是，令人惊讶的是，Fidelity 其实"
+    },
+    {
+      "i": 141,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "37:51",
+      "en": "been saving all of its data for that period of time. On the quant side, it creates a tremendous asset that we can now leverage for basically pointing AI at our own data to kind of tease out what are useful signals that have worked over time. Wow. Yeah, that's super interesting. How much,",
+      "zh": "一直在保存那段时期所有的数据。在量化这边，这创造了一笔巨大的资产，我们现在可以利用它，基本上就是把 AI 指向我们自己的数据，去梳理出哪些是随时间奏效的有用信号。哇。是啊，那非常有意思。那么有多少，"
+    },
+    {
+      "i": 142,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "38:11",
+      "en": "if any, traditional active management goes into Fidelity's quant and factor portfolio implementation? So it depends on the product. The factor products that are listed in Canada, every single one of those was built and designed in collaboration with our fundamental counterparts.",
+      "zh": "如果有的话，传统主动管理被投入到 Fidelity 的量化和因子组合实施中？这要看产品。在加拿大上市的那些因子产品，每一个都是与我们基本面的对应团队协作构建和设计的。"
+    },
+    {
+      "i": 143,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "38:27",
+      "en": "As I walked you through before and how we chose the four definitions for values example, that was a full-on collaboration through and through. Having said that, that was a big place. So we've got a spectrum of offerings. We have some fundamental products that have zero",
+      "zh": "正如我之前带你走过的，我们如何为价值选择那四个定义，那就是一场彻头彻尾的协作。话虽如此，那是很大一块。所以我们有一个产品谱系。我们有一些基本面产品，其中量化成分为零。"
+    },
+    {
+      "i": 144,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "38:41",
+      "en": "quant as part of them. We've got some stuff sitting in the middle. It's kind of a hybrid between the two. And then we also have at the far end of the other side of the spectrum, quant-only products that have had no input whatsoever of fundamental. And so we're really offering",
+      "zh": "我们也有一些处在中间的东西，算是两者之间的混合。然后在谱系另一端的极点上，我们还有纯量化产品，它们完全没有基本面的任何输入。所以我们真正提供的是"
+    },
+    {
+      "i": 145,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "38:56",
+      "en": "choice. We've got something for everyone irrespective of what your preferred solution is. How would you articulate the risk or I guess trade-offs with factor investing that investors need to keep in mind? The biggest risk in trade-off that I constantly harp on is knowing your bets.",
+      "zh": "选择。无论你偏好的解决方案是什么，我们都有适合每个人的东西。你会如何阐述因子投资中投资者需要记住的风险，或者我猜是权衡取舍？我一直反复强调的最大风险和权衡，就是了解你的押注。"
+    },
+    {
+      "i": 146,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:14",
+      "en": "Know what you're betting on and be explicit about it. I've seen a lot of quant products that sometimes are designed very simply in terms of the portfolio construction. That's the pitfall. But in designing them very simply, there's oftentimes some unintended consequence that",
+      "zh": "知道你在押注什么，并且把它讲清楚。我见过很多量化产品，有时在组合构建上设计得非常简单，这就是陷阱所在。但把它们设计得非常简单的同时，往往会产生某种意想不到的后果，"
+    },
+    {
+      "i": 147,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:30",
+      "en": "provides a detriment to the shareholder. It's kind of rattle off some examples. One way to create a dividend product if you're trying to create an income solution is just take the top 100 highest dividend payers and equally wait them. That's going to be an awfully design portfolio.",
+      "zh": "对股东造成损害。我来快速列举几个例子。如果你想创建一个收益型解决方案，创建股息产品的一种方法，就是取股息最高的前 100 家派息公司并对它们等权重。那会是一个设计得很糟糕的组合。"
+    },
+    {
+      "i": 148,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:45",
+      "en": "What's going to happen is a lot of your risk is going to choose mostly utility stocks. Far more utilities are going to be overrepresented relative to the underlying benchmark, whether it's like the SB 500 example. What you've now done is you have this outcome that the",
+      "zh": "接下来会发生的是，你的很多风险会集中到——主要是公用事业股。相比标的基准（比如 S&P 500），会有远为更多的公用事业股被超配。你现在所做的是，你得到了股东想要的结果，"
+    },
+    {
+      "i": 149,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:59",
+      "en": "shareholder wanted, but you've actually just giving them, I argue, a utility's fund in disguise. They might not have wanted the risk and return of utilities. They might have just wanted diversify income exposure. I see that with a lot of products. I gave the value example where",
+      "zh": "但我认为，你其实只是给了他们一只伪装起来的公用事业基金。他们未必想要公用事业的风险和回报，他们可能只是想要分散化的收益敞口。我在很多产品上都看到这种情况。我举了那个价值的例子，"
+    },
+    {
+      "i": 150,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "40:14",
+      "en": "if you're not thoughtful about portfolio construction and creating exposures to value, more times than not, you're actually going to be given the investor two bets. You're giving them the value exposure that they want, but then also a small size bet. Then similarly with sector",
+      "zh": "如果你在组合构建、创建价值敞口时不够深思熟虑，那么更多时候，你其实是给了投资者两个押注。你给了他们想要的价值敞口，但同时又给了一个小盘规模的押注。类似地，在行业"
+    },
+    {
+      "i": 151,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "40:27",
+      "en": "composition, if you're not controlling for that in some way, you're probably going to be concentrated in financials, which might not have been what the shareholder was after. Knowing your bets and being explicit about it are the biggest pitfalls to be wary about. How would you position",
+      "zh": "构成上，如果你不以某种方式加以控制，你很可能最终会集中在金融股上，而那可能并不是股东所追求的。了解你的押注、并把它讲清楚，是最需要警惕的最大陷阱。你会如何定位"
+    },
+    {
+      "i": 152,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:42",
+      "en": "Fidelity's factor products relative to what and for lack of a better term, what I would call academically oriented firms like Aventus and Dimensional Fund Advisors? Where does Fidelity sit relative to them? Academically oriented issuers, there are going to be a couple of differences there.",
+      "zh": "Fidelity 的因子产品，相对于——姑且用一个不太准确的词——我会称之为学术导向的公司，比如 Avantis 和 Dimensional Fund Advisors？Fidelity 相对于它们处在什么位置？学术导向的发行机构，那里会有几点差异。"
+    },
+    {
+      "i": 153,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "40:58",
+      "en": "First, the ones that are beholden to the academics like a phantom of French construct, they're going to define factors in ways that are very simple and will offer less value over time. If I take price to book, as I walked you through how we defined value earlier on in the podcast,",
+      "zh": "首先，那些依附于学术界的机构，比如按照 Fama 和 French 的构想来做的，它们定义因子的方式会非常简单，随时间提供的价值也更少。如果我拿价格对账面价值举例，正如我在播客前面带你走过我们如何定义价值时"
+    },
+    {
+      "i": 154,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "41:18",
+      "en": "I mentioned that we use price-attangable book instead of price-to-book. There's a very important narrative around there for why we chose that as opposed to price-to-book. Price-to-book, by the way, is my least favorite favorite factor. So empirically, if you backstance a bunch of",
+      "zh": "我提到的，我们用价格对有形账面价值（price to tangible book）而不是价格对账面价值（price to book）。关于我们为何选择它而非价格对账面价值，那里有一个非常重要的说法。顺便说一句，价格对账面价值是我最不喜欢的因子。所以从实证上看，如果你回测一堆"
+    },
+    {
+      "i": 155,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "41:32",
+      "en": "values and factors and look at the performance, that's going to be the worst one. Part of the reason why is getting back to persistence, that was the very first way value was defined mostly because it was easy, not because it was efficacious per se. Also, if you go back over the arc of history,",
+      "zh": "价值因子并观察表现，那会是最差的一个。部分原因回到持续性这一点：那是价值最早被定义的方式，主要是因为它容易，而不是因为它本身有效。而且，如果你回顾历史的整个弧线，"
+    },
+    {
+      "i": 156,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "41:50",
+      "en": "price-to-book also used to be an expression of margin of safety. The reason being, if a company's market cap was below the book value, say it's a widget-making factory, when the price was below the book, I could actually go and sell the assets, the factory, the equipment, and get book.",
+      "zh": "价格对账面价值过去也是一种安全边际（margin of safety）的表达。原因在于，如果一家公司的市值低于账面价值，比如说它是一家做小部件的工厂，当价格低于账面时，我其实可以去卖掉那些资产、工厂、设备，拿回账面价值。"
+    },
+    {
+      "i": 157,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "42:08",
+      "en": "That created a floor. What's happened over the last four decades is the market has gotten much more inquisitive. That margin of safety that would have existed in the 70s because most of the S&P 500 was intangible assets. Today, a third of all of the S&P 500's book value is actually",
+      "zh": "这就形成了一个底部。过去四十年里发生的变化是，市场变得更加善于探究。那种在 70 年代本会存在的安全边际，因为当时 S&P 500 大多是有形资产——而今天，S&P 500 全部账面价值中有三分之一实际上"
+    },
+    {
+      "i": 158,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "42:27",
+      "en": "tied up in intangibles, and a lot of those intangibles in the bad environments are overstated. You've lost that margin of safety there. A lot of practitioners, this is not just Bobby speaking here. Most practitioners who've been doing quant for a while have a wide variety of other ways",
+      "zh": "被绑在无形资产上，而很多那些无形资产在糟糕的环境里是被高估的。你就失去了那里的安全边际。很多从业者——这里不只是 Bobby 一个人在说——大多数做量化做了一段时间的从业者，都有各种各样其它的方式"
+    },
+    {
+      "i": 159,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "42:46",
+      "en": "that they're defining value beyond price-to-book. There's that constant research that's always going on as a practitioner. The other thing that I've noticed, the two firms you mentioned, is they're oftentimes far more diversified than many other quant providers will be. Not to say that that's a",
+      "zh": "来定义价值，而不只是价格对账面价值。作为一名从业者，那种持续的研究一直在进行。我注意到的另一点，关于你提到的那两家公司，是它们往往比许多其它量化提供商要分散得多。这并不是说那是"
+    },
+    {
+      "i": 160,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "43:04",
+      "en": "bad thing, but if you're creating a quant portfolio, say off of the TSX, there are about 300 companies in Canada. If I give you a portfolio that's a factor portfolio, but owns all 300, as a byproduct of that, you're never going to outperform the broader market by very much. That's fine if that's",
+      "zh": "坏事，但如果你在构建一个量化组合，比如基于 TSX，加拿大大约有 300 家公司。如果我给你一个因子组合，但它持有全部 300 家，作为其副产物，你永远不会比更广泛的市场跑赢太多。如果那正是"
+    },
+    {
+      "i": 161,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "43:22",
+      "en": "what you want, and you're paying a low cost for that. But if you want to have at least a higher chance of outperformance, then you actually want to concentrate. You want to take, say, in the TSX, and own, say, the top third of companies so that you get more exposure to the factors that you're",
+      "zh": "你想要的、而且你为此支付很低的成本，那也没问题。但如果你想至少有更高的跑赢机会，那你其实想要集中。你想在 TSX 里，比如持有排名前三分之一的公司，这样你就能对你所瞄准的"
+    },
+    {
+      "i": 162,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "43:38",
+      "en": "targeting, and if those factors work, you then get more capital appreciation as a result of that. So those would be the two main distinctions that would draw between way a lot of most quant practitioners that are peers of mine compared to the quant practitioners that are more academically",
+      "zh": "那些因子获得更多敞口，如果那些因子奏效，你就能因此获得更多的资本增值。所以这就是我会画出的两个主要区别，介于像我很多同行那样的量化从业者，与那些更以学术为"
+    },
+    {
+      "i": 163,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "43:54",
+      "en": "centered and focused. They're interesting. I was going to ask about the difference in number of holdings for the fidelity Canadian value ETF. You obviously use Canadian market. As an example, I guess one of the other practical pieces of information there is that if you look",
+      "zh": "中心和焦点的量化从业者之间。有意思。我本来想问 Fidelity 加拿大价值 ETF 在持股数量上的差异。你显然是用加拿大市场作为例子。我想其中另一个实务层面的信息是，如果你看"
+    },
+    {
+      "i": 164,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "44:08",
+      "en": "at the fidelity Canadian value ETF, and you don't want that much value exposure, you can combine it with the market cap weighted ETF to dilute it. And then your number of holdings is back to where it was, but your factor tilts are concentrated in the value of holding. That's a great example.",
+      "zh": "Fidelity 加拿大价值 ETF，而你并不想要那么多价值敞口，你可以把它与市值加权 ETF 结合来稀释它。这样你的持股数量又回到了原来的水平，但你的因子倾斜集中在那些价值持仓里。这是个很好的例子。"
+    },
+    {
+      "i": 165,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "44:23",
+      "en": "And that kind of speaks to why we offered single factor products, but then also concentrated within them because that creates the opportunity for the asset allocator to dial up or down the exposure that they want. Whereas if, well, one, if it was a multifactor solution, couldn't do that at",
+      "zh": "这多少也说明了我们为什么提供单因子产品、但又在其中做集中，因为那为资产配置者创造了上调或下调他们想要的敞口的机会。而如果是——第一，如果它是一个多因子解决方案，你根本没法那样做，"
+    },
+    {
+      "i": 166,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "44:39",
+      "en": "all, but then even with single factor, if you made the single factor so diversified, you're really capping how much exposure is ultimately available to the client. I'm super curious. Everything we've talked about makes a lot of sense. I can kind of see the logic and reasoning behind all the",
+      "zh": "而且即便是单因子，如果你把单因子做得过于分散，你其实就封顶了客户最终能获得的敞口。我特别好奇。我们谈到的一切都很有道理，我大致能看懂所有"
+    },
+    {
+      "i": 167,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "44:53",
+      "en": "factor products and the way that you guys are thinking about building them. How come Bitcoin is included in the fidelity factor asset allocation ETF? So that's an interesting one. And I was here, I think it was definitely a product design decision. Having said that, however, I think I've got a very",
+      "zh": "因子产品背后的逻辑和推理，以及你们构建它们的思路。为什么比特币被纳入了 Fidelity 因子资产配置 ETF？这是个有意思的问题。我当时在场，我想这绝对是一个产品设计决定。话虽如此，我认为我有一个非常"
+    },
+    {
+      "i": 168,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:12",
+      "en": "differentiated view in thinking of as it pertains to crypto. I would argue that if I take traditional asset classes, they look and feel a whole lot more like equities than they do anything else. And so if you're going to combine it with something, equities is the more natural place to put it",
+      "zh": "差异化的视角来看待它，就加密货币而言。我认为，如果我拿传统资产类别来比，它们看起来和感觉起来都更像股票，而不像任何其它东西。所以如果你要把它和某样东西结合，股票是更自然的归属。"
+    },
+    {
+      "i": 169,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:27",
+      "en": "into. Having said that, I actually view them as just being software companies. I would argue that that's all they really are our early stage software companies. And the nuance with crypto is, and then maybe you guys will appreciate this. I spent a lot of time thinking about, okay, well,",
+      "zh": "话虽如此，我其实把它们看作只是软件公司。我认为那才是它们真正的样子，是早期的软件公司。加密货币的微妙之处在于——也许你们会认同这一点——我花了很多时间思考，好，那么，"
+    },
+    {
+      "i": 170,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:43",
+      "en": "what are these exactly? And the parallel that I arrived at is if you go back to say, the year 2000, you and I, you know, we probably bought a computer and then they didn't have any software on it. And so then we separately from buying with a computer, we went out and bought say Microsoft",
+      "zh": "这些到底是什么？我得出的类比是，如果你回到大约 2000 年，你和我，我们可能买了一台电脑，然后它上面没有任何软件。于是我们在买电脑之外，又单独出去买了比如 Microsoft"
+    },
+    {
+      "i": 171,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:59",
+      "en": "Office because we wanted Excel and those applications. If you take that purchasing decision, separate from that, if we were bullish on Microsoft, we could have went and made a separate transaction where we bought the stock. The way I think about crypto is that number one,",
+      "zh": "Office，因为我们想要 Excel 和那些应用程序。如果你把那个购买决策单独拿出来，再看，如果我们看好 Microsoft，我们本可以再做一笔单独的交易，去买它的股票。我看待加密货币的方式是，第一，"
+    },
+    {
+      "i": 172,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "46:15",
+      "en": "there are software companies just organized differently. And number two, what they have structurally done, have taken those two investment decisions I mentioned, the purchasing of the software, and combine that and merge that with purchasing and stock and made them one in the same. That's my",
+      "zh": "它们是软件公司，只是组织方式不同。第二，它们在结构上所做的，是把我提到的那两个投资决策——购买软件，与购买股票——合并、融合成了同一件事。这就是我"
+    },
+    {
+      "i": 173,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "46:29",
+      "en": "interesting construct that I thought about crypto. But to your question, we've added a small slice of that to our equity offerings one because they're more equity like than they are anything else. But then at least empirically over the short history that crypto has been around,",
+      "zh": "对加密货币想出的那个有意思的构想。但回到你的问题，我们往我们的股票产品里加了一小片它，一是因为它们更像股票而非任何其它东西。而且至少从加密货币存在以来这段很短的历史的实证看，"
+    },
+    {
+      "i": 174,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "46:43",
+      "en": "a small amount has helped with the risk adjusted return. So you don't really want to have any more than say 3% allocation within an equity portfolio. Because then afterwards the volatility is so high it actually reduces your risk adjusted return. And so that was a thesis for why they were included.",
+      "zh": "一小份配置有助于风险调整后回报。所以你其实不会想要在一个股票组合里配置超过约 3%，因为超过之后，波动率太高，反而会降低你的风险调整后回报。所以这就是它们被纳入的论点。"
+    },
+    {
+      "i": 175,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "47:00",
+      "en": "Interesting product design choice, but it doesn't seem to have slowed the growth of these products in Canada. You guys have attracted a lot of AUM into the allocation funds. Yes, we have. The allocation funds are largely equity factor based. And those equity factors have done very well and performed in line with our expectations.",
+      "zh": "有意思的产品设计选择，但它似乎并没有减缓这些产品在加拿大的增长。你们吸引了大量 AUM 进入这些配置型基金。是的，我们有。这些配置型基金在很大程度上基于股票因子。而那些股票因子表现非常好，符合我们的预期。"
+    },
+    {
+      "i": 176,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "47:19",
+      "en": "Our final question for you, Bobby. How do you define success in your life? Definition of success is a few different pillars. On the professional side, I define success as creating investment solutions that add value to our shareholders. I mean, there are a lot of people",
+      "zh": "Bobby，我们的最后一个问题。你如何定义你人生中的成功？成功的定义有几个不同的支柱。在职业方面，我把成功定义为创造出能为我们的股东增加价值的投资解决方案。我是说，有很多人"
+    },
+    {
+      "i": 177,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "47:35",
+      "en": "who are average Americans like my family and just want to have an investment gain to help them either retire comfortably or put a kid through school or wherever a case may be. And so that's always been my North Star professionally. On the personal front, I've got two young kids and so",
+      "zh": "是像我家人一样的普通美国人，只想获得一笔投资收益，帮他们要么舒适地退休，要么供一个孩子上学，或者不管是什么情况。所以这一直是我职业上的北极星。在个人方面，我有两个年幼的孩子，所以"
+    },
+    {
+      "i": 178,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "47:51",
+      "en": "if I can raise two healthy, nice children and be a good father and husband, then I will have viewed that as a success for myself. Awesome. It's a great answer, Bobby. This is a fantastic conversation. We really appreciate you coming on the podcast. Thank you. It's been a pleasure to be",
+      "zh": "如果我能把两个孩子养成健康、善良的人，做一个好父亲和好丈夫，那我就会把这视为我自己的成功。太好了。这是个很棒的回答，Bobby。这是一场非常精彩的对话。我们真的很感谢你来上这个播客。谢谢。很荣幸能来"
+    },
+    {
+      "i": 179,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:05",
+      "en": "here. Great to meet you. Thanks, Bobby. Well, that was interesting, Ben. I thought it was really interesting to hear. I guess we said this while we were talking to Bobby, but it's like a firm like fidelity. What does their take on academically informed quantitative investing? And that's exactly",
+      "zh": "这里。很高兴认识你。谢谢你，Bobby。嗯，那很有意思，Ben。我觉得听下来真的很有意思。我想我们在和 Bobby 聊的时候就说过，但就像 Fidelity 这样的一家公司，它对学术加持的量化投资是什么看法？而那正是"
+    },
+    {
+      "i": 180,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:29",
+      "en": "what we got from Bobby. And I thought that, I mean, all of it about how they choose value measures in conjunction with their traditional active management teams, even stuff like friendly competition between quant factor and traditional active managers within fidelity. I found super",
+      "zh": "我们从 Bobby 那里得到的。我觉得，我是说，所有这些——他们如何联合传统主动管理团队来选择价值衡量口径，甚至像 Fidelity 内部量化因子经理与传统主动经理之间的良性竞争这类事——我都觉得特别"
+    },
+    {
+      "i": 181,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:48",
+      "en": "interesting. And they're one of the largest asset managers on the planet. As Bobby said, it's something that they're mandate is to give asset allocators basically whatever they need. So you can't ignore the quant space and accompany with the size and scale and",
+      "zh": "有意思。而且他们是全球最大的资产管理机构之一。正如 Bobby 所说，他们的使命基本上就是给资产配置者提供他们需要的任何东西。所以你无法忽视量化这个领域，而一家拥有 Fidelity 这样"
+    },
+    {
+      "i": 182,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:04",
+      "en": "heft and history of fidelity. You've got to expect them to be in this quant space, regardless. That's really interesting. I've got to be careful talking about performance, I guess, but looking at the performance of their Canadian funds, which has only been the factor funds been around since 2020,",
+      "zh": "的规模、体量和历史的公司，你无论如何都得预期他们会身处这个量化领域。这真的很有意思。我谈业绩时得小心一点，我猜，但看看他们加拿大基金的表现，这些因子基金从 2020 年才开始存在，"
+    },
+    {
+      "i": 183,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:19",
+      "en": "it's mixed. They've got a bunch of different individual factors as Bobby talked about, but overall they've done really well, at least over the relatively short time period. Since they've had these funds in Canada, their asset allocation funds like the competitors to something like a VEQT",
+      "zh": "结果是喜忧参半的。他们有一堆不同的单一因子，正如 Bobby 谈到的，但总体而言它们表现得非常好，至少在这段相对较短的时间里。自从他们在加拿大推出这些基金以来，他们的资产配置基金，比如类似于 VEQT"
+    },
+    {
+      "i": 184,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:32",
+      "en": "or an XEQT or a cage revantis, their take on that type of product has done really well. Now again, relatively short term performance, but it's there. It's done well. So it's really interesting though to hear from someone like Bobby who's got the engineering background,",
+      "zh": "或 XEQT 或那种产品的竞争对手，他们对那类产品的诠释做得非常好。当然，还是相对短期的表现，但它就在那里，表现不错。所以，听到像 Bobby 这样有工程背景的人的看法真的很有意思，"
+    },
+    {
+      "i": 185,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:50",
+      "en": "which is pretty common among folks in the quant world, but is in fidelity. I find that part so interesting. He's surrounded by all these folks who are managing portfolios, whatever you want to call it, the traditional way for decades as Bobby talked about. So what's come out of that is",
+      "zh": "这在量化圈的人里相当常见，但他在 Fidelity。我觉得这一点特别有意思。他周围都是这些几十年来一直用传统方式——不管你怎么称呼它——管理组合的人，正如 Bobby 谈到的。所以由此产生的东西"
+    },
+    {
+      "i": 186,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:06",
+      "en": "really interesting to hear about. As we were saying before, we started recording with Bobby, not many, if any, other retail kind of firm representatives that we spoke into on the pod. Yeah, well, this is, I believe, the first traditional active manager that's been represented",
+      "zh": "真的很值得听。正如我们在开始和 Bobby 录制之前说的，我们请到的零售端公司代表并不多，如果有的话。是啊，嗯，我相信这是第一位在这个播客上被代表的"
+    },
+    {
+      "i": 187,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:26",
+      "en": "on this podcast. We've had folks from BlackRock talking about their asset allocation funds many years ago, a few folks from Vanguard or connected to Vanguard, who is, to be fair, also a very large traditional active manager. We did talk a little bit about that with the folks that we've",
+      "zh": "传统主动经理。多年前我们请过 BlackRock 的人谈他们的资产配置基金，也请过几位来自 Vanguard 或与 Vanguard 有关联的人——公平地说，Vanguard 也是一家非常大的传统主动经理。我们确实和我们请过的"
+    },
+    {
+      "i": 188,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:43",
+      "en": "had on who are connected to Vanguard. Dimensional eventists, we've had AQR, research affiliates, I don't know if we're missing anyone, but I think fidelity stands out as if you look at that list, fidelity stands out as being different. And I think the perspective that we got from Bobby was",
+      "zh": "那些与 Vanguard 有关联的人稍微谈过这一点。Dimensional、Avantis，我们请过 AQR、Research Affiliates，我不知道是不是还漏了谁，但如果你看那份名单，我认为 Fidelity 显得与众不同。而我觉得我们从 Bobby 那里得到的视角"
+    },
+    {
+      "i": 189,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:59",
+      "en": "indeed different, which is kind of our motivation to have him on the podcast. It would be nice to see what the comments are. Yeah. All right. Anything else? No, I'm glad we did this one. I think the folks from Fidelity are actually quite thoughtful. We give traditional active management a pretty hard time.",
+      "zh": "确实是不同的，这也正是我们请他上播客的动机。看看评论会是什么会很不错。是的。好。还有别的吗？没有了，我很高兴我们做了这一集。我觉得 Fidelity 的人其实相当有思考。我们对传统主动管理评价得挺苛刻的，"
+    },
+    {
+      "i": 190,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "51:16",
+      "en": "On average, I would say, but I've had many interactions with those folks, and they're quite thoughtful. If someone listened to Rache Reminder, which is actually how we ended up getting connected to have this episode of Bobby. I hope you guys enjoyed the episode.",
+      "zh": "平均而言我会这么说，但我与那些人有过很多次交流，他们相当有思考。如果有人听 Rational Reminder——这其实也正是我们最终得以联系上、做成这集 Bobby 节目的原因。希望你们喜欢这一集。"
+    },
+    {
+      "i": 191,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "51:33",
+      "en": "Portfolio management and brokerage services in Canada are offered exclusively by PWL Capital Inc, which is regulated by the Canadian Investment Regulatory Organization, and is a member of the Canadian Investor Protection Fund. Investment Advisory Services in the",
+      "zh": "在加拿大，投资组合管理和经纪服务仅由 PWL Capital Inc 提供，该公司受加拿大投资监管组织（Canadian Investment Regulatory Organization）监管，并且是加拿大投资者保护基金（Canadian Investor Protection Fund）的成员。在"
+    },
+    {
+      "i": 192,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "51:46",
+      "en": "United States of America are offered exclusively by one Digital Investment Advisors LLC. One Digital and PWL Capital are affiliated entities. However, each company has financial responsibility for only its own products and services. Nothing herein constitutes an offer",
+      "zh": "美利坚合众国，投资咨询服务仅由 One Digital Investment Advisors LLC 提供。One Digital 与 PWL Capital 是关联实体。然而，每家公司仅对自己的产品和服务承担财务责任。本文件中的任何内容均不构成"
+    },
+    {
+      "i": 193,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "52:00",
+      "en": "or solicitation to buy or sell any security. This communication is distributed for informational purposes only. The information contained herein has been derived from sources believed to be accurate, but no guarantee as to its accuracy or completeness can be made. Furthermore,",
+      "zh": "买卖任何证券的要约或招揽。本通讯仅出于信息目的分发。此处所含信息来源于被认为准确的来源，但无法对其准确性或完整性作出任何保证。此外，"
+    },
+    {
+      "i": 194,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "52:15",
+      "en": "nothing herein should be construed as investment, tax, or legal advice, and or used to make any investment decisions. Different types of investments and investment strategies have varying degrees of risk and are not suitable for all investors. You should consult with a professional",
+      "zh": "此处的任何内容都不应被解释为投资、税务或法律建议，和/或用于做出任何投资决策。不同类型的投资和投资策略具有不同程度的风险，并不适合所有投资者。你应咨询专业人士"
+    },
+    {
+      "i": 195,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "52:29",
+      "en": "advisor to see how the information contained herein may apply to your individual circumstances. All market indices discussed are unmanaged, do not incur management fees, and cannot be invested indirectly. All investing involves risk of loss and nothing herein",
+      "zh": "顾问，以了解此处所含信息如何适用于你的个人情况。所讨论的所有市场指数都是不可管理的、不产生管理费用，并且不能直接投资。所有投资都涉及损失风险，此处"
+    },
+    {
+      "i": 196,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "52:41",
+      "en": "should be construed as a guarantee of any specific outcome or profit. Past performance is not indicative of or a guarantee of future results. All statements and opinions presented herein are those of the individual hosts and or guests, are current only as of this communications",
+      "zh": "的任何内容都不应被解释为对任何特定结果或利润的保证。过往表现并不指示、也不保证未来结果。此处陈述的所有声明和观点均为各个主持人和/或嘉宾的观点，仅在本通讯"
+    },
+    {
+      "i": 197,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "52:56",
+      "en": "original publication date and are subject to change without notice. Neither one Digital nor PWL Capital has any obligation to provide revised statements and or opinions in the event of changed circumstances.",
+      "zh": "最初发布之日有效，且可能在不另行通知的情况下发生变化。One Digital 和 PWL Capital 均无义务在情况发生变化时提供修订后的声明和/或观点。"
+    }
+  ]
+}

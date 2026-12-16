@@ -1,0 +1,610 @@
+{
+  "show": "odd-lots",
+  "kind": "transcript",
+  "id": "351887210",
+  "guid": "587b26f7-970f-4b72-90db-b51b0142968b",
+  "slug": "2026-12-10-how-bloomberg-economics-built-a-totally-351887210",
+  "date": "2026-12-10",
+  "title_en": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+  "title_zh": "Bloomberg Economics 如何打造一套全新的通胀追踪方法",
+  "subtitle_zh": "Bloomberg 首席美国经济学家 Anna Wong 揭秘 Bloomberg Price Project：用替代数据实时重建美国 CPI，从 SD 卡权重到享乐调整，看通胀数字究竟怎么算出来的。",
+  "summary_zh": "Bloomberg Economics 首席美国经济学家 Anna Wong 做客 Odd Lots，介绍已运行 18 个月的 Bloomberg Price Project（BPP）。该项目用替代数据实时重建美国 CPI，尽量沿用 BLS 方法论，目前覆盖 CPI 篮子的 87%，其余 13% 将在半年内补齐。数据源包括网络抓取（不超过 20%、逾 100 个来源）、Second Measure 卡交易、USDA 杂货价格、监管备案文件及 Symphony 处方药数据库等，成本高昂正是 BLS 难以转向大数据的主因。与 Truflation、PriceStats 不同，BPP 不做即时预测或过拟合建模，而是像统计学家一样扩充抽样、分层，在终端发布约 1,000 个分项（BLS 仅约 200 个），对不上也照样发布。节目还探讨享乐调整、权重差异（计算机软件在 CPI 近零权重、在 PCE 达 1.2%）、AI 驱动通胀、SD 卡隐含每户约 1,900 美元支出、核心 PCE（3.3%）与核心 CPI（2.2%）的历史性缺口，以及柴油、铝、铜等新冲击。BPP 对 11 月的直接读数为头条环比 -0.35%、核心 0.076，其修剪均值通胀为 2.0%，低于 Cleveland Fed 的 2.9%。",
+  "description": "How Bloomberg Economics Built a Totally New Way to Track Inflation",
+  "duration": "44:14",
+  "duration_seconds": 2654,
+  "episode_url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/how-bloomberg-economics-built-a-totally-new-way-to-track-inflation-351887210",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/587b26f7-970f-4b72-90db-b51b0142968b/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83&source=iheart",
+  "speakers": {
+    "1": "Tracy Alloway（主持）",
+    "2": "Joe Weisenthal（主持）",
+    "3": "Anna Wong（嘉宾）",
+    "4": "片花/广告（旁白）"
+  },
+  "turn_count": 73,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:03",
+      "en": "Bloomberg Audio Studios. Podcasts. Radio. News.",
+      "zh": "Bloomberg Audio Studios。播客。广播。新闻。"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:19",
+      "en": "Hello and welcome to another episode of the Odd Lots podcast. I'm Tracy Alloway.",
+      "zh": "大家好，欢迎收听新一期的 Odd Lots 播客。我是 Tracy Alloway。"
+    },
+    {
+      "i": 2,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:23",
+      "en": "And I'm Joe Wiesenthal.",
+      "zh": "我是 Joe Weisenthal。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:25",
+      "en": "Joe, I like your shirt.",
+      "zh": "Joe，我喜欢你这件衬衫。"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:26",
+      "en": "Thank you. For those listening at home, you should watch the YouTube because I have this amazing Bloomberg short shirt that I bought. I guess it was like they were selling them in our lobby and it was like a donation and they only had 100 made. And I think I'm going to wear this shirt every day. It's like the best piece of corporate merch I've ever owned.",
+      "zh": "谢谢。在家听音频的朋友，你们真该去看看 YouTube 版，因为我买了这件超棒的 Bloomberg 衬衫。好像是他们在我们大楼大堂里卖的，算是捐款，只做了 100 件。我想我打算天天穿这件衬衫，这是我拥有过的最棒的一件公司周边。"
+    },
+    {
+      "i": 5,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:45",
+      "en": "I kind of want one now, but I can't buy one because then we'll have to coordinate who gets to wear it on a daily basis. No, let's not do that. My question that I was going to ask, how much.",
+      "zh": "我现在也有点想要一件，但我不能买，因为那样我们就得协调每天谁来穿它。算了，还是别这样。我本来想问的问题是，这件衬衫多少钱。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:56",
+      "en": "Was that shirt? It was $ 100, but it went to charity.",
+      "zh": "多少钱来着？100 美元，不过这钱是捐给慈善机构的。"
+    },
+    {
+      "i": 7,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:59",
+      "en": "Yeah, fair enough. That was a very low effort segue into the basis of this podcast, which is today we're going to be talking all about inflation, not just what's happening with inflation itself with the actual headline figures, but actually what's been happening with the, I guess, the activity of gathering inflation data.",
+      "zh": "嗯，说得过去。这是一个非常敷衍的过渡，正好引出本期播客的主题：今天我们要聊的全是通胀，不只是通胀本身、那些实际的头条数据在发生什么，还要聊聊收集通胀数据这件事本身最近都在发生些什么。"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:21",
+      "en": "Yeah, there's so much here. So there's like, I have a lot of questions about the state of inflation right now because it's like, what is the true state of inflation? If you exclude tariffs, if you exclude energy shocks, what's real? Or should we be excluding anything at all? Does this even help us analytically? What is the state of inflation right now?",
+      "zh": "是啊，这里头内容太多了。我对当前通胀的状况有很多疑问，因为，通胀的真实状况到底是什么？如果你把关税剔除掉，把能源冲击剔除掉，什么才是真实的？或者说我们到底该不该剔除任何东西？这么做在分析上真的有帮助吗？当前通胀到底是什么状况？"
+    },
+    {
+      "i": 9,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:42",
+      "en": "So hopefully this episode is coming out on Thursday, December 10th, which is CPI Day. So we're going to get CPI for November. We didn't get the year on year figure for October because there was a comparison problem because of the government shutdown. last year. We're also getting it the day after the Fed is widely expected to hike rates. So by the time this episode comes out, we will have the answer to whether or not they in fact did so. But in general, we know that inflation is running above the 2 percent target. There are some Fed members who are arguing that maybe it's so bad we need to hike by 50 basis points. Meanwhile, you have other people in the Fed, notably Warsh, who's talking about, well, maybe inflation doesn't look so bad if you look at the trim mean. So if you look at the actual breadth of price increases, maybe there's a little bit more wiggle room to sort of avoid intense hiking or an intense hiking cycle.",
+      "zh": "希望这一期是在 12 月 10 日星期四、也就是 CPI 日发布。所以我们会拿到 11 月的 CPI。我们没有拿到 10 月的同比数据，因为去年政府停摆导致了一个对比问题。而且我们拿到数据的这天，正好是市场普遍预期美联储加息的第二天。所以等这期节目播出时，我们已经知道他们到底有没有加息了。但总体而言，我们知道通胀正运行在 2% 目标之上。有一些美联储成员认为，情况也许糟到需要加息 50 个基点。与此同时，美联储内部也有其他人，尤其是 Warsh，在说，如果你看修剪均值（trimmed mean），通胀也许看起来没那么糟。所以如果你看物价上涨的实际广度，也许就多一点回旋余地，可以避免激进加息或一轮激进的加息周期。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:38",
+      "en": "And then the only other thing I would add is that you could make the case that Sure, the inflation numbers are bad, but we have seen this sharpening or this financial market conditions tightening. Absolutely. Dramatically, particularly in some of the sort of like AI infrastructure related areas, intense tightening of financial conditions. So you could also argue, yes. who realize inflation has been bad, but we have reason to think that it's going to come down because of this tightening financial conditions. We do not want to create an additional crisis, et cetera. And so they're just crosswinds upon crosswinds right now.",
+      "zh": "然后我唯一想补充的一点是，你其实可以论证：没错，通胀数据很难看，但我们已经看到金融市场条件在急剧收紧。绝对是剧烈收紧，尤其是在一些 AI 基础设施相关的领域，金融条件在猛烈收紧。所以你也可以说，是的，我们意识到通胀一直很糟，但我们有理由认为，由于金融条件收紧，它会回落。我们不想再制造一场额外的危机，等等。所以现在是一重又一重的逆向风。"
+    },
+    {
+      "i": 11,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:16",
+      "en": "Absolutely. So I'm very pleased to say we do, in fact, have the perfect guest, someone who's not only able to talk about what inflation looks like at the moment, but also talk about how the inflation figures get put together and and her own effort at creating, I guess, alternative measures. So Anna Wong, Chief U.S. Economist with Bloomberg Economics, thank you so much for coming back on All Thoughts.",
+      "zh": "完全同意。所以我很高兴地说，我们确实请到了完美的嘉宾，她不仅能聊当下通胀是什么样子，还能聊通胀数据是怎么编制出来的，以及她自己在创建替代性衡量指标上的努力。有请 Bloomberg Economics 首席美国经济学家 Anna Wong，非常感谢你再次做客 Odd Lots。"
+    },
+    {
+      "i": 12,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:39",
+      "en": "Thanks for having me here, Tracy and Joe.",
+      "zh": "谢谢你们邀请我，Tracy、Joe。"
+    },
+    {
+      "i": 13,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:42",
+      "en": "So why don't we just start with the thing you've been working on, which is very cool, called the Bloomberg Price Project.",
+      "zh": "那我们就从你一直在做的那件很酷的东西开始聊吧，叫 Bloomberg Price Project。"
+    },
+    {
+      "i": 14,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "03:50",
+      "en": "What is it? Yeah, so Bloomberg Price Project basically is a real-time, high-frequency effort at recreating the US CPI, but using alternative data. We try to mimic the BLS methodology in the places that we can. But fundamentally, this project is trying to measure inflation using alternative data. And oftentimes, the BLS methodology cannot be applied to alternative data. And in those cases, we will adapt it to it. But we're basically trying to measure the same things as BLS, the underlying inflation pressure. And we collect millions of prices each month on this.",
+      "zh": "它是什么呢？是的，Bloomberg Price Project 本质上是一项用替代数据实时、高频地重建美国 CPI 的工作。在能做到的地方，我们尽量模仿 BLS（美国劳工统计局）的方法论。但从根本上说，这个项目是想用替代数据来衡量通胀。而很多时候，BLS 的方法论没法直接套用到替代数据上，遇到这种情况我们会做适配。但我们本质上想衡量的和 BLS 是一样的东西，即潜在的通胀压力。为此我们每个月收集数以百万计的价格。"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:34",
+      "en": "Yeah, talk to us more about that, because we know that there are various private sector efforts to sort of create a new price index. Let's really talk about what you've built and why it's distinct.",
+      "zh": "嗯，多跟我们讲讲这个，因为我们知道私营部门有各种各样创建新价格指数的尝试。咱们就具体聊聊你们做出了什么，以及它为什么与众不同。"
+    },
+    {
+      "i": 16,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:45",
+      "en": "There are the first of alternative data-based inflation measures, of course, the Billion Price Project by Cavallo, Professor Cavallo. And I think that project really set the trail for all these other price scraping and using alternative data to measure inflation. So that is an academic effort though. And fundamentally, our clients, well, first of all, this Bloomberg Price Project was actually initiated by clients because to tell you the story of how it started, last summer after the BLS commissioner was fired, we have a client, who is very close to Michael Bloomberg himself, who wrote Michael Bloomberg saying that, well, we just, Bloomberg got to be in the space of, you know, serving as a hedge to official statistics. What if, you know, Federal Statistics Bureau go into the dark and, or if people lost trust in it? So, so that's how it started, of course. And then, you know, the top echelon of the management, like, you know, come down on this, like, let's do it.",
+      "zh": "说到基于替代数据的通胀衡量，最早当然要数 Cavallo 教授（Alberto Cavallo）的 Billion Price Project（十亿价格项目）。我认为那个项目真正为后来所有的价格抓取、用替代数据衡量通胀开辟了道路。不过那是一项学术努力。而从根本上说，我们的客户——首先，这个 Bloomberg Price Project 其实是由客户发起的。讲讲它是怎么开始的：去年夏天 BLS 局长被解职之后，我们有一位跟 Michael Bloomberg 本人关系很近的客户给 Michael Bloomberg 写信说，Bloomberg 得进入这个领域，充当对官方统计的一种对冲。万一联邦统计局陷入黑暗，或者人们失去对它的信任怎么办？所以这就是它的由来。然后，公司最高管理层拍板决定：做吧。"
+    },
+    {
+      "i": 17,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:55",
+      "en": "You're going to create more work for yourself, by the way, by telling everyone to just email Mike Bloomberg with your ideas. Bloomberg Economics is going to.",
+      "zh": "顺便说一句，你这是在给自己找更多活儿，因为你叫大家都把想法发邮件给 Mike Bloomberg。Bloomberg Economics 就要……"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:04",
+      "en": "Unleash huge resources to actually do it. Call up Anna and say, we got this request from a client. But anyway.",
+      "zh": "……释放出海量资源来真把它做出来。给 Anna 打电话说，我们收到一位客户的这个需求。总之啦。"
+    },
+    {
+      "i": 19,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:09",
+      "en": "Well, you know, Tracy, there was a debate about this, on whether this is a worthwhile effort. It's not like, oh, it's so clear, we got to do this. Because first of all, maintaining a massive CPI index is by itself important. a problem. I mean, BLS has 2000 people doing this thing. Where do we have this? And second, what is, after all, we are a private enterprise. What is the commercial purpose and what is the ROI of, of this? Like you can't just be a public, uh, good, which is what, uh, our clients are arguing for us to be. I mean, of course, um, Michael Bloomberg is a philanthropist and has done a lot of publicly good. So I think in these 18 months, so we have been doing this for 18 months now, we started tracking tariffs after tariff impact on goods after the liberation day. And I would say that in these 18 months, we learned exactly how we have more respect than BLS than ever, because it is just super hard. And the methodology that goes into each line items is just very thoughtful and very difficult. And I think that's where we stood out from other private sector alternatives. So I mentioned there's a billion price project, which has since transformed into price stats, which is now displayed in State Street. There's also Truflation, which is a very highly in-demand alternative measure of CPI by our clients, as well as, I mean, Secretary Scott Best had mentioned this truflation measure. But I think where we stood out is how much care we took to recreate the BLS methodology and in the places where we can. Because in both price stats and and perhaps even Austin Goolsbee's own Adobe Digital Price Index, which measures online prices, they are just measuring stuff. So the step one is getting the data, right? The step two, which is where we spent the most of the time in the last 18 months, is creating price index, determining what is the price index to use. Do you use geometric average? Do you use arithmetic? Do you use mean max mean do you use and also do you use laspears uh index where you you wait the chain create a chain with the previous month or do you use torquist or do you like there are many methodological choices in fact we when we once try to do a horse race in determining exactly how to determine these methodological choices there would be hundreds of combination for each one item and we publish the price index for about 1,000 items on the Bloomberg terminal. It's very transparent. You can look at what are the individual line items that add up to the BLS aggregated line items. BLS themselves publish the price index of roughly 200 item strata, as they call it. So it's 1,000 versus 200. So it's extremely granular. Yeah, I don't think our other private sector colleagues out there, that they publish as detailed as what we offer.",
+      "zh": "Tracy，你知道吗，关于这件事其实有过一场辩论：这到底值不值得做。并不是那种'哦，太明显了，我们必须做'。因为首先，维护一个庞大的 CPI 指数本身就是个大难题。我是说，BLS 有 2000 人在做这件事，我们哪有这种人力？其次，我们毕竟是一家私营企业，这件事的商业目的是什么？投资回报率（ROI）又是什么？你不能只当一个公共品，而这恰恰是客户希望我们扮演的角色。当然，Michael Bloomberg 是位慈善家，做过很多公益。所以在这 18 个月里——我们做这件事已经 18 个月了，是在'解放日'（Liberation Day）之后开始追踪关税对商品价格的影响的——我要说，这 18 个月让我们比以往任何时候都更敬佩 BLS，因为这实在太难了。每一个分项背后的方法论都非常讲究、非常困难，我认为这正是我们区别于其他私营部门替代方案的地方。我前面提到 Billion Price Project，它后来演变成了 PriceStats，如今在 State Street 那里展示。还有 Truflation，这是我们客户非常青睐的一种替代性 CPI 衡量，财政部长 Scott Bessent 也提到过 Truflation 这个指标。但我认为我们的突出之处在于，我们在能做到的地方，花了多少心思去重建 BLS 的方法论。因为无论是 PriceStats，甚至可能连 Austin Goolsbee 自己那个衡量线上价格的 Adobe Digital Price Index，它们只是在'量东西'。第一步是拿到数据，对吧？第二步——这也是过去 18 个月我们花最多时间的地方——是构建价格指数，确定该用哪种价格指数。你用几何平均吗？用算术平均吗？用某种均值吗？还有，你用 Laspeyres 指数（即用上月做链式加权）吗？还是用 Tornqvist 指数？方法论上的选择非常多。事实上，我们曾经想做一次'赛马'比较，来确定这些方法论选择到底该怎么定，光是每一个分项就会有数百种组合。而我们在 Bloomberg 终端上发布约 1,000 个分项的价格指数，非常透明，你可以看到构成 BLS 那些加总分项的具体是哪些单独分项。BLS 自己发布的是大约 200 个他们所称为'分项层级'（item strata）的价格指数。所以是 1,000 对 200，颗粒度极其精细。是的，我不认为其他私营部门同行发布的细节能达到我们提供的程度。"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:44",
+      "en": "So I definitely want to get into the methodology a bit more, but just talk to us about how you're actually scraping prices and where that data comes from. And I read Bloomberg did a great summary on this particular model. It says the BPP covers 87 percent of the existing CPI basket. So I'm very curious, like which 13 percent is actually missing and why?",
+      "zh": "我肯定还想再多聊聊方法论，但先跟我们说说你们实际上是怎么抓取价格的，这些数据又是从哪里来的。我看到 Bloomberg 对这个特定模型做了一份很棒的总结，上面说 BPP 覆盖了现有 CPI 篮子的 87%。所以我很好奇，究竟缺的是哪 13%，为什么缺？"
+    },
+    {
+      "i": 21,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:09",
+      "en": "Great question. Yes. So this project is ongoing. We have several big data sets in the pipeline that we have to ingest still. Because it takes a year to just buy a data set to negotiate the contract. So these 13%, the rest of the 13% will eventually be filled in the next six months. So in terms of scraping, that actually constitutes only a very small part of our data source. I would say no more than 20%. And that is collected from online, of course. And just like BLS, we like BLS, I'm just going to say it's a corporation X or Y that we collect these web prices from. But we use over 100 sources. So another pretty massive data set underpinning Bloomberg Price Project is Second Measure, which is a company that collects credit and debit cards transactions, which Bloomberg has purchased a couple years ago. And additionally, we also collect grocery prices from USDA, who release very detailed weekly grocery items products. We also buy data we have spent Maybe the new out-of-pocket expenses we need to put into buy on this data, well, maybe eventually it will be half a million, not including the companies that Bloomberg already have acquired, but the ones that we have bought, including an additional grocery store, price data set from data assembly. In fact, BLS was thinking about buying them too, but the cost was too prohibitive. And we have learned that that actually is the reason why the key roadblock for BLS moving toward this big data approach to measuring prices, the cost. It is a very costly enterprise, which is why there are very few companies out there who could swing it because it's so expensive. We also scrape a lot of regulatory filings. So like, for example, postage costs, DMV costs, and parking fees, parking schedules, municipal utility bills, electricity costs each month by city, states, metro area. And we also have corporate data sets on automobiles. Oh, there's another massive data set that Bloomberg owned, which is Symphony, which is a very detailed database of prescription drugs prices, which this company invested millions of dollars in. And that data gives us a very unique view into prescription drugs prices. And this is why our Prescription drugs price index is actually kind of leading. I don't know that there's anything out there who would have captured, for example, the impact of TrumpRx and GLP-1's impact on prices as we have because we have this very special pharmaceutical drugs database.",
+      "zh": "问得好。是的。这个项目还在进行中，我们还有好几个大数据集在管线里，必须陆续接入，因为光是买一个数据集、谈一份合同就要花一年时间。所以这 13%，剩下的这部分最终会在未来六个月内补齐。说到抓取，其实它只占我们数据源很小的一部分，我会说不超过 20%，而且这些都是从网上采集的。就跟 BLS 一样——我就直说了——是从某某公司 X 或 Y 那里采集这些网络价格的，但我们用了超过 100 个来源。支撑 Bloomberg Price Project 的另一个相当庞大的数据集是 Second Measure，这是一家收集信用卡和借记卡交易的公司，Bloomberg 几年前把它收购了。此外，我们还从 USDA（美国农业部）那里收集食品杂货价格，他们每周会发布非常详细的杂货商品数据。我们也买数据。我们在这些数据上新的自掏腰包花销——嗯，也许最终会到 50 万美元，这还不算 Bloomberg 已经收购的那些公司，只算我们自己买的，包括从 Data Assembly 那里买的一份额外的杂货店价格数据集。事实上，BLS 当年也考虑过买它，但成本高得让人望而却步。我们由此了解到，这正是 BLS 转向这种大数据方法衡量价格时的关键障碍——成本。这是一项非常烧钱的工程，所以市面上能负担得起的公司寥寥无几，就是因为太贵了。我们还抓取大量监管备案文件，比如邮资、车管所（DMV）费用、停车费和停车收费标准、市政水电账单、按城市/州/都会区划分的每月电费。我们还有关于汽车的企业数据集。哦，Bloomberg 还拥有另一个庞大的数据集，叫 Symphony，那是一个极其详细的处方药价格数据库，这家公司在上面投入了数百万美元。这份数据让我们对处方药价格有了非常独特的视角，这也是为什么我们的处方药价格指数其实有点领先。我不知道市面上还有什么能像我们这样，比如捕捉到 TrumpRx 以及 GLP-1 对价格的影响，就是因为我们拥有这个非常特别的药品数据库。"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:15",
+      "en": "So I find this all really fascinating, but I think like with a private sector price index, there's like two questions or there's like two ways you could go. I could see one is, do you want to tell it like, because some entities are like, we're going to tell people the real rate of inflation that the government doesn't tell you, or you can do sort of like what we see with like our friend, like Omer Sharif and so forth, where it's like, we want to tell you in advance of the official release, what our model and our approach says is going to be the official number. So it sounds like when you talk about recreating the BLS methodology or trying to figure it out, that the goal of this is to sort of help clients anticipate what the official number is going to be.",
+      "zh": "我觉得这一切真的很有意思。但我认为，对于私营部门的价格指数，有两个问题、或者说两条可走的路。我看到的一条是：你要不要像某些机构那样，宣称'我们要告诉人们政府不告诉你的真实通胀率'；或者你可以走另一条路，就像我们的朋友 Omer Sharif 等人那样——'我们想在官方发布之前，提前告诉你，我们的模型和方法认为官方数字会是多少'。所以听起来，当你谈到重建或试图搞懂 BLS 的方法论时，这个项目的目标是帮助客户预判官方数字会是多少。"
+    },
+    {
+      "i": 23,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:00",
+      "en": "Oh, thank you. Thank you so much for asking me that question, because I do want to clarify it. So this is not a now cast project as Omer does. Omer does such a wonderful job. Omer is like one of the best on Wall Street on now casting. This is a measurement project. Except that we take a different philosophical approach than trufflation or price stat. So when I mentioned that each line item that we create, we face many choices, hundreds of methodological choices. had we want to exactly now cast the official BLS CPI release, we would have been taking modeling choices. We would be saying like, well, a remap model or to really fit the official data well. But in this case, we deliberately not go there. We held back on modeling. What we are trying to do is measure prices. So for example, if in a case where We have created, and a good example is apparel. Do you know, Joe and Tracy, one of the hardest thing to model to fit the BLS data and any inflation forecaster really need to hit if they want to nail it is women's overcoat. Why?",
+      "zh": "哦，谢谢你，太感谢你问这个问题了，因为我确实想澄清一下。这不是像 Omer 做的那种即时预测（nowcast）项目。Omer 做得非常出色，他是华尔街做即时预测最顶尖的人之一。这是一个衡量项目，只不过我们采取的哲学路径跟 Truflation 或 PriceStats 不同。我前面提到，我们在构建每一个分项时都面临很多选择，数百种方法论选择。如果我们想精准地即时预测官方 BLS CPI 发布值，我们就会做建模上的选择，比如用一个能很好拟合官方数据的模型。但在这个项目里，我们刻意不走那条路，我们克制住了建模的冲动，我们想做的是衡量价格。举个例子，在服装这一块——Joe、Tracy，你们知道吗，要拟合 BLS 数据、任何通胀预测者想预测准就必须搞定的最难建模的东西之一，就是女式大衣。为什么呢？"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:24",
+      "en": "Say more.",
+      "zh": "多说点。"
+    },
+    {
+      "i": 25,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:24",
+      "en": "Yes. So I'm in this world of predicting inflation just like Omer does, right? And the trick there is identify the most volatile CPI line items and get those right. And those are women overcoat for some reason is really volatile, maybe because it's seasonal. And BLS does a lot to it. BLS doesn't just do seasonal adjustment. They actually do tremendous hedonic adjustment to women apparel. Do you know? That like the cotton quality, like all that stuff goes into a barrel.",
+      "zh": "是这样。我跟 Omer 一样，也身处预测通胀这个世界，对吧？那里的诀窍是找出波动最大的 CPI 分项，并把它预测准。而女式大衣不知为何波动非常大，也许是因为季节性。BLS 对它做了很多处理，不只是季节调整，他们实际上对女装做了大量的享乐调整（hedonic adjustment）。你们知道吗？像棉料质量之类的所有这些因素，都会作为一个变量被纳入其中。"
+    },
+    {
+      "i": 26,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:03",
+      "en": "So this is something that a lot of people don't realize about inflation statistics, both on CPI and PPI, I think, which is the quality adjustments that the BLS makes. So the argument there is that, you know, if you buy a fridge for $ 500 one year and And then the next year you buy a $ 600 fridge, but it's upgraded with Wi-Fi and a bunch of bells and whistles. I don't know why you need Wi-Fi on a fridge, but it does happen. You have to make a quality adjustment on that. And I find that absolutely fascinating. I find those subjective judgments so interesting.",
+      "zh": "这正是很多人对通胀统计（我想 CPI 和 PPI 都是如此）没意识到的一点，也就是 BLS 所做的质量调整。它的道理是这样的：假如你某年花 500 美元买了台冰箱，第二年你花 600 美元买了台冰箱，但它升级了 Wi-Fi 和一堆花哨功能。我不知道你为什么需要在冰箱上装 Wi-Fi，但确实有这种事，你就得对此做一个质量调整。我觉得这特别有意思，这些主观判断实在太有趣了。"
+    },
+    {
+      "i": 27,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:39",
+      "en": "Yeah. So BLS published this information. They have a table that shows all the parameters, estimates that goes into women's dresses. And there's like 30 of them. They include formality, whether it's bridal, formal, or casual. They have brand categories. Is it exclusive, boutique, high-end, national, national, or private? And they also have fiber. Like, is it cashmere, silk, nylon, polyester, bryan, spandex, and so on and so forth. And in fact, this hedonic adjustment is often the reason why private sector estimate of measurement of CPI or this attempt at recreation fails is because of these adjustments. In fact, this is a huge topic of discussion between us and BLS when we went over to talk to them yesterday. about this, but the point is when we face choices like this where we have clients that say, hey, your apparel looks really different than the BLS apparel line item, we don't like, okay, we can of course overfit it and do this modeling, this and that and that, but we still show our thing there. And if we were to improve this index, what we would do is we would think like a statistician, expand your sampling. stratify, you know, figure out and test what is the groupings you want to sample more of? Is it because in the women's overcoat, we are under sampling boutique overcoat? Or are we just sampling too much non-brand names? Actually, these are the questions that we grapple with all the time in every one of the category, which is like, how much to sample from these miscellaneous like non-brand electronics or how much do you how much weight do you give to kevin klein versus you know that is the stuff so so and also another thing is when our index does not match bls we still publish it. So this is why in the last couple of weeks since we have released this, we have been approached by many hedge funds. Clearly everyone is like downloading these thousands of tickers on the terminal and running a horse race against the BLS. And so Joe, to your question, the reason why it's important is We don't strive to beat BLS or the consensus, and neither does consensus publish 1,000 line items. And the interesting thing is, as we were checking whether it does beat BLS, which is not our objective, though we would still do it. We want to see how close it is in allowing us to give clients a faster read on CPI. We have found that it does. has beaten consensus. So if you just take our aggregate core CPI number, it will probably put us in the top, at least top 20 on the forecast. But that's not an intent though.",
+      "zh": "是的。BLS 公布了这些信息。他们有一张表，列出了纳入女式连衣裙的所有参数估计，大概有 30 个。其中包括正式程度：是婚纱礼服、正装还是休闲装；有品牌类别：是定制、精品、高端、全国性品牌还是自有品牌；还有纤维材质：是羊绒、真丝、尼龙、涤纶、人造丝（rayon）、氨纶等等等等。事实上，这种享乐调整往往正是私营部门对 CPI 的衡量或重建尝试失败的原因——就败在这些调整上。其实昨天我们过去跟 BLS 谈的时候，这就是我们之间讨论的一个大话题。但重点是，当我们面临这样的选择——有客户说'嘿，你们的服装看起来跟 BLS 的服装分项差很多'——我们不会说'好吧，我们当然可以过拟合，做这样那样的建模'，我们仍然把我们自己的东西摆在那里。如果我们要改进这个指数，我们会像一个统计学家那样思考：扩大你的抽样、做分层，搞清楚并检验你想多抽样的分组是哪些。是不是因为在女式大衣里，我们对精品大衣抽样不足？还是我们对非品牌抽样太多了？其实这些就是我们在每一个类别里无时无刻不在纠结的问题：这些杂七杂八的非品牌电子产品该抽多少样，你给 Calvin Klein 相对于其他品牌的权重又是多少——就是这类事情。还有一点是，当我们的指数跟 BLS 对不上时，我们照样发布。所以这就是为什么在我们发布之后的这几周里，很多对冲基金主动找上门来，显然大家都在终端上下载这数千个代码（ticker），拿去跟 BLS 做'赛马'比对。所以 Joe，回到你的问题，之所以重要，是因为我们并不力求打败 BLS 或市场共识，而共识预测也不会发布 1,000 个分项。有意思的是，当我们去检验它到底有没有打败 BLS 时——这并不是我们的目标，尽管我们还是会做——我们想看的是它有多接近，能不能让我们给客户一个更快的 CPI 解读。我们发现它确实打败了共识。所以如果你只看我们的核心 CPI 加总数，它大概能把我们排进预测榜的前列，至少前 20 名。不过这并非我们的初衷。"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:48",
+      "en": "How frequently are these tickers updated? Either the headline- Every day. Okay, so that headline ticker is updated every day.",
+      "zh": "这些代码多久更新一次？头条那个是——每天。好的，所以那个头条代码是每天更新的。"
+    },
+    {
+      "i": 29,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:55",
+      "en": "Yes. So if you go on ECANUSBPI, and thanks, Joe, I think you were the one. who told me about BPI, the Ecamm folks love it. They were like, they picked BPI. And if you go there, we have the November estimate there. And it is updated every day. And next Thursday, when BLS publish the actual November reading, we will have the December reading ready at that point, at that time. It will, yeah.",
+      "zh": "是的。如果你输入 ECANUSBPI——顺便谢谢 Joe，我想是你告诉我 BPI 这个代码的——那些做经济分析的人很喜欢它，他们说他们选用了 BPI。你到那里就能看到我们放的 11 月估计值，而且它每天都更新。等到下周四 BLS 公布 11 月的实际读数时，届时我们已经准备好了 12 月的读数。会的，是的。"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:29",
+      "en": "This episode is kind of like an ad for Bloomberg Terminal, but I do think it's like really, you know, it's like really interesting what it takes to like put this stuff together.",
+      "zh": "这期节目有点像 Bloomberg 终端的广告，但我确实觉得，要把这些东西拼到一起，背后所需的东西真的非常有意思。"
+    },
+    {
+      "i": 31,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:39",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "i": 32,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:40",
+      "en": "This to me is like what we're talking about, which is all the decisions that actually go into.",
+      "zh": "对我来说，这正是我们在聊的东西，也就是所有真正投入其中的决策。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:46",
+      "en": "Putting together an index. It's not trivial. I feel like every guy who like when they first, like a year, this is like a year and a half ago or like a year ago. And the first thing that like every guy thought of When they got Claude Code, it was like, now I'm going to make my own inflation. I'm going to get my own price index. I'm just going to go scrape the web.",
+      "zh": "……去构建一个指数。这可不是小事。我感觉就像一年半前、或者一年前，每个哥们儿拿到 Claude Code 时想到的第一件事就是：'现在我要做一个我自己的通胀指数，我要搞出自己的价格指数，我这就去抓取全网数据。'"
+    },
+    {
+      "i": 34,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:06",
+      "en": "The male urge to create an inflation index.",
+      "zh": "男性那种想造一个通胀指数的冲动。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:08",
+      "en": "The male urge to think they could do better than the BLS and an inflation index. And as Anne is describing, it's a lot harder than just saying Claude. Go make an inflation index. Don't make any mistakes.",
+      "zh": "男性那种以为自己能在通胀指数上做得比 BLS 更好的冲动。而正如 Anna 所描述的，这可比直接对 Claude 说'去造一个通胀指数，别出任何错'要难得多。"
+    },
+    {
+      "i": 36,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:19",
+      "en": "Yeah.",
+      "zh": "是啊。"
+    },
+    {
+      "i": 37,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:20",
+      "en": "Anna, the other thing I was wondering about. So just on the weightings, are you hewing to the BLS weightings for CPI or are you making your own judgments there? Because this is another thing that a lot of people don't realize, like just how much the weightings change and differ.",
+      "zh": "Anna，我还想问一件事。就说权重吧，你们是严格沿用 BLS 的 CPI 权重，还是在这上面做了自己的判断？因为这也是很多人没意识到的一点：权重的变化和差异到底有多大。"
+    },
+    {
+      "i": 38,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:36",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 39,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:36",
+      "en": "So, for instance, I remember that the category like food at home. which you would expect to be broadly the same in every major US city, has different weights. It's like 10% in Chicago and 8.4% in New York. And there are all these little adjustments that go into every single line item.",
+      "zh": "比如说，我记得像'在家吃饭'（food at home）这个类别，你会以为它在美国每个大城市都大致相同，但它的权重却不一样：在芝加哥是 10%，在纽约是 8.4%。每一个单独的分项里都有这样那样的小调整。"
+    },
+    {
+      "i": 40,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:56",
+      "en": "Yeah. So for the weights that BLS published themselves, the relative importance weight for the roughly 200 item strata, we use exactly those weights. But for the weights that they do not publish, For example, computer software. Computer software is one of the most important line item, right? The fact this year, at least, it received roughly zero weight in the published CPI report. but it received 1.2% in the PCE. In fact, if you, the Fed hiking this year, you can blame it on the computer software line item because that's where the AI driven inflation is coming from, right? But BLS does not publish what is underneath this computer software. So then it's for us, it's like a detective game. Like what are the items under computer software? How much weight should we give floppy disk versus an SD drive. Because you know what? Floppy disk is in the price index that BLS published. And it is in the software, computer software.",
+      "zh": "是的。对于 BLS 自己公布的那些权重——大约 200 个分项层级的相对重要性权重——我们完全照用。但对于他们不公布的那些权重，比如计算机软件。计算机软件是最重要的分项之一，对吧？事实是，至少今年，它在公布的 CPI 报告里权重几乎为零，但在 PCE 里却占 1.2%。其实，如果你要怪美联储今年加息，你可以怪到计算机软件这个分项头上，因为 AI 驱动的通胀正是从那里来的，对吧？但 BLS 并不公布计算机软件底下具体是什么，所以对我们来说，这就像一场侦探游戏：计算机软件底下到底是哪些项目？软盘相对于 SD 存储盘，我们该给多少权重？因为你知道吗，软盘竟然就在 BLS 公布的价格指数里，而且被归在软件、计算机软件那一类里。"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:08",
+      "en": "If I purchase AI tokens, how is either you or the BLS currently, what bucket are those falling into?",
+      "zh": "如果我购买 AI 代币（tokens），不管是你们还是 BLS，目前会把它归进哪个类别？"
+    },
+    {
+      "i": 42,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:17",
+      "en": "The short answer is nowhere. But you raised such an important question. And this one is the one we spoke to BLS extensively. And the idea is that down the line, there should be a new item that's devoted to like AI models or tokens, because that is what consumer consumes, but that's nowhere there yet. But when thinking about how AI gets into consumer prices, the way to think about it, and this is the way how BLS is thinking about it too, is this AI thing an independent thing, like tokens and ChatGPT and Claude, a product, or is it a feature of the product? Because if it is a feature of the product, then it just goes into hedonics. And the one example that the head of prices and wages division gave us there is, electronic toothbrush suppose this electronic toothbrush is now ai enabled then the hedonic regressions should have this ai feature in it and it will have this is where they will be moving to it but not imminently because it you know federal agencies they have a lot they face a lot of challenges they have budget problems they have personnel problems you know um and they have um bureaucratic inertia. They tend to like to create research series to monitor for a while before they make anything official. But they did say that the CPI line items, as we see in the report right now, is based in 1998. They haven't updated for a while. And it's actually set for an imminent update. So I think that that is coming, but whether I don't think chat GBT will be in there though.",
+      "zh": "简短的回答是：哪个类别都不归。但你提出了一个非常重要的问题，这也是我们跟 BLS 深入讨论过的一个。想法是，将来应该会有一个专门用于 AI 模型或代币的新分项，因为那正是消费者消费的东西，但现在还远没有。不过在思考 AI 如何进入消费价格时，该有的思路——BLS 也是这么想的——是：这个 AI 究竟是一个独立的东西，比如代币、ChatGPT、Claude 这样的产品，还是产品的一个功能特性？因为如果它是产品的一个功能，那它就归到享乐调整里去。当时价格与工资部门的主管给我们举的一个例子是电动牙刷：假设这支电动牙刷现在具备了 AI 功能，那么享乐回归里就应该包含这个 AI 特性——这就是他们将要走向的方向，但不会马上实现。因为你知道，联邦机构面临很多挑战：有预算问题，有人事问题，还有官僚惯性。他们往往喜欢先建立一个研究序列，监测一段时间，然后才把任何东西正式化。但他们确实说过，我们现在在报告里看到的 CPI 分项，是基于 1998 年的，他们已经很久没更新了，而且其实即将迎来一次更新。所以我认为那次更新会来，但我可不觉得 ChatGPT 会被放进去。"
+    },
+    {
+      "i": 43,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:45",
+      "en": "This is actually a good opportunity to bring up something I wanted to ask you, which is, can you just talk a little bit more generally about what we're seeing in terms of AI driven inflation? Because this has been a big topic of discussion, the degree to which the data center build out demand for chips and things like that is actually driving CPI higher.",
+      "zh": "这其实是个好机会，可以提一个我一直想问你的问题：你能不能更笼统地谈谈，我们在 AI 驱动的通胀方面看到了什么？因为这一直是个热议话题，也就是数据中心建设、对芯片的需求等等，究竟在多大程度上真的在推高 CPI。"
+    },
+    {
+      "i": 44,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:05",
+      "en": "Yeah, so the key line item where AI driven inflation shows up in CPI is the computer software industry. line item that I just described. Other line items include computer peripheries, which is where laptops and desktops, those hardware, those show up in that line item. Additionally, what we are seeing now starting to show these memory chips driven, you know, memory has gone through the roof this year, that is increasingly showing up in telephones and so we have prices by smartphone year so if you go on ecan you can see we have phone prices for 2026 2025 smartphones 2024 smartphones and you're starting to see this in the newer models of smartphones televisions smart tvs the ones that use these chips that are in competition with the AI, the high-end ones, that's where you're seeing it. But going back to computer software though, the key is what exactly is BLS collecting that's causing the surge? Because that's the line item that's been driving PCE inflation up this year. And that line item barely have any impact on CPI because it only have like zero weight. And that's the only item that has seen tremendous increase this year. The computer peripheries and TVs and phones, they just started recently. The whole year, the story is in computer software. And what we have found is that it is these things called SD cards and blank storage drives that's driving the computer software up. And because PCE... inflation puts 1.2% weight on these stuff, they're almost essentially saying that, implicitly assuming that the average household spent about $ 1, 900 on SD cards, which is why I've been quite focal about how this gap between PCE and CPI, core PCE and core CPI this year, where core PCE has drifted up to now 3.3%, whereas the core CPI is only at 2.2%. around there. This gap is a clear historical anomaly. Since 1958, only 3% or 4% of the times do you see this massive gap between PCE and CPI, and most of it is because of this computer software line item. So This measurement issue of what exactly are we measuring with computer software inflation is so key to this whole debate. Imagine if the Fed does decide to hike three more times next year and pop the AI bubble. You could go back and then six years later, BLS introduce an upgrade, update to the stuff. Then it's like, it will be a missed opportunity to say the least.",
+      "zh": "是的。AI 驱动的通胀在 CPI 里显现的关键分项，就是我刚才描述的计算机软件行业分项。其他分项还包括电脑外设，笔记本电脑和台式机这些硬件就归在那个分项里。此外，我们现在开始看到由内存芯片推动的影响——今年内存价格一飞冲天——它正越来越多地体现在手机上。所以我们按智能手机年份来划分价格，如果你上 ECAN，就能看到我们有 2026 年款、2025 年款、2024 年款智能手机的价格，你开始在较新款的智能手机、电视、智能电视上看到这种影响——就是那些用到与 AI 争夺产能的芯片的高端产品，你在那里能看到。不过回到计算机软件，关键在于 BLS 到底在采集什么，才导致了这轮飙升？因为正是这个分项今年一直在推高 PCE 通胀，而这个分项对 CPI 几乎没有影响，因为它的权重大概是零。而且它是今年唯一出现巨大涨幅的项目，电脑外设、电视和手机都是最近才开始的，整一年的故事都在计算机软件里。我们发现，推高计算机软件的正是这些叫 SD 卡和空白存储盘的东西。而因为 PCE 通胀给这些东西 1.2% 的权重，他们几乎等于在隐含地假设，平均每户家庭在 SD 卡上花了大约 1,900 美元。这就是为什么我一直非常关注今年 PCE 与 CPI、核心 PCE 与核心 CPI 之间的这个缺口：核心 PCE 现在已经漂升到 3.3%，而核心 CPI 只在 2.2% 左右。这个缺口是一个明显的历史异常。自 1958 年以来，只有 3% 或 4% 的时候你会看到 PCE 与 CPI 之间出现这么大的缺口，而且大多都是因为计算机软件这个分项。所以，'计算机软件通胀到底在衡量什么'这个测量问题，对整场辩论至关重要。试想，如果美联储明年真的决定再加息三次、戳破 AI 泡沫，然后六年之后 BLS 才对这东西做了一次升级更新，那至少可以说，这是一个错失的良机。"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:29",
+      "en": "I don't know about you, Joe, but I myself always keep a strategic reserve of like dozens.",
+      "zh": "我不知道你怎么想，Joe，但我自己总是储备着好几十张的战略库存。"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:34",
+      "en": "Of SD cards.",
+      "zh": "——SD 卡的库存。"
+    },
+    {
+      "i": 47,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:35",
+      "en": "Well, I'm actually, I'm very surprised it's in the software category as well, instead of hardware. It's very strange.",
+      "zh": "嗯，其实我很惊讶它竟然被归在软件类别里，而不是硬件，这很奇怪。"
+    },
+    {
+      "i": 48,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:42",
+      "en": "Yeah. Can you say more about that? The hardware also has hedonic regression. Don't forget. This is hedonics is a funny subject to bring up in wall street. Uh, You know, when we talk about hedonics with all the sell-side economists or any buy-side hedge funds, who's just trying to predict what the Fed will do? Everyone just rolled their eyes on hedonics. People think, OK, hedonics is just a way to trick the statistics into showing less inflation. That's the perception. That's what everyone thinks. of these people on hedonics. They are serious. You cannot fake passion on hedonics. And they are everywhere. They're in cars. They're in computers. They are in telecommunication service, wireless service, your phone plans. They're in, as I said, women dresses and women overcoat. They're everywhere. And that's one reason why the computer hardwares may not have caught up yet because of these Hedonist TVs, TV2. Historically, these items tend to drift down in prices rather than go up. That said, I will say that Bloomberg Price Project has been tracking the Black Friday and Cyber Monday sales. We did notice that the video and audio products discounts this year were less than the last two years. So clearly there are some AI driven memory chips stuff happening that that's causing these electronics discounts to be smaller than before.",
+      "zh": "是啊。要不要我多说说这个？硬件也有享乐回归，别忘了。在华尔街，享乐调整是个很有意思的话题。你知道，当我们跟那些卖方经济学家、或者任何只想预测美联储会怎么做的买方对冲基金聊到享乐调整时，所有人都对它翻白眼。大家想的是：'好吧，享乐调整不过是一种把统计数字做得显示通胀更低的手段。'这就是人们的看法，这就是大家对享乐调整的想法。但在这些人眼里，他们是认真的，你没法在享乐调整上假装热情。而且它无处不在：汽车里有，电脑里有，电信服务、无线服务、你的手机套餐里有，就像我说的，女式连衣裙和女式大衣里也有，到处都有。这也是电脑硬件可能还没跟上（涨幅）的原因之一，因为这些享乐调整后的电视、TV2 之类的产品，历史上价格往往是往下漂，而不是往上走。话虽如此，我要说，Bloomberg Price Project 一直在追踪黑色星期五和网络星期一的促销。我们确实注意到，今年影音产品的折扣小于前两年。所以显然，有一些 AI 驱动的内存芯片因素在起作用，导致这些电子产品的折扣比以前更小。"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:25",
+      "en": "I just want to say, by the way, if you listen to Odd Lots and you don't have a Bloomberg terminal, you're really missing out. Because like the fact that you can like look at like smartphone year prices by vintage on the terminal. I just look, this is a pure plug. But for Odd Lots listeners, get yourself a terminal. What about some of these other big macro factors these days? So like tariffs, energy, rent, like where are we with some of these other important pressures left and right?",
+      "zh": "顺便我只想说，如果你听 Odd Lots 却没有 Bloomberg 终端，那真是亏大了。因为你居然能在终端上按年份/版本查看智能手机的价格。我就是想说，这纯粹是个植入广告，但 Odd Lots 的听众们，给自己弄一台终端吧。那最近其他一些大的宏观因素呢？比如关税、能源、房租，这些四下里其他重要的价格压力，我们现在处在什么位置？"
+    },
+    {
+      "i": 50,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:56",
+      "en": "Yeah, so what we have noticed in recent months is the spillover of diesel. And where it's typically these transitory oil-driven shock, they first show up in jet fuel costs and in airfares. And that's pretty much the only thing in core where oil and gasoline will bleed into, right? But in the last two months, what we have noticed are also tools and hardware, like construction tools and hardware, stuff you buy in Home Depot, basically, like your gardening tool and that stuff, like why? So when we look at these detailed price indices, we also try to ask, figure out what's the story there, right? Is it, how could prices be rising there when the housing market is ice cold right now? And also major appliances like dryer and, you know, washing machines. Also those tend to be hot when housing market is hot and also when tariffs are hot. And we already know that tariff shock has is done. We, we were tracking these prices throughout last year and we saw that the pass through on all the high tariff goods peaked in October of last year. And thereafter it's come down and we have corroborated this with earning transcripts. And also, you know, the Fed has since then published a few papers on this and also it's like done. So why is major appliances and tools and suddenly showing this wave of inflation. It's not tariff. And I know recently, since the last CPI report, there's been some chattering about how tariff inflation is not done. Those are not tariff inflation. They're long done. This is actually diesel, because all these bulk items require transportation. Freight is a big part of their cost, and it's actually driving those costs up. And so also some food items too. Food is another, grocery is another place where the freight industry plays a key role. So there you are starting to see some hotter inflation too. So I think it's pretty important not to confuse this diesel inflation to tariff inflation. Because if you tell the story of, okay, this is tariff, then you can say, well, a transitory shock actually has very long legs and But no, that's done already. This is actually a new shock. And we also know that diesel prices has come down significantly also just recently. So that's one new shock I'm seeing is aluminum and copper. So aluminum is a very interesting story because it's the poster child of a category that any kind of supply shock has hit it in the last two years. So earlier last year, we had the aluminum tariffs. So any goods that use aluminum, like Joe, you have a son, right? Hot wheels car. Hot wheels car. Okay, those use aluminum. Those were going up throughout last year. And aluminum prices tends to, metal kind of prices tends to correlate with ISM price index. And they tend to go down very quickly within four to six months. This is why ISM, Price index yesterday that we got also started showing dips because it's really driven by metals. And then after that last fall, suddenly aluminum prices surged again because China has stopped exporting aluminum because they hit that quota of how much they can export, production quota. So suddenly you got a second wave of aluminum inflation. And then early this year, you have the Iran war, which also hit aluminum. And then three months later, you have the AI boom going really strong with data center and all that. That is a fourth wave of aluminum and copper. And so it's like, it's ongoing. So it's definitely not a tariff story. That's like, it's like if you've, A person fell off your boat. It's like man overboard a long time ago. It's like all the way back, back there. It's another wave right now.",
+      "zh": "是的。我们最近几个月注意到的是柴油的溢出效应。通常这类由石油驱动的短暂冲击，会首先体现在航空燃油成本和机票价格上，而这差不多是核心通胀里唯一会被石油和汽油渗透到的地方，对吧？但在过去两个月，我们还注意到工具与五金——比如建筑工具和五金件，基本上就是你在 Home Depot 买的那些东西，像园艺工具之类的——为什么会这样？所以当我们看这些详细的价格指数时，我们也会试着去追问、搞清楚背后的故事是什么：在房市眼下冷到极点的情况下，那里的价格怎么还在涨？还有大家电，比如烘干机和洗衣机，这些东西往往在房市火热、关税火热时才会热起来。而我们已经知道关税冲击已经过去了。我们去年一整年都在追踪这些价格，看到所有高关税商品的传导在去年 10 月见顶，之后就回落了，我们还用财报电话会议记录佐证了这一点。而且美联储此后也发布了几篇相关论文，同样表明这事儿已经了结。那么为什么大家电和工具会突然冒出这一波通胀？这不是关税。我知道，自上一份 CPI 报告以来，最近有一些议论说关税通胀还没结束，但那些不是关税通胀，关税早就结束了。这其实是柴油，因为所有这些大宗商品都需要运输，货运是它们成本的一大块，正是它在推高这些成本。一些食品也是如此，食品——杂货——是货运业扮演关键角色的另一个领域，所以你在那里也开始看到更热的通胀。因此我认为，很重要的一点是别把这波柴油通胀跟关税通胀搞混。因为如果你讲成'好吧，这是关税'，你就会说'嗯，一个短暂冲击其实有非常长的腿'——但不是，关税那波早就结束了，这其实是一次新的冲击。而且我们也知道，柴油价格最近也已经大幅回落了。所以我看到的另一个新冲击是铝和铜。铝是个非常有意思的故事，因为它是过去两年里任何供给冲击都会砸中的那个'典型代表'类别。去年早些时候，我们有铝关税，所以任何用到铝的商品——Joe，你有个儿子对吧？风火轮（Hot Wheels）小汽车。风火轮小汽车，好，那些是用铝的——去年一整年都在涨价。而铝价、金属类价格往往跟 ISM 价格指数相关，且往往在四到六个月内很快回落。这就是为什么我们昨天拿到的 ISM 价格指数也开始显示下跌，因为它真的是由金属驱动的。然后到了去年秋天，铝价突然又飙升，因为中国停止了铝出口——他们触及了出口配额、生产配额，于是你突然迎来了第二波铝通胀。接着今年年初，伊朗战争也打击了铝。再过三个月，AI 热潮又极其强劲，数据中心等等，那就是铝和铜的第四波。所以它是持续不断的，绝对不是一个关税故事。这就像——如果一个人从你船上掉下去了，那是很久以前'有人落水'的事了，落在老远老远的后方；而现在，是另一波浪。"
+    },
+    {
+      "i": 51,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:28",
+      "en": "Well, a lot of people still don't like one-off price level adjustments, right? Or people falling off boats. But I understand that like a lot of that impact is in the rear window or the rear of the boat. Okay, so CPI is coming out today. The expectation survey of economists is 3.8% increase year on year for November. What does your model say? And where does the discrepancy, if there is one, come from? Where does it differ?",
+      "zh": "好吧，很多人还是不喜欢这种一次性的价格水平调整，对吧？也不喜欢'有人从船上掉下去'这种说法。但我理解，那很多影响都在后视镜里、或者说在船的后方。好，那 CPI 今天就要出炉了，经济学家预期调查显示 11 月同比上涨 3.8%。你们的模型怎么说？如果有出入，出入来自哪里？差异在哪儿？"
+    },
+    {
+      "i": 52,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "37:58",
+      "en": "Yeah, so we are seeing a very weak November report. If you want a straight up reading with no human judgment from Bloomberg Price Project, it is showing negative 0.35%. for headline and 0.076 for core CPI. But that's straight up reading, right?",
+      "zh": "是的，我们看到一份非常疲弱的 11 月报告。如果你想要 Bloomberg Price Project 一个不带任何人为判断的直接读数，它显示的是头条 -0.35%、核心 CPI 0.076。但那是直接读数，对吧？"
+    },
+    {
+      "i": 53,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:22",
+      "en": "That's month on month, right?",
+      "zh": "那是环比，对吧？"
+    },
+    {
+      "i": 54,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "38:24",
+      "en": "Month on month, seasonally adjusted. The one that Wall Street people like to forecast. Year over year, our Bloomberg Price Project has been seeing a higher inflation than official BLS. we were at 4.7% year over year in October, but in November, we see a big dip to 3.96%, which is still higher than the official CPI. For core, we have it at 3.1%, which is higher than the official CPI. We have it for November. Our judgmental though, when we do forecast, we write these preview notes to our clients, like Omer does, our forecast is a headline of negative 0.2%, and core also roughly at 0.1%.",
+      "zh": "环比、经季节调整，也就是华尔街那帮人喜欢预测的那个。同比方面，我们的 Bloomberg Price Project 一直看到比官方 BLS 更高的通胀：10 月我们同比是 4.7%，但 11 月我们看到大幅回落到 3.96%，仍高于官方 CPI。核心方面，我们 11 月给的是 3.1%，也高于官方 CPI。不过我们带判断的预测——当我们做预测、像 Omer 那样给客户写前瞻笔记时——我们的预测是头条 -0.2%，核心也大致在 0.1%。"
+    },
+    {
+      "i": 55,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "39:15",
+      "en": "And where does that discrepancy come from?",
+      "zh": "那这个出入来自哪里？"
+    },
+    {
+      "i": 56,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:18",
+      "en": "That comes from cars, used cars. I think we are waiting. As I mentioned in the beginning, we are still in the process of buying data. And the source that BLS use for new cars and used cars is J.D. Power. And so currently we're using Edmunds And we are also using a combination of CarGuru for used cars and JD Power for used cars. So that line item tends to drive the whole report up and down. Hotels and airfares, we actually have the data already. Our vendor just gave us the data. We purchased it from a firm called DotDot, who actually has scraped the entire CPI So they have actually billions of prices on airfares and hotels. So that's also where, because currently for hotel, we're using second measure, but once we have these individual price data, we can take a bigger big data approach to approximating it and get a better measure.",
+      "zh": "出入来自汽车，二手车。我想我们还在等——正如我一开始提到的，我们仍在购买数据的过程中。BLS 用于新车和二手车的数据来源是 J.D. Power，而我们目前用的是 Edmunds，同时也在用 CarGurus（二手车）加 J.D. Power（二手车）的组合。所以这个分项往往会带动整份报告上下波动。酒店和机票，我们其实已经拿到数据了，我们的供应商刚把数据给我们。我们是从一家叫 DotDot 的公司买的，他们实际上抓取了整个 CPI，所以他们手上有数十亿条机票和酒店价格。所以那里也是——因为目前酒店我们用的是 Second Measure，但一旦我们有了这些单独的价格数据，就能采取更大数据化的方法去逼近它，得到一个更好的衡量。"
+    },
+    {
+      "i": 57,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:37",
+      "en": "The terminal command for those who have them is ECANUSBPIGO. So everyone check it out. Thanks, Anna.",
+      "zh": "有终端的朋友，指令是 ECANUSBPIGO，大家都去看看。谢谢你，Anna。"
+    },
+    {
+      "i": 58,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "40:45",
+      "en": "One more. One more, Tracy. It's actually Beco Models BPP. There's two places. Oh, OK.",
+      "zh": "还有一个，还有一个，Tracy。其实是 BECO Models 里的 BPP，有两个入口。哦，好。"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:51",
+      "en": "Excellent. And you have a bunch of great models there, including a FedSpeak model, other models, the revival of the Orange Book. So a bunch of cool, cool work that you do under Beco Models, all that you can, clients can check out.",
+      "zh": "太好了。你们那上面有一堆很棒的模型，包括一个 FedSpeak 模型、其他模型，还有'橙皮书'（Orange Book）的复活。所以你们在 BECO Models 下做了一堆很酷很酷的工作，客户都可以去查看。"
+    },
+    {
+      "i": 60,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "41:07",
+      "en": "Yes, and we didn't get the chance to talk about it, but in the Beagle models app, we also create a trimmed mean using BPP data, just as how Cleveland Fed trimmed mean shows it. Cleveland Fed only used 45 categories, but BPP used 20,000 categories to do the trimmed mean. So the exercise is just to say, well, what if you trim with a bigger granularity? And so actually that trimmed measure of BPP is showing inflation at 2.0% versus the Cleveland Fed at 2.9% right now. All right.",
+      "zh": "是的，我们刚才没机会聊到，但在 BECO Models 应用里，我们还用 BPP 数据做了一个修剪均值，就像 Cleveland Fed 的修剪均值那样展示。Cleveland Fed 只用了 45 个类别，而 BPP 用了 20,000 个类别来做修剪均值。所以这个练习就是想看看：如果你用更大的颗粒度去修剪会怎样？结果，BPP 的这个修剪衡量显示通胀为 2.0%，而 Cleveland Fed 目前是 2.9%。好的。"
+    },
+    {
+      "i": 61,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "41:48",
+      "en": "Thanks so much, Anna. Appreciate it.",
+      "zh": "太感谢了，Anna，非常感谢。"
+    },
+    {
+      "i": 62,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "41:50",
+      "en": "Thank you.",
+      "zh": "谢谢。"
+    },
+    {
+      "i": 63,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:03",
+      "en": "Joe, that was a really interesting discussion. I do love the idea that like maybe in late 2026, you know, 10 years from now, when we're looking back on this time, people are talking about a Fed policy mistake because of the weighting of SD cards and PCE.",
+      "zh": "Joe，那真是一场非常有意思的讨论。我确实喜欢这个设想：也许在 2026 年底，你知道，十年之后，当我们回望这段时间时，人们会谈到一个美联储的政策失误，而起因竟是 SD 卡在 PCE 里的权重。"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:18",
+      "en": "I have a lot to say on this topic, but I can't talk. So let's wrap it up. Really?",
+      "zh": "关于这个话题我有很多想说的，但我不能说。所以我们收了吧。真的吗？"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:23",
+      "en": "Shall we leave it there?",
+      "zh": "我们就到这儿吧？"
+    },
+    {
+      "i": 66,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "42:24",
+      "en": "All right.",
+      "zh": "好的。"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:25",
+      "en": "Let's leave it there.",
+      "zh": "就到这儿吧。"
+    },
+    {
+      "i": 68,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "42:26",
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "i": 69,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:26",
+      "en": "This has been another episode of the All Thoughts Podcast. I'm Tracy Allaway. You can follow me at Tracy Allaway.",
+      "zh": "这是又一期 Odd Lots 播客。我是 Tracy Alloway，你可以在 Tracy Alloway 这个账号关注我。"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:32",
+      "en": "And I'm Joe. I thought you could follow me at the stalwart.",
+      "zh": "我是 Joe。我想你可以在 the stalwart 这个账号关注我。"
+    },
+    {
+      "i": 71,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:35",
+      "en": "All right. I'll do the rest of this. You should follow Anna Wong. She's at Anna Economist. You should follow our producers, Carmen Rodriguez at Carmen Arman and Dashiell Bennett at Dashbot, Kale Brooks at Kale Brooks and Kevin Lloyd Lozano at Kevin Lloyd Lozano. And you can chat about all these topics 24-7 online. in our discord discord.gg forward slash oddlots and for more oddlots content you should check out our daily newsletter where joe and i write about all sorts of things including inflation you can find that at bloomberg.com forward slash oddlots and if you enjoyed this conversation if you like it when we dig into the weightings and methodologies and hedonic adjustments of US inflation data, then please leave us a positive review on your favorite podcast platform. If you're watching on video, then please leave a comment or like, or better yet, subscribe. And if you're a Bloomberg subscriber, a Bloomberg.com subscriber, you can listen to all of our episodes absolutely ad-free. All you need to do is find the Bloomberg channel on Apple Podcasts and follow the instructions there. Thanks for joining.",
+      "zh": "好，剩下的我来说。你们应该关注 Anna Wong，她的账号是 Anna Economist。你们应该关注我们的制作人：Carmen Rodriguez（账号 Carmen Arman）、Dashiell Bennett（账号 Dashbot）、Kale Brooks（账号 Kale Brooks）以及 Kevin Lloyd Lozano（账号 Kevin Lloyd Lozano）。你可以全天候在线聊这些话题，就在我们的 Discord：discord.gg 斜杠 oddlots。想看更多 Odd Lots 内容，可以去看我们的每日简报，Joe 和我在上面写各种东西，包括通胀，你可以在 bloomberg.com 斜杠 oddlots 找到它。如果你喜欢这期对话，喜欢我们深挖美国通胀数据的权重、方法论和享乐调整，那请在你常用的播客平台给我们留个好评。如果你在看视频版，请留言或点赞，更好的是订阅。如果你是 Bloomberg 订阅者、Bloomberg.com 的订阅者，你可以完全无广告地收听我们所有节目，只需在 Apple Podcasts 上找到 Bloomberg 频道，按那里的说明操作即可。感谢你的收听。"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:51",
+      "en": "So you",
+      "zh": "所以你"
+    }
+  ]
+}
