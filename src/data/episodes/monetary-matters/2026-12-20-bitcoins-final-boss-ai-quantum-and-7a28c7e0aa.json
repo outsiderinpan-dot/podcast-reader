@@ -1,0 +1,2162 @@
+{
+  "show": "monetary-matters",
+  "kind": "transcript",
+  "id": "monetary-matters-7a28c7e0aa",
+  "guid": "b3b7105a-fc8f-11f1-b32a-c3ef17660468",
+  "slug": "2026-12-20-bitcoins-final-boss-ai-quantum-and-7a28c7e0aa",
+  "date": "2026-12-20",
+  "title_en": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
+  "title_zh": "比特币的最终Boss：AI、量子计算与冻结之争 | Delphi Digital 团队谈 2027 年加密与宏观风险（Will Clemente、Scott Freeman、Ceteris）",
+  "subtitle_zh": "Jack Farley 对话 Delphi Digital 团队：2027 年宏观像 2018 还是 2022？AI 破解椭圆曲线引发的比特币量子危机、13% 脆弱供应量该不该冻结，以及四种情景推演。",
+  "summary_zh": "本集主持 Jack Farley 对话 Delphi Digital 团队（Scott Freeman、市场策略师 Will Clemente 与研究主管 Ceteris），讨论 2027 年宏观与加密风险。宏观部分，Scott 认为市场 11 月起进入避险状态，流动性安全边际极低，美联储或在增长放缓中再加息一次，政策失误风险活跃；基准情形类比 2018 年：信贷市场将迫使美联储转向，2027 年一季度或现风险资产买点；结构上团队主张通胀失锚环境下配置能源、材料、关键矿产与拉美股票，并看好长久期债券。后半部分聚焦比特币的量子与 AI 威胁：Ceteris 指出 AI 驱动的密码学突破使经典计算机也可能破解椭圆曲线，约 13% 已丢失且公钥暴露的老币（含中本聪持仓）面临被逐步盗取的风险，社区须在升级后量子签名（如 SPHINCS+）与是否冻结未迁移币之间抉择，否则可能重现 2017 年式分叉。节目推演了冻结、放任被黑等四种情景，指出近期偏空、比特币或跌破 40,000 美元，但仓位与链上指标已呈投降式出清；若成功完成迁移，长期反而构成利好。",
+  "description": "Bitcoin's Final Boss: AI, Quantum and the Freeze Debate | Delphi Digital Team on Crypto and Macro Risks in 2027 w/ Will Clemente, Scott Freeman, and Ceteris",
+  "duration": "75:53",
+  "duration_seconds": 4553,
+  "episode_url": "http://b3b7105a-fc8f-11f1-b32a-c3ef17660468",
+  "audio_url": "https://traffic.megaphone.fm/EWWMN9907537899.mp3",
+  "speakers": {
+    "1": "Jack Farley（主持）",
+    "2": "Scott Freeman（嘉宾）",
+    "3": "Will Clemente（嘉宾）",
+    "4": "Ceteris（嘉宾）"
+  },
+  "turn_count": 267,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "This episode is brought to you by Sarmaya Partners, who manages the Return to Tangibles ETF, LENS, ticker L-E-N-S, the Sarmaya Thematics ETF, built for a Return to Tangibles. Learn more at SarmayaETF.com and see the show notes for disclosures. Let's get into it. It's wild to me how we're kind of having a redux of 2022",
+      "zh": "本集节目由 Sarmaya Partners 赞助播出，该公司管理着「回归实物资产」ETF——LENS（代码 L-E-N-S），即 Sarmaya 主题 ETF，专为「回归实物资产」（Return to Tangibles）而打造。详情请访问 SarmayaETF.com，披露信息见节目说明。我们开始吧。我觉得不可思议的是，我们现在有点像在上演 2022 年"
+    },
+    {
+      "i": 1,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:19",
+      "en": "or 2018, just with the Fed is crashing the markets, yada, yada, yada. When inflation has barely moved, it moved from 2.7% to 3.5%. The move that caused the 2022 Fed crisis was 10 times higher. That's literally why, on our head report, the main framing that we led with for the cyclical for 2027 is this 2018 into 19, 2022 repeat.",
+      "zh": "或者说 2018 年的翻版，无非是美联储在砸盘等等等等。可通胀几乎没怎么动，只从 2.7% 升到了 3.5%。引发 2022 年美联储危机的那轮通胀升幅是这次的 10 倍。这正是为什么在我们的年度展望报告里，我们为 2027 年周期分析领头主打的框架，就是这一轮 2018 到 2019 年、2022 年的重演。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:48",
+      "en": "Our base case is still 2018. We're here with the team from Delphi Digital. Scott Freeman, Will Clemente, market strategist at Delphi, and as well as Ceteris, who's the head of research. We're going to start talking about macro. Scott, what's your macro framework right now as we head into 2027?",
+      "zh": "我们的基准情形仍然是 2018 年。今天我们请来了 Delphi Digital 团队：Scott Freeman、Delphi 市场策略师 Will Clemente，以及研究主管 Ceteris。我们先从宏观聊起。Scott，走向 2027 年之际，你现在的宏观框架是什么？"
+    },
+    {
+      "i": 3,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:07",
+      "en": "What are the things that are a little volatile? Credit's weakening. What's your outlook? So we entered what we would call a risk-off macro regime in November. And what this macro regime model is driven based on its based on leading indicators around liquidity and growth. And we have also some overlay dynamics with inflation and policy.",
+      "zh": "有哪些东西波动比较大？信贷在走弱。你的展望如何？我们 11 月进入了我们所称的避险（risk-off）宏观状态。这个宏观状态模型的驱动依据，是围绕流动性和增长的领先指标，另外还叠加了通胀和政策层面的动态。"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:29",
+      "en": "And what this tells you, what this model is saying, is that the forward outlook for downside volatility, which is what we tend to model around, is downside volatility is biased higher, which is historically a bad regime, a bad time to be owning risk assets. And what this is being driven by has just",
+      "zh": "这个模型告诉你的是，下行波动率——我们通常就是围绕它建模——的前瞻倾向是走高的，这在历史上是一种糟糕的状态，是持有风险资产的坏时机。而造成这一局面的原因，"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:47",
+      "en": "been this persistent kind of slow grind lower and sucking out of liquidity within the system. And if I pull up this chart, this is our main framework around liquidity. What you're seeing right now is just an unbelievably low margin of safety. Low margin of error for liquidity. And this is primarily central bank balance sheets",
+      "zh": "就是系统内流动性持续缓慢地被抽走、一点点下渗。如果我调出这张图，这是我们围绕流动性的主框架。你现在看到的是低得难以置信的安全边际，流动性的容错空间极小。这主要看央行资产负债表"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:10",
+      "en": "or commercial bank loans. What's your measure here? Yeah, exactly. So in honor of the late great Perry and Merling, we look at things as a hierarchy of money, right? You want to look at different ratios between what are higher quality forms of money, so reserves, deposits, versus lower quality forms of money, loans, or securities.",
+      "zh": "或商业银行贷款。你们的衡量口径是什么？对，没错。所以，为纪念已故的伟大经济学家 Perry Mehrling，我们把货币看作一个层级体系，对吧？你要看不同比率：更高质量形态的货币——比如准备金、存款——与更低质量形态的货币——贷款或证券——之间的比率。"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:30",
+      "en": "And in good times, everyone thinks that money is just a promise to pay, right? And in good times, people think they'll par back on all different types of money. But in bad times, when you get some idiosyncratic shocks or AI, Kepax, fears, whatever it might be, people tend to flood back up that pyramid",
+      "zh": "在好年景，人人都以为货币只是一个兑付承诺，对吧？顺境里人们觉得自己能平价兑现各种类型的货币。但到了坏年景，当出现某些特异性冲击，或者对 AI 资本开支（capex）的担忧等等，人们往往会沿那座货币金字塔向上回涌，"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:47",
+      "en": "and rush into higher quality forms of money. And it just makes anything could otherwise be absorbed more naturally in the system, tends to turn into forced down, like, deleveraging, right? And that's what we've been seeing, I think, since November and into December, is we've had just this slow grind lower",
+      "zh": "争相涌入更高质量形态的货币。于是原本可以被系统更自然吸收的任何东西，往往都会变成被迫的去杠杆，对吧？我们认为这正是 11 月以来延续到 12 月一直在发生的：流动性缓慢下渗、"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:04",
+      "en": "and lack of margin of safety across the G3, look at China, the Eurozone in the US, and this has removed that buffer to support risk assets. And things further on the risk curve, the bitcoins and cryptos of the world have gotten hit even harder, whether it's the fundamental story that I'm set us to talk to,",
+      "zh": "G3——看看中国、欧元区和美国——普遍缺乏安全边际，这抽掉了支撑风险资产的缓冲。而处在风险曲线更远处的资产，比如比特币和各类加密货币，受到的打击更重，既有待会儿我会请 Ceteris 来谈的基本面故事，"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:18",
+      "en": "but also it's been a big macro story as well. And that's kind of, yeah, where we're sitting from the liquidity angle, while the Fed now appears to be hiking into slower growth and a policy error is pretty active in my opinion. So why is it liquidity is only weak now? I mean, hasn't a lot of measures been weak for like two years?",
+      "zh": "但同时也是一条很大的宏观叙事。所以， yeah，这就是我们从流动性角度看到的处境，而美联储现在看起来是在增长放缓的背景下加息，我认为政策失误已经相当明显。那为什么流动性现在才变弱？很多指标不是已经弱了差不多两年了吗？"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:39",
+      "en": "Yeah, so if you look at, you know, we've seen persistently throughout the year, ongoing tightening cycle globally, right? So if you can split liquidity into two different concepts, the quantity of liquidity and the price of liquidity, we've seen this persistent decline in, you know, our tightening of financial conditions.",
+      "zh": "是的，如果你看，我们全年都看到持续的全球紧缩周期，对吧？如果把流动性拆成两个概念——流动性的数量和流动性的价格——我们看到的是持续的下滑，也就是金融条件的收紧。"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:55",
+      "en": "This is the diffusion index of looking at global central bank, just G20 central bank decisions over the trailing six months. Are they lowering or hiking interest rates? This has been persistently falling, meaning globally central banks are tightening, but the main thing has been this aggressive rollover and what I call our policy LEI.",
+      "zh": "这是观察全球央行——就是 G20 央行——过去六个月决策的扩散指数：它们是在降息还是加息？这个指数一直在持续下降，意味着全球央行在收紧，但最关键的，是我们所称的政策领先经济指标（policy LEI）的急剧掉头。"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:13",
+      "en": "And what this measures is just essentially, should the Fed based on current market, you know, looking at different diamonds for the curve and economic data, should they be hiking or raising interest rates? And you've seen this just fall off a cliff into what is now consumer day, a hiking regime over the past few months.",
+      "zh": "这个指标衡量的是：基于当前市场——观察收益率曲线的不同点位和经济数据——美联储究竟应不应该加息？你会看到它过去几个月像掉下悬崖一样，跌入现在这样一个加息状态。"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:28",
+      "en": "And this is now, you know, it's you're seeing a lot of comments around policy is underway and I agree, and we've been writing about it for a little bit. This has been the biggest shift is the quantity of liquidity has been persistently getting drained out of the system, but it's been the sharp rollover and tightening",
+      "zh": "所以现在你会看到很多「政策失误正在进行中」的评论，我同意，我们也已经写了一阵子了。最大的变化在于：流动性的数量一直在被持续抽离系统，而流动性价格的急剧掉头、"
+    },
+    {
+      "i": 15,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:43",
+      "en": "or increasing in the price of liquidity, I think has been really hitting markets pretty hard. So yeah, here we're talking about the price of money, interest rate shock.",
+      "zh": "也就是收紧，我认为才是真正重创市场的东西。对，所以我们这里谈的是钱的价格、利率冲击。"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:53",
+      "en": "Yeah.",
+      "zh": "是的。"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:57",
+      "en": "All right, so the Fed's too tight. I mean, how tight do you think the Fed is going to be? What's your read of Warsh and the committee? Yeah, I really do think we're still in, and we put out our year ahead report recently, which all of Delphi's research is now free. So please come check it out.",
+      "zh": "好，那就是说美联储太紧了。你觉得美联储会紧到什么程度？你怎么看 Warsh 和委员会？是的，我确实认为我们还处在——我们最近发布了年度展望报告，Delphi 的所有研究现在都免费了，欢迎大家去看。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:16",
+      "en": "And we've been going back and forth with this, will 2027 be a more 2018 into 2019 type analog or a 2022 type analog? And right now our base case remains that it's more of a 2018 type story. So I say that that would imply that, yeah, maybe we'll get another hike in January, but then credit markets are likely to force the Fed,",
+      "zh": "我们一直在反复讨论：2027 年更像 2018 到 2019 年那种情形，还是更像 2022 年那种情形？目前我们的基准情形仍然是更像 2018 年的故事。所以我才说，那意味着也许 1 月还会再加一次息，但随后信贷市场很可能迫使美联储"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:36",
+      "en": "the cut, especially given that inflation, while our inflation LEIs are still elevated, they're not nearly at those post COVID 21 and 2022 type levels. So I think that will give the Fed room to ease, and they'll give way to the pressure that we're seeing from credit markets and equity markets as well. That would be, I think this is out,",
+      "zh": "降息，尤其是考虑到通胀方面——虽然我们的通胀领先指标仍处于高位，但远没有达到新冠后 2021、2022 年那种水平。所以我认为那会给美联储留下宽松空间，它们会屈服于我们目前从信贷市场和股票市场看到的压力。我想，接下来"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:57",
+      "en": "I'm really tracking closely our various inflation leading indicators to see how sticky and if there's more upside pressure within core, core PCE. But like I mentioned, I think we're gonna get that kind of mechanical disinflation on the headline side from energy prices falling lower, which I think should give the Fed buffer.",
+      "zh": "我会非常密切地跟踪我们的各项通胀领先指标，观察核心 PCE 的粘性有多大、还有没有更多上行压力。但正如我提到的，我认为随着能源价格走低，总体通胀（headline）会出现那种机械式的回落，这应该会给了美联储缓冲。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:13",
+      "en": "But it's gonna be interesting and we'll see if any of those hikes into the next summer get realized, but I would fade that at this point.",
+      "zh": "不过接下来会很有意思，我们要看到明年夏天之前那些加息预期会不会真的落地，但在当下这个时点，我会选择淡化它们。"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:24",
+      "en": "So Scott, what's your outlook? Are you bearish, cautious? How cautious and why? Yeah, we're still pretty defensive. We have an allocation engine that, like I said, it flipped to that it's based on that macro regime model we have, it's been a risk off. So underweight equities, and it actually took our recommended crypto allocation",
+      "zh": "那么 Scott，你的展望是什么？你看空吗，还是谨慎？有多谨慎，为什么？是的，我们仍然相当防守。我们有一个配置引擎，就像我说的，它基于我们那个宏观状态模型，已经翻转为避险模式：低配股票，而且它实际上把我们建议的加密货币配置"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:43",
+      "en": "to zero back in the beginning of November when that's worked out pretty well for us. And until we would get a, and now we're seeing that kind of policy air dynamic also start to drag down this regime score. And I think Michael Hartnett came out this morning with the classic, once policy makers start to panic,",
+      "zh": "在 11 月初就降到了零，事后看效果相当好。而在我们等到（转机）之前——现在我们又看到政策失误这种动态开始拖累这个状态评分。我记得 Michael Hartnett 今早说出了那句经典的话：一旦政策制定者开始恐慌，"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:59",
+      "en": "that's when you would want to start bidding risk. And I've been in that camp for the past couple of months and I think that's still pretty valid. I'm really interested, so again, yeah, very underweight equities minimizing my crypto exposure because I think just, you look at things, I love, I'll pull up my screen again.",
+      "zh": "那才是你想开始买入风险资产的时候。过去几个月我一直属于这个阵营，我认为这仍然相当成立。我真的很感兴趣——所以，是的，非常低配股票，把加密货币敞口压到最低，因为我觉得你只要看看这些东西——我喜欢，我再把屏幕调出来一次。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:17",
+      "en": "I love charts with very like simple charts with a high signal to complexity ratio. And I think to, you know, we put this in our year ahead report, essentially Bitcoin and you know, brisk assets, but Bitcoin in particular have bottom once the market has become the line with this Fed's policy air, right?",
+      "zh": "我喜欢那种非常简洁、信噪比（信号与复杂度之比）很高的图表。我们把这张图放进了年度展望报告：本质上，比特币以及风险资产——尤其是比特币——见底的前提，是市场认同美联储出了政策失误，对吧？"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:36",
+      "en": "So this bottom black line just shows, you know, the Fed fund market rate less the two year yield. So we're, you know, I think the low, the spread of this cycle was, you know, around 84 basis points back in the beginning of December, we've ticked back up to 53, but until the market is aligned and has, you know, identified this policy air",
+      "zh": "图上这条黑色底线显示的，就是联邦基金市场利率减去两年期收益率。我们认为本轮周期这个利差的低点，是 12 月初的 84 个基点左右，现在已经回升到 53 个基点，但只要市场还没有认同、还没有确认这个政策失误"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:53",
+      "en": "is happening and then done, I think, you know, that's been historically a bottoming signal for Bitcoin and that would be aligned with, you know, our inflation policy air overlays in our regime. And that's the kind of environment I'd be looking to adding risk. For our folks who are listening, not watching,",
+      "zh": "正在发生并且结束，我认为——历史上这一直是比特币的见底信号，而且那也会与我们状态模型里的通胀和政策失误叠加项相吻合。那才是我会考虑增加风险敞口的环境。对于只听音频、没看画面的听众，"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:08",
+      "en": "what is the signal between Fed funds minus two year that needs to go back to zero or what? Right, it would need to tick back to zero and turn positive, meaning that the market is pricing aligned with where they think the Fed should be. And that would be the signal that, okay, this policy air is over and that would be a time",
+      "zh": "联邦基金利率减两年期收益率这个信号，需要回到零还是怎样？对，它需要回升到零并转正，意味着市场定价与它们认为美联储应该所在的位置一致了。那才是「好了，政策失误结束了」的信号，那将是"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:26",
+      "en": "to start bidding risk assets in particular Bitcoin. So you actually want a cutting cycle priced into markets, which is actually, yeah? Yeah, you just want that, like you want the market to be aligned that, all right, the Fed doesn't need to hike anymore. And that will show through what the two year yield",
+      "zh": "开始买入风险资产、尤其是比特币的时机。所以你实际上是想要市场定价进入一个降息周期？对，是的，你就是想要市场达成一致：好了，美联储不需要再加息了。而这会通过两年期收益率"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:43",
+      "en": "is relative to the Fed funds, right? How much of what started the sell off and risk, which I guess you could say began in June, but didn't really reach a significant level until October, is long dated yields rising and in particular, just the tremendous capital demands from AI. So the hyperscalers barring so much at the long end,",
+      "zh": "相对联邦基金利率的水平体现出来，对吧？这轮风险资产抛售——我猜可以说从 6 月就开始了，但直到 10 月才真正达到显著规模——其中有多少是由长端收益率上行造成的，尤其是 AI 巨大的资本需求？超大规模云厂商（hyperscalers）在长端大量发债，"
+    },
+    {
+      "i": 31,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:09",
+      "en": "to the neoclouds barring so much at the short end and really this credit crisis being a crisis of supply, of just there's so much issuance that the capital that the markets require. Yeah, and I think that's pretty spot on. I think I wrote about the other day that you've just looked at token prices, relative to compute spot prices,",
+      "zh": "neocloud 在短端大量发债，这实际上是一场供给端的信贷危机：发行量太大了，市场所需的资本太多了。是的，我觉得你说得非常到位。我前几天写过，你只要看看 token 价格相对于算力现货价格，"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:31",
+      "en": "it's starting to show that you're getting some margin pressure on these frontier labs. And especially now that we're having to move out of the debt markets and equity markets to fund a lot of this stuff. And we've had this upward rise on yields. I think that it's just been a snowball effect growing.",
+      "zh": "就开始显现出这些前沿实验室（frontier labs）面临利润率压力。尤其是现在我们不得不转向债务市场和股权市场来为这些东西融资，而收益率又在上行。我认为这已经是一个越滚越大的雪球效应。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:49",
+      "en": "And that's why I'm really, really focused on where credit spreads are trading, how leverage loans are trading, right? I've been following things like soft bank bonds that are come due in November of next year are trading well below par, soft banks a massive liquidity provider to open AI, all of these signals that the AI capex trade",
+      "zh": "这就是为什么我特别关注信用利差在什么位置交易、杠杆贷款在什么位置交易，对吧？我一直在跟踪比如软银（SoftBank）明年 11 月到期的债券，其交易价格远低于面值——软银是 OpenAI 的重要流动性提供方——所有这些都表明 AI 资本开支交易"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:08",
+      "en": "is starting to struggle. And that if these hyperscarrows don't cut back on capex then things could, people are gonna keep being worried until, especially if I missed it, during a Fed hiking cycle, right? Tell me more about that. I mean, you have a whole article about credit. What are the causes there?",
+      "zh": "开始挣扎。如果这些超大规模云厂商不削减资本开支，人们会一直担心下去，尤其是在一个美联储加息周期里，对吧？多讲讲那个。你们有一整篇关于信贷的文章，成因是什么？"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:28",
+      "en": "And what conclusions can we draw there? Yeah, I think so. Like I said, this is my main, what I would say how I still think this is a 2018 type story. If you look at how credit is trading, right? You just look at high yield less, look at the KDP high yield index less the US five year,",
+      "zh": "我们能从中得出什么结论？是的，我认为——就像我说的，这是我判断这仍是 2018 年式故事的主要依据。如果你看信贷的交易状况，对吧？你看高收益债——用 ICE 高收益指数减去美国五年期国债，"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:47",
+      "en": "it's trading exactly in line with that 2018 hiking cycle. And I think Simon White put out a pretty interesting article as well, that credit markets are reacting much more poorly. And therefore I think credit will start to make things break. The Fed will be willing to, willing to pause and that will be the brisk buying opportunity",
+      "zh": "它的走势与 2018 年那轮加息周期完全一致。我认为 Simon White 也发了一篇很有意思的文章，指出信贷市场的反应要糟糕得多。因此我认为信贷会让事情开始崩裂，美联储将愿意暂停，而那将是明年一季度"
+    },
+    {
+      "i": 37,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:06",
+      "en": "in the first quarter of next year. If we keep getting a blowout in these spreads and inflation starts to tick up, then that's not a good scenario, right? What's your read of growth? It's so difficult because nominal GDP was just exploding this whole year. Real GDP slightly less though, but still real GDP, I mean, a very clear rebound.",
+      "zh": "买入风险资产的机会。如果这些利差继续爆开、通胀又开始抬头，那就不是好情形了，对吧？你怎么看增长？这很难，因为名义 GDP 整整一年都在爆发式增长，实际 GDP 稍弱一些，但仍是相当明显的反弹。"
+    },
+    {
+      "i": 38,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:31",
+      "en": "But a lot of that was from AI capex. And then if AI capex slows down in 2027, 2028, I mean, that's just a huge threat to growth. And in particular growth expectations and always markets overreact. So I have been of the view that this is like a really good opportunity for long-term bonds. So like the 10 year, the 30 year,",
+      "zh": "但其中很多来自 AI 资本开支。如果 AI 资本开支在 2027、2028 年放缓，那对增长是巨大的威胁，尤其是对增长预期——而市场总是反应过度。所以我一直认为，这是长久期债券的一个非常好的机会，比如 10 年期、30 年期，"
+    },
+    {
+      "i": 39,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:58",
+      "en": "just really pricing in a slowdown in growth, which has been why bonds have been doing so badly for the past four years, five years is because growth has been so high. What do you think Scott, bonds? I agree. And like if you look at our allocation index, right? It's hiding out in bonds, you know, in that right now",
+      "zh": "它们其实就是在给增长放缓定价。过去四年、五年债券表现这么差，就是因为增长太高了。Scott，你觉得债券怎么样？我同意。如果你看我们的配置指数，对吧？现在它就是躲在债券里，"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:14",
+      "en": "versus going into cash or shorter duration. So I do agree with you that this gross slowdown would be better for the long end of the curve, right? Yeah.",
+      "zh": "而不是转入现金或短久期。所以我确实同意你，增长放缓会更有利于曲线长端，对吧？嗯。"
+    },
+    {
+      "i": 41,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:24",
+      "en": "This stuff that you're doing within the world of macro, I think it is very high signal. So my critique is not of your work, it's of macro. Here's my claim, is that like eventhropic comes out in December and says, you know, we're forecasting some ridiculously good revenue growth rate. I know maybe they don't do ARR anymore.",
+      "zh": "你们在宏观领域做的这些东西，我认为信号质量非常高。所以我的批评不是针对你们的工作，而是针对宏观本身。我的论点是：假如 Anthropic 12 月出来说，我们预计收入增速会好得离谱——我知道也许他们现在不再披露 ARR（年度经常性收入）了——"
+    },
+    {
+      "i": 42,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:42",
+      "en": "I think all of this stuff changes on a dime. And the real critique of macro is that, of what I'm trying to say here is that a lot of like the reason to be bearish is that financial conditions are tightened. So the reason that, you know, the reason I guess it really is, it really is kind of a trend following thing of like,",
+      "zh": "我觉得所有这些判断瞬间就会改变。对宏观真正的批评——我想说的是——很多看空的理由无非是金融条件收紧了。所以看空的理由，我猜本质上是一种趋势跟随式的逻辑："
+    },
+    {
+      "i": 43,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:58",
+      "en": "oh, well financial conditions are tight, therefore they should continue to tighten, you know? But I feel like in terms of an exogenous force to macro, I feel like it really is AI. So I'm curious, number one, the degree to which you agree or disagree with that, as well as the exogenous force of AI and AI revenues. Yeah.",
+      "zh": "哦，金融条件紧，那它们就应该继续收紧，对吧？但我觉得，作为宏观的外生力量，真正的外生变量其实是 AI。所以我很好奇，第一，你在多大程度上同意或不同意这个判断，也就是把 AI 和 AI 收入当作外生力量。是的。"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:19",
+      "en": "So macro I think is really good at identifying left tail risks. It's not good at all identifying right tail upside risks, right? And so if you think back to, you know, March, right? When we had, you know, that initial sell-off after the Iran War, you look at this, what our macro regime model was,",
+      "zh": "我认为宏观非常擅长识别左尾风险，但完全不擅长识别右尾的上行风险，对吧？回想一下 3 月，对吧？伊朗战争之后最初那波抛售时，你看我们的宏观状态模型，"
+    },
+    {
+      "i": 45,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:35",
+      "en": "it was still, it wasn't, you know, super bullish, but it was pretty neutral, right? Meaning, okay, maybe we can get a downside move, but then you get, you know, Anthropa comes out with Opus and you get the whole, you know, rally obviously into the, into early June. And so I agree with you. If they come out, you know,",
+      "zh": "它算不上非常看多，但相当中性，对吧？意思是，好吧，也许会有一波下行，但随后 Anthropic 发布了 Opus，你看到了明显一路持续到 6 月初的反弹。所以我同意你说的，如果他们发布——天知道"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:52",
+      "en": "who knows what kind of accounting type logic they will use with some, you know, very positive data, then yeah, you can get an upside move, right? But in any kind of bear market rally, you look back to 2022, you can get these periods of, when you get positionings washed out, you can get, you know, 10, 15% rallies.",
+      "zh": "他们会用什么样的会计逻辑——配上某些非常亮眼的数据，那确实可能迎来一波上行，对吧？但在任何熊市反弹里——回看 2022 年——当仓位被洗空之后，你都能迎来 10%、15% 的反弹。"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:10",
+      "en": "I think we had a couple of those in 2022 amidst the progressive downtrend throughout the year when, you know, financial positions continue to tighten, liquidity was bad, growth was rolling over, et cetera. So I think that could maybe set up for a more bear market kind of rally. But if we then get, you know, a reversal,",
+      "zh": "我认为 2022 年在整年逐步下行的趋势中就有过几次这样的反弹，当时金融条件持续收紧、流动性糟糕、增长掉头向下等等。所以我认为那可能催生一轮更像熊市反弹的行情。但如果随后出现反转，"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:27",
+      "en": "the Fed pauses on the back of that Anthropic data, then I think that'd be the signal that this rally could sustain. But I agree with you that macro models in general, and that's why we optimize around downside volatility, are good at the left tails, but they don't really, they do a bad job of pricing those big tail risks, right?",
+      "zh": "美联储因为 Anthropic 的数据而暂停紧缩，那我认为那才是这轮反弹能够持续的信号。但我同意你的看法：宏观模型总体而言——这也是我们围绕下行波动率做优化的原因——擅长处理左尾，但对那些大的尾部风险定价做得很差，对吧？"
+    },
+    {
+      "i": 49,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:41",
+      "en": "So Scott and Will, if we could summarize the macro view, it is don't fight the Fed, Warsh is hawkish, don't fight the Fed. Yeah, and there's no liquidity buffer there to save you right now, so wait till that turns around. So Will, the view over the next six months is this is a 2018 environment,",
+      "zh": "那么 Scott 和 Will，如果让我们总结宏观观点，那就是：不要与美联储作对，Warsh 是鹰派，不要与美联储作对。是的，而且现在没有流动性缓冲来救你，所以要等局面反转。那么 Will，未来六个月的观点是：这是一个 2018 年式的环境，"
+    },
+    {
+      "i": 50,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:00",
+      "en": "the Fed is going to tighten until it tightens way too much and makes a policy error. What are the longer term views of view and Delphi digital? Sure, I'll pass it off to Scott to go in a bit more detail, but, you know, one dynamic that we tried to really harp on called the back half of the report was our broader structural view,",
+      "zh": "美联储会一直收紧，直到收得过头、犯下政策失误。那你们和 Delphi Digital 更长期的观点是什么？当然，我把它交给 Scott 来讲得更细一些，不过我们试图在报告下半部分重点强调的一个动态，是我们更宏观的结构性观点，"
+    },
+    {
+      "i": 51,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:21",
+      "en": "some of the dynamics including de-globalization, nearshoring the US looking to secure strategic resources and this kind of unanchored inflation regime that we believe we're in more broadly. And so the kind of first half of the report was talking about, you know, the current cyclical outlook",
+      "zh": "其中一些动态包括去全球化、近岸外包（nearshoring）、美国寻求确保战略资源，以及我们认为所处的这种通胀预期失锚（unanchored）的状态。报告的上半部分谈的是"
+    },
+    {
+      "i": 52,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:43",
+      "en": "through this framework, mostly of this 2018 versus 2022 lens. And then in the back half, we kind of tie that into our broader structural outlook and, you know, some of the core components being what I just described in terms of, you know, securing strategic resources, nearshoring, de-globalization as well as the need in the US",
+      "zh": "通过这个框架——主要是 2018 年对比 2022 年的视角——看当前的周期性展望。然后在下半部分，我们把它与我们更宏观的结构性展望衔接起来，核心构成就是我刚才描述的：确保战略资源、近岸外包、去全球化，以及美国"
+    },
+    {
+      "i": 53,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:01",
+      "en": "for negative real rates to service the debt load. You know, austerity seems very unlikely in the US. It seems like the only real way out will be to run negative real rates. So, you know, our kind of broader view starts to bump heads with, you know, some of the current cyclical dynamics that Scott very eloquently described",
+      "zh": "需要负实际利率来偿付债务负担。你知道，财政紧缩在美国看来非常不可能，似乎唯一真正的出路就是维持负实际利率。所以我们更宏观的观点，开始与 Scott 刚才精彩描述的"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:25",
+      "en": "if the Fed continues on its current course. And your view there is that real interest rates, inflation adjusted interest rates of 3% are unsustainable and the Fed will ultimately have to lower those and stop being so hawkish. Yeah, I think like eventually you're going to be forced to get a Fed Treasury Accord type,",
+      "zh": "当前周期性动态发生碰撞——如果美联储继续沿当前路线走的话。你们的观点是：3% 的实际利率（经通胀调整的利率）不可持续，美联储最终将不得不把它降下来，不再那么鹰派。是的，我认为最终你们会被迫达成某种美联储—财政部协议（Fed-Treasury Accord）"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:48",
+      "en": "type, you know, type dynamic, right? And in the long run structurally, we probably don't want to own nominal bonds just given that we do think we're entering this unanchored inflationary regime. But you do, and that you want to invest alongside where the state is putting its money and that those types of industries that would fit in",
+      "zh": "式的动态，对吧？从长期结构性角度看，我们大概不想持有名义债券，因为我们确实认为正在进入这个通胀失锚的状态。但你要沿着国家把钱投向哪里去做投资，也就是那些契合"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:07",
+      "en": "that unanchored inflationary regime type environment, which would be, you know, energy, industrials, materials, investing in critical minerals, right? And it's another reason why we like Latin American equity pays, especially we get this ongoing, you know, Min Road, Oxford, America's first type dynamic.",
+      "zh": "这种通胀失锚环境的行业：能源、工业、材料，投资关键矿产，对吧？这也是我们看好拉美股票的原因之一，尤其是如果我们看到这种持续的、你知道的，门罗主义、美国优先式的动态。"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:24",
+      "en": "You can, you know, see places like Brazil that ever, you know, agricultural powerhouse, net oil exporters. We want to be long things that, you know, the US needs and the government's going to invest alongside, but that also can benefit from, you know, a higher structural inflationary type environment",
+      "zh": "你可以看到像巴西这样的地方：农业强国、石油净出口国。我们想做多那些美国需要、且政府也会一并投入资金的资产，同时它们也能受益于"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:39",
+      "en": "because, yeah, we do think, yeah, eventually the Fed and governments, we force the, you know, the fields just given, you know, excessive debt levels, right?",
+      "zh": "结构性更高的通胀环境。因为，是的，我们确实认为，最终美联储和政府会被迫——你知道——鉴于过度的债务水平，被迫放水。"
+    },
+    {
+      "i": 59,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:48",
+      "en": "Okay. I agree with your premise that ultimately 3% real interest rates are too high. Why buy Brazilian stocks and not memory and semiconductor stocks if the Fed is ultimately going to relent? Yeah, I mean, I don't think that's a don't buy two-me-stocks like type thesis either. It's just you look at, if you want to look at",
+      "zh": "好。我同意你的前提，即最终 3% 的实际利率太高了。但如果美联储终究会让步，为什么买巴西股票而不买存储和半导体股票？是的，我的意思是，这也不是一个「别买 AI 股票」之类的论点。只是说如果你想找"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:13",
+      "en": "like relative value plays, right? Like Brazilian equities have gotten absolutely washed. Sickly, we think there's some tailwinds around that, you know, political events tend to be, by the way, sell the fact type moments where a bunch of political risk is priced and heading to elections and it abates because,",
+      "zh": "相对价值的机会，对吧？比如巴西股票已经被彻底洗过一遍了。坦率地说，我们认为那里有一些顺风。顺便说一句，政治事件往往是「利空出尽」的时刻：一堆政治风险在选举前被定价，选后反而消退，因为"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:28",
+      "en": "you know, the politics, the politicians that be, you know, it's kind of like getting political power is kind of like playing a violin. You grab it with the left, but you play with the right and they don't end up actually implementing all these policies that people would think would be negative for growth and risk assets.",
+      "zh": "当权的政客们——这有点像拉小提琴：左手抓着它，右手来拉它——他们最终并不会真正实施那些人们以为会不利于增长和风险资产的政策。"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:41",
+      "en": "But just structurally, we do think they, you know, have massive natural resource tailwinds and are in an interesting position to be aligned with the U.S. and also play, you know, via China. But that's not saying that you shouldn't invest, you know, in AI. Delphi as a company has, you know, shifted a lot of its venture focus",
+      "zh": "但从结构上看，我们确实认为它们拥有巨大的自然资源顺风，并且处于一个有趣的位置：既能与美国保持一致，又能借助中国来博弈。但这并不是说你不应该投资AI。Delphi 作为一家公司已经把很多风险投资重心转向了"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:58",
+      "en": "into these unbelievable technologies that hopefully and probably will deliver amazing productivity gains. And that's very much why we like investing alongside the state, right? Where is this going to put its money? It's going to be in the semis. It's going to be into that space as well. So, no, we want to be long there,",
+      "zh": "这些了不起的技术，它们有望——而且很可能——带来惊人的生产率提升。这也正是我们喜欢跟着国家投资的原因，对吧？国家会把钱投向哪里？会是半导体，也会是那个领域。所以，不，我们想做多那里，"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:14",
+      "en": "but, you know, maybe there's some cyclical relative value plays that also have, you know, structural tailwinds like Latin American equities.",
+      "zh": "但也许还有一些兼具结构性顺风的周期性相对价值机会，比如拉美股票。"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:21",
+      "en": "Hey, everyone. Hope you're finding value in my questions. I've got a quick question for you. How much of your portfolio actually depends on the physical world? If you own the S&P 500, more than a third is tech. Energy, materials, and precious metals, about 5%. Sarmaya Partners believes the next cycle belongs to tangibles.",
+      "zh": "大家好，希望我的提问对你们有价值。我有个小问题要问你们：你的投资组合里到底有多少依赖于物理世界？如果你持有标普 500，其中超过三分之一是科技股，而能源、材料和贵金属只占约 5%。Sarmaya Partners 相信下一个周期属于实物资产。"
+    },
+    {
+      "i": 66,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:41",
+      "en": "The energy and metal sectors have been underinvested and underloved for a decade. They call it Return to Tangibles, and LENS, ticker LENS, the Sarmayur ETF, is an actively managed ETF that they manage to express this view. And active is the point. The team follows the theme across sectors, market caps, and borders as the cycle evolves,",
+      "zh": "能源和金属板块十年来一直投资不足、不受待见。他们称之为「回归实物资产」，而 LENS（代码 LENS）这只 Sarmaya ETF，就是他们为表达这一观点而管理的一只主动管理型 ETF。主动管理正是重点所在。团队跟随这一主题，跨行业、跨市值、跨国界，随周期演变，"
+    },
+    {
+      "i": 67,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:01",
+      "en": "adding where they see opportunity and trimming themes that look overextended. Miners, energy, precious metals, critical metals, all in one actively managed ticker, LENS. When inflation runs, stocks and bonds can fall together. LENS adds real asset exposure with the potential to diversify both the stock side and the bond side",
+      "zh": "在有机会的地方加仓，削减看起来过度扩张的主题。矿业、能源、贵金属、关键金属，全都装进一只主动管理的代码：LENS。当通胀狂奔时，股票和债券可能一起下跌。LENS 增加了实物资产敞口，有望同时对冲股票端和债券端"
+    },
+    {
+      "i": 68,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:21",
+      "en": "against inflation and geopolitical risk. Learn more about the LENS ETF and their full data and comparison, including performance at SarmayaETF.com. Investing involves risk, including possible loss of principle. The fund's investment objectives, risk, charges, and expenses must be considered carefully before investing.",
+      "zh": "面临的通胀与地缘政治风险。想了解 LENS ETF 的更多信息，以及他们的完整数据和对比（包括业绩表现），请访问 SarmayaETF.com。投资涉及风险，包括可能损失本金。投资前必须仔细考虑基金的投资目标、风险、费用和开支。"
+    },
+    {
+      "i": 69,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:35",
+      "en": "This and other important information is contained in the prospectus, which may be obtained at SarmayaETF.com. Please read the prospectus carefully before investing. Thanks for listening. Let's get back to today's interview. Well, good macro overlay for us now. Let's now talk about Bitcoin, which is, by far,",
+      "zh": "这些及其他重要信息载于招股说明书，可在 SarmayaETF.com 获取。投资前请仔细阅读招股说明书。感谢收听，让我们回到今天的访谈。好的，有了这些宏观铺垫，现在我们来谈谈比特币——这可以说是"
+    },
+    {
+      "i": 70,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:51",
+      "en": "the most interesting Bitcoin has been in a very, very long time. With quantum computing and particularly the advances that AI is making in cryptography, fears that Bitcoin could be hacked have caused a sharp decline in Bitcoin, which is causing a rally among the core Bitcoin developers",
+      "zh": "非常非常长的时间里最有意思的一次比特币时刻。随着量子计算的发展，尤其是 AI 在密码学上取得的进展，对比特币可能被黑客攻破的担忧导致比特币大幅下跌，而这又引发比特币核心开发者们的"
+    },
+    {
+      "i": 71,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:09",
+      "en": "saying, actually, we're going to make this transition. Want to bring in Cetaris, who is the head of research at Delphi Digital.",
+      "zh": "集结，他们说：其实，我们要完成这次迁移。我们请出 Delphi Digital 研究主管 Ceteris。"
+    },
+    {
+      "i": 72,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "21:19",
+      "en": "To what degree do you agree with these fears? To what degree do you think they are accurate or overblown? How is this affecting your Bitcoin and crypto outlook right here right now? Yeah, I mean, they're definitely real.",
+      "zh": "你在多大程度上认同这些担忧？你认为它们是准确的还是被夸大了？这对你此刻对比特币和加密货币的展望有什么影响？嗯，我是说，这些担忧肯定是真实存在的。"
+    },
+    {
+      "i": 73,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "21:33",
+      "en": "Just take it back a bit. Quantum has always been this threat that we knew existed,",
+      "zh": "先把时间往回拨一点。量子一直是我们知道存在的威胁，"
+    },
+    {
+      "i": 74,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "21:39",
+      "en": "but it was always pushed to the side and pushed far out because you needed to build this quantum computer to do it. A quantum computer is this thing that some people don't believe will ever even be a thing. But we knew that mathematically, theoretically, if we had a quantum computer, we can actually crack the elliptic curves",
+      "zh": "但它总是被推到一边、推得很远，因为你需要先造出量子计算机才能做到。量子计算机这东西，有些人甚至不相信它有一天真能造出来。但我们从数学上、理论上知道，如果有了量子计算机，就能破解比特币和其他公链所依赖的椭圆曲线"
+    },
+    {
+      "i": 75,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "21:58",
+      "en": "that Bitcoin and other public blockchains rely on. What changed recently is that it appears that we don't actually need a quantum computer to do these attacks, and that we can actually do these attacks with classical computers as in computers that exist today.",
+      "zh": "。最近发生变化的是：我们似乎根本不需要量子计算机就能发动这些攻击，用经典计算机——也就是今天已经存在的计算机——就可以做到。"
+    },
+    {
+      "i": 76,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "22:17",
+      "en": "And so this is obviously very scary because in the past, we always knew this was maybe going to be a thing, but it was still unproven that we would get an in-production quantum computer. Now it's kind of like, oh, you can actually hack it with GPUs or ASICs. And so this is where the concern is. And then for Bitcoin specifically,",
+      "zh": "这显然非常吓人，因为过去我们只知道这也许有一天会发生，但量产级量子计算机能否问世仍未被证实。现在的情况变成了：哦，你居然可以用 GPU 或 ASIC 来黑它。担忧就在这里。而具体到比特币，"
+    },
+    {
+      "i": 77,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "22:39",
+      "en": "the concern is that from a tech perspective, it's not too challenging. Like we already have post-quantum signature schemes, and so we can deploy those on mainnet. People can move their funds from the current elliptic curve to the post-quantum one, and they will be safe and they will not be hackable. The problem with Bitcoin specifically",
+      "zh": "担忧在于：从技术角度看，这并不算太难。我们已经有了后量子（post-quantum）签名方案，可以部署到主网上。人们可以把资金从当前的椭圆曲线迁移到后量子曲线上，它们就安全了、不可被破解了。比特币特有的问题"
+    },
+    {
+      "i": 78,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:00",
+      "en": "is that there is about,",
+      "zh": "在于，目前大约有"
+    },
+    {
+      "i": 79,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:02",
+      "en": "right now, like 13% of the supply that has a high probability that these coins are lost and can't migrate and are vulnerable. And so like their public keys are in the public. And so I have no concerns about like shipping a signature scheme to mainnet, getting all the exchanges moving. And like there are things that exchanges",
+      "zh": "13% 的供应量，很可能已经丢失、无法迁移，因而是脆弱的。这些币的公钥是公开的。所以，把一套签名方案上线主网、推动所有交易所行动，这些我毫不担心。交易所"
+    },
+    {
+      "i": 80,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:24",
+      "en": "and everyone can do now, which can protect against this. But it's really like you have this overhang now where it's like our 13% of the coins going to be stolen at some point in the next couple years, where however long, or like five years, like I don't know what this timeframe is, right?",
+      "zh": "和所有人现在就能做一些自我保护的事情。但真正的问题是，现在头顶悬着这样一把剑：这 13% 的币会不会在未来几年里的某个时点——不管多久，也许五年，我不知道时间框架——被盗？"
+    },
+    {
+      "i": 81,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:45",
+      "en": "And so that's why the urgency now has really picked up.",
+      "zh": "所以这就是为什么现在的紧迫感真的上来了。"
+    },
+    {
+      "i": 82,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:50",
+      "en": "And like there's a lot,",
+      "zh": "而且有很多，"
+    },
+    {
+      "i": 83,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "23:53",
+      "en": "you know, the Bitcoin governance layer is going to be really tricky here because Bitcoiners hate change, but you kind of need to change. And so even picking a signature scheme and everything is going to be challenging, even though it's like technically relatively simple, just getting that through is going to be challenging.",
+      "zh": "比特币的治理层在这里会非常棘手，因为比特币社区讨厌改变，但你又不得不改变。所以哪怕是选定一套签名方案这样的事都会很有挑战性——尽管技术上相对简单，但要推动它通过会很难。"
+    },
+    {
+      "i": 84,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:13",
+      "en": "And then yeah, like what is going to happen with these coins, right? And the coins are nuanced too. Like one thing I need to point out so people understand is like,",
+      "zh": "然后，是的，这些币最终会怎么样？这些币的情况也很微妙。有一点我需要指出来让大家理解："
+    },
+    {
+      "i": 85,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:25",
+      "en": "it's not like you get all the coins at once. And so basically there are Bitcoin stored on a bunch of different addresses, a bunch of different public keys, and you need to crack those one by one. And you're going to be spending compute and money to crack them, right? So it's not like one day somebody comes in",
+      "zh": "你不会一次性拿到所有的币。比特币存放在许多不同的地址、许多不同的公钥上，你需要一个一个地破解，而且每破解一个都要花算力和钱，对吧？所以不会出现某一天某个人进来，"
+    },
+    {
+      "i": 86,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:42",
+      "en": "and gets 13% of the supply for $0 and just has all of these. It's like people are going to be cracking these one by one and there's like a real cost and effort. So it's more so like you'll be able to get the Bitcoin at a discount, right?",
+      "zh": "零成本拿走 13% 的供应量、全部到手的情况。而是人们会一个一个地破解，其中有真实的成本和投入。所以更像是：你将能以折价买到比特币，对吧？"
+    },
+    {
+      "i": 87,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "24:57",
+      "en": "And then again, it's like which wallet, everybody talks about Satoshi's wallets, but Satoshi's wallets are actually a pretty small target because even though he has or they have, whoever this entity is,",
+      "zh": "再说，是哪个钱包？人人都在谈中本聪（Satoshi）的钱包，但中本聪的钱包其实是个相当小的目标，因为尽管他——或者这个实体，不管是谁——"
+    },
+    {
+      "i": 88,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:09",
+      "en": "like 5.5% of the supply, it's spread out around over 20,000 addresses. So each address is only like $2 to $3 million each. 50 Bitcoin, right? Yeah. And so the attack needs to be like $1 million to really make it sense economically, but there are a lot of addresses with like $30,000 Bitcoin in them. They're worth $2, $3, $4 billion",
+      "zh": "持有约 5.5% 的供应量，但这些币分散在 20,000 多个地址上。每个地址只有大约 200 万到 300 万美元，50 个比特币，对吧？是的。所以攻击成本要在 100 万美元级别才在经济上划算，而有很多地址里存着大约 30,000 个比特币，价值 20 亿、30 亿、40 亿美元，"
+    },
+    {
+      "i": 89,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:33",
+      "en": "that those are the first targets, right? And so it's very interesting. I've been thinking through this a lot, like writing our report. My whole section on this people can read like the game theory of it, you know, like if you're first to crack a wallet Let's say let's say it by the time this attack is viable",
+      "zh": "那些才是首要目标，对吧？这非常有意思。我写报告时思考了很多，我负责的整个章节大家都可以去读，讲的就是这里的博弈论：如果你是第一个破解某个钱包的人——比方说，等到这种攻击可行的时候，"
+    },
+    {
+      "i": 90,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "25:55",
+      "en": "Let's say the biggest outstanding wallet that's vulnerable is like 2 billion Bitcoin, right? What price are you gonna pay to crack this? You're not gonna pay 2 billion because when you crack it the coins new king 50% yeah immediately, right? You can short Bitcoin futures ahead. Yeah, exactly. So it's like when you figure out the crack",
+      "zh": "假设最大的未破解脆弱钱包里有 20 亿美元比特币，对吧？你愿意花多少钱去破解它？你不会花 20 亿，因为你破解的那一刻，币价立刻腰斩 50%，对吧？你可以提前做空比特币期货。对，没错。所以逻辑是：当你搞清楚了破解方法，"
+    },
+    {
+      "i": 91,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "26:15",
+      "en": "You actually should then start building your short, right? And hopefully you can build your short before somebody else figures out the crack, right? But even still once you've cracked it, you know, oh somebody else can do this too",
+      "zh": "你实际上应该先开始建空仓，对吧？最好能在别人搞清楚破解方法之前把空仓建好，对吧？但即便如此，一旦你破解了，你也知道：别人也能做到这件事。"
+    },
+    {
+      "i": 92,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "26:27",
+      "en": "So, you know, it's coming even if you don't right so basically that's what you do right like you you crack one You start building your short then you reveal on chain and then the market's gonna panic You're gonna have like 2 billion of Bitcoin. You can add to the fuel And so it's kind of like all mayhem, right?",
+      "zh": "所以，你知道，就算你不动手，它也会来。基本上操作就是：你破解一个钱包，先建好空仓，然后在链上公开，市场就会恐慌，你手里还有 20 亿美元的比特币可以火上浇油。所以那会是一场大混乱，对吧？"
+    },
+    {
+      "i": 93,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "26:45",
+      "en": "Some people say that like the legal system won't allow this and everything I think that's pretty weak argument because the legal system Oh my god, totally against the ethos of life Bitcoin and you're basically saying you want to freeze the coins You just don't want to say that Bitcoin did it, right?",
+      "zh": "有人说法律体系不会允许这种事发生。我觉得这个论点相当弱，因为法律体系——天哪，那完全违背比特币的精神，你其实就是在说你想冻结这些币，只是不想明说是比特币自己做的，对吧？"
+    },
+    {
+      "i": 94,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "27:00",
+      "en": "You want like Coinbase and the exchanges to be to be on the hook But like the other side of that if you do that then you're just guaranteeing bad actors like North Korea are gonna take them, right? If you're saying they're like no good actor can take them. It's against the law",
+      "zh": "你想让 Coinbase 和交易所们来承担责任。但反过来，如果你那么做，就等于保证币会落入坏人手里，比如朝鲜，对吧？如果你的规则是「任何好的行为主体都不能拿」，那是违法的，"
+    },
+    {
+      "i": 95,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "27:15",
+      "en": "And some people will say like oh, well like the US labs will take them in China and it's like well You know by the time this attack is like two billion dollars to run And we don't know what the cost is right now. It could be 50 trillion. It could be 50 billion, right? And like those are vastly different",
+      "zh": "有人会说：哦，美国的实验室会把它们拿走，不会让中国拿到。可是，等这种攻击的成本降到 20 亿美元级别就能执行的时候——我们现在还不知道成本是多少，可能是 50 万亿，也可能是 500 亿，对吧？这可是天壤之别。"
+    },
+    {
+      "i": 96,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "27:31",
+      "en": "Like this attack is going to speed up and it's going to come become more efficient and cheaper so We really don't know the starting point which is like the most concerning thing and so If we were at a 50 trillion to to run this attack today We'd have more time if it was 500 billion or like god forbid 50 billion",
+      "zh": "这种攻击会越来越快、越来越高效、越来越便宜，所以我们真的不知道起点在哪里，这才是最令人担忧的。如果今天执行这种攻击要 50 万亿美元，那我们就有更多时间；如果是 5,000 亿，或者天哪，500 亿——"
+    },
+    {
+      "i": 97,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:50",
+      "en": "It's like 50 billion is is that would be terrible because somebody can honestly do it just to burn it down, right? Like even not making money So Yeah, that's why they're that's why it's become such a big deal here 50 billion to crack one address or to crack all the one address one address there is a chance that",
+      "zh": "如果是 500 亿就太糟糕了，因为真的可能有人不为赚钱、纯粹为了把它烧掉也会干，对吧？所以，是的，这就是为什么它变成了这么大的事。500 亿是破解一个地址，还是破解全部？一个地址。确实存在一种可能，"
+    },
+    {
+      "i": 98,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "28:12",
+      "en": "It is it is technically plausible that there is a way to crack multiple addresses at once But it's like not a high it's like a low tail risk Thing that like it could be possible to do it. It's it's unclear um, but regardless the way to look at this is like The there's like a real cost to it um, so like people aren't getting it for free",
+      "zh": "技术上或许可行、可以同时破解多个地址，但那是低概率的尾部风险，不清楚行不行。但无论如何，看这件事的方式是：它有真实的成本，所以人们不是白拿，"
+    },
+    {
+      "i": 99,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "28:35",
+      "en": "but They're going to be exploited over a period of like one to three years pretty much, right? and so If you don't freeze the coins Will the coin survive a period of period of one to three years where like once a day once a week I don't know you see Addresses get hacked and moved, right? And so the decision is like",
+      "zh": "但这些币会在大约一到三年的时间里被逐步收割，对吧？所以，如果你不冻结这些币，比特币能扛过这样一段一到三年、每天或每周——谁知道呢——都看到地址被黑、币被转走的日子吗？所以这个决策就是："
+    },
+    {
+      "i": 100,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "28:59",
+      "en": "Do you freeze all the coins that haven't migrated by a certain date and they're no longer spendable? or do you just let them Be stealable hackable, right? And this is like not going to be An easy thing like I don't know what black rocks thinking about all this because like in their prospectus",
+      "zh": "你要不要把所有到某个日期仍未迁移的币全部冻结，让它们不再可花费？还是干脆放任它们可被盗、可被黑？这不会是个容易的决定。比如我不知道 BlackRock 是怎么想的，因为在他们的招股说明书里，"
+    },
+    {
+      "i": 101,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "29:19",
+      "en": "They say that they'll change a they'll choose a fork. There's no way I definitely think that they're going to update that prospectus because I don't see why they would want to pick aside um So yeah, it's it's it's going to be really messy like the and it's totally possible that",
+      "zh": "他们说他们会选择跟随某一条分叉。我敢肯定他们会更新那份招股说明书，因为我不明白他们为什么要选边站。所以，是的，这会非常混乱，而且完全有可能"
+    },
+    {
+      "i": 102,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "29:42",
+      "en": "We fork and you have two pretty material bitcoins with different market caps trading for a bit like which we haven't really had since 2017 with like big cash for for people who aren't aware Bitcoin forked in like 2017 and For a brief period of time the value of bitcoin cash",
+      "zh": "出现分叉，两个都有相当市值的比特币并行交易一段时间——这种情况我们自 2017 年比特币现金（Bitcoin Cash）之后就没真正见过了。给不了解的听众说一下：比特币在 2017 年分叉，在一段短暂的时间里，比特币现金"
+    },
+    {
+      "i": 103,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "29:59",
+      "en": "Which was a fork of bitcoin was like 40 of the value of bitcoin one question for you ceteris. I don't know If we talk about this before internally, but do you think there's a world where say The us seizes all of the lost coins and says hey, we're going to add this to our strategic reserve of what they've",
+      "zh": "——比特币的分叉——价值一度达到比特币的 40%。有一个问题要问你，Ceteris。不知道我们内部之前讨论过没有：你觉得有没有一种可能，美国把所有丢失的币没收，说「嘿，我们要把这些加进我们的战略储备」——连同他们"
+    },
+    {
+      "i": 104,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "30:16",
+      "en": "Seized from like a listed activity, etc. Because the us is one of the larger bitcoin holders in the world I think that whatever 300 something thousand coins 230,000 coins or something Do you think that would be a bullish outcome if we said?",
+      "zh": "从非法活动等渠道没收的那些？因为美国是世界上较大的比特币持有者之一，我记得大概有 30 万枚、23 万枚左右。你觉得那样会是一个利好结局吗？如果他们说——"
+    },
+    {
+      "i": 105,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:28",
+      "en": "Well, I don't actually think that's possible and I did think that was possible when I started writing this report And I had that in the original version Um, but you should read the new one if you haven't",
+      "zh": "嗯，我其实不认为那是可能的。我开始写这份报告时确实以为可能，最初的版本里就写了这个。但如果你还没看新版本的话，建议你读一下，"
+    },
+    {
+      "i": 106,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:38",
+      "en": "Um, because it goes back to the cost thing, right? The us isn't going to spend three billion to take a three million dollar satoshi wallet Right, like maybe they'll pay to get The bigger ones at the start And so maybe they're like the first ones to start doing it Right, but if if they if they cracked all of them",
+      "zh": "因为它又回到成本问题，对吧？美国不会花 30 亿美元去拿一个价值 300 万美元的中本聪钱包，对吧？也许他们愿意花钱去破解一开始那些更大的钱包，也许他们会是最先动手的，对吧？但如果他们把所有钱包都破解了，"
+    },
+    {
+      "i": 107,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "30:59",
+      "en": "They're kind of like bailing out bitcoin because they're paying way more than the value of the coins Right, and I don't think that The us government is going to bail out bitcoin. Um, so maybe You know and again by the time the attack is only a few million like you'll be able to do it with gpus",
+      "zh": "那就有点像是在救助比特币，因为他们付出的成本远超这些币的价值，对吧？而我不认为美国政府会去救助比特币。也许吧。再说，等到攻击成本降到几百万美元级别，你就能用 GPU、"
+    },
+    {
+      "i": 108,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "31:17",
+      "en": "Using like an open source model, right? Um, not that you're going to like get it. Um, but",
+      "zh": "用开源模型来做了，对吧？不是说你一定会去拿。嗯，但是——"
+    },
+    {
+      "i": 109,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "31:25",
+      "en": "So I don't see like at like at the beginning of the like the first actors who are going to do it are probably state actors Uh, what are the ability to maybe and like it's clear that the us can do this now But it's going to cost them a lot, right the question is like you want now clear",
+      "zh": "所以我不认为——最开始动手的行为者很可能是国家级行为者，它们也许有能力——而且很明显美国现在就能做到这一点，但那要花他们很多钱，对吧？问题就在于——你是说美国现在就能做到。"
+    },
+    {
+      "i": 110,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "31:42",
+      "en": "This clear the us can do what now take like some of the biggest balances on bitcoin If they if they wanted to but they would be spending like I don't know how much this attack costs right now Which is the problem you're saying the us government could hack satoshi's bitcoins or the unsafe bitcoin right now",
+      "zh": "很清楚，美国现在能做什么？如果他们愿意，可以去拿走比特币上一些最大的余额，但他们要花的钱——我不知道这种攻击现在成本是多少——这正是问题所在。你是说美国政府现在就能黑掉中本聪的比特币，或者那些不安全的比特币？"
+    },
+    {
+      "i": 111,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "31:57",
+      "en": "Uh, it seems like it. Yeah, but they probably have to pay like But like if if it costs them a trillion dollars to do it Then they're not going to do it, right? Okay, so they could theoretically do it in this okay But they could theoretically do it now",
+      "zh": "呃，看起来是这样。是的，但他们可能得付出代价。如果要花一万亿美元，他们就不会做，对吧？好，所以理论上他们现在就能做到。"
+    },
+    {
+      "i": 112,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "32:09",
+      "en": "It's probably not like a good cost benefit decision, right? Yeah, and a trillion dollars with compute I mean, I don't even think open ai really has that so they so they actually couldn't do it Practically no. Yeah Yeah I want to just establish some of the key facts for for myself and the key audience",
+      "zh": "这在成本收益上可能不是个好决定，对吧？是的，而且一万亿美元买算力——我觉得连 OpenAI 都没有这么多钱，所以他们实际上做不到。实际上做不到。是的。是的，我想为我自己、也为关键听众，先确立几个基本事实。"
+    },
+    {
+      "i": 113,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "32:26",
+      "en": "So the current bitcoin relies on cartography. That is elliptic curves What has been released is that there are potential weaknesses in a broad array of Cryptography that may or may not include elliptic curves But the way it's being worded a lot of people think it is elliptic curves",
+      "zh": "当前的比特币依赖的是密码学，也就是椭圆曲线（elliptic curves）。最近被披露的是：一大类密码学可能存在潜在弱点，其中可能包括、也可能不包括椭圆曲线。但从表述方式看，很多人认为就是椭圆曲线。"
+    },
+    {
+      "i": 114,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "32:45",
+      "en": "And that there was a time when people thought that it would have to be done with quantum computers But now you're saying that No, just ai not even quantum computers is needed for this type of thing. Correct. Yes Okay, and and okay, and I've seen so there's like 70 percent of coins that are quote unquote safe now",
+      "zh": "而且曾经人们以为这必须用量子计算机才能做到。但现在你说的是：不，只需要 AI，连量子计算机都不需要。对，是的。好。我看到有大约 70% 的币现在是所谓「安全」的，"
+    },
+    {
+      "i": 115,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "33:04",
+      "en": "But that have already or not made a transition But that right now the coins that are really vulnerable are like old school coins that include satoshi's coins Which are mostly in batches of 50 different wallets And then also like ancient whale tokens that haven't been moved in 16 or 17 years",
+      "zh": "但还没有完成迁移。而眼下真正脆弱的，是那些老派币，包括中本聪的币——它们大多以 50 个比特币为单位存放在不同钱包里——还有那些 16、17 年没动过的远古巨鲸持仓。"
+    },
+    {
+      "i": 116,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "33:21",
+      "en": "Tell us about that and why is it that only these, you know, og old school token? bitcoins are Quote-unquote unsafe and are we confident that the 70 percent is actually safe? Yeah It is with a bit of a nuance. So the reason it's safe is because When you move bitcoin to a new address That's never been used",
+      "zh": "跟我们讲讲这个：为什么只有这些 OG 老派比特币是所谓「不安全」的？我们确定那 70% 真的是安全的吗？是的，只是有一点点细微差别。它安全的原因在于：当你把比特币转入一个从未用过的新地址时，"
+    },
+    {
+      "i": 117,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "33:43",
+      "en": "The public key of that address is not actually revealed What is revealed is a hash of the public key But once you spend from it once You are now revealing the public key on chain And that public key is now revealed forever, okay And so that's why the the the wallets that are very old",
+      "zh": "那个地址的公钥其实并没有被公开，被公开的是公钥的哈希（hash）。但你一旦从它花费过一次，你就在链上公开了公钥，而且这个公钥从此永远公开，好。这就是为什么那些非常老的钱包"
+    },
+    {
+      "i": 118,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "34:05",
+      "en": "Are vulnerable because I think at the start they weren't even hashed",
+      "zh": "是脆弱的，因为我认为一开始它们甚至没有做哈希处理。"
+    },
+    {
+      "i": 119,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "34:11",
+      "en": "I don't utx so maybe they were but No, they definitely no they weren't hashed because satoshi's just mined them to them. So they weren't hashed originally so The public key is just revealed And then again, if you would like spend one transaction like right now the biggest",
+      "zh": "我不确定是不是 UTXO——也许做了？不，它们肯定没做哈希，因为中本聪是直接挖出来放到那些地址里的，所以最初没有哈希，公钥就是直接公开的。另外，只要你花费一笔交易——比如现在最大的"
+    },
+    {
+      "i": 120,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "34:26",
+      "en": "Vulnerabilities are some of the big exchanges because they're cold wallets. They like they reuse the address to move bitcoin in and out So what they're doing is they're they're migrating all their cold storage to unspent addresses And then it's going to be more of a pain in the ass for them for a bit",
+      "zh": "脆弱点其实是一些大交易所，因为他们的冷钱包重复使用地址来转入转出比特币。所以他们在做的是把所有冷存储迁移到未花费的地址上，那么一段时间内这会让它们更麻烦一些："
+    },
+    {
+      "i": 121,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "34:46",
+      "en": "We're like every time they need to move coins from cold storage. They're going to move the remaining balance to a new unspent address Right. So like to constantly prevent the public key of the big balance being On chain Once you go post quantum signatures, you don't need to worry about this",
+      "zh": "每次要从冷存储转币，就得把剩余余额转到一个新的未花费地址，对吧？以此来不断避免大额余额的公钥暴露在链上。一旦你用上后量子签名，就不用再操心这些了，"
+    },
+    {
+      "i": 122,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "35:04",
+      "en": "Anymore, but that's kind of how you protect yourself today And the post quantum signatures One type of that is the so-called shrinks that has been proposed by block stream Yeah, seems likely that they're going to go with that. So the two the two families of post quantum signatures are lattices and hash based and so",
+      "zh": "但这就是今天保护自己的方式。至于后量子签名，其中一类就是 Blockstream 提出的所谓 SPHINCS+，看起来他们很可能采用它。后量子签名有两大家族：格（lattice）和基于哈希（hash-based）的，"
+    },
+    {
+      "i": 123,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "35:28",
+      "en": "as a conservative method people like the hash based because",
+      "zh": "作为保守方案，人们更喜欢基于哈希的，因为"
+    },
+    {
+      "i": 124,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "35:33",
+      "en": "Um, lattices are kind of similar to elliptic curves in the sense that they're based on math um, and so this recent attack with Uh on the elliptic curves is AI being able to like do the math quicker, right? And so you get less security and if you remember from a week or two ago, there was this other big scare within throbbing",
+      "zh": "格与椭圆曲线有点类似，都建立在数学之上，所以最近这次针对椭圆曲线的攻击，本质上是 AI 能更快地做这些数学运算，对吧？于是安全性就降低了。还记得一两周前，圈内还有一场大恐慌："
+    },
+    {
+      "i": 125,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "35:53",
+      "en": "It's like we found some galactic Um Formula for one of these lattices this post quantum lattice that would take more atoms that have ever existed in the universe But like theoretically it's like possible But hashes are different and that hashes are not math based. They're just like a bunch of random stuff and so quantum computers and AI",
+      "zh": "说是发现了某个「银河级」的公式，能破解其中一种后量子格——那个运算所需的原子比宇宙中存在过的所有原子还多——理论上有可能。但哈希不一样：哈希不基于数学，就是一堆随机数据，所以量子计算机和 AI，"
+    },
+    {
+      "i": 126,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "36:13",
+      "en": "Um, as far as we understand, right? Um, are not good at solving this because they're not algebraic. They're not You're not doing you're not like getting better at the math to do it. It's just a bunch of random stuff with like no pattern Um, and so that's what bitcoin",
+      "zh": "就我们的理解而言，对吧，并不擅长解决它，因为它们不是代数结构，你不是靠数学做得更好来破解它，它就是一堆没有规律的随机数据。而这正是比特币"
+    },
+    {
+      "i": 127,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "36:28",
+      "en": "Wants to do like the thing is the hash based signatures are more expensive than the lattices um Like cloud flare apple like in your right now with iMessage iMessage right now uses lattice based encryption and it uses classical encryption same with signal. So they use both",
+      "zh": "想采用的方向。问题在于，基于哈希的签名比格更贵、更占空间。像 Cloudflare、Apple——你现在的 iMessage 就同时使用格基加密和经典加密，Signal 也一样，两种都用。"
+    },
+    {
+      "i": 128,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "36:45",
+      "en": "Um, and this is kind of in their progression of post quantum cryptography Um, so these big companies still use lattices the nsa recommended to still use lattices There are some, you know conspiracy theories in bitcoin community and maybe maybe they're right. I I mean",
+      "zh": "这是它们后量子密码学演进路线的一部分。所以这些大公司仍在用格，NSA 也建议继续使用格。比特币圈里有些阴谋论——也许他们是对的。我是说，"
+    },
+    {
+      "i": 129,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "37:01",
+      "en": "With everything that's happened over the past 10 years conspiracy theories aren't as like crazy to me anymore They think that uh, you know, the nsa is a backdoor and some of these lattices and so that's why they want people to move to them um The other theory with the recent freak out is that",
+      "zh": "鉴于过去 10 年发生的一切，阴谋论对我来说已经不那么疯狂了。他们认为 NSA 在某些格方案里留了后门，所以才想让大家迁移过去。另一个关于最近这场恐慌的理论是："
+    },
+    {
+      "i": 130,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "37:15",
+      "en": "Anthropic and open ai found a backdoor and like current cryptography that the nsa did um So these are like very low probability things to me But there's something that like people talk about about why not to freak out I think the appropriate response right now is don't freak out, but",
+      "zh": "Anthropic 和 OpenAI 发现了 NSA 留在现行密码学里的后门。这些在我看来都是概率极低的事情，但确实有些说法告诉人们为什么不必恐慌。我认为现在恰当的反应是：不要恐慌，但"
+    },
+    {
+      "i": 131,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "37:34",
+      "en": "There is urgency like you've got to move we have to move and It's it's it is kind of disappointing that there's a lot of bitcoiners on Twitter that they they're like we want to see proof of it broken first before we move and it's like I don't think you want a proof like that seems",
+      "zh": "确有紧迫性——你必须迁移，我们必须行动。有点让人失望的是，Twitter 上很多比特币玩家的态度是「我们要先看到它被破解的证明再迁移」，我觉得你不会想要那种证明——那看起来"
+    },
+    {
+      "i": 132,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "37:51",
+      "en": "Like not a good idea to wait for a proof to move everything Yeah, here's where my concern with bitcoin is is that it you know, like gold and like everything else in crypto It is a narrative asset And if the odds of it being hacked went from you know, 0.01 percent to 1 percent",
+      "zh": "等拿到证明再迁移一切，不是个好主意。对，我对比特币的担忧就在这里：它——你知道——和黄金、和加密圈里其他一切一样，是一种叙事资产。如果它被黑的概率从 0.01% 变成 1%，"
+    },
+    {
+      "i": 133,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "38:11",
+      "en": "That's not like a 99 basis point increase. That's an 100x increase and Even if it never happens Even if it never even has a chance of happening I really think that it is a You know a strong mark Uh against bitcoin because it really is something that was supposed to be safe and you can't trust the banks man",
+      "zh": "那不是 99 个基点的增加，而是 100 倍的增加。即使它永远不被黑、甚至根本没有被黑的可能，我也真心认为这对比特币是一个很强的减分项，因为它本该是那个安全的东西——你不能信任银行，老兄，"
+    },
+    {
+      "i": 134,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "38:34",
+      "en": "You can't trust the fed man. You got to trust this code and it's it is satoshi's code is so powerful And if it can really be hacked that is um a big deal and it doesn't even have to be hacked. I think it can",
+      "zh": "你不能信任美联储，老兄，你只能信任这份代码。而中本聪的代码是如此强大。如果它真的能被黑掉，那就是大事。它甚至不需要真的被黑，我认为它就可能"
+    },
+    {
+      "i": 135,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "38:47",
+      "en": "Strongly damage the price",
+      "zh": "严重损害价格，"
+    },
+    {
+      "i": 136,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "38:51",
+      "en": "A lot more than it already has 100% it's it's clear that like so bitcoin bitcoin almost ossified the protocol, which means like no more changes ever um, it's kind of it's clear though in this age of ai that you need to have agility and You need to be able to change things As they happen because things are moving very fast",
+      "zh": "比现在已经发生的严重得多。百分之百。很明显，比特币的协议几乎已经僵化（ossified），意味着永远不再改动。但在 AI 时代，显然你需要敏捷性，你需要能随着事情发生而改变，因为一切都在飞速变化。"
+    },
+    {
+      "i": 137,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "39:13",
+      "en": "I agree with you that I am definitely the most uncertain about bitcoin. I've ever been um, and i'm also not rushing to buy a bunch of it because There's definitely a price where it makes sense to like buy a lot but even if it like It's going to be very hard to get new flows in bitcoin and crypto in general until",
+      "zh": "我同意你的说法。我确实是对比特币最没把握的时候，而且我也不急着大举买入。肯定存在某个价格，到那里买很多是划算的，但即便那样——在"
+    },
+    {
+      "i": 138,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "39:41",
+      "en": "we've like migrated everything And this then the vulnerable coins have been dealt with and then then maybe when we get there It's like everyone is on these post quantum schemes Everything is super secure We feel like this hardened this hardened all the like it block chains are just like open and encryption",
+      "zh": "我们把一切迁移完成、脆弱的币被处理掉之前，比特币乃至整个加密行业都很难获得新的资金流入。等到那时候，所有人都用上了后量子方案，一切都非常安全，感觉像被加固过了——要知道，这些区块链本身就是开放的加密系统，"
+    },
+    {
+      "i": 139,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:00",
+      "en": "And you have all the bad actors that want to kill it can kill it and Going through this process You know if we get through it It'll be bullish on the other side. And so I think if it's",
+      "zh": "所有想杀死它的坏人都能杀死它——而经历完这个过程，如果我们挺过去了，另一边就是利好。所以我认为，如果"
+    },
+    {
+      "i": 140,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "40:13",
+      "en": "You know If bitcoin picks a signature scheme And then if people actually rally around I think if if you actually had a migration deadline set",
+      "zh": "比特币选定一套签名方案，然后人们真的团结起来——我认为如果设定一个明确的迁移截止日期，"
+    },
+    {
+      "i": 141,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "40:26",
+      "en": "That would really I think bitcoin would Would rally like very hard on that um If you had certainty of like on this day",
+      "zh": "比特币会因此猛烈上涨。如果你能确定「就在这一天，"
+    },
+    {
+      "i": 142,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "40:36",
+      "en": "The all those vulnerable coins can no longer be spent And like yes, there's still a risk that something could happen between there um But I think that would really be a bullish catalyst and then if we do finally get past it Then it's kind of like this quantum overhang is the reason um, and so like if you get past all of this",
+      "zh": "所有那些脆弱的币将不再可花费」——是的，中间仍有出事的风险——但我认为那会是一个非常强的利好催化剂。等我们最终跨过这道坎，这个量子悬顶就是原因所在，所以如果你挺过这一切——"
+    },
+    {
+      "i": 143,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "41:00",
+      "en": "That's always been bitcoin's biggest boss like bitcoin still has sustainability issues with like the security budget and everything But like if you can get past quantum",
+      "zh": "那向来是比特币的最终 Boss。比特币仍然存在可持续性问题，比如安全预算（security budget）之类，但只要你能跨过量子这一关，"
+    },
+    {
+      "i": 144,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "41:09",
+      "en": "um It could be both but then again like I don't know at the end of the day bitcoin is still like It's like a gold type thing, right? It's it's not like my our big thesis is is And you've seen it in in crypto is like these",
+      "zh": "嗯，两个问题可能都有。但说到底，比特币仍然像一个黄金类的东西，对吧？它不是——我们的大论点是，你也在加密市场里看到了："
+    },
+    {
+      "i": 145,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "41:25",
+      "en": "These assets that have no fundamentals have just been getting crushed, right? And like people want to buy the hyper liquids Yeah, um, they want to buy assets that have no fundamentals. It is the majority of crypto tokens It is right, but they've all been getting If you look at the top performers of the last year",
+      "zh": "这些没有基本面的资产一直在被暴打，对吧？人们想买的是 Hyperliquid 这种。他们不想买没有基本面的资产——尽管这类资产占加密 token 的大多数。确实如此，但它们都在跌。如果你看过去一年的表现最好的资产，"
+    },
+    {
+      "i": 146,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "41:42",
+      "en": "The five main performers outside of zcash all were like growing fundamentals good businesses and then like your eats of the world salona Bitcoin everything else were all down 50 to 99 percent, right? Like People are not buying narratives. Like why would I buy? Some crypto narrative token when AI is doing what it's doing, right? So like",
+      "zh": "除 Zcash 之外的五个最佳表现者，都是基本面在增长的好业务；而你的 ETH、Solana、比特币这些，全都跌了 50% 到 99%，对吧？人们不再为叙事买单。为什么在 AI 如此狂飙的时候，我还要买某个加密叙事 token？所以，"
+    },
+    {
+      "i": 147,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "42:06",
+      "en": "You need to show so like the industry is Fully like in by 2030 I think at least half the value of market cap is going to be like revenue cash flow Tokens and store values will probably be half of it um But I do think that like bitcoin will become less The bitcoin will become more and more detached from the rest of the industry",
+      "zh": "你得拿得出手。到 2030 年，我认为这个行业至少一半的市值将来自有收入、有现金流的 token，价值存储类大概占另一半。但我确实认为，比特币会越来越"
+    },
+    {
+      "i": 148,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "42:29",
+      "en": "over the next four years Yes, um So another fear I have is just the decentralized nature of of bitcoin. So the At first a lot of the bitcoiners on on x were saying everything's fine. Don't worry about it And I got into some, you know, some spats with them. They they were not very, uh, nice, um, but but but I think that the",
+      "zh": "与行业其余部分脱钩，在未来四年里。是的。所以我还有一个担忧，就是比特币的去中心化特性。一开始，X 上很多比特币玩家都在说「一切都没问题，别担心」，我还跟他们吵了几架，他们可不怎么客气。但是我觉得——"
+    },
+    {
+      "i": 149,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "42:55",
+      "en": "And then they're saying okay by the end of 2027, we're gonna have these proposals in so that makes it seem like by the end of 20 I'm sorry by the end of january 2027 Everything's going to be fine and who's going to make this transition. But that's just the proposals That's just the developers have made the proposals",
+      "zh": "然后他们又说：好，到 2027 年底，这些提案就会就位。那听起来像是到 2027 年 1 月底一切都会好。可谁来完成这次迁移呢？那只是提案，"
+    },
+    {
+      "i": 150,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "43:10",
+      "en": "Then you have to the wallets have to decide What coin what what nodes they they use right then the The node people have to have a say the miners have to have a say so it's not like, you know, if jp morgan gets hacked Um, then maybe they already has happened like jami diamonds on the case and he is going to",
+      "zh": "只是开发者拿出了提案。然后钱包要决定它们使用哪些节点，对吧？节点运营者要有发言权，矿工也要有发言权。这不像——如果 JPMorgan 被黑了，也许已经发生过了——Jamie Dimon 亲自坐镇，他会"
+    },
+    {
+      "i": 151,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "43:29",
+      "en": "From the top give directions and orders that will be followed and it is going to be resolved You know in a matter of weeks not years with bitcoin. That is probably not the case Right. Yeah, like the decentralization in like an ironic sense centralized teams have a much easier path here",
+      "zh": "自上而下发出会被执行的指令，事情会在几周内解决，而不是几年。比特币这里，情况恐怕不是这样。对。是的，去中心化——从一种讽刺的意义上说——中心化团队在这里的路径要容易得多。"
+    },
+    {
+      "i": 152,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "43:48",
+      "en": "Um, but again from like a technical perspective, this is why the governor. It's the governance layer That's a hard thing for bitcoin because from a technical perspective. It's not that hard um Because bitcoin is also proof of work And proof of work is already hash based versus like all these other blockchains that are proof of stake",
+      "zh": "但同样从技术角度看，这就是为什么治理层才是比特币最难的东西，因为从技术上讲并不难。比特币还是工作量证明（proof of work），而工作量证明本身已经是基于哈希的了，不像其他那些权益证明（proof of stake）区块链。"
+    },
+    {
+      "i": 153,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "44:06",
+      "en": "Um, but you're probably going to have to increase the block size Because of how expensive these signatures are and now we talked about it before the big cat and bitcoin cash stuff That's being brings back up this whole block size war debate that Was the whole reason for the fork in 10 years ago, right? So it's people kind of went from",
+      "zh": "但你很可能不得不增大区块大小，因为这些签名太贵了。这下又把当年比特币和比特币现金那套东西——也就是区块大小之争（block size war）——重新提上来了，那正是 10 年前分叉的全部原因，对吧？所以人们的态度从"
+    },
+    {
+      "i": 154,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "44:26",
+      "en": "Bitcoin is it's so over. It's getting hacked by the end of the year to Oh, it's going to be fine We'll all migrate everything will be cool and like both of those extremes are wrong Uh, and it's going to be messy",
+      "zh": "「比特币完蛋了，年底之前就会被黑光」，摆到「哦，没事的，我们都会迁移，一切都会好」，这两种极端都是错的，而且过程会很混乱。"
+    },
+    {
+      "i": 155,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "44:41",
+      "en": "Yes and tell us about the a hard fork versus a soft fork, which is the one where 21 million coins also get created simultaneously And which is the one where you have to move the coins from one Thing to another and it's going to be like new bitcoin versus old bitcoin. No, no, no, so You don't move anything. It's just the the",
+      "zh": "是的。跟我们讲讲硬分叉（hard fork）和软分叉（soft fork）的区别：哪一种会同时凭空创造出 2100 万枚币？哪一种需要把币从一个东西转到另一个东西、会出现「新比特币 vs 旧比特币」？不不不，你什么都不用转。只是——"
+    },
+    {
+      "i": 156,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "45:05",
+      "en": "You know, the blockchain is like block one block two block three block four, right? And then when you get the fork Then it's like 5a 5b 6a 6b so like up until that point They're the same they have the same history Right, like when this forks the history of both these chains will be from the very beginning of bitcoin",
+      "zh": "区块链就像区块 1、区块 2、区块 3、区块 4，对吧？发生分叉时，就变成 5a、5b、6a、6b，所以在分叉点之前，它们是相同的，拥有相同的历史，对吧？分叉时，两条链的历史都源自比特币最开始，"
+    },
+    {
+      "i": 157,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "45:25",
+      "en": "But they're going to diverge in this in this path. And so when that day comes the one that freezes the coins All of those vulnerable coins are now no longer spendable. They can't be moved by anybody Versus the one that doesn't make this decision They will be spendable and then",
+      "zh": "但它们的轨迹将从这里分岔。等到那一天，冻结这些币的那条链上，所有脆弱币将不再可花费，任何人都无法移动它们；而没有做出这个决定的那条链上，它们仍然可花费。然后，"
+    },
+    {
+      "i": 158,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "45:42",
+      "en": "They will have different tickers and it's like, you know, which one is coinbase going to call bitcoin? Which one is coinbase going to call? Something else, right? Like the the nomenclature is important in this too because Again, a lot of people don't have this expertise. And so what is like coinbase telling me is is bitcoin?",
+      "zh": "它们会有不同的代码（ticker），比如 Coinbase 要把哪一个叫做比特币？哪一个叫别的名字，对吧？命名法在这里也很重要，因为很多人并不具备这种专业知识。所以 Coinbase 告诉我哪个是比特币？"
+    },
+    {
+      "i": 159,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "46:00",
+      "en": "In which one are they calling? Something else Yeah Okay, and what about, you know, I've been posting Things about bitcoin that you and you and I have been saying throughout this chat that by Bitcoiners has been interpreted as fud fear uncertainty and doubt",
+      "zh": "哪个又被叫做别的名字？是啊。好。另外，我一直在发关于比特币的帖子——你和我在这场对话里一直说的这些——被一些比特币玩家解读为 FUD（恐惧、不确定和怀疑）。"
+    },
+    {
+      "i": 160,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "46:16",
+      "en": "I actually think that some of this negativity stuff. I think it's catalyzing the bitcoin community I think it's probably a long term a good thing even though it probably is, you know, correlated with The decline in the price. Um, but I wanted, you know, these people who are who I'm, you know, some of them",
+      "zh": "我其实认为，这些负面言论正在催化比特币社区，从长期看可能是好事，尽管它大概与价格下跌相关。嗯，但我想给这些人一个公平的机会——我甚至在私信里跟其中一些人交流——"
+    },
+    {
+      "i": 161,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "46:30",
+      "en": "I'm DMing some of them are my comments. I want to give them a fair shake What about people who say that bitcoin doesn't need a soft fork become quantum safe today? And that they have post quantum transactions already such as espresso and fire blocks pqb Segwit, what about this? Yeah",
+      "zh": "我想给他们一个公平的机会。那些说比特币今天就不需要软分叉来实现量子安全的人怎么说？他们说已经有后量子交易了，比如 Espresso、Fireblocks 的 PQB、SegWit，这个怎么看？嗯，"
+    },
+    {
+      "i": 162,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "46:47",
+      "en": "um, so my understanding about some of these ones are they're They're a bit like off-chain it like the fire blocks the fire blocks one. It's not like an in protocol thing um, and you're kind of relying on like a private mempool for for fire blocks to run and everything",
+      "zh": "我对其中一些方案的理解是：它们有点偏链下，比如 Fireblocks 那个，它不是协议内的东西，你得依赖一个私有内存池（mempool）来运行 Fireblocks 之类的，"
+    },
+    {
+      "i": 163,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "47:04",
+      "en": "There's no like in protocol. There are some of these like other solutions um there's no like in protocol thing and",
+      "zh": "没有协议内的方案。有一些这样的其他解决方案，但没有协议层面的东西，而且"
+    },
+    {
+      "i": 164,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "47:14",
+      "en": "again, this isn't like",
+      "zh": "再说，这也不是"
+    },
+    {
+      "i": 165,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "47:18",
+      "en": "The biggest concern anyways, the biggest concern comes back to what to do with these coins Mm-hmm Like even if you even if you said, oh, the coins already post quantum today It's like, okay, but you can still take all those coins Yeah, so it's the issue is not probably what people have in their wallets right now. It is",
+      "zh": "最大的担忧。最大的担忧还是回到：这些币怎么办？嗯哼。就算你说「哦，这些币今天已经是后量子的了」，好吧，但你仍然可以把那些币全部拿走。是的，所以问题多半不在于人们现在钱包里有什么，"
+    },
+    {
+      "i": 166,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "47:38",
+      "en": "The what the og's have in their wallets and that haven't been moved in like the market impact. Yeah Because especially let's say you have like 10k bitcoin. Nobody's cracking your wallet like you're good But like the market price going down is what you're concerned about Yes And if you do have a freeze date",
+      "zh": "而在于那些 OG 钱包里的、多年没动过的币，以及由此带来的市场冲击。对。尤其是，比方说你有 10,000 个比特币，没人会去破解你的钱包，你没事，但你真正担心的是市场价格下跌。是的。而且如果真设一个冻结日期，"
+    },
+    {
+      "i": 167,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "47:56",
+      "en": "You want to give everybody time to migrate even though their coins will be hacked you you don't want it So like they don't migrate in time and then they lose all their Bitcoin, right? Maybe um jack one one like silver lining I guess I would say is that although it seems like We have 12 times ahead of us",
+      "zh": "你会想给所有人留出迁移时间——尽管他们的币反正会被黑——你不希望他们因为来不及迁移而失去全部比特币，对吧？也许吧。嗯，Jack，要说有一线希望的话，我想说的是：虽然看起来"
+    },
+    {
+      "i": 168,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "48:15",
+      "en": "I think coming out of this kind of to set us this point We do have this growing kind of right tail on bitcoin or like huge ball of worry to climb And um, you know, I do think you can make an argument and say, you know How many people",
+      "zh": "我们前面有艰难时期，但我认为，接着 Ceteris 刚才的观点说，比特币身上确实存在一个越来越大的右尾——一座必须翻越的巨大「忧虑之墙」。嗯，我认为你可以这样论证：有多少人"
+    },
+    {
+      "i": 169,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "48:28",
+      "en": "Down here in the low 40ks have sold bitcoin now because of these fears or you know have said people who haven't sold Are willing to kind of stomach that uncertainty for a period of time I think you have to ask yourself, you know, anthropic and and uh an open ai supposedly had",
+      "zh": "在 4 万美元出头的低位因为这些恐惧卖掉了比特币？或者说，那些没卖的人，愿意在一段时间内消化这种不确定性。我认为你得问问自己：Anthropic 和 OpenAI 据说"
+    },
+    {
+      "i": 170,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "48:46",
+      "en": "You know came about some of these these breakthroughs and around october and we've had a pretty aggressive sell-off from men So not to be tinfoil haddie, but you got to wonder if any of that information maybe had been priced in ahead of time and um, you know, how many people have",
+      "zh": "在 10 月前后取得了其中一些突破，而我们从那之后经历了一轮相当猛烈的抛售。所以，不是要戴锡箔帽搞阴谋论，但你不得不怀疑，这些信息里是否有一部分早已被提前定价，以及有多少人"
+    },
+    {
+      "i": 171,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:01",
+      "en": "Held off on buying bitcoin because of the quantum risk like I don't I don't really think You can just say what's what's the probability of of bitcoin getting hacked by quantum and then use that as some type of discount You know, you have I think a lot of large asset managers that",
+      "zh": "因为量子风险而一直迟迟不买比特币。我不认为——你不能只是算出「比特币被量子攻破的概率是多少」，然后把它当作某种折价来用。你知道，有很多大型资产管理机构"
+    },
+    {
+      "i": 172,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:18",
+      "en": "Have already been maybe skeptical of bitcoin and and you know using this this quantum angle It's very easy for them to say, okay. We'll keep our allocation at zero So I do suspect that there's probably a pretty large pool of capital That's held off on allocating to the asset because of these fears, but You know, I do I do think that",
+      "zh": "本来也许就对比特币持怀疑态度，现在借着量子这个角度，他们很容易说：好，我们的配置就继续保持为零。所以我确实怀疑，很可能有一大笔资金因为这些恐惧而一直没有配置这个资产。但你知道，我确实认为"
+    },
+    {
+      "i": 173,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:39",
+      "en": "It's something something to consider A lot of the a lot of the positioning metrics that you know, we look at for bitcoin specifically are all completely Washed out as of the last, you know week or two. We saw",
+      "zh": "这是一个值得考虑的因素。我们专门针对比特币观察的很多仓位指标，过去一两周已经完全被洗空了。我们看到"
+    },
+    {
+      "i": 174,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "49:54",
+      "en": "Implied vol and realized vol go north of a hundred Which hadn't happened since like the ftx blow up We saw things like a one month iv relative to three month iv blow out to the highest readings that I could that I could find Some of the most aggressive 30 day net change in etf flows from the us",
+      "zh": "隐含波动率和已实现波动率升破 100，这是自 FTX 爆雷以来从未有过的；我们看到一个月隐含波动率相对三个月隐含波动率的比值飙到我能找到的最高读数；还有美国 ETF 资金流出现最激进的 30 天净变化；"
+    },
+    {
+      "i": 175,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:14",
+      "en": "We've had capitulation from several of the public miners including a riot marathon Who I both believe is sold like 15 000 bitcoin each and when we look at some of the kind of Bitcoin native valuation metrics because of the kind of transparency of the blockchain",
+      "zh": "多家上市矿企已经投降式抛售，包括 Riot 和 Marathon——我相信它们各自都卖掉了大约 15,000 个比特币。再看一些比特币原生的估值指标——得益于区块链的透明性，"
+    },
+    {
+      "i": 176,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "50:28",
+      "en": "There's some interesting ways you can analyze investor behavior on chain and some of that signal has gotten clouded over time with the increase of you know centralized Platforms that people are trading on but one of the best is is looking at this metric called realized cap",
+      "zh": "有很多有趣的方法可以分析链上投资者行为。其中一些信号随着中心化交易平台的使用增加而变得模糊，但最好的指标之一，是看这个叫已实现市值（realized cap）的指标，"
+    },
+    {
+      "i": 177,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "50:42",
+      "en": "and this basically looks at the aggregated on chain cost basis of the network and when you go back and look historically whenever the the Current, you know marginal trading price of bitcoin is below that aggregated cost basis That tends to be a good period to accumulate",
+      "zh": "它基本上反映的是全网聚合的链上持仓成本。回看历史，每当比特币当前的边际交易价格低于这个聚合成本基础时，那往往是一个适合积累的时期。"
+    },
+    {
+      "i": 178,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "50:56",
+      "en": "We're pretty firmly below that on par with readings reached in the 2014 bear market the 2018 bear market the 2022 bear market So obviously, you know, I would I would say every bear market is quite different this one you know, I think you could generally make an argument that",
+      "zh": "我们现在相当明确地低于该水平，与 2014 年熊市、2018 年熊市、2022 年熊市触及的读数相当。显然，每一轮熊市都很不一样，这一轮——我认为你大致可以论证——"
+    },
+    {
+      "i": 179,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "51:11",
+      "en": "There's this existential risk that is very different to centralized platforms around bitcoin blowing up in 2022 and the credit contagion etc We do think that the low 40s or at least myself personally You know the low 40s are an interesting area to maybe say i'm willing to",
+      "zh": "存在这种生存性（existential）风险，与 2022 年比特币崩盘时的中心化平台和信贷传染等等非常不同。我们确实认为，4 万美元出头——至少对我个人而言——是一个有意思的区域，也许可以说我愿意"
+    },
+    {
+      "i": 180,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "51:27",
+      "en": "To stomach some of that risk and I think is something something to think about But it does it does seem like again, this this bear could be different In terms of kind of the existential risk that ceteris very eloquently described poses poses bitcoin over the next year or so Yeah, I think all those dynamics describe and hint at",
+      "zh": "消化其中一些风险，我觉得这值得思考。但这轮熊市确实又可能不同，就在于 Ceteris 精彩描述的那种生存性风险，在未来一年左右悬在比特币头上。是的，我认为所有这些动态都描述并暗示着"
+    },
+    {
+      "i": 181,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "51:49",
+      "en": "capitulation I think if ai and the encryption cryptography fears are a are something static that would give me lots of confidence But I feel like it's a runaway freight trade and I mean you had like the world's best mathematicians Six months ago say yeah, I don't think ai is actually that powerful for mass",
+      "zh": "投降式抛售（capitulation）。我觉得，如果 AI 和加密学方面的恐惧是一个静态的东西，那会给我很大信心。但我觉得它是一列失控的货运列车。我是说，就在六个月前，世界上最顶尖的数学家还在说：是的，我不觉得 AI 在数学上真有那么强大，"
+    },
+    {
+      "i": 182,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "52:07",
+      "en": "Obviously like it's intelligent and it's interesting, but it's really not going to crack these problems and since then many many problems including, um, you know, like the reaman hypothesis And navier stokes have been solved with um With ai so it's the question of like, where is it going to be in Six months Not just where is it now? Okay?",
+      "zh": "它显然很聪明、很有趣，但绝对破解不了这些难题。而从那以后，包括黎曼猜想（Riemann hypothesis）和纳维-斯托克斯方程（Navier-Stokes）在内的许多问题都被 AI 解决了。所以问题在于：六个月后它会走到哪一步，而不只是它现在在哪，明白吗？"
+    },
+    {
+      "i": 183,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "52:29",
+      "en": "What if what if what if the world we are in is one in which yes the 70% of bitcoin that's not og bitcoin Is is safe and that makes the post con transition But the majority of it of the non",
+      "zh": "如果——如果我们所处的世界是这样：那 70% 非 OG 的比特币是安全的，能完成后量子迁移，"
+    },
+    {
+      "i": 184,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "52:45",
+      "en": "Of the non-safe bitcoin or you know the original bitcoin Satoshi's bitcoin and the like the whale bitcoin is actually hackable Like what do you set us? What do you think happens to the price? across different scenarios where They are froze that section is frozen or that section is not frozen, but it is hacked",
+      "zh": "但那些不安全的比特币——也就是原始的比特币、中本聪的币、巨鲸的币——大多数实际上是可被破解的，那会怎样？Ceteris，你觉得在不同情景下价格会怎么走：那部分币被冻结，或者那部分币没有被冻结、但被黑了，会发生什么？"
+    },
+    {
+      "i": 185,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "53:07",
+      "en": "Um, and yeah, what happens to tibico like let's assume kind of the worst-case scenario. Yeah, so I think the freezing them is like the obvious Near the short to medium term bullish case I don't see how that would be bearish people will say they go it hurts the narrative all this stuff",
+      "zh": "嗯，是的，比特币会怎么样？假设是最坏情景。是的。我认为冻结这些币，在中短期内是明显偏利好的情形，我看不出那怎么会是利空。会有人说它伤害叙事等等，"
+    },
+    {
+      "i": 186,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "53:25",
+      "en": "I don't know. I think if they're frozen the market will be like pretty happy that Okay, bitcoin's not getting hacked right like At least 85 90 probably like 95 percent of people will be happy with that scenario um And sorry status, but if if let's say okay, we're going to do this freeze on february 20th",
+      "zh": "我不知道。我觉得如果冻结了，市场会相当高兴：好了，比特币没有被黑，对吧？至少 85%、90%——可能是 95% 的人——会对这个情景满意。抱歉，Ceteris，但如果——比方说好，我们要在 2 月 20 日执行冻结，"
+    },
+    {
+      "i": 187,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "53:45",
+      "en": "Presumably everyone who's alive who has access to these things will make the transition beforehand, right? Yeah, the only thing is that it's not going to be that soon the freeze date is going to be like two years out. Why and uh, so The throughput of bitcoin is a big concern here like you can move",
+      "zh": "按理说所有还活着、还能访问这些币的人都会在那之前完成迁移，对吧？是的，唯一的问题是冻结日期不会来得那么快，会是两年之后。为什么？嗯，比特币的吞吐量在这里是个大问题："
+    },
+    {
+      "i": 188,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "54:04",
+      "en": "If you use 25 of bitcoin's block space So a quarter of all the transactions you can move 98 of the value in like three and a half weeks But if you want to move every single address that has coins on it, it's close to a year Uh, and so it's like you again it goes back to that point where like sure the guy with 50k",
+      "zh": "如果你占用比特币 25% 的区块空间——也就是全部交易量的四分之一——你可以在大约三周半内迁移 98% 的价值。但如果你想迁移每一个存有币的地址，那需要接近一年。所以又回到刚才那点：没错，拿着 50,000 个币的人"
+    },
+    {
+      "i": 189,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "54:25",
+      "en": "Is not getting hacked, but you still want to give him time to migrate and it's going to be expensive to migrate too Right because everybody's going to be panicking to do it um And so there's kind of there's like a few ways I see how the market how bitcoin's going to react to",
+      "zh": "不会被黑，但你仍要给他时间迁移，而且迁移会很贵，因为到时候所有人都会恐慌着去做。所以我大致看到几种比特币市场对"
+    },
+    {
+      "i": 190,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "54:40",
+      "en": "All these things right when you when they pick a signature scheme and it goes on chain I think you'll get some relief in bitcoin there When if there's a freeze date picked, I think you would get some pretty strong relief there but There will still be this worry that that date is too far in advance Right",
+      "zh": "所有这些事件的反应方式：当他们选定一套签名方案并上链时，我认为比特币会有一段缓解；如果确定了冻结日期，我认为会有相当强的缓解；但仍然会有担忧——担心那个日期太遥远，对吧？"
+    },
+    {
+      "i": 191,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "54:58",
+      "en": "And then kind of like the closer and closer you get to this date you get to this freeze date and nothing's happened yet You probably see more speculative activity and then if you do get by the freeze date, then it's like smooth sailing We're good. Those coins aren't being hacked, right? So there's kind of like a lot of milestones here",
+      "zh": "然后随着你离这个冻结日期越来越近，而什么都还没发生，你可能会看到更多投机活动；如果真的平安度过冻结日期，那就是一帆风顺，我们没事了，那些币没有被黑，对吧？所以这里有很多里程碑，"
+    },
+    {
+      "i": 192,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "55:18",
+      "en": "And a lot of stuff that can happen in the meantime",
+      "zh": "中间也可能发生很多事情。"
+    },
+    {
+      "i": 193,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "55:22",
+      "en": "You know the scenario where we don't freeze it's definitely going to be painful and it could kill it to zero like It's definitely plausible that it does depending when it happens like if it happened in the next month I don't know that'd be Pretty challenging. I think if you make it through that though",
+      "zh": "你知道，不冻结的情景肯定会很痛苦，甚至可能把它打到零——这绝对是有可能的，取决于发生在什么时候。如果发生在下个月，我不知道，那会相当艰难。但如果你能熬过去，"
+    },
+    {
+      "i": 194,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "55:47",
+      "en": "Then it's probably a better long-term case that like You can kind of look at it. I guess some people have said like it's like bitcoin is going to IPO again Because it's like 10 13 percent of the supply And again, you have to pay a cost so you're not getting them for free. It's like",
+      "zh": "那长期来看反而可能是更好的情形。有人说过，这就像比特币要重新 IPO 一次，因为那是 10%、13% 的供应量，而且你得付出成本，不是白拿。这就像——"
+    },
+    {
+      "i": 195,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "56:04",
+      "en": "What's the wait? What's the scenario where bitcoin is going to IPO? to explain that um Well, essentially you're making like the vulnerable coins available to be bought again Just the way you buy them is by hacking them and paying compute",
+      "zh": "等等，比特币要重新 IPO 是什么情景？解释一下。嗯，本质上就是让这些脆弱的币重新变得可以被买到，只不过买的方式是破解它们、支付算力成本。"
+    },
+    {
+      "i": 196,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "56:19",
+      "en": "Okay, so There's free. There's the freeze scenario No hack There's the free scenario where there's hacks before the freeze date migration happens And then there's no freeze No freeze no hack no freeze hacks of those four scenarios Which is most bearish to least bearish bullish?",
+      "zh": "好，那么有冻结情景：没有黑客攻击；有自由情景：冻结日之前出现黑客攻击、迁移发生；然后还有不冻结、没被黑，和不冻结、被黑。这四个情景，从最利空到最利多怎么排？"
+    },
+    {
+      "i": 197,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "56:41",
+      "en": "Uh, no freeze. No hack is not a option. Yeah",
+      "zh": "呃，「不冻结、没被黑」不是一个选项。是的，"
+    },
+    {
+      "i": 198,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "56:47",
+      "en": "It seems So there are bitcoin people who are in my comments and are chatting me up who they think it is an option You're telling them they are wrong I mean, maybe this and man, maybe they're right. Um, I'm just I'm not an I like I'm going off of what The like the knowledge I can get on the severity of the situation",
+      "zh": "看起来是这样。但确实有些比特币玩家在我评论区、私信里跟我聊，他们认为那是一个选项。你在告诉他们错了。我是说，也许——天哪，也许他们是对的。我只是——我不是，我是根据我能获得的、关于事态严重程度的知识来判断。"
+    },
+    {
+      "i": 199,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "57:07",
+      "en": "Yeah, even if they're like I the thing is I believe quantum Quantum computer will exist at some point And so even if this attack can't take them Eventually a quantum computer will be able to Um, the thing is a lot of these people don't believe either, right? Um, I I'm not a quantum Physicist. Yeah, I'm not a cryptographer",
+      "zh": "是的，就算他们——我是说，事情在于，我相信量子计算机总有一天会存在。所以就算这次攻击拿不下它们，量子计算机最终也能做到。问题是，这些人里很多也不信量子计算机，对吧？我不是量子物理学家，是的，我也不是密码学家。"
+    },
+    {
+      "i": 200,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "57:28",
+      "en": "But I just try to listen to the who I think are like neutral Outside of the industry people right that have like no biases here and it seems pretty clear that They'll be vulnerable at some point and to be fair quantum computing is one of the most overpromised technologies",
+      "zh": "但我就是尽量去听我认为是中立的、行业外的人的看法，对吧？他们在这里没有立场，而看起来相当明确的是：这些币在某个时点会变得脆弱。公平地说，量子计算是最被过度承诺的技术之一，"
+    },
+    {
+      "i": 201,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "57:44",
+      "en": "Uh, and particularly in the stock market. So like I actually have shorted quantum computing stocks like in my personal account and in my In like in a model portfolio as well And yeah, so there's like tons of and basically they're really not good at a lot of things But one of the things that they're really good at is hacking bitcoin",
+      "zh": "尤其是在股票市场里。所以我其实在个人账户和一个模型组合里都做空过量子计算股票。是的，所以这类股票水分很大，它们在很多事情上真的不行，但它们真正擅长的事情之一，就是黑比特币。"
+    },
+    {
+      "i": 202,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "58:04",
+      "en": "Yeah, um kind of in ironically though If classical computers can run these attacks well, and it's like you don't even need quantum computers It seems kind of bearish for quantum stocks, right? Yeah um, so I think Okay, so the thing is I don't even know if that's the most I like the no freeze no hack",
+      "zh": "是啊，有点讽刺的是，如果经典计算机就能运行这些攻击——你连量子计算机都不需要——那对量子计算股票反而是利空，对吧？是的。嗯，我觉得——好，事情是，我甚至不知道那是不是最——我是说「不冻结、没被黑」，"
+    },
+    {
+      "i": 203,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "58:22",
+      "en": "The thing is you're always going to have Kind of the the thought out there that they're going to be hacked, right? So even if even in that scenario where that's true",
+      "zh": "问题在于，那种「它们会被黑」的想法会一直悬在那里，对吧？所以即便在那个情景成真、真的没被黑的情况下，"
+    },
+    {
+      "i": 204,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "58:33",
+      "en": "I feel like it would still kind of weigh on price unless like maybe like 10 15 years down the line It's like, oh, we know for sure. These are never But it's like if you look at the history of cryptography Everything gets hacked eventually Like cryptography always ends up breaking eventually I think",
+      "zh": "我觉得它仍会压制价格，除非是 10 年、15 年之后，大家说「哦，我们百分百确定这些币永远不会被破解」。但如果你看密码学的历史，所有东西最终都会被破解，密码学最终总是会被攻破，我认为。"
+    },
+    {
+      "i": 205,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "58:52",
+      "en": "Yeah, I think the most likely is there will be a freeze date and I'm hoping that",
+      "zh": "是的，我认为最可能的是会设一个冻结日期，而我希望"
+    },
+    {
+      "i": 206,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "58:58",
+      "en": "We don't get any coins stolen before then I think That would be good scenario I just I don't have the confidence that to be blunt like the industry will have the balls to do it and like the main stakeholders well",
+      "zh": "在那之前不会有任何币被盗。我觉得那就是好的情景。只是坦白说，我没有信心——这个行业、这些主要利益相关者有胆量这么做，会有很多人"
+    },
+    {
+      "i": 207,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "59:15",
+      "en": "That everyone is going to be okay with letting the coins get hacked Yeah, I'm like the short term like I don't think it'll send it to zero because there's a price where people will buy because it is because if you do let them get hacked There is an end date right And you can kind of make the argument that",
+      "zh": "对放任这些币被黑感到无所谓。是的。短期来看，我不认为它会归零，因为存在某个价位人们会买——因为如果你真的放任它们被黑，那是有终点的，对吧？你甚至可以这样论证："
+    },
+    {
+      "i": 208,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "59:36",
+      "en": "This is just something we need to get through And once like half of them are hacked and then you have more of these smaller balances Well, now it's like only 5% of the supply is left now to get hacked and",
+      "zh": "这只是我们必须熬过去的一关。等到其中一半被黑掉，剩下的都是更小的余额，那么接下来只剩 5% 的供应量可能被黑，"
+    },
+    {
+      "i": 209,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "59:50",
+      "en": "You know, maybe you start buying bitcoin then right like I I went into this originally thinking that like you had to freeze but And I still think that's what's going to happen um But I think you could like let them get hacked the the one thing is like",
+      "zh": "也许那时候你就开始买比特币了，对吧？我最初的想法是必须冻结，现在我仍然认为那会发生。但我觉得放任被黑也不是不行，唯一的问题是，"
+    },
+    {
+      "i": 210,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "60:05",
+      "en": "If if like north korea gets all of them, it's pretty bad for just like the image of bitcoin too, right? um, so kind of also depends who gets them I have seen some people kind of maybe tongue-in-cheek saying that If if they did just let the coins get hacked and go onto the open market. It could just be this like you know",
+      "zh": "如果是朝鲜把它们全部拿走，那对比特币的形象也相当糟糕，对吧？所以也取决于谁拿到它们。我看到有人——也许是半开玩笑地说——如果真的放任这些币被黑、流入公开市场，那可能就像"
+    },
+    {
+      "i": 211,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "60:23",
+      "en": "Sparred up 300 like defending bitcoin type of moment or it's just this massive like entry liquidity Spot where once you get through this wall of you know Someone puts up some like massive cell wall and then once you chew through that wall Then there's no more existential risk to bitcoin",
+      "zh": "《斯巴达 300 勇士》里保卫比特币那样的时刻；或者就是一堵巨大的「入场流动性之墙」：某个人竖起一道巨大的卖压之墙，等你啃穿这堵墙，比特币就不再有生存性风险了。"
+    },
+    {
+      "i": 212,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "60:39",
+      "en": "And so once you get through like halfway of that wall then everybody would just be like piling in to chew through it But I don't know it'd be a Be a very yeah, I think if you could actually I think if they would all got taken at once And then there was one big wall there",
+      "zh": "所以一旦啃到墙的一半，所有人都会涌进来一起啃穿它。但我不知道，那会——是的，我觉得如果他们真的能一次性全部拿走，形成一堵大墙，"
+    },
+    {
+      "i": 213,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "60:54",
+      "en": "I actually think that would be easier. I think we give the market clarity, right? Yeah, look once we get through this Here's your entry liquidity when you buy through this there's nothing else I think it's like it's the riskier but more upside long-term",
+      "zh": "我反而觉得那样更容易，能给市场确定性，对吧？是的，你看，一旦我们熬过去，这里就是你的入场流动性；买穿这堵墙之后，就没有别的悬顶了。我觉得那是风险更高、但如果熬过去长期上行空间也更大的"
+    },
+    {
+      "i": 214,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "61:08",
+      "en": "Scenario if you get through it the freezing is like safer and it'll be fine and it'll probably do well after that",
+      "zh": "情景。冻结则是更安全的路径，之后也会没事，之后大概率表现不错。"
+    },
+    {
+      "i": 215,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "61:16",
+      "en": "You know, it's also like if you freeze the coins do you move them into tail inflation? I don't know. That's something people don't want to talk about to explain what explain that was I mean so bitcoin miners They verify the blocks, but they also earn rewards And that's the incentive to have the mining and so in early days of bitcoin",
+      "zh": "还有一点：如果你冻结这些币，要不要把它们挪进尾部通胀（tail inflation）里？我不知道。这是人们不想谈的话题。解释一下，什么是尾部通胀？我是说，比特币矿工负责验证区块，同时获得奖励，这就是挖矿的激励。在比特币早期，"
+    },
+    {
+      "i": 216,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "61:36",
+      "en": "The blocks were 50 bitcoin Price is going up a lot very profitable to be a miner, right? But bitcoin already has over 20 million of the 21 million coins that have been issued and so eventually that that inflation Is just like so low and it it's more challenging for minor. It just hurts through their margins. Yeah. Yeah. Yeah",
+      "zh": "每个区块奖励 50 个比特币，价格一路上涨，做矿工非常赚钱，对吧？但比特币 2100 万枚里已经有超过 2000 万枚被发行，所以最终那个通胀率会低到让矿工更难做，直接侵蚀他们的利润率。对，对，对。"
+    },
+    {
+      "i": 217,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "62:00",
+      "en": "So you could kind of like repurpose a lot of these coins put them back into like inflation over a longer period And then you don't solve it in like the long long term, but you give yourself like at least 10 more years And then maybe can figure out something else",
+      "zh": "所以你可以把这些冻结的币重新利用起来，在更长的时间里放回通胀里去发放。那你并没有解决非常长远的问题，但给自己多争取了比如 10 年，然后再想别的办法。"
+    },
+    {
+      "i": 218,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "62:18",
+      "en": "Yeah, I this is a problem basically that there's not enough bitcoin left to mind the only way It is the solution is oh, well bitcoin's going to go to five million dollars. Um, but that's not",
+      "zh": "是的，这基本上是个问题：没有足够的比特币可以挖了。唯一的解法是「哦，比特币会涨到 500 万美元」。但那不一定是——"
+    },
+    {
+      "i": 219,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "62:29",
+      "en": "Yeah, what happens if it doesn't go to 15 five million dollars? Yeah, it's hard to depend on that So I think it's totally fair",
+      "zh": "是啊，如果它没涨到 500 万美元呢？是的，指望那个很难。所以我完全觉得——"
+    },
+    {
+      "i": 220,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "62:37",
+      "en": "To like sit it out Right like I would not I would not Uh, I think if you want to sit it out",
+      "zh": "观望不参与，是完全合理的。对吧？我是说我不会——如果你想坐视观望，"
+    },
+    {
+      "i": 221,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "62:46",
+      "en": "That's totally fair because They're the downside's real and it's still 47 k. It's not like it's crazy cheap It's it's it's cheap compared to where it was a year or two ago, but",
+      "zh": "那完全合理，因为下行风险是真实的，而且它现在还有 47,000 美元，并不是便宜得离谱。相比一两年前是便宜，但"
+    },
+    {
+      "i": 222,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "63:00",
+      "en": "It's also Still a trillion dollars right like I don't know Yesterday this this this dev matt um You know he was talking about how we need to migrate because we think this curve can be broken and he got",
+      "zh": "它仍然是个万亿美元级的资产，对吧？我不知道，昨天那位开发者 Matt——他在说我们需要迁移，因为我们认为这条曲线可以被攻破，然后他被"
+    },
+    {
+      "i": 223,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:21",
+      "en": "Just destroyed by like people are saying people are saying that like so nick harter is a Has been prominent in talking about you know Quantum risk and he he is not a professional cryptographer who is a bitcoin developer But he clearly is very plugged in way more so than 99 of people who are online",
+      "zh": "喷惨了。人们在说——顺便说下，Nick Harder 一直是在量子风险话题上很活跃的人，他虽然不是职业密码学家、是比特币开发者，但他显然比网上 99% 的人更深入了解比特币圈内动态。"
+    },
+    {
+      "i": 224,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:40",
+      "en": "Unknown in bitcoin and people are like nick harter doesn't know anything about cryptography It's like I think unless you're a bitcoin developer like he probably knows more than you do But he's also just this idea that you need to be an expert at like",
+      "zh": "而人们却说「Nick Harder 根本不懂密码学」。我觉得，除非你是比特币开发者，否则他懂的很可能比你多。但就是这种观念——你觉得必须是专家才行——"
+    },
+    {
+      "i": 225,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:53",
+      "en": "Yeah, it's if you're smart enough you can kind of tell who knows what they're talking about Yeah, like that's the point nobody's going to be an expert in everything right like nick harter is a smart guy And people are now clowning on him because it's not a quantum computer. It's something that's worse",
+      "zh": "是的，其实如果你够聪明，你多少能分辨谁在说内行话。是的，就是这个意思：没人能样样精通，对吧？Nick Harder 是个聪明人，而现在人们在嘲讽他，理由是「这不是量子计算机，是比那更糟的东西」，"
+    },
+    {
+      "i": 226,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "64:09",
+      "en": "Yeah, right, but like practice. It's the same thing It like the solution is the same even if the cause is different. It turns out that the cause is potentially worse Um, and for some reason that is like less urgency, right? Um Yeah, I guess like So the near term is uh is is bearish",
+      "zh": "对吧，但实际上是一回事，解决方案是相同的，即便成因不同。结果成因可能更糟，却不知为何紧迫感反而更低了，对吧？嗯。是的，我想说，近期是偏空的。"
+    },
+    {
+      "i": 227,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "64:28",
+      "en": "Yeah, what's a world in which all the bitcoin that could have been hacked has been hacked or has transitioned Let's talk about that world Even though it doesn't seem very You know nearby at all. I mean if it actually If it doesn't die through that",
+      "zh": "是啊，那我们来谈谈这样一个世界：所有可能被黑的比特币要么已经被黑、要么已经完成迁移。我们来谈谈那个世界，尽管它看起来一点也不近。我是说，如果它真的没有因此死掉，"
+    },
+    {
+      "i": 228,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "64:45",
+      "en": "That just really feel like bitcoin's been could have been like how many obituaries have they been right? Yeah, and then it actually survives the worst thing where the tech actually has vulnerabilities like the final boss Yeah, so again, that's going to be a tough period but There's definitely a there's there's a price like",
+      "zh": "那真的会感觉比特币是——它已经被写过多少篇讣告了，对吧？是的，然后它挺过了最糟糕的一关：技术本身真的出现了漏洞，也就是那个「最终 Boss」。是的，那会是一段艰难时期，但绝对存在某个价格——"
+    },
+    {
+      "i": 229,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "65:06",
+      "en": "Like bitcoin it won't go to zero like people will buy spot bitcoin when it's being hacked at a certain price like I would I like if it went to Like 5k because it's being hacked, but I know that eventually Yeah, this is going to be over. I'm buying at 5k. I might step in. Yeah",
+      "zh": "比特币不会归零，人们会在某个价位买入现货比特币，哪怕它正在被黑。我是说，如果它因为被黑跌到 5,000 美元，但我知道这一切终究会结束，我会买在 5,000。我可能会出手。是的，"
+    },
+    {
+      "i": 230,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "65:26",
+      "en": "Like there's a there's a number right in but there's probably a bunch of other people that would maybe step in earlier, right? um So be really painful and like I definitely wouldn't be trading on hyper liquid or something but like, you know, just like buying spot at uh, because because again, it's not like it's It's it's a set",
+      "zh": "但确实存在这样一个价位，不过可能还有一堆其他人会更早出手，对吧？所以那会非常痛苦，我肯定不会去 Hyperliquid 之类的地方交易，但直接买现货——因为再说一次，它是一个固定的"
+    },
+    {
+      "i": 231,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "65:48",
+      "en": "Uh supply it's a set part of the blockchain. It's not Like years or years like when you buy those years aren't going to get hacked. It'll be completely secure, right? Yeah, and I guess So what you're saying is that if people have 900 or 9000 or maybe even 90 thousand dollars worth of bitcoin like in their wallets",
+      "zh": "供应量，是区块链里固定的部分。你买的那些币不会在未来几年里被黑，它们会完全安全，对吧？是的。我猜，所以你的意思是：如果人们钱包里放着 900、9,000、甚至 90,000 美元的比特币，"
+    },
+    {
+      "i": 232,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "66:07",
+      "en": "The the risk is not that that gets hacked because it's the the biggest wallets in the world are going to get hacked The risk is that because the biggest wallets in the world get hacked that bitcoin declined sharply in value. Yeah",
+      "zh": "风险不在于这些币被黑——因为会被黑的是世界上最大的那些钱包——风险在于：由于世界上最大的钱包被黑，比特币的价值大幅下跌。对。"
+    },
+    {
+      "i": 233,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "66:19",
+      "en": "Yeah, for sure. Um Even even like a 1 million wallet right now I wouldn't worry about it But like to be safe just move it to a new wallet that doesn't have the public key and then you're completely safe Or honestly just use a like custodian like like the uh, I don't know there's been",
+      "zh": "是的，当然。就算是现在一个 100 万美元的钱包，我也不会担心。但为了保险，把它移到一个公钥没有暴露的新钱包里，那就完全安全了。或者干脆用托管方，比如——我不知道，一直有"
+    },
+    {
+      "i": 234,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "66:37",
+      "en": "So this self custody it's it's uh There's been a lot of issues with hardware wallets too. It just hasn't been",
+      "zh": "所以这个自托管嘛——硬件钱包也一直出过很多问题，就是不太让人省心。"
+    },
+    {
+      "i": 235,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "66:45",
+      "en": "ETF ETF is the best way. ETFs are great. Like if I'm buying bitcoin in the dip I'm buying the ETF I don't even care if people call me like not a true Jack, I think if you close your eyes and you imagine 12 to 16 months from now, we're post quantum We're full on financial repression",
+      "zh": "ETF，ETF 是最好的方式。ETF 很棒。比如我要在低点买比特币，我就买 ETF，我甚至不在乎别人说我是不是「真正的比特币信徒」。Jack，我觉得如果你闭上眼睛想象 12 到 16 个月后，我们已经完成了后量子迁移、正全面处于金融抑制（financial repression）之中，"
+    },
+    {
+      "i": 236,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "67:04",
+      "en": "What's what's the price of bitcoin? I I think I'd wager to say it's it's quite a bit higher from here Yeah, I think that makes sense. Look, I mean and I've honestly only been forced to consider the situation because The the bitcoiners have just been at me so hard But like I think if the banks get hacked",
+      "zh": "那比特币的价格会是多少？我敢打赌，会比现在高不少。是的，我觉得这个说法有道理。你看，说实话我是被迫去考虑这种局面的，因为那些比特币玩家一直揪着我不放。但我觉得，如果银行被黑了，"
+    },
+    {
+      "i": 237,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "67:20",
+      "en": "And bitcoin has proven itself that it's can't be hacked post quantum. Like I feel like that's a substantially Large increase in bitcoin of that. You know, that's really what it does as well as monetary instability But I think I I favor the bank's cryptography over bitcoin's cryptography, but if I'm wrong about that go ahead",
+      "zh": "而比特币证明了自己完成了后量子迁移、黑不掉，我觉得那会让比特币的价值大幅提升。你知道，那才是它真正的作用，再加上货币不稳定这个因素。但我个人更信任银行的密码学，而不是比特币的密码学——如果我这个判断错了，那就继续说下去。"
+    },
+    {
+      "i": 238,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "67:38",
+      "en": "Yeah, just like you also have recourse at banks, right? Exactly, dude This is what I'm saying like if bitcoin if banks get hacked and you you know $12,000 deposits it disappears. Like they're going to set it right, you know, it's a really good narrative though. Yeah It's like yeah fundamentally",
+      "zh": "是的，而且在银行你有追索权，对吧？正是如此，老兄。我就是这个意思：如果银行被黑了，你 12,000 美元的存款消失了，他们会纠正过来的。不过这个叙事确实非常好用。是的，从根本上说——"
+    },
+    {
+      "i": 239,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "67:56",
+      "en": "Like no like the if your bitcoin gets hacked you lose it forever if your bank gets hacked you will probably be restored Yeah, you probably don't have to be on hold a lot, but you'll be okay. Yeah. Yeah Yeah, set setters. Tell us about what's your outlook on non bitcoin non bitcoin crypto",
+      "zh": "如果你的比特币被黑了，你就永远失去了它；如果你的银行被黑了，你大概率会被恢复。是的，你可能不用被冻结太久，但你会没事的。嗯。嗯，是的。Ceteris，跟我们讲讲你对非比特币加密"
+    },
+    {
+      "i": 240,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "68:15",
+      "en": "Assets, are they as you know, screwed as as bitcoin is more or less not saying bitcoin screwed, but you know, we've Um, I mean, they just tell have their own I'm much like they're all they will all be able to coordinate this a lot better um Again for like, let's say aetherium and solana for instance",
+      "zh": "资产的展望：它们会不会像比特币一样陷入麻烦？不是说比特币完蛋了，但你懂——嗯，我是说，它们有自己的情况。我觉得它们全都能协调得好得多。同样，比方说 Ethereum 和 Solana，"
+    },
+    {
+      "i": 241,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "68:34",
+      "en": "There's just a much bigger attack surface Because these are like programmable general purpose blockchains where you're like trading on them They use proof of stake. So you have to change the consensus all the accounts. So there's like more work to be done",
+      "zh": "它们的攻击面其实大得多，因为它们是可编程的通用区块链，你在上面做交易，它们用权益证明（proof of stake），所以你得改共识、改所有账户，要做的工作更多。"
+    },
+    {
+      "i": 242,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "68:49",
+      "en": "But they're like nobody's questioning this as a problem. Like everyone is aligned that they're moving everything And so there's a lot more work to do But confident that they'll all be able to do it Um, but bitcoin is it's just such a big part of the market, right? So",
+      "zh": "但没有人质疑这是个问题，所有人都一致同意要迁移一切，所以虽然工作量大得多，但我有信心它们都能完成。而比特币占市场的比重太大了，对吧？所以，"
+    },
+    {
+      "i": 243,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "69:07",
+      "en": "It will be interesting to see what happens to bitcoin dominance over the next year right now It's like 56 ish percent something like that of the market cap um Is that under 50 a year from now? or Is it over 60? Right? Like",
+      "zh": "接下来一年比特币市占率（dominance）会怎么走，会很有意思。现在它大约是市值的 56% 左右。一年后它会低于 50% 吗？还是高于 60%？对吧？"
+    },
+    {
+      "i": 244,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "69:27",
+      "en": "This is a very unique bear market and that In bear markets in the past all the alt bitcoin ratios would get hammered But you have a lot of coins now that are making all-time highs against bitcoin And like if you look at the hyper liquid bitcoin chart, it's basically up only right um And there's some other coins too. So Yeah, like",
+      "zh": "这是一轮非常独特的熊市：过去的熊市里，所有山寨币兑比特币的比率都会被砸下去，但现在很多币兑比特币创出了历史新高。如果你看 Hyperliquid 兑比特币的走势图，基本是一路只涨。还有其他一些币也是。所以，是的，"
+    },
+    {
+      "i": 245,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "69:53",
+      "en": "I'm I'm confident in in from a tech perspective us all It's really bitcoin is the most the biggest uncertainty. I'm pretty confident with everything else. It's not going to be easy Uh, yeah, we'll see we'll see like definitely institutional interests Is going to be put on pause and so",
+      "zh": "从技术角度看，我对大家都很有信心；真正的、最大的不确定性在于比特币，其他的我都相当有信心。这不会容易。呃，是的，走着瞧吧，机构的兴趣肯定会被按下暂停键，所以，"
+    },
+    {
+      "i": 246,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "70:12",
+      "en": "To me it's like is there a good bull case for all this stuff right now? It's like no, but sometimes that's the bull case Yeah, yeah, exactly. Is that No one in the right mind would ever buy this so therefore you should buy it. Yeah, I do think bitcoin It probably goes under 40k and it's in the 30s and",
+      "zh": "在我看来，现在这些东西有很好的看多理由吗？好像没有，但有时候这就是看多理由。对，对，没错：任何一个头脑正常的人都不会买，所以你反而应该买。是的，我确实认为比特币可能会跌破 40,000 美元，处在 30,000 多的区间，"
+    },
+    {
+      "i": 247,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "70:31",
+      "en": "I don't know what it does from there it",
+      "zh": "我不知道它从那里会怎么走。"
+    },
+    {
+      "i": 248,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "70:36",
+      "en": "We'll see we'll see how we'll see how the next month the next month goes and these things are changing so quickly um Yeah, yeah, I mean, I think that that is the bull case. Okay. It's center is uh, tell us you said in the long run you think that roughly half of crypto asset value will be",
+      "zh": "走着瞧吧，看看下个月会怎么样，这些事情变化太快了。嗯，是的，我觉得那就是看多理由。好。Ceteris，跟我们讲讲：你说长期来看，你认为大约一半的加密资产价值将是"
+    },
+    {
+      "i": 249,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "70:55",
+      "en": "Store value, but nearly half 45 percent will be cash flow 45 percent And then the five only five percent will be story and vibes bubble nonsense Whereas historically, obviously that you know nonsense has been a much higher percentage in the crypto world So tell us what what cash flow?",
+      "zh": "价值存储，但接近一半——45%——会是现金流类，45%；然后只有 5% 会是故事和氛围式的泡沫垃圾，而历史上，显然这类垃圾在加密世界里占比要高得多。那么跟我们讲讲，什么是现金流"
+    },
+    {
+      "i": 250,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "71:10",
+      "en": "tokens um, where basically the tokens make money and pay The holders of the tokens either by you know buy buy back or other means tell us what are the most promising projects there Or do you think that like only really there's only like one hyper liquid and that the the vast majority haven't been created yet",
+      "zh": "token 呢？基本上就是 token 自己赚钱，并通过回购或其他方式回报持有者。告诉我们哪些项目最有前景？还是说你觉得其实只有一个 Hyperliquid，绝大多数项目还没被创造出来？"
+    },
+    {
+      "i": 251,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "71:30",
+      "en": "There's one that stands alone which is hyper liquid because it has the combination of one making money a lot like it makes like 80 90 mil a month um, and putting all of it into the token",
+      "zh": "有一个是独树一帜的，就是 Hyperliquid，因为它兼具两点：一是赚很多钱——每月大约赚 8,000 万到 9,000 万美元——二是把钱全部投入 token。"
+    },
+    {
+      "i": 252,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "71:44",
+      "en": "um One of the the the the most challenging thing of being a token investor is that like when you just like a pe of 14 That's not bad. Yeah. So like when you buy",
+      "zh": "做 token 投资者最难的一点是：比如你看到一个 14 倍的市盈率（PE），那不算差。是的。所以当你买"
+    },
+    {
+      "i": 253,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "71:56",
+      "en": "When you buy like an equity You know that you have like legal rights to the profits and maybe maybe they'll get dividends Maybe they'll do buybacks or maybe they'll just use the profits to grow the business You don't really care, right? Because you know, whatever I'm entitled to this",
+      "zh": "当你买股票时，你知道自己对利润拥有法律权利：也许会有分红，也许会回购，也许公司会用利润来发展业务——你其实不太在意，对吧？因为不管哪种，我都有权分享。"
+    },
+    {
+      "i": 254,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "72:12",
+      "en": "The thing is every token has like their own thing, right? So hyper liquid spends 99 on buybacks Pump fund spends 50% Okay, and like pump fun as an equity entity, right? And so with a lot of these tokens There's an equity entity in a token and so this complicates thing",
+      "zh": "问题是每个 token 都有自己的玩法，对吧？Hyperliquid 把 99% 用于回购，pump.fun 用 50%。好，而 pump.fun 还有一个股权实体，对吧？所以很多这类 token 背后既有股权实体又有 token，这就让事情复杂化了。"
+    },
+    {
+      "i": 255,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "72:29",
+      "en": "things there's some there's some protocols that have made a lot of money like venice is um Venice is eric for he's he's like an og bit coiner and it's like private ai they use like t like tees Uh, which are like hardware to basically you can use like anthropics models or open ai or open source ones um fully privately through their",
+      "zh": "也有一些协议赚了很多钱，比如 Venice。Venice 是 Erik Voorhees 做的，他是 OG 比特币玩家，做的是隐私 AI：他们使用 TEE（可信执行环境）这样的硬件，让你可以完全私密地调用 Anthropic 的模型、OpenAI 的模型或开源模型，通过他们的"
+    },
+    {
+      "i": 256,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "72:57",
+      "en": "Hardware so it's not like fully fully privately if something happened to them would not be private um They are like a 200 million dollar run rate right now They put like 10 into the token and they have an equity entity too. So it goes back to this thing like You know, the business has been making a lot of money. It's growing a lot",
+      "zh": "硬件来运行。所以也不是完全私密——如果他们出了什么事，就不私密了。他们现在大约有 2 亿美元的年化收入运行率（run rate），把其中约 10% 投入 token，而且他们也有一个股权实体。所以又回到刚才那个问题：业务一直在赚很多钱、增长很快，"
+    },
+    {
+      "i": 257,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "73:15",
+      "en": "But if you if you value the token on What is being bought back? It's like 74x If you value it on the money they're making it's like 8x but",
+      "zh": "但如果你按实际回购的金额来给 token 估值，那是 74 倍；如果按他们赚的钱来估值，那是 8 倍。可是"
+    },
+    {
+      "i": 258,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "73:26",
+      "en": "There's the equity and like how much is going to go to the token. It's it's hard, right? And this is like the problem with tokens um But there's some other ones businesses that are doing better um I mean like pump fund is an interesting one because they make a lot of money, but they have a low multiple",
+      "zh": "中间隔着股权实体，以及到底会有多少钱流向 token，这就很难算了，对吧？这就是 token 的问题所在。但也有一些其他业务做得不错。我是说，pump.fun 是个有意思的例子：他们赚很多钱，但"
+    },
+    {
+      "i": 259,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "73:43",
+      "en": "On circulating supply. They're like 5x on fully on adjusted fdv. They're like 10 and it's because Their businesses it's like gambling they make money from nonsense. So they make money from nonsense. Yeah. Yeah, and so I think the low multiple is like pretty justified because",
+      "zh": "按流通量计算的倍数很低：按流通量算大约 5 倍，按调整后的完全稀释估值（FDV）算大约 10 倍。这是因为他们的业务本质上是赌博——他们靠垃圾赚钱。对，他们就是靠垃圾赚钱。是的，是的，所以我觉得这个低倍数是相当合理的，因为"
+    },
+    {
+      "i": 260,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "74:01",
+      "en": "It's like it's like How it has actually been a history of like casino type tokens and crypto that have always traded at single low single digit multiples And they were kind of value traps and",
+      "zh": "历史上，加密里的赌场型 token 一直都以个位数低端倍数交易，而且它们有点像价值陷阱。"
+    },
+    {
+      "i": 261,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "74:17",
+      "en": "You know, there's a lot of probably like non coaster things going on with all these coins being like there definitely is right There's a lot of crime with like a lot of mean coins and stuff so If they can You know diversify into their business lines and stuff could see the multiple going up But they are a token that makes a lot of money",
+      "zh": "你知道，这些币背后很可能有很多见不得光的事情——确实有。很多 memecoin 之类牵扯大量犯罪。所以如果他们能把业务多元化，倍数可能会上升。但他们确实是一个很赚钱的 token，"
+    },
+    {
+      "i": 262,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "74:36",
+      "en": "Like they make hundreds of millions of dollars a year. I got you cool. Well, um Thank you guys for for coming on been a broad ranging discussion Tell us where people can find your your research and we'll link to all the reports Yeah, just go to um delphi digital dot i o",
+      "zh": "他们一年赚好几亿美元。明白了，酷。好了，谢谢你们几位来做客，这是一场涉猎很广的讨论。告诉大家去哪里可以找到你们的研究，我们会把所有报告都链接出来。好的，直接访问 delphidigital.io 就行。"
+    },
+    {
+      "i": 263,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "74:57",
+      "en": "And uh everything is is free now all of our research is free We have a paid product Which is a lot of the macro stuff that we talked about at the beginning and like allocation models and all of that but The the research and the media is all free Um, and you can check out we have our markets here ahead. We have our crypto year ahead",
+      "zh": "现在一切都是免费的，我们所有的研究都免费。我们有一个付费产品，包含很多开头谈到的宏观内容、配置模型等等，但研究和媒体内容全部免费。可以去看看，我们有市场年度展望，有加密货币年度展望，"
+    },
+    {
+      "i": 264,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "75:15",
+      "en": "Uh, they're kind of long But you could read them in chunks. So",
+      "zh": "它们篇幅有点长，但你可以分段读。"
+    },
+    {
+      "i": 265,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "75:20",
+      "en": "Thank you guys for your tiktok brain Yes, yes, yes, thank you guys. Thank you everyone for watching Please leave a rating and review for apple for monetary banners on apple podcast and Spotify Hope you enjoyed that want to say a big thank you to today's sponsor lens ticker le ns the sarmaya thematic etf",
+      "zh": "谢谢你们几位的时间。是是是，谢谢你们。感谢大家的收看。请在 Apple Podcast 和 Spotify 上给 Monetary Matters 打分和评价。希望你们喜欢这期节目。还要特别感谢今天的赞助商 LENS（代码 L-E-N-S），Sarmaya 主题 ETF，"
+    },
+    {
+      "i": 266,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "75:37",
+      "en": "Which gives real asset exposure and the potential to diversify a 6040 portfolio Read the prospectus at sarmaya etf dot com disclosures in the show notes. Thanks for watching",
+      "zh": "它提供实物资产敞口，并有望让 60/40 投资组合实现多元化。请在 sarmayaetf.com 阅读招股说明书，披露信息见节目说明。感谢收看。"
+    }
+  ]
+}

@@ -1,0 +1,1474 @@
+{
+  "show": "odd-lots",
+  "kind": "transcript",
+  "id": "352435791",
+  "guid": "f2baaa70-2619-4ea0-8b0b-b5220152993f",
+  "slug": "2026-12-17-what-a-major-compute-buyer-is-352435791",
+  "date": "2026-12-17",
+  "title_en": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+  "title_zh": "一位算力大买家现在在市场上看到了什么：对话 Modal CEO Erik Bernhardsson",
+  "subtitle_zh": "Modal 联合创始人兼 CEO Erik Bernhardsson 谈 GPU 采购、碎片化的 neocloud 市场与失真的现货指数。",
+  "summary_zh": "本期 Odd Lots 由 Joe Weisenthal 与 Tracy Alloway 主持，嘉宾是 AI 基础设施公司 Modal 的 CEO Erik Bernhardsson。开场 Citigroup 图表显示：2027 年 AI 公司融资预测仍在上调，自由现金流预期却在下降。Joe 提到自己五分钟就在 Modal 拿到 GPU，引出「GPU 缺不缺」之问。Erik 说 Modal 不拥有芯片，而是从超大规模云厂商和约 30 家 neocloud 租用，靠缓冲产能与批处理制造流动性：100 块 GPU 几秒可得，10,000 块要谈几个月。他直言不存在真正的 GPU 现货市场，Silicon Data 的 B200 租赁指数方向大体正确但数字意义不大。信贷收缩让 neocloud 把预付款从 30% 推高到 40%—50%，反而让短期合约显得需求旺盛；若有可靠期货曲线，市场会处于现货升水。他谈到尽调「部分靠感觉」、GPU 经济寿命可达六七年、东南亚芯片回流，沙箱约 4 亿美元 run rate。最后讨论开源微调能否跑赢前沿模型，Erik 认为机器人、生物等底层任务仍需专用模型。",
+  "description": "What a Major Compute Buyer Is Seeing in the Market Right Now",
+  "duration": "50:32",
+  "duration_seconds": 3032,
+  "episode_url": "https://www.iheart.com/podcast/1308-odd-lots-30972803/episode/what-a-major-compute-buyer-is-seeing-in-the-market-right-now-352435791",
+  "audio_url": "https://podtrac.com/pts/redirect.mp3/tracking.swap.fm/track/UVBrz8bN8aM2Xe47PEPu/traffic.omny.fm/d/clips/e73c998e-6e60-432f-8610-ae210140c5b1/8a94442e-5a74-4fa2-8b8d-ae27003a8d6b/f2baaa70-2619-4ea0-8b0b-b5220152993f/audio.mp3?utm_source=Podcast&in_playlist=982f5071-765c-403d-969d-ae27003a8d83&source=iheart",
+  "speakers": {
+    "1": "Joe Weisenthal（主持）",
+    "2": "Tracy Alloway（主持）",
+    "3": "Erik Bernhardsson（嘉宾）",
+    "4": "片花/广告（旁白）"
+  },
+  "turn_count": 181,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:03",
+      "en": "Bloomberg Audio Studios. Podcasts. Radio.",
+      "zh": "Bloomberg Audio Studios。播客。广播。"
+    },
+    {
+      "i": 1,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:07",
+      "en": "News.",
+      "zh": "新闻。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:19",
+      "en": "Hello and welcome to another episode of the Odd Laws Podcast. I'm Joe Wiesenthal.",
+      "zh": "大家好，欢迎收听新一期的 Odd Lots 播客。我是 Joe Weisenthal。"
+    },
+    {
+      "i": 3,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:24",
+      "en": "And I'm Tracey Alloway.",
+      "zh": "我是 Tracy Alloway。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:25",
+      "en": "So I think, Tracy, still clearly the trillion, the multi-trillion dollar question for markets, for finance, Wall Street, et cetera, is like, I guess I would put it as real AI demand, et cetera. How real is the demand? The one thing we know is chip glut, chip shortage. We go back and forth. I still have no idea. I don't like, we're just, it's very hard to piece together.",
+      "zh": "Tracy，我觉得对市场、对金融、对华尔街等等来说，那个价值万亿、数万亿美元的问题显然还是——我会这么表述——真实的 AI 需求。这个需求到底有多真？我们唯一知道的就是芯片过剩、芯片短缺，来回摇摆。我到现在还是搞不清楚。我们就是……很难把这些碎片拼到一起。"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:52",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:52",
+      "en": "It's funny.",
+      "zh": "有意思的是——"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "00:53",
+      "en": "I was looking at a chart from Citigroup yesterday and it was basically showing the financing forecast for 2027, which are still going up for AI companies of all stripes. And meanwhile, the free cashflow is actually going down quite a bit next year. So you have this widening gap between income and capital expenditure needs. And it feels like crunch time is kind of arriving. And people are going to want to know how much money can you actually make from these businesses.",
+      "zh": "我昨天在看 Citigroup 的一张图，它基本上展示的是 2027 年的融资预测，各类 AI 公司的融资需求还在往上走。而与此同时，自由现金流明年实际上会下降不少。所以你会看到收入与资本开支需求之间的缺口在不断扩大。感觉关键时刻正在到来，大家会想知道：这些业务到底能真正赚到多少钱。"
+    },
+    {
+      "i": 8,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:21",
+      "en": "Wait. So according to the report, even with all of like market sell-off, et cetera, the expectations of like how much companies in the whole are going to need to like finance AI build-out, is actually the estimates are still going up?",
+      "zh": "等等。所以按照这份报告，即便有市场抛售之类的情况，整体上对各家公司为 AI 建设融资需求的预期，估算值其实还在上调？"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:35",
+      "en": "They're still going up. This is how I know you don't read the newsletter, Joe.",
+      "zh": "还在上调。这就是我怎么知道你没看我们的 newsletter，Joe。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:38",
+      "en": "But yes.",
+      "zh": "不过是的。"
+    },
+    {
+      "i": 11,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:39",
+      "en": "Did you write about it yesterday?",
+      "zh": "你昨天写这个了吗？"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:40",
+      "en": "Yes, I did. The CapEx line, CapEx forecasts are still going up. Not as much as in 2026. In 2026, AI raised like more than a trillion dollars across high yield, investment grade, loans, ABS, all that stuff. But next year, they're expected to spend even more, which is kind of crazy.",
+      "zh": "写了。资本开支（CapEx）那条线、CapEx 预测还在往上走。涨幅虽然不如 2026 年。2026 年 AI 行业通过高收益债、投资级债券、贷款、ABS（资产支持证券）等等各种渠道融了超过一万亿美元。但明年预计花得还要多，这有点疯狂。"
+    },
+    {
+      "i": 13,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:58",
+      "en": "That's pretty wild. So we haven't even with the market.",
+      "zh": "这相当夸张。所以说，即便市场那样了……"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:01",
+      "en": "Anyway. It's weird.",
+      "zh": "总之，挺奇怪的。"
+    },
+    {
+      "i": 15,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:03",
+      "en": "So, you know, like I'm going to talk about how I vibe coded something. But you know what I think one of the takeaways from my Havelock project?",
+      "zh": "所以，你知道，我要讲讲我是怎么 vibe code（凭感觉编程）出一个东西的。但你猜我觉得我那个 Havelock 项目最大的收获之一是什么？"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:11",
+      "en": "Are you single-handedly holding up the GPU market?",
+      "zh": "你是在凭一己之力撑着整个 GPU 市场吗？"
+    },
+    {
+      "i": 17,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:15",
+      "en": "No.",
+      "zh": "不是。"
+    },
+    {
+      "i": 18,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:15",
+      "en": "The thing that, like, I found weird was how easy it was to get access to GPUs. Yeah. Because you hear, like, oh, there's no GPUs. There's no such thing as dark GPUs. They're all being used max. And then I, like, had this... I wanted to, like, train a very, like, simple classifier model. I don't know anything about that. But that was, like... Got to the point. And then I was in Cloud Code. And I said, well, how would I do this? And then it said, well, there are some commercial services available. And one of them is this company, modal.com. And you can use their website to train a model, to fine tune a model. And then like 15 minutes later, it was literally that I like put in, you know, maybe I put in my credit card or something. Or no, I think it was like maybe a $ 5 free credits when I first joined. And five minutes later, I had access to GPUs, which was amazing. I'm not trying to give an ad, but the thing I didn't understand is like how GPUs are so scarce. Do I just think, can a random person just start using GPUs? I thought they were all called for.",
+      "zh": "我觉得奇怪的是，用上 GPU 实在太容易了。是的。因为你听到的都是：哦，没有 GPU 了，不存在什么闲置的『暗 GPU』，全都被用到极限了。然后我就……我想训练一个非常简单的分类器模型。我对此一窍不通，但事情走到了那一步。当时我在 Claude Code 里，我问：这个该怎么做？它回答说，有一些商业服务可以用，其中一家公司叫 modal.com，你可以在他们网站上训练模型、微调模型。然后大概 15 分钟之后，字面意义上的——我可能填了信用卡之类的。或者不，我记得刚注册时大概有 5 美元的免费额度。五分钟后我就用上了 GPU，太神奇了。我不是要打广告，但我不理解的是，既然 GPU 这么稀缺——难道说，随便一个人都能开始用 GPU 吗？我以为它们全都被订满了。"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:19",
+      "en": "So the question here is, is Modal's business model just really, really good at finding GPUs? Or, in fact, is there extra GPU capacity out there?",
+      "zh": "所以这里的问题是：是 Modal 的商业模式真的特别、特别擅长找到 GPU？还是说，市面上实际上确实存在多余的 GPU 产能？"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:27",
+      "en": "Yeah. And, like, maybe is it just, oh, you're very small. Like, it was a very, you know, very small training.",
+      "zh": "对。而且，也许只是因为——哦，你规模很小。那是一次非常非常小的训练。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:33",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 22,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:33",
+      "en": "Not at scale. But it does still, it's like, oh, that was up until the minute before. That must have been an unused GPU. Like, what does that mean, etc.? That was, like, earlier this year. Obviously, you know, it's become more complicated still, and the whole market watches, like, core weaves, bonds every day, etc. But, like, that was a very eye-opening moment.",
+      "zh": "不是规模化的。但它确实还是……就是说，哦，直到一分钟之前，那肯定是一块没被使用的 GPU。那这意味着什么，等等。那是今年早些时候的事。显然，现在情况变得更复杂了，整个市场每天都在盯 CoreWeave 的债券之类的。但那一刻真的让我大开眼界。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:55",
+      "en": "Yeah, I bet. I wonder if there are any analysts out there who are like just putting queries into modal constantly to try to track GPU prices.",
+      "zh": "是啊，我猜也是。我在想，是不是有分析师在不停地往 Modal 上发查询请求，想借此追踪 GPU 价格。"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:04",
+      "en": "Yeah, or just trying to test.",
+      "zh": "对，或者只是想做测试。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:05",
+      "en": "The way the retail analysts used to go to the shopping malls to test footfall.",
+      "zh": "就像以前零售行业的分析师会跑去购物中心实地测客流量那样。"
+    },
+    {
+      "i": 26,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:09",
+      "en": "See what the prices are like on a daily basis. Anyway, enough talk. I'm very excited to say we literally have the perfect guest. I guess I'm biased because I'm a customer. We're going to be speaking with Eric Bernhardson, co-founder and CEO of modal.com. which I never heard of up until a year ago, and then somehow Cloud Code recommended a good place. Thank you for joining us.",
+      "zh": "看看每天的价格是什么水平。好了，闲话少说。我非常高兴地说，我们请到了完美的嘉宾。我可能有偏见，因为我是客户。我们要对话的是 Erik Bernhardsson，modal.com 的联合创始人兼 CEO。一年前我还从来没听说过这家公司，后来不知怎么的 Claude Code 推荐了它，确实是个好地方。感谢你来做客。"
+    },
+    {
+      "i": 27,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:27",
+      "en": "Yeah, it's great to be here.",
+      "zh": "好的，很高兴来到这里。"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:28",
+      "en": "What is, for those who are listeners unfamiliar, what is modal.com? What's your role in the AI ecosystem? Yeah, so I think of us as AI infrastructure.",
+      "zh": "对于不熟悉的听众来说，modal.com 是什么？你们在 AI 生态里扮演什么角色？——嗯，我把自己定位成 AI 基础设施。"
+    },
+    {
+      "i": 29,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "04:36",
+      "en": "So there's a lot of incredible companies out there and, you know, some customers just building hobby apps, but some incredible applications getting built out there, whether that's, you know, AI coding tools or Whether forecasting or computational biotech or generative video or all kinds of amazing stuff. And, you know, companies like Cognition, Suno, Runway, DoorDash, Decagon are all our customers. Those are customers that are building software that fundamentally was hard to build just a few years ago because there's so many breakthroughs in AI and so many cool things you can do, you can build today. Infrastructure hasn't quite caught up with that. It's quite hard to build it on top of clouds. So we built a whole new set of primitives and a whole new, basically an infrastructure provider for AI. So we enable all those customers to move faster, get things in production, and then run those things in production.",
+      "zh": "市面上有很多了不起的公司，也有一些客户只是在做兴趣小应用，但确实有很多很棒的应用被构建出来，不管是 AI 编程工具、预测、计算生物科技、生成式视频，还是各种各样神奇的东西。像 Cognition、Suno、Runway、DoorDash、Decagon 都是我们的客户。这些客户所做的软件，放在几年前根本很难构建，因为 AI 出现了这么多突破、有这么多你今天可以做的酷事情。但基础设施还没跟上，在云上构建这些东西相当难。所以我们做了一整套新的原语（primitives），本质上是一家面向 AI 的基础设施提供商。我们让这些客户能更快地推进、把东西上线到生产环境，然后在生产环境中运行它们。"
+    },
+    {
+      "i": 30,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:22",
+      "en": "But just to be clear, you don't own chips. So just explain that part.",
+      "zh": "不过先说清楚，你们并不拥有芯片。解释一下这部分。"
+    },
+    {
+      "i": 31,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:26",
+      "en": "We rent from a lot of different places. We work with the hyperscalers. We work with about 30 different neoclouds today. Got it.",
+      "zh": "我们从很多不同的地方租用。我们和超大规模云厂商（hyperscalers）合作。目前我们和大约 30 家不同的新型云（neocloud）合作。——明白了。"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:32",
+      "en": "So how does the pricing actually work then? Because I can imagine trying to source GPUs. I mean, we're told that GPU prices are pretty volatile. But meanwhile, you're offering very set pricing to customers. How does that work?",
+      "zh": "那定价实际上是怎么运作的？因为我可以想象采购 GPU 有多难。我们被告知 GPU 价格波动相当大。但同时，你们给客户的是非常固定的价格。这是怎么做到的？"
+    },
+    {
+      "i": 33,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "05:44",
+      "en": "We have pretty healthy margins. I think one of the things we do, it's basically two values. If you break down the value of modal, you can break it down into two things. One is the developer experience. Like you can work with a higher level set of abstractions on the software layer. Primitives like inference and training and sandboxes and batch jobs and a bunch of other stuff. The other thing is giving people very liquid sort of on-demand access to compute, like you just described, right? And giving that in a user-based way. And so we can charge quite a bit more than the underlying cost of compute. And that's fundamentally how we can sort of hedge that volatility. We go out and do deals like all the time.",
+      "zh": "我们的利润率相当健康。我觉得我们做的事情，本质上是两方面价值。如果把 Modal 的价值拆解开来，可以分成两点。一是开发者体验：你可以在软件层上使用更高层次的抽象，比如推理、训练、沙箱（sandbox）、批处理作业等等一系列原语。另一点是给用户提供非常有流动性的、按需的算力获取方式，就像你刚才描述的那样，而且是以一种便于使用的方式提供。所以我们收取的价格可以远高于底层算力成本，而这从根本上就是我们如何对冲那种波动的方式。我们一直在外面不停地签交易。"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:17",
+      "en": "If Joe was looking for like some massive cluster, I guess, versus some small hobby compute, Would he have had more of a problem sourcing it?",
+      "zh": "如果 Joe 要找的是一个巨大的集群，而不是小规模的兴趣算力，他采购起来会不会更麻烦？"
+    },
+    {
+      "i": 35,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:27",
+      "en": "Probably. If you come to us and need 100 GPUs, we can typically give you that in a few seconds. If you need 1,000 GPUs, a couple of minutes. If you need 10,000, no, you kind of need to call us and talk to us. Might take a couple months then.",
+      "zh": "可能会。如果你来找我们要 100 块 GPU，我们通常几秒钟就能给你。要 1,000 块，几分钟。要 10,000 块，那不行，你就得打电话来跟我们谈了，可能得花上几个月。"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:39",
+      "en": "You know what this reminds me of? It kind of reminds me of trucking brokerage.",
+      "zh": "你知道这让我想起什么吗？这有点像货运经纪（trucking brokerage）。"
+    },
+    {
+      "i": 37,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:43",
+      "en": "Yeah, I love it.",
+      "zh": "对，我喜欢这个类比。"
+    },
+    {
+      "i": 38,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "06:43",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 39,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:44",
+      "en": "So it seemed more expanded on that.",
+      "zh": "那你能再展开讲讲吗？"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:45",
+      "en": "Well, no, I was just thinking about the parallels of like actually calling up the broker and saying like, here are my needs. And we're talking about a market that is still very idiosyncratic, right? It's not fungible in the way that a lot of commodities are yet. And so you have specific needs. So you still have to call up someone and get like a high touch response, I guess.",
+      "zh": "呃，不是，我刚才只是在想那个相似之处：你真的要打电话给经纪人，说『这是我的需求』。而且我们说的这个市场仍然非常非标准化，对吧？它还不像很多大宗商品那样可以互换（fungible）。所以你有特定的需求，你还是得打电话找个人，得到一个高接触（high touch）式的回应，我想是这样。"
+    },
+    {
+      "i": 41,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:06",
+      "en": "Actually, explain that someone like me, a couple of GPUs, someone at the 100th, Explain this spectrum and what is going on. Is it a matching engine? I don't know what it is. Or the technology such that for a small job, you can get it instantly. For a big job, it might take a few minutes, hours, then the call. What is happening at each level such that that interval widens?",
+      "zh": "那实际上解释一下：像我这样只要几块 GPU 的人，和要一百块、一千块的人……解释一下这个光谱上到底发生了什么。是一个撮合引擎吗？我不知道是什么。还是说有什么技术，使得小任务可以立刻拿到，大任务可能要几分钟、几小时，然后就得打电话了。在每一个层级上到底发生了什么，使得这个时间间隔不断拉大？"
+    },
+    {
+      "i": 42,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:30",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 43,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "07:30",
+      "en": "So behind the scenes, what modal does is we get capacity from, like I said, 30 different clouds roughly. It keeps going up that number. A lot of it is fixed capacity. We do three-year reservations, sometimes longer, one-year reservations sometimes. A lot of it is also spot and on-demand from the hyperscalers. And so there's a couple of things we can do to sort of, you know, hedge against that sort of, or like basically offer sort of the illusion or basically create a very liquid market from what's otherwise not that liquid. Some of it is like we always have a little bit of buffer and we have tens of thousands of customers. So they all sort of spike up and down and have a lot of variance. So just pulling that creates like kind of this like very flat, actually in aggregate demand. The other thing we do is like we can actually go out to some hyperscalers and scale up dynamically. And the third thing we can do is we have a lot of batch jobs. This is a smaller business, but growing very fast where we can sort of shift things around, like run things when we have idle capacity overnight or over weekends. So doing all these things, like we can actually create kind of like a liquid sort of on demand. If you need a bunch of GPUs, we can get you those like very quickly.",
+      "zh": "在幕后，Modal 做的是——就像我说的——从大约 30 家不同的云那里获取算力，这个数字还在不断上升。其中很多是固定产能。我们会做三年期的预留，有时更长，有时是一年期预留。也有很多是从超大规模云厂商那里买的竞价（spot）和按需算力。所以我们有几件事可以做，来对冲这种波动，或者说从一个本来不太流动的市场里，制造出流动的假象——实际上是创造一个非常流动的市场。第一，我们总是留有一点缓冲，而且我们有数万名客户，他们的用量都会上下波动、方差很大，所以把这些汇聚起来，总体需求其实相当平稳。第二，我们可以真的去找一些超大规模云厂商动态扩容。第三，我们有很多批处理作业。这块业务规模较小，但增长非常快，我们可以把任务挪来挪去，比如在夜间或周末有闲置产能时运行。所以通过这些做法，我们确实能创造出一种流动的、按需的供给。如果你需要一大批 GPU，我们能非常快地给你。"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:31",
+      "en": "You mentioned the hyperscalers there. And one thing I'm really curious about is, okay, so you can source some liquidity from them. But at the same time, we have a lot of hyperscalers who are, I guess, working to produce and own more of their own chips, right? Yep. I don't know, is that competition for your business model or does it end up helping you because it means that you can still rent additional capacity from them?",
+      "zh": "你刚才提到了超大规模云厂商。我很好奇的一点是：好，你可以从他们那里获得一些流动性。但与此同时，很多超大规模云厂商正在努力生产并拥有更多自己的芯片，对吧？是的。我不知道，这对你的商业模式是竞争，还是反而帮到了你——因为这意味着你仍然可以从他们那里租到额外的产能？"
+    },
+    {
+      "i": 45,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "08:51",
+      "en": "We exclusively only use NVIDIA today. But Diverscales have a lot of NVIDIA and they're obviously like focusing, GCP is focusing on deep use. Amazon is focusing on Tranium. Those are still relatively nascent. They're mostly used for internal use cases, especially on GCP side. They have a lot of NVIDIA if you know where to look.",
+      "zh": "我们今天完全只用 NVIDIA。但超大规模云厂商手上有大量 NVIDIA 芯片，而且他们显然在重点推自研芯片：GCP 在推 TPU，Amazon 在推 Trainium。这些还相对早期，主要用于内部场景，尤其是在 GCP 那边。如果你知道去哪儿找，他们有很多 NVIDIA 芯片。"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:09",
+      "en": "Wait. If you know where to look, say more about that. Like, where do we find the secret NVIDIA compute?",
+      "zh": "等等。『如果你知道去哪儿找』——多说说这个。我们去哪儿能找到这些秘密的 NVIDIA 算力？"
+    },
+    {
+      "i": 47,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:14",
+      "en": "I mean, if you know where to look, there's like, you know, like nothing crazy, but there's like thousands of chips in the hyperscalers. Like you can kind of find on demand. That is enough for us to have a little bit of a buffer, like scaling up and down. We still have to go and get deals done from NeoClouds, like all the time doing like, you know, one year, three year deals, sometimes five year deals. We have a whole deal desk that does that basically. Like every day we do new deals with random people all over the world. And that market is super fragmented. It kind of reminds me, like, a little bit, you talked about trucking. Like, it's like, you know, you get added to some WhatsApp group. It's a random guy with some country code.",
+      "zh": "我的意思是，如果你知道去哪儿找，其实没什么夸张的，超大规模云厂商那里有成千上万块芯片，算是可以按需找到的。这些量足够让我们保持一点缓冲，上下伸缩。但我们仍然需要不停地去和 neocloud 谈成交易，做一年期、三年期，有时五年期的合约。我们基本上有一整个交易台（deal desk）在做这件事。每天我们都在和世界各地各种各样的人签新交易。那个市场极其碎片化。这有点让我想起你刚才说的货运。就像，你会被拉进某个 WhatsApp 群，对方是一个带着某个国家区号的陌生人。"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:46",
+      "en": "There's a message board.",
+      "zh": "还有留言板。"
+    },
+    {
+      "i": 49,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "09:48",
+      "en": "It's really weird. It's like, the other day I got added to something. It's like, oh, is this Malaysian country? Okay, cool. Like, I'll talk to this person. Some other times we got in hooked up because someone was, like, golfing with someone who had a cousin that was selling GB. Like, the market is super fragmented. outside of the hyperscaler. So there's a lot of that.",
+      "zh": "真的很奇怪。前几天我被拉进了一个什么东西，然后发现：哦，这是马来西亚的号码？好的，行，那我就跟这个人聊聊。还有些时候我们搭上线，是因为某人正在和某人打高尔夫，而那个人有个表亲在卖 GB 系列。就是这个市场在超大规模云厂商之外极其碎片化。所以这类事情很多。"
+    },
+    {
+      "i": 50,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:04",
+      "en": "I'm really fascinated by this. When I was in San Francisco several weeks ago, you just randomly people, they're like, oh yeah, I'm starting a neocloud. And I was like, what? Like I thought it was hard to get chips and hard to get power. And these were like, They seem like very impressive fellows when I met them. But they also seem kind of random. Like, oh, I'm just starting a neocloud. I thought these were difficult. I thought that would be a difficult business answer.",
+      "zh": "我对此非常着迷。几周前我在旧金山的时候，人们随便就会说：哦对，我正在创办一家 neocloud。我当时就想：什么？我以为搞到芯片和电力都很难。这些人见到时看起来都很厉害，但同时也显得有点随意，就像『哦，我只是在创办一家 neocloud』。我以为这是很难的，我以为那会是一门很难做的生意。"
+    },
+    {
+      "i": 51,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "10:28",
+      "en": "It's not as hard, actually. You need power. You need real estate. And you need the chips and network and things like that. And it gets a little bit harder with the recent chips. You need liquid cooling and things like that. But there are 300 neoclouds today. It's not like a super differentiated space. So obviously, there's a couple of big ones, like Coreweave, and Niveos, and Nscale, and a few other ones, Iron, et cetera. But there's also a long tail of quite random ones. These are like former crypto miners, like stuff like that.",
+      "zh": "其实没那么难。你需要电力、需要地产、需要芯片和网络之类的东西。到了最近这几代芯片会稍微难一点，你需要液冷等等。但今天已经有 300 家 neocloud 了。这并不是一个差异化特别强的领域。所以显然有几家大的，比如 CoreWeave、Nebius、Nscale，还有其他几家，比如 IREN 之类的。但也有一条很长的尾巴，都是相当随意的玩家，比如以前的加密货币矿工之类的。"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:56",
+      "en": "Actually related to this, you had a tweet recently where you talked about how there really isn't a GPU spot market. People talk about it as like this monolithic entity.",
+      "zh": "其实和这个相关，你最近发过一条推文，说实际上并不存在一个 GPU 现货市场。而人们谈论它时，把它当成一个铁板一块的整体。"
+    },
+    {
+      "i": 53,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:06",
+      "en": "Yeah, there is no spot market. Or just if there is one, like I would love to find it. Like I think I'm one of the bigger buyers of compute in the world today, top 100 or something like that. I have not encountered a spot market that people talk about.",
+      "zh": "是的，没有现货市场。或者说，如果真有，我倒很想找到它。我想我算是当今世界上最大的算力买家之一，大概前 100 名之类。但我从来没有遇到过人们所说的那个现货市场。"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:18",
+      "en": "Okay, say more.",
+      "zh": "好，多说说。"
+    },
+    {
+      "i": 55,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "11:19",
+      "en": "Like there are some providers, like the hyperscalers will have on-demand pricing. It's very high. There are some providers like SpaceX that sells on, you know, six-month basis that have, you know, you can sort of opt out with three-month heads up and things like that. So there are some shorter-term capacity out there, but that market is very, very thin. And it really doesn't really exist outside of the hyperscalers as people describe it. So when people talk about spot markets and spot pricing, I'm always kind of skeptical of what those numbers represent.",
+      "zh": "有一些提供商，比如超大规模云厂商会有按需定价，价格非常高。也有一些提供商，像 SpaceX，按六个月期来卖，你可以提前三个月通知就退出之类的。所以确实存在一些较短期的产能，但那个市场非常非常薄。而且在超大规模云厂商之外，它并不像人们描述的那样真实存在。所以当人们谈论现货市场和现货价格时，我对那些数字代表什么总是持怀疑态度。"
+    },
+    {
+      "i": 56,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:47",
+      "en": "Okay, well, then actually we have a chart, for example. I'm looking at the Silicon Data B200 Rental Index Index. We like those people over there, et cetera. We look at these charts. But, like, okay, so this line continues. I'm just showing it to you. As of December 3rd, just keeps going up. What do you see when you see this chart? And how much signal should we take from it? Like, how much? I don't know. This is, like, one of these questions related to it. accuracy versus, I don't know. But what should I read into this?",
+      "zh": "好吧，那我们其实有一张图。比如，我在看 Silicon Data 的 B200 租赁指数（Rental Index）。我们挺喜欢那些人的，诸如此类。我们会看这些图。但是，好，这条线一直在延续。我只是拿给你看。截至 12 月 3 日，就是一直往上走。你看到这张图时看到了什么？我们应该从中读出多少信号？比如说多少？我不知道。这是那种和准确性有关的问题之一。但我应该从里面读出什么？"
+    },
+    {
+      "i": 57,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:20",
+      "en": "I think the directionality is quite correct. Like prices are up. I would say in the last few weeks, we've seen a little bit of an easing in the market. Just a lot of chips coming back from Chinese labs in Southeast Asia. We've seen quite a lot of downward pressure on the market in like Malaysia, Thailand, Japan, etc., But generally, prices are up in the last 12 months, right? Which is kind of weird. These are hard words.",
+      "zh": "我觉得方向性是相当正确的。价格是涨的。我会说，最近几周我们看到市场稍微缓和了一点，很多芯片从东南亚的中国实验室回流。我们看到在马来西亚、泰国、日本等地，市场承受了相当多的下行压力。但总的来说，过去 12 个月价格是上涨的，对吧？这有点奇怪。这些都很难说。"
+    },
+    {
+      "i": 58,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:39",
+      "en": "But this specific number does not mean much to you?",
+      "zh": "但这个具体的数字对你来说没什么意义？"
+    },
+    {
+      "i": 59,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "12:42",
+      "en": "It doesn't mean almost anything. Directionally, the direction kind of matches my intuition most of the time. But the number itself does not match what I see.",
+      "zh": "它几乎没有任何意义。方向上，这个方向大多数时候和我的直觉相符。但数字本身和我看到的情况对不上。"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:51",
+      "en": "So this is why we can have a rental index that's still going up. But meanwhile, we have reports, like I think the information reported that multi-year B200 contracts were down like 20% or something like that. That's the discrepancy.",
+      "zh": "所以这就是为什么我们会有一个还在上涨的租赁指数，但与此同时又有报道——我记得 The Information 报道说多年期 B200 合约价格下跌了 20% 左右。这就是那个矛盾之处。"
+    },
+    {
+      "i": 61,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:05",
+      "en": "Yeah, and I think it's a little bit like, you know, what's the spot rental markets for real estate? Like inferring that from hotels, like that doesn't seem quite correct to me, right? Like, I don't know if that's a good analogy, but I think there's a little bit of that going on.",
+      "zh": "是的，我觉得这有点像，你知道，房地产的现货租赁市场是什么？如果从酒店价格去推断它，那似乎不太对，对吧？我不知道这是不是个好类比，但我觉得有点类似的情况在里面。"
+    },
+    {
+      "i": 62,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:31",
+      "en": "Talk to us.",
+      "zh": "跟我们说说。"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:32",
+      "en": "About how capital constraints, I guess, are showing up in some of these rental prices. You've discussed this before, and we talked about it with Stanley Lee. What is the actual connection there? Walk us through it.",
+      "zh": "资本约束是怎么体现在这些租赁价格里的，我想。你之前谈过这个，我们也和 Stanley Lee 聊过。这里实际的联系是什么？给我们梳理一下。"
+    },
+    {
+      "i": 64,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "13:44",
+      "en": "Well, you see a little bit of the credit markets pulling back from neoclouds, right? Like, you know, they've been lending a lot of money to the big neoclouds. And so the fact that credit markets are now like pulling back a little bit means that the neoclouds are asking for more prepayment, right? So maybe six months ago, we would do a lot of deals that were, you know, three-year deals, 30% upfront of the total contract value. By the way, like even further back, like if you go back like two years, there was no prepayment often. Like you could do a three-year deal with no prepayment. But six months ago, it would be like 30% would be the standard. Now we're seeing as much as 40 or 50% on three years. Sometimes five-year deals, you have to pay 50% upfront. So pushing that sort of, credit problem onto the consumers. I think there's quite a lot of that that's going on right now where the neo-clouds are just so exposed to credit markets that they're trying to dump it onto the consumers instead. And I think that to some extent might be driving up prices a little bit because people are then going out and looking at these like shorter term deals as an alternative.",
+      "zh": "嗯，你会看到信贷市场对 neocloud 有点收缩，对吧？他们一直在给大型 neocloud 贷很多钱。所以现在信贷市场稍微收缩，意味着 neocloud 在要求更多的预付款。比如六个月前，我们会做很多三年期交易，预付合同总额的 30%。顺便说一句，再往前，比如两年前，往往是没有预付款的，你可以做一笔三年期交易而完全不用预付。但六个月前，30% 是标准。现在我们在三年期上看到高达 40% 或 50%。有时五年期交易，你得预付 50%。所以这是把信贷问题转嫁给了消费者。我觉得现在有很多这样的情况：neocloud 对信贷市场敞口太大，于是他们试图把这个负担甩给消费者。我认为这在某种程度上可能会把价格推高一点，因为人们接着就会去找这些更短期的交易作为替代方案。"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:40",
+      "en": "Oh, I see.",
+      "zh": "哦，我明白了。"
+    },
+    {
+      "i": 66,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:40",
+      "en": "Okay.",
+      "zh": "好。"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:41",
+      "en": "That makes sense.",
+      "zh": "这说得通。"
+    },
+    {
+      "i": 68,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:42",
+      "en": "Explain that further. We don't do a lot of deals like that. So I'm not like super exposed to this market, but I think a lot of people are basically looking at, you know, should we pay 50% upfront to do a five-year deal? Or actually, maybe we'll just like go and pay 2x the amount to SpaceX, but do like a three-month deal or a six-month deal.",
+      "zh": "再进一步解释一下。我们自己做这类交易不多，所以我在这个市场上的敞口不算特别大。但我觉得很多人基本上都在权衡：我们是该预付 50% 去做一笔五年期交易？还是干脆付两倍的钱给 SpaceX，但只做三个月或六个月的交易。"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:58",
+      "en": "So the shorter-term deals like end up looking like there's more demand, but actually like the demand is not necessarily use for compute. It's we need to get away from higher prepayments on multi-year deals.",
+      "zh": "所以那些更短期的交易最后看起来需求更多，但实际上需求并不一定是用于算力本身，而是我们需要摆脱多年期交易上更高的预付款。"
+    },
+    {
+      "i": 70,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:09",
+      "en": "It's more of a question of capital efficiency. A lot of these startups are, you know, they're equity financed. And so they don't have unlimited amount of capital. And so they prefer... paying more if it's less money upfront.",
+      "zh": "这更多是一个资本效率的问题。这些创业公司很多是靠股权融资的，所以他们的资本并不是无限的。因此他们宁愿多付一些钱，只要前期掏的钱更少。"
+    },
+    {
+      "i": 71,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:20",
+      "en": "So if we had a reliable futures curve, it sounds like we'd be in backwardation.",
+      "zh": "所以如果我们有一条可靠的期货曲线，听起来我们会处于现货升水（backwardation）状态。"
+    },
+    {
+      "i": 72,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:25",
+      "en": "Yeah. Yeah, for sure. Absolutely. Yeah.",
+      "zh": "是的。是的，当然。绝对是。对。"
+    },
+    {
+      "i": 73,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:27",
+      "en": "So you talk to us a little bit more about like, okay, you have a deals desk and like you, let's, you go to, let's not say Corweave because I'm sure, but you know.",
+      "zh": "那你再多跟我们讲讲，好，你有一个交易台，然后你去……我们就别拿 CoreWeave 举例了，虽然我相信你们也跟他们做，但是……"
+    },
+    {
+      "i": 74,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:37",
+      "en": "We do deals with Corweave too. No, I know, but I don't want you to, you know, I like, yeah. It's more like random clouds you've never heard of.",
+      "zh": "我们也和 CoreWeave 做交易。——不，我知道，但我不想让你……对。更多的是那些你从来没听说过的杂牌云。"
+    },
+    {
+      "i": 75,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:43",
+      "en": "Big Acme Neo cloud. Exactly. Acme Neo cloud. What happened to that conversation?",
+      "zh": "大型『Acme 新型云』。对，就是 Acme 新型云。那场对话是怎么进行的？"
+    },
+    {
+      "i": 76,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "15:49",
+      "en": "I mean, they often send over a quote matrix, right? Like, you know, on the rows you have term length and on the columns you have prepayment percentage. And, you know, we prefer, like many other consumers, we prefer less prepayment and shorter term since it's a trade-off. We have our own implicit cost of capital, which is very high. Again, we're venture-funded. So we tend to go with the shorter term and less prepayment. And then we have to pay a little bit more. It's a similar thing.",
+      "zh": "他们通常会发过来一张报价矩阵，对吧？行是合约期限，列是预付款比例。而我们——和很多其他消费者一样——偏好更少的预付款和更短的期限，因为这是一个权衡。我们有一个自己隐含的资本成本，非常高。再说一次，我们是风投支持的公司。所以我们倾向于选更短期限、更少预付款，然后我们就得多付一点钱。是类似的道理。"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:13",
+      "en": "Your cost of capital is high because you're VC funded, but you're not even doing the infrastructure itself, right? You're just renting or sourcing.",
+      "zh": "你的资本成本高是因为你是 VC 融资的，但你甚至都不自己做基础设施，对吧？你只是在租用或者采购。"
+    },
+    {
+      "i": 78,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:21",
+      "en": "We're only renting, which might change, by the way. So one thing we've seen in the market in the last year or so, or the last six months, really, is that because you're pushing so much prepayment requirement on these consumers that It's actually shifted the economics quite a lot in favor of just owning the GPUs instead. So it's quite possible that we might go and buy GPUs. At least it looks economically quite compelling, both from a capital efficiency perspective, because we could finance it ourselves and get higher LTV, loan-to-value, But also just the margins, like the cost of it might actually be lower if we do it ourselves.",
+      "zh": "我们只是租用——不过这一点可能会变。所以在过去一年左右，其实真正是过去六个月，我们在市场上看到的一个情况是：因为你们把这么多预付款要求压到消费者身上，实际上已经把经济账大大转向了『自己拥有 GPU』这一边。所以我们很有可能也会去买 GPU。至少从经济上看相当有吸引力：一是资本效率，因为我们可以自己融资并拿到更高的 LTV（贷款价值比）；二是利润率，如果我们自己做，成本实际上可能更低。"
+    },
+    {
+      "i": 79,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:53",
+      "en": "Are you not nervous about going out and asking for investors to invest in something like this at a time when they're pretty, you know, like they're getting a little bit more nervous about investing in neoclouds themselves?",
+      "zh": "在投资者对 neocloud 本身都开始变得有点紧张的时候，你出去让投资者投这样的东西，难道不担心吗？"
+    },
+    {
+      "i": 80,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:04",
+      "en": "I think so. I think what is different with modal is we have a much higher ability to monetize the same compute. If you look at neoclouds, they're monetizing roughly on the order of $ 20 to $ 25 per watt annually. We have the ability to charge a lot more, like 2x, that amount. So there's quite a lot of margin in that. So we're less sensitive to the underlying cost. And sure, there is some risk in owning GPUs. There's also some risk in you know, committing a lot of capital to three-year deals, five-year deals. So owning versus renting, I don't know. Both are risky, right? Like, I think it's more of a question of like, what's the lowest risk and what's the highest capital efficiency and what's the best economics?",
+      "zh": "我想是的。我觉得 Modal 的不同之处在于，我们对同样的算力有更强的变现能力。如果你看 neocloud，他们的变现水平大致在每瓦每年 20 到 25 美元这个量级。我们有能力收到远高于这个的价格，比如两倍。所以这里面有相当多的利润空间，我们对底层成本就没那么敏感。当然，拥有 GPU 是有风险的。但把大量资本锁定在三年期、五年期合约上同样有风险。所以自有还是租用，我不知道，两者都有风险，对吧？我觉得这更多是一个问题：什么风险最低、什么资本效率最高、什么经济性最好。"
+    },
+    {
+      "i": 81,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:42",
+      "en": "How do in these negotiations with Acme, Neocloud, et cetera, setting aside prepayment, where does like what in a traditional business, like sort of counterparty risk and, you know, credit rating, like how does it work on both sides of the transaction? You want to make sure this you're going to enter in a three-year deal, especially if like you pay a substantial upfront. How do you think about due diligence as well? Is this company actually going to be operating and being able to deliver the compute that you've contracted for, especially given the prepayment?",
+      "zh": "在和 Acme 新型云之类的对手谈判时，撇开预付款不谈，传统商业中的那种对手方风险和信用评级，在交易两边是怎么运作的？你要签一笔三年期合约，尤其是如果你付了很大一笔预付款，你会怎么想？你怎么做尽职调查？这家公司是不是真的会持续运营，并且能交付你签约的算力，尤其是在你已经预付了的情况下？"
+    },
+    {
+      "i": 82,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:14",
+      "en": "Yeah. I mean, it goes both ways, right? Like both, you know, we need to underwrite our counterparty. Like if we're going out and getting a lot of capacity from some random person in a basement in whatever, Malaysia, like, We need to make sure that the chips actually exist and the reliability is good. So I think in practice, that's another question is how fungible is GPU? My experience is it's not that fungible at all because you need to know you can actually trust the counterparty on our side. We see very big disparities in reliability, for instance.",
+      "zh": "是啊。我是说，这是双向的，对吧？我们也需要对我们的对手方做承保（underwrite）。比如如果我们要从某个地方——比方说马来西亚某个地下室里的某个陌生人——那里拿很多产能，我们得确保芯片真的存在、可靠性没问题。所以我觉得实践中，另一个问题是 GPU 到底有多可互换？我的经验是它根本没那么可互换，因为你需要知道你真的能信任对手方。在我们这一侧，我们看到可靠性上有非常大的差异。"
+    },
+    {
+      "i": 83,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:43",
+      "en": "How do you do it? How do you do due diligence both in terms of are they going to be around and the quality of their uptime, et cetera.",
+      "zh": "你们是怎么做的？无论是他们能不能活下去，还是他们的正常运行时间（uptime）质量等等，你们怎么做尽职调查？"
+    },
+    {
+      "i": 84,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:52",
+      "en": "Some of it is vibes. Some of it is like, we often like to do like a small deal first to, you know, take some small amount of chips and run that for a few months in production and see like, are they reliable? Like when things break, because things always break, even for, you know, hyperskill, those things break. but do they fix it quickly? Like, do they seem like legit people? We have our own rating. There's a cluster max, a semi-analysis that we have an internal modal max rating, kind of similar idea. Like basically we sort of, you know, rank all the providers that we work with from one to five or something like that. You know, it's mostly based on like, you know, can we trust them? Do they have good hardware? Do they break all the time? When we ask for help, do they help us? There's a lot of that that sort of, you just kind of have to start at a slow scale and kind of ramp up over time.",
+      "zh": "有些靠感觉（vibes）。有些是这样的：我们通常喜欢先做一笔小交易，拿少量芯片在生产环境里跑几个月，看看他们可靠不可靠。东西坏掉的时候——因为东西总会坏，就算是超大规模云厂商也会坏——他们修得快不快？他们看起来是不是靠谱的人？我们有自己的评级。有 ClusterMAX，是 SemiAnalysis 做的，我们内部有一个 ModalMAX 评级，思路差不多。基本上就是把所有和我们合作的供应商从一到五排个名。主要依据是：我们能信任他们吗？他们的硬件好吗？他们是不是老出故障？我们求助时他们会不会帮忙？很多都是这类东西，你就是得从小规模开始，然后随时间逐步放大。"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:34",
+      "en": "How are you thinking about, I guess, depreciation of GPUs. So I imagine one of the good things about your business model is you can just rent the newest GPUs as they come, or the newest chips as they come out. So maybe you don't have to worry about this that much. But one of the big questions in the industry is clearly how much residual value is actually going to remain in some of these older chips.",
+      "zh": "你们怎么考虑 GPU 的折旧？我想你们商业模式的一个好处是，最新的 GPU、最新的芯片一出来你们就可以直接租，所以也许你们不太需要担心这个。但行业里一个大问题显然是：这些较老的芯片实际上还能剩下多少残值。"
+    },
+    {
+      "i": 86,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:56",
+      "en": "For sure. And I think what we've seen in the last few years is like a lot more than people expected, right? Like, you know, five years ago, I think people were looking at these GPUs as depreciating over maybe three years or four years. Now it's quite clear that the economic lifetime could be six or seven years, right? That being said, I mean, it's hardware. I feel like Silicon Valley has this tendency to look at a trend and say, GPU prices are going down, up. They're going up. It's an exponential. It's an hockey stick. They're going to keep going up forever. This is hardware. Hardware, it's like gravity. Hardware always depreciates over time. And so I do think we're in a little bit of a unique point in time where demand has grown so fast that demand just hasn't caught up with supply. I'm sorry, supply hasn't gone up with demand. And so for that reason, you've seen GPU prices going up quite a lot in the last year or so. But the preceding two years, GPU prices were going down. We did a lot of H100 deals in the last two years before. We saw prices go down as little as 120 an hour. Now they're up to two. In the long run, these prices will come down. I don't know in the short term. All right, you talked.",
+      "zh": "当然。我觉得过去几年我们看到的情况，比人们预期的要多得多，对吧？五年前，我想人们是把这些 GPU 看作大概三年或四年折旧完。现在很清楚了，经济寿命可能是六年或七年。话虽如此，这可是硬件。我觉得硅谷有一种倾向：看到一个趋势就说，GPU 价格在跌，在涨，是指数型的，是曲棍球杆，会永远涨下去。这是硬件。硬件就像重力一样，硬件总是随时间折旧。所以我确实认为我们正处在一个独特的时间点：需求增长得太快，需求就是没赶上供给。抱歉，是供给没有跟上需求。因此，过去一年左右 GPU 价格涨了很多。但在此之前的两年，GPU 价格是往下走的。在之前的两年里我们做了很多 H100 交易，我们看到价格最低跌到每小时 1.20 美元。现在涨到了 2 美元。长期来看，这些价格会下来。短期我不知道。——好，你谈到了"
+    },
+    {
+      "i": 87,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:57",
+      "en": "About your due diligencing of the clouds, but it goes in both directions.",
+      "zh": "你们对云厂商的尽职调查，但这是双向的。"
+    },
+    {
+      "i": 88,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:02",
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "i": 89,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:03",
+      "en": "Like if you read the CoreWeave earnings call, just a huge theme. They kind of try to emphasize over and over again is the high credit rating or the credit worthiness of its tenants, basically. And it wants to have really good tenants. Meta is a tenant. Meta is going to be around a long time. How do you establish... to the cloud providers that you are a good tenant.",
+      "zh": "如果你去听 CoreWeave 的财报电话会，一个巨大的主题——他们反复试图强调的——是其租户的高信用评级或信用质量。他们想要非常好的租户。Meta 是他们的租户，Meta 会存在很久。那你们是怎么向云厂商证明你们是一个好租户的？"
+    },
+    {
+      "i": 90,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:29",
+      "en": "Sometimes we do have to share our finances and have them do some lightweight underwriting of it. In most cases, not. But yeah, I mean, people do this quite a lot, especially with the larger neoclouds. We know that we're not going to get the same price as Anthropic because there is some counterparty risk, right? And that's okay. It is what it is. We have to pay a little bit more.",
+      "zh": "有时候我们确实得分享我们的财务数据，让他们做一些轻量的承保审查。大多数情况下不需要。但是，人们确实经常这么做，尤其是和较大的 neocloud 打交道时。我们知道我们拿不到和 Anthropic 一样的价格，因为这里确实存在对手方风险。没关系，事情就是这样，我们得多付一点。"
+    },
+    {
+      "i": 91,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:50",
+      "en": "Just in the financing, I guess, ecosystem, do you have any thoughts on the idea of NVIDIA as the central bank of AI?",
+      "zh": "在整个融资生态里，你对『NVIDIA 是 AI 的中央银行』这个说法有什么想法？"
+    },
+    {
+      "i": 92,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:58",
+      "en": "In my view, the alarm bells around circularity are a little overplayed. I tend to think NVIDIA is more like a way, in my mind, to give people selective discounts. So NVIDIA, obviously, on one hand, they want to make as much money as possible. But on the other hand, they actually also want to make sure to drive as much community and make sure that NVIDIA stays relevant. So I think there's a little bit of something going on where NVIDIA sometimes like trades off pricing when they think that there's a counterpart, like there's a Neo Cloud or whatever that's in their interest to subsidize a little bit. So I think effectively that's what's going on over the last few years is Nvidia, because they want to retain as much market share as possible and make sure CUDA is as relevant as ever, sometimes like to give sort of selective discount in order to sort of, you know, give a longer tail of the market access to their chips.",
+      "zh": "在我看来，围绕循环性（circularity）的警报有点被夸大了。我更倾向于认为 NVIDIA 更像是一种给人们选择性折扣的方式。NVIDIA 一方面显然想赚尽可能多的钱，但另一方面，他们其实也想确保推动尽可能大的社区，确保 NVIDIA 保持相关性。所以我觉得这里面有一点这样的东西：当 NVIDIA 认为某个对手方——比如某家 neocloud 之类——补贴一下符合他们的利益时，他们有时会在定价上做取舍。所以我认为过去几年实际发生的就是这个：NVIDIA 因为想尽可能保住市场份额、确保 CUDA 一如既往地重要，有时会给出选择性的折扣，让市场更长尾的部分也能用上他们的芯片。"
+    },
+    {
+      "i": 93,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:44",
+      "en": "It also seems like Nvidia probably has two big fears. One is like, obviously, Will someone make a better GPU at some point? Which is possible, but who knows? But then the other thing that I would imagine would worry, well, there's lots of things these days that would worry NVIDIA execs. But say a few months ago, it's like it would probably be very bad for them if there was an emergence of a monopsony or an oligopsony. either at the cloud level or the model level, right?",
+      "zh": "看起来 NVIDIA 大概也有两大恐惧。一个是，显然：会不会有人在某个时点做出更好的 GPU？这是有可能的，但谁知道呢。另一件我想会让他们担心的事情——当然现在能让 NVIDIA 高管担心的事情有很多——但比如说几个月前，那大概是：如果出现一个买方垄断（monopsony）或者买方寡头垄断（oligopsony），无论是在云层还是在模型层，对他们来说会非常糟糕，对吧？"
+    },
+    {
+      "i": 94,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:18",
+      "en": "Yes.",
+      "zh": "是的。"
+    },
+    {
+      "i": 95,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:18",
+      "en": "Because it's like, let's just say one model wins, the singleton scenario.",
+      "zh": "因为就像，假设只有一个模型胜出，那个『单一赢家』（singleton）情景。"
+    },
+    {
+      "i": 96,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:22",
+      "en": "Just say anthropic, Joe.",
+      "zh": "直接说 Anthropic 好了，Joe。"
+    },
+    {
+      "i": 97,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:23",
+      "en": "Let's just say anthropic wins. Yeah. Like they get to dictate the terms of pricing to everyone they're involved with, right? Or if there were just two.",
+      "zh": "就假设 Anthropic 赢了。是的。那样他们就能对所有与之打交道的人主导定价条款，对吧？或者如果只剩两家。"
+    },
+    {
+      "i": 98,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:30",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 99,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:30",
+      "en": "Let's say one cloud provider wins. Let's say it's just meta or something like that. Then they get to dictate a bunch of terms. So it seems to me, whether it's part of the reason the support for open source, part of the reason the financing of all the neoclouds is just like, Let's just keep lots of competition every layer.",
+      "zh": "假设只有一家云服务商赢了，假设就是 Meta 之类的。那他们就能主导一大堆条款。所以在我看来，无论是他们支持开源的部分原因，还是他们给所有 neocloud 融资的部分原因，都是：让我们在每一个层上都保持大量竞争。"
+    },
+    {
+      "i": 100,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:47",
+      "en": "That's not the chip level. I think that's 100% correct. And I think a big reason why you see 300 neoclouds is exactly this dynamic. Like, NVIDIA is, to some extent, the kingmaker here. And their allocation creates a lot of the market for neoclouds. I think if there was more of a competitive market for chips, you'd probably see less competitive neoclouds, right? But NVIDIA, because they have had, effectively, a little bit of a monopoly, have been... quite, you know, like have been pushing the market in the direction of fragmentation. They obviously also don't like that GCP and Amazon has their own competing chips. So that's another reason why I think to some extent they constrained the allocation a little bit to them and would rather see that, like you see the Oracle has grown a lot over the last few years. I think a lot of it is like NVIDIA like really likes to work with Oracle because Oracle does not have alternative chips.",
+      "zh": "芯片层面也是如此。我觉得这 100% 正确。我认为你之所以看到 300 家 neocloud，很大原因正是这个动态。NVIDIA 在某种程度上是这里的『造王者』（kingmaker），他们的分配造就了 neocloud 的很大一块市场。我想如果芯片市场更有竞争性，你看到的 neocloud 竞争可能会更少，对吧？但 NVIDIA 因为实际上有一点垄断地位，一直在把市场往碎片化的方向推。他们显然也不喜欢 GCP 和 Amazon 有自己的竞争芯片。所以我觉得这也是他们在一定程度上限制给这两家的分配的原因之一，而更愿意看到——比如 Oracle 过去几年增长了很多，我觉得很大程度上是因为 NVIDIA 真的很喜欢和 Oracle 合作，因为 Oracle 没有替代芯片。"
+    },
+    {
+      "i": 101,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:34",
+      "en": "You know, you mentioned earlier the idea of some capacity coming on stream because I guess Chinese remote access is getting cracked down on. Give us a little bit more color about what you've seen in the past few weeks, because this is a relatively new development, it would seem.",
+      "zh": "你前面提到有一些产能开始释放，我想是因为对中国实验室的远程访问正在被收紧。能不能多讲讲你在过去几周看到的情况，因为这看起来是一个相对新的变化。"
+    },
+    {
+      "i": 102,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:48",
+      "en": "This was always a loophole, and I always thought it was kind of funny, because we had this export control, you couldn't send Blackwells to China. But the obvious thing that the Chinese labs will do is obviously, and we've seen this for a long time, why was Singapore one of the largest markets for NVIDIA? It's because there was all these data centers in Singapore and elsewhere that the Chinese labs would use to train models. So it's kind of an obvious loophole to most people in the market. Now that's getting cracked down, right? So there's now even stricter control when NVIDIA can't even support Chinese labs using it in a third country, right? And so you see a lot of these deals, these chips coming back onto the market. And so we definitely see a little bit of pressure in terms of pricing and a little bit of an easing just in the last few weeks. And it's like hard to see, like, is this going to continue? Probably not. It's probably just a moment in time thing. We've definitely seen an opportunity in Southeast Asia right now to pick up a bunch of chips.",
+      "zh": "这一直是一个漏洞，我一直觉得挺好笑的，因为我们有出口管制，不能把 Blackwell 送到中国。但中国实验室显然会做的事情——而且我们很长时间以来都看到了——为什么新加坡会是 NVIDIA 最大的市场之一？就是因为新加坡和其他地方有这么多数据中心，中国实验室用它们来训练模型。所以对市场上大多数人来说，这是个相当明显的漏洞。现在这个漏洞被堵上了，对吧？现在管制更严格了，NVIDIA 甚至不能支持中国实验室在第三国使用它的芯片。所以你会看到很多这类交易、这些芯片重新回到市场上。因此我们确实看到定价上有一点压力，最近几周有一点缓和。而且很难判断这会不会持续。大概不会，这可能只是一个时间点上的现象。但我们确实看到了一个机会：现在在东南亚可以捡到一批芯片。"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:37",
+      "en": "How do you, if you're interested in Southeast Asia, how do you ensure that you don't end up doing the same thing and renting to Chinese models?",
+      "zh": "如果你对东南亚感兴趣，你怎么确保自己不会做同样的事情、把算力租给中国模型？"
+    },
+    {
+      "i": 104,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:44",
+      "en": "I mean, we, we know our customers, right. And, and we do some sort of KYC and we know who we're talking to. And yeah, like, you know, like obviously it's not a crime to necessarily work with Chinese companies per se, but, uh, You know, we work with them and with some of the open source labs, we have some ref share deals. But generally, like, we don't like Chinese consumers. We think there's a little bit of, you know, sketchy stuff going on there.",
+      "zh": "我们了解我们的客户，对吧。我们会做一些 KYC（了解你的客户）审查，我们知道自己在和谁打交道。当然，和中国公司合作本身并不一定是违法的。我们和他们以及其中一些开源实验室有合作，有一些收入分成（rev share）交易。但总体来说，我们不太喜欢中国客户，我们觉得那里有一些不太干净的事情在发生。"
+    },
+    {
+      "i": 105,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:04",
+      "en": "Well, yeah, so this is exactly, what are your legal obligations as an American company when it just comes to KYC in general?",
+      "zh": "是啊，所以这正是问题所在：作为一家美国公司，你们的法律义务是什么？就 KYC 而言，总体上是怎样的？"
+    },
+    {
+      "i": 106,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:14",
+      "en": "I feel like I need my lawyer president in order to comment on that. But I mean, generally, like, this is like, you know, sort of an emerging.",
+      "zh": "我觉得我得让我的律师在场才能评论这个。但总体来说，这算是……这是一个新兴领域。"
+    },
+    {
+      "i": 107,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:20",
+      "en": "I don't know anything about, like, so for, like, a modal in terms of.",
+      "zh": "我对此一无所知，所以像 Modal 在这方面……"
+    },
+    {
+      "i": 108,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:24",
+      "en": "It's changing every few months.",
+      "zh": "它每隔几个月就在变。"
+    },
+    {
+      "i": 109,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:25",
+      "en": "And KYC is a term that for a long time I only associated in the, you know, the banking sector.",
+      "zh": "KYC 这个词在很长时间里，我只会把它和银行业联系起来。"
+    },
+    {
+      "i": 110,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:30",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 111,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:31",
+      "en": "But, like, on the sort of base level, what is expected of a company like you when they register?",
+      "zh": "但在最基础的层面上，像你们这样的公司在用户注册时被要求做什么？"
+    },
+    {
+      "i": 112,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:37",
+      "en": "Yeah, I actually don't know, like, the legalities here, but, like, it... What I will say is, like, you know, it's geopolitics. Things keep changing all the time. Like, we have our own, like, sort of gut feeling for, like, what we can do and not do with, you know, respect to Chinese partners or customers. Tend to be somewhat cautious about working with Chinese companies in general. Not like, you know, like a red line necessarily. But, you know, like, these things are hard to navigate.",
+      "zh": "是的，我其实不了解这里的法律细节。但我要说的是，这是地缘政治，事情一直在变。我们有自己的直觉判断：关于中国合作伙伴或客户，什么能做什么不能做。总体上我们对与中国公司合作会比较谨慎。倒不一定是红线，但这些东西很难拿捏。"
+    },
+    {
+      "i": 113,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:00",
+      "en": "Give us some color on what your customers are actually using Compute for nowadays. Because this gets back to the central question, which is, Are we seeing more variety of businesses that are actually using AI technology or are we seeing, I guess, the same sort of circle of tech slash AI companies just using their own stuff? I guess getting high on their own supply.",
+      "zh": "给我们讲讲你的客户现在实际上都在用算力做什么。因为这又回到了那个核心问题：我们是不是看到越来越多不同类型的企业在真正使用 AI 技术？还是说，我们看到的是同一圈科技/AI 公司在用自己的东西——大概是『自我陶醉』（getting high on their own supply）。"
+    },
+    {
+      "i": 114,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:22",
+      "en": "There's such a big diversity of use cases. I think Modal, especially as a provider, we've always had like so many different types of customers because we're a very general platform. You can do almost anything with Modal. So we have a lot of customers using the open source models. We have a lot of customers running their own proprietary models. doing things outside of AI too. Like I mentioned, we have a lot of customers, not a lot, but like a couple of customers using us for weather forecasting, which is incredible.",
+      "zh": "用例的多样性非常大。我想 Modal 尤其是作为一个提供商，我们一直以来都有非常多种类型的客户，因为我们是一个非常通用的平台，用 Modal 几乎什么都能做。所以我们有很多客户在用开源模型，也有很多客户在跑自己的专有模型。也有 AI 之外的事情。就像我提到的，我们有一些客户——不多，但有几家——用我们来做天气预报，这非常了不起。"
+    },
+    {
+      "i": 115,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:44",
+      "en": "Like building models.",
+      "zh": "比如构建模型。"
+    },
+    {
+      "i": 116,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:45",
+      "en": "Yeah, so I guess it's like borderline AI. I mean, it's like, you know, machine learning, like statistics to some extent, like fluid dynamics. A lot of customers doing computational biotechs. We have a lot of customers like researching new drugs or coming up with models to understand how proteins interact with compounds, like things like that. A bunch of customers doing, you know, voice models, audio models, like Sunoo is a great customer. They generate music, which is kind of cool. Like, you know, you put in like, I want to hear like hip hop about whatever, NVIDIA, and it makes like a pretty good song.",
+      "zh": "对，所以我猜这算是介于 AI 的边缘。我是说，这是机器学习，某种程度上是统计学，还有流体力学。很多客户在做计算生物科技。我们有很多客户在研究新药，或者建立模型来理解蛋白质如何与化合物相互作用之类的。还有一批客户在做语音模型、音频模型，比如 Suno 就是一个很好的客户，他们生成音乐，挺酷的。你就输入『我想听一首关于 NVIDIA 的嘻哈』，它就能做出一首相当不错的歌。"
+    },
+    {
+      "i": 117,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:14",
+      "en": "Lots of demand for that recently.",
+      "zh": "最近这类需求很多。"
+    },
+    {
+      "i": 118,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:15",
+      "en": "I'm going to do a Sunoo episode. You know, I have mixed feelings about this because like, it's like a lot of it is just garbage. I also think there's a thing with AI music in general where you mentioned, oh, I want to make a K-pop style song about it, a K-pop style song about NVIDIA. It's kind of funny. If you look at Suno's usage, it's all, like, funny songs. Like, people want to make, oh, let's make a, you know, let's make a rap song about the Fed, you know. And I find that to be sort of interesting that, like, it's all. But one thing that I think is I have done with Suno is there are a lot of songs that I've written and I, like, play them into my phone. And then I say produce this in the sound of, like, a Waylon Jennings 1970s production style. So I can hear what they, and it's like honestly pretty incredible. Yeah, they're trying to move into more like a prosumer market. Yeah, no, that part is really cool. And I've heard also a lot about professional songwriters in Nashville. And this is really weird. So it's like, let's hear a professional songwriter in Nashville. And you want Morgan Wallen to like sing your song. You write a song and then you get Suno to create a track of the sound of Morgan Wallen. so that Morgan Wallen could hear what the finished product would sound like if he sang it. Anyway.",
+      "zh": "我要做一期 Suno 的节目。你知道，我对此心情复杂，因为很多东西就是垃圾。我也觉得 AI 音乐有一个现象：你提到，哦，我想做一首 K-pop 风格的关于 NVIDIA 的歌，这挺好笑的。如果你看 Suno 的使用情况，全是搞笑歌曲。人们就想做，哦，我们来写一首关于美联储（Fed）的说唱吧。我觉得这挺有意思的，全都是这类东西。但有一件我用 Suno 做过的事：有很多我自己写的歌，我把它们放进了我的手机里，然后我说：用 Waylon Jennings 1970 年代的制作风格来制作这首歌。这样我就能听到效果，说实话相当不可思议。——是的，他们正试图进军更偏专业消费者（prosumer）的市场。——对，不，那部分真的很酷。我也听到很多关于 Nashville 专业词曲作者的事。这真的很奇怪：比如说，有一位 Nashville 的专业词曲作者，你希望 Morgan Wallen 来唱你的歌。你写了一首歌，然后你让 Suno 生成一条听起来像 Morgan Wallen 的音轨，好让 Morgan Wallen 能听到如果他来唱，成品会是什么样子。总之……"
+    },
+    {
+      "i": 119,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:31",
+      "en": "Well, someone sent us 30 different AI-generated versions of the Oddlots theme tune. Do you remember that? There's like a blues version. Yeah. Yeah. A punk version.",
+      "zh": "嗯，有人给我们发来了 30 个不同版本的 AI 生成的 Odd Lots 主题曲。你还记得吗？有一个布鲁斯版本。是的。是的。还有一个朋克版本。"
+    },
+    {
+      "i": 120,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:41",
+      "en": "Thank you, listener. I didn't listen to every single one. You did?",
+      "zh": "谢谢这位听众。我可没把每一个都听完。你听完了？"
+    },
+    {
+      "i": 121,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:45",
+      "en": "I'm not sure I listened to all of them, but I listened to quite a few.",
+      "zh": "我不确定我全都听了，但我听了不少。"
+    },
+    {
+      "i": 122,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:48",
+      "en": "Some of them were good. We really appreciate it.",
+      "zh": "有几个还挺不错的。我们真的很感谢。"
+    },
+    {
+      "i": 123,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:50",
+      "en": "I think it's hilarious, the spectrum of, like, AI use cases, like, all the way from, like, frivolous, like, kind of funny flatulence music, whatever, all the way to, like, I'm actually very bullish on, like, AI, like, drugs and, like, you know, like, trying to cure cancer and, like, it's funny how there's the entire spectrum of you modal customers.",
+      "zh": "我觉得 AI 用例的这个光谱太好笑了，从最无聊的、有点搞笑的放屁音乐什么的，一直到——我实际上非常看好 AI 制药、试图治愈癌症这些。有意思的是，你们 Modal 的客户覆盖了整个光谱。"
+    },
+    {
+      "i": 124,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:21",
+      "en": "We know there are a lot of companies like building models, building products, et cetera. What we don't know is whether there are companies like General Mills that say, oh, I am getting a lot of value from inference to make my company more efficient. This is the really big question. No one knows the answer to this. And I would say currently Wall Street is very skeptical that there is any And I hate to use the word real companies or real you. Sure, on some level, it's all real. But you know what I mean. This question of like, are there businesses that exist that are not tech or AI in any way, that are not using VC money, that are spending out of revenue or spending out of retained earnings for inference services? That have made their businesses run better.",
+      "zh": "我们知道有很多公司在构建模型、构建产品等等。我们不知道的是，是否有像 General Mills 这样的公司说：哦，我从推理（inference）中获得了很大价值，让我的公司更高效。这才是真正的大问题，没人知道答案。我会说，目前华尔街非常怀疑是否存在任何……我讨厌用『真实公司』这个词，或者真实的……当然，从某种层面上说，一切都是真实的。但你懂我的意思。这个问题是：是否存在一些企业，它们完全不属于科技或 AI 行业，不使用 VC 的钱，而是用营收或留存收益来支付推理服务的费用，并且这些服务确实让它们的业务运转得更好？"
+    },
+    {
+      "i": 125,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:09",
+      "en": "I think the question is like, where is AI showing up in GDP per capita or something like that?",
+      "zh": "我觉得问题在于，AI 到底体现在人均 GDP 之类的什么地方？"
+    },
+    {
+      "i": 126,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:14",
+      "en": "Is it becoming a bigger part of OPEX? If we imagine a company's OPEX, is it growing relative to labor? We don't have a line item for inferred services. But this is the question, because I hear you. The Sunos of the world, VC-backed. Various biotech companies, many of them presumably VC-backed. What Wall Street wants is to hear revenue-backed companies that are getting value.",
+      "zh": "它是不是在 OPEX（运营开支）中占越来越大的一部分？如果我们想象一家公司的 OPEX，它相对于人力成本在增长吗？我们没有一个叫『推理服务』的科目。但这就是问题所在，因为我理解你的意思。Suno 这类公司，是 VC 支持的。各种生物科技公司，很多大概也是 VC 支持的。华尔街想听到的是那些有营收支撑、并且真正获得价值的公司。"
+    },
+    {
+      "i": 127,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "31:42",
+      "en": "Actually, we'll push back a little bit specifically on Suno. Suno is a service that people pay for, right? So to some extent, as Suno grows their user base, people spend more and more. So I would actually put that in the bucket of AI spend. That's actually downstream of real value, right? It's maybe different when you have customers of Modal purely just doing research. In that case, it's a little bit more speculative. But if you look at going back to where do you see AI spend downstream of cost of goods? One example I think is very clear to me is AI coding. AI coding is a way to use AI models to generate way more software than was previously possible. And that is something where the inference spend is downstream of real user value being created. So I think that's like a good example where like clearly there's product market fit. All the other stuff, like I think it's going to take time, right? Like you see, you know, companies that mostly started in the last five years now, like Ripon and, you know, like whether that's Cognition or Soon Again or those types of companies, you don't quite yet see the sort of adoption by General Mills. But, you know, indirectly, like maybe, I don't know, actually, like maybe General Mills is using Cognition to write more software faster, right?",
+      "zh": "其实我想稍微反驳一下，特别是关于 Suno 的部分。Suno 是一个人们付费使用的服务，对吧？所以在某种程度上，随着 Suno 扩大用户群，人们花的钱越来越多。所以我实际上会把它归入『源于真实价值的 AI 支出』那一类。当然，如果你的 Modal 客户纯粹只是在做研究，那情况可能不同，那种情况下就更具投机性一些。但如果回到『你在哪里能看到源于销货成本（cost of goods）下游的 AI 支出』这个问题，我觉得有一个例子对我来说非常清楚，就是 AI 编程。AI 编程是一种用 AI 模型生成远超以往可能量的软件的方式，而这方面的推理支出是位于真实用户价值创造的下游。所以我觉得这是一个很好的例子，明显存在产品市场契合（product market fit）。其他所有的东西，我认为都需要时间，对吧？你会看到，基本上都是过去五年里才成立的公司，比如 Ripon，不管是 Cognition 还是 Suno 这类的公司。你还看不到 General Mills 那种层面的采用。但间接地，也许——我不知道——实际上也许 General Mills 正在用 Cognition 来更快地写更多软件，对吧？"
+    },
+    {
+      "i": 128,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:53",
+      "en": "Probably.",
+      "zh": "有可能。"
+    },
+    {
+      "i": 129,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "32:53",
+      "en": "I'm sure there are IT and engineer people in General Mills.",
+      "zh": "我敢肯定 General Mills 里面也有 IT 和工程人员。"
+    },
+    {
+      "i": 130,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "32:56",
+      "en": "And maybe they're using Harvey or Legora, which are both modal customers, by the way, to do more legal stuff faster, right? Like, I think there's like a deepening of the stack. There's more like indirect spend of AI. Like, there are all these things that are like starting to happen. It's still pretty new, though, at least if you go to like... you know, General Mills, I'm sure.",
+      "zh": "而且他们也许在用 Harvey 或者 Legora——顺便说，这两家都是 Modal 的客户——来更快地做更多法律相关的工作，对吧？所以我觉得这是一种技术栈的深化，有更多间接的 AI 支出，各种事情都在开始发生。不过这仍然相当新，至少如果你去到 General Mills 那个层面……我想是的。"
+    },
+    {
+      "i": 131,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:14",
+      "en": "But it would be hard for you, your company to see, for instance, a Walmart come directly to you for compute capacity if they're going through third parties for coding or legal services and things like that.",
+      "zh": "但对你、对你们公司来说，很难看到比如说 Walmart 直接来找你们要算力，因为他们是透过第三方来获取编程或法律服务这些东西的。"
+    },
+    {
+      "i": 132,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:25",
+      "en": "I'm not so sure. I mean, Walmart actually has like a really good tech team that are building incredible stuff. Like you could imagine things like recommendation systems, right? Or, you know, like, do you want to add this to your cart? Right. Or like you forgot to, maybe you should, or like, maybe like, you know, building systems for selective discounts or pricing. Like, There's a lot of these traditional machine learning AI models that now we can run them on GPUs and do it much better.",
+      "zh": "我不太确定。我是说，Walmart 其实有一支非常优秀的技术团队，在做很了不起的东西。你可以想象比如推荐系统，对吧？或者『你要不要把这个加入购物车』，或者『你忘了这个，也许你该买』，或者构建做选择性折扣或定价的系统。有很多这类传统的机器学习/AI 模型，现在我们可以在 GPU 上运行它们，做得好得多。"
+    },
+    {
+      "i": 133,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:48",
+      "en": "Okay, so you could see them, they could come to you directly, but it's not really happening yet.",
+      "zh": "好，所以你觉得他们有可能直接来找你们，但目前还没真正发生。"
+    },
+    {
+      "i": 134,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "33:54",
+      "en": "I think there is, yes. It's a little bit less direct right now. I think we don't sell quite as much to the large-scale enterprise companies. We do sell indirectly. Cognition is a big customer. And many customer support companies like Dacagon, for instance, is a customer support company that serves a lot of these later stage enterprises with customer support and make that more efficient and things like that. And we're starting to work directly also with some enterprise companies that have internal tech that they now want to run on things like modal in order to get GPU access.",
+      "zh": "我觉得是有的，是的。现在只是没那么直接。我认为我们卖给大型企业级公司的量还不算多。我们是有间接销售的。Cognition 是一个大客户。还有很多客服公司，比如 Decagon，它是一家客服公司，为很多这类后期阶段的企业提供客服支持，让客服更高效等等。而且我们也开始直接和一些企业公司合作，他们有内部技术，现在想跑在 Modal 这样的东西上，以便获得 GPU 算力。"
+    },
+    {
+      "i": 135,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:24",
+      "en": "Can you explain, I still don't quite understand A company like Cognition is pretty big. Yeah. Why does it make sense for them to be a modal customer rather than I want to be a customer of CoreWave or just, you know, and they don't need... They don't need a lot of handholding. Yeah, like why do they need your layer as opposed to just going straight to a cloud?",
+      "zh": "你能解释一下吗？我还是不太理解。像 Cognition 这样的公司已经挺大了。是啊。为什么对它来说做 Modal 的客户是合理的，而不是说我要做 CoreWeave 的客户，或者直接……而且他们不需要很多手把手的指导。是啊，那他们为什么需要你们这一层，而不是直接去找云厂商？"
+    },
+    {
+      "i": 136,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "34:48",
+      "en": "Yeah, I think it boils down to the two things I mentioned earlier. Like one is that we offer way better developer experience. Like using modal, you can build models or, you know, put things in production and scale it up without having to think about infrastructure. So you can move much faster at it than sort of traditional hyperscalers. Like what you have to remember is like a lot of traditional infrastructure is kind of built for like a previous era of software. It's like this sort of back-end, you know, crud, you know, type apps that built for very different types of use cases. But now you're dealing with GPUs and you're dealing with like code that generates code that has to be executed dynamically, dealing with large models, GPU scarcity. A lot of this sort of previous eras, the infrastructure of the previous era doesn't really hold up in this new era of the infrastructure. So you need better tools.",
+      "zh": "是啊，我觉得归结到我前面提到的两点。一是我们提供好得多的开发者体验。用 Modal，你可以构建模型，或者把东西上线并扩容，而不需要去想基础设施的问题。所以你的推进速度会比用传统超大规模云厂商快得多。你要记住的是，很多传统基础设施其实是为上一个时代的软件构建的，是那种后端的、增删改查（CRUD）类型的应用，为非常不同类型的用例而建。但现在你面对的是 GPU，你面对的是『生成代码的代码』并且需要动态执行，你面对大模型、GPU 稀缺。上一个时代的很多基础设施在这个新时代是撑不住的。所以你需要更好的工具。"
+    },
+    {
+      "i": 137,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:28",
+      "en": "I just thought of an analogy. Would it be fair to liken modal to Twilio in 2008? Do you remember them?",
+      "zh": "我刚想到一个类比。把 Modal 比作 2008 年的 Twilio 公平吗？你还记得他们吗？"
+    },
+    {
+      "i": 138,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:36",
+      "en": "Yeah, of course.",
+      "zh": "当然记得。"
+    },
+    {
+      "i": 139,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:36",
+      "en": "Yeah. So it's like they made a layer that made it much easier for corporations of various sizes to to use SMS, to use texting. And that was crucial in the development of Uber and all these companies, because using the sort of like bare metal, like the existing SMS is just very difficult. And then suddenly they had this very easy entryway. To some extent, is modal like a Twilio for AI compute?",
+      "zh": "是啊。所以他们做了一个层，让各种规模的公司都能更容易地使用短信、使用 texting。这对 Uber 和所有这些公司的发展至关重要，因为直接用那种裸金属（bare metal）、用现有的短信通道是非常困难的。然后突然之间，他们有了这个非常简单的入口。在某种程度上，Modal 是不是 AI 算力界的 Twilio？"
+    },
+    {
+      "i": 140,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "36:03",
+      "en": "I think so. You know, we do a lot more than, you know, what Twilio does, but yeah, like a lot of different stuff. But I think there's an analogy there. Stripe is another one. Snowflake gives access to databases, data wires. Obviously, AWS itself gives you access to what otherwise would have to be your own sort of data centers. I think there's a lot of analogies in those types of companies.",
+      "zh": "我觉得是。你知道，我们做的事情比 Twilio 做的多得多，但是的，有很多不同的东西。不过我觉得这个类比是成立的。Stripe 也是一个。Snowflake 提供数据库、数据仓库的访问。显然 AWS 本身就让你能访问否则你必须自建数据中心才有的东西。我觉得这类公司之间有很多可以类比的地方。"
+    },
+    {
+      "i": 141,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:23",
+      "en": "There's one other use case that I wanted to ask you about, which is, I guess, sandboxes. Yeah. So it feels like since the Hugging Face incident, we've seen a race to build a better box and contain some of the models. And I imagine, given recent developments in cybersecurity, a lot of people are more concerned about this. Have you seen a big pickup in demand coming specifically from sandbox building?",
+      "zh": "还有一个用例我想问你，就是沙箱（sandbox）。是的。感觉自从 Hugging Face 那件事之后，我们看到了一场『造更好的盒子』、把一些模型关起来的竞赛。而且我想，鉴于最近网络安全方面的进展，很多人对这件事更担忧了。你有没有看到专门来自沙箱构建的需求大幅上升？"
+    },
+    {
+      "i": 142,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "36:47",
+      "en": "Yes, massive. So it's funny. We actually launched sandbox as a product in 2023. And we noticed a lot of people were using LMs to output code. And we figured, well, they kind of need to run that code in a way that's isolated, because you can't trust that code. Maybe it does nasty things or whatever. Maybe it's users trying to hack out of the system. So you need a way to generate or execute code in a way that's safe and contained. So we launched it in 2023. Did not see a lot of demand until like a year or two later when models suddenly got really good to the point where they could generate like a whole app. And then that's when we started seeing demands really, really surging. So Sandboxes now is about a 400 million run rate business for us, about a third of our revenue or even more, growing incredibly fast. So that's been a very cool product that we've seen so much traction with.",
+      "zh": "是的，非常大幅。这挺有意思的。我们其实在 2023 年就把沙箱作为一个产品发布了。当时我们注意到很多人在用大语言模型（LLM）输出代码。我们就想，他们需要用一种隔离的方式来运行那些代码，因为你不能信任那些代码，也许它会做坏事什么的，也许是用户想黑出系统。所以你需要一种安全且受控的方式来生成或执行代码。于是我们在 2023 年发布了它。但一直到大概一两年后，需求都没起来，直到模型突然变得非常好，好到能生成一整个应用。那时候我们才开始看到需求真的、真的在激增。所以现在沙箱对我们来说大约是 4 亿美元 run rate（年化运行收入）的业务，占我们营收的三分之一甚至更多，增长得非常快。所以这是一个非常酷的产品，我们看到了巨大的牵引力。"
+    },
+    {
+      "i": 143,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:29",
+      "en": "Can you just explain the tech more? What does it mean? Like what is in practice?",
+      "zh": "你能再多解释一下这个技术吗？它是什么意思？实践中是什么样的？"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:34",
+      "en": "Why is there a separate sandbox product?",
+      "zh": "为什么会有一个独立的沙箱产品？"
+    },
+    {
+      "i": 145,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:36",
+      "en": "Talk a little bit more about building the sandbox product and what that actually entails.",
+      "zh": "再多谈谈构建沙箱产品这件事，实际上都包含什么。"
+    },
+    {
+      "i": 146,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "37:40",
+      "en": "So you want developers to have a way to take some other code that they may or may not trust and execute that in a way where they can sort of observe what it does, but in a way where like that code is still contained. It can't break out of its shells. And so that, you know, this is not like a new idea. It's been around for a long time, but it hasn't been available in this like fully programmatic behind an API or an SDK type way. And it hasn't been available to do at the scale that we now see, especially with things like reinforcement learning. When you're training coding models or other types of models, you need to not just run like a couple of, like a dozen sandboxes. Sometimes you need to run like millions of sandboxes concurrently. And that's something we've seen so much demand for and previously was almost impossible to do. So we've invested, we have a big team building this right now.",
+      "zh": "你希望开发者有一种方式，可以拿到一些他们未必信任的代码，以一种能够观察它行为的方式去执行它，但同时那段代码仍然是被隔离的，它不能突破自己的外壳。这不是一个新想法，它已经存在很长时间了，但它一直没有以这种完全程序化、藏在 API 或 SDK 后面的方式提供过，也没有办法做到我们现在看到的这种规模，尤其是在强化学习这类场景中。当你在训练编程模型或其他类型的模型时，你需要的不只是跑几十个沙箱，有时你需要同时跑数百万个沙箱。这是我们看到需求极大的东西，而以前几乎是不可能做到的。所以我们投入了很多，现在有一支很大的团队在做这个。"
+    },
+    {
+      "i": 147,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:24",
+      "en": "Do you get the sense that people are spending more money just on the sandboxes than they were like a year or two ago?",
+      "zh": "你有没有感觉到，人们在沙箱上花的钱比一两年前更多了？"
+    },
+    {
+      "i": 148,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:30",
+      "en": "For sure.",
+      "zh": "肯定是的。"
+    },
+    {
+      "i": 149,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "38:31",
+      "en": "It's a market. It didn't exist. It was just a few years ago.",
+      "zh": "这是一个几年前还不存在的市场。"
+    },
+    {
+      "i": 150,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:33",
+      "en": "Yeah. All right.",
+      "zh": "嗯。好的。"
+    },
+    {
+      "i": 151,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "38:34",
+      "en": "Or it was basically like zero.",
+      "zh": "或者说它基本上等于零。"
+    },
+    {
+      "i": 152,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:35",
+      "en": "There was a good article, I think it was in the FT yesterday. By the way, we're recording this December 8th. Who knows what the world will look like in a few days or whenever when.",
+      "zh": "有一篇好文章，我想是昨天 FT 上的。顺便说一句，我们是在 12 月 8 日录的这期。谁知道几天后、或者什么时候"
+    },
+    {
+      "i": 153,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:44",
+      "en": "This comes out.",
+      "zh": "这期节目播出的时候，世界会变成什么样。"
+    },
+    {
+      "i": 154,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:46",
+      "en": "Where there's this frustration on, I think it was the part of bankers who feel like they're spending more and more on security. That the AI companies, it's like, you need our medicine to cure our poison that we're also selling. But I'm just curious, like, even for a company like you, just from Modal's perspective, how much is, you have to think about cybersecurity. And I'm just curious the degree to which, like, whether you see more and more incremental marginal spend just hardening your defenses. I'm curious, Ilya Sitskever, one of the godfathers of this whole thing right now, he tweeted in September, neoclouds have limited cybersecurity. Next time agents successfully go rogue, they'll take over a neocloud to run more companies. This is bad. Thus, neoclouds should greatly strengthen their cybersecurity, and every company with strong cyber models should help with that. How do you feel, like, let's break it into two parts. First of all, how real do you perceive that about The security at the new cloud.",
+      "zh": "文章里讲到那种沮丧，我想是银行家们的感受，他们觉得自己在安全上花的钱越来越多。而对于 AI 公司来说，就像是：你需要我们的解药来治我们同时在卖的毒药。但我只是好奇，即便对你们这样的公司，从 Modal 的角度来看，你有多少精力必须放在网络安全上。我也很好奇，你是否看到越来越多的增量、边际支出只是用来加固防线。我还很好奇——Ilya Sutskever，这整件事的教父之一，他在九月发推说：『neocloud 的网络安全有限。下一次智能体成功失控时，它们会接管一个 neocloud 来运行更多公司。这很糟糕。因此，neocloud 应该大幅加强网络安全，而每一家有强大网络模型的公司都应该帮忙。』你怎么看？我们把它拆成两部分。首先，你觉得 neocloud 的安全问题有多真实？"
+    },
+    {
+      "i": 155,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:50",
+      "en": "I do worry about security at every single level. And I think in general, it's a long winter for anyone who runs infrastructure or software in the cloud, including Modal. So we have, I think, probably two-thirds of our tech team right now working on the security, cybersecurity. Two-thirds of the tech team is working on the cloud. Something like that. And I expect that to continue for the next few months. It's just kind of insane, these agents, what they're capable of. To be fair, I kind of agree to some extent. It's kind of AI created both the poison and the medicine. AI is very good at defensive cybersecurity too. These bugs were available in the past. They were there in the past too. So you could argue we're just better at finding them both offensively and defensively. By the way, the really funny thing is a lot of the hacks are actually driven by, to some extent, demand for frontier models, tokens that are then getting used in China for distillation. So it's kind of even more circular in where these attacks are even coming from. But yeah, it's certainly been like a, you know, very fast, like how all these things are changing. And it is kind of scary. But modal has always spent like an insane amount of time on security. We've ramped that up even more now because we think that the new threats have taken a whole new level. But security is something that's so critical to everything we do.",
+      "zh": "我在每一个层面上都担心安全。我觉得总体来说，对于任何在云上运行基础设施或软件的人，包括 Modal，这是一个漫长的冬天。所以我们现在大概有三分之二的技术团队在做安全工作，网络安全。三分之二的技术团队在做云。大概是这个样子。我预计接下来几个月还会继续。这些智能体（agents）能做到什么，简直有点疯狂。公平地说，我在某种程度上同意：AI 既制造了毒药，也制造了解药。AI 在防御性网络安全方面也非常擅长。这些漏洞过去就存在，它们以前也在那里。所以你可以说，我们只是更擅长发现它们了，无论是进攻端还是防御端。顺便说一句，真正好笑的是，很多黑客攻击在某种程度上其实是由对前沿模型 token 的需求驱动的，而这些 token 随后被拿到中国用于蒸馏（distillation）。所以这些攻击的来源甚至更加循环。但是的，这一切变化之快确实非常惊人，也确实有点吓人。不过 Modal 一直以来都在安全上投入了疯狂的时间。现在我们更是加大了投入，因为我们认为新的威胁已经上升到了一个全新的层级。但安全对我们所做的一切都是极其关键的。"
+    },
+    {
+      "i": 156,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "41:01",
+      "en": "Closed versus open. This has to be an existential sort of question for a modal, right? Which is, there is one possible world where it's like, the anthropic singleton scenario, et cetera. And I am like, I get, okay, people are training weather models, et cetera. It might be the general models, and this is, I think, has something to do with what they call the bitter lesson. It might be that the general model ends up being the best weather forecasting model, right? I highly doubt it. Talk to us more about this question, like, because I first used modal for fine tuning.",
+      "zh": "闭源 versus 开源。这对 Modal 来说一定是一个关乎生死存亡的问题，对吧？因为存在一种可能的世界：就是 Anthropic 单一赢家那种情景等等。而我呢，我懂，好，人们在训练天气模型等等。但可能最终是通用模型——我想这和人们所说的『苦涩的教训』（bitter lesson）有关——可能最终那个通用模型会成为最好的天气预报模型，对吧？我对此高度怀疑。多跟我们谈谈这个问题，因为我第一次用 Modal 就是为了微调（fine tuning）。"
+    },
+    {
+      "i": 157,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:37",
+      "en": "Yeah.",
+      "zh": "嗯。"
+    },
+    {
+      "i": 158,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "41:38",
+      "en": "But other people would say fine-tuning is dumb, that actually the general model is going to be, if like the very best frontier general model will pull ahead of your frontier fine-tuned model on some open thing that is nine months behind or et cetera. Make the argument why you believe that fine-tuned open models will actually be able to outrace the frontier premium model, the exquisite model?",
+      "zh": "但其他人会说微调是愚蠢的，实际上通用模型才是……如果是最顶尖的前沿通用模型，它会在某个落后九个月的开源东西上，超过你的前沿微调模型，等等。请论证一下：为什么你相信微调的开源模型实际上能够跑赢前沿的高端模型、那个精致的模型？"
+    },
+    {
+      "i": 159,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "42:07",
+      "en": "First of all, you can divide the demand for compute in two different buckets. One is LM inference and one is all the other stuff. All the other stuff is very large for modal. It's about two-thirds of our revenue. That's in sandboxes, that's all these computational biotechs. Suno and Runway have their own proprietary models that have nothing to do with LMs or very little. But even in the LM bucket, which is quite a lot of our demand too, I think there's always going to be room for open source. The frontier models, I suspect will always be better, But there is a segment of the market that want lower cost of intelligence. And I think the open source models probably will never be quite as good. And especially now with all distillation loopholes getting closed and all these things and training and getting harder, but might fall back even further. Although I think there's some like US companies now doing more and more. And NVIDIA themselves actually has Nemotron, which is quite capable model. But there probably will be behind the frontier models. But even as such, I think there will be a lot of demand for just cheaper models not quite as good, but good enough intelligence. And, you know, on the grand scheme of like demand for intelligence, I think that's going to be a very large market in itself.",
+      "zh": "首先，你可以把算力需求分成两个不同的桶。一个是大语言模型推理，另一个是所有其他的东西。所有其他的东西对 Modal 来说非常大，大约占我们营收的三分之二，包括沙箱，包括所有这些计算生物科技公司。Suno 和 Runway 有自己的专有模型，和大语言模型毫无关系，或者关系很小。但即使在大语言模型这个桶里——这也占我们需求的相当大一部分——我认为开源永远都会有一席之地。我猜前沿模型总会更好，但市场上有一群人想要更低的『智能成本』。我认为开源模型可能永远不会一样好，尤其现在所有的蒸馏漏洞都在被堵上、训练也在变得更难，它可能还会落后更多。不过我觉得现在有一些美国公司在做越来越多的事情。而且 NVIDIA 自己其实有 Nemotron，是一个相当有能力的模型。但它们大概会落后于前沿模型。即便如此，我认为对于只是更便宜、不那么好但『足够好』的智能，会有大量需求。而在对智能的总体需求这个宏大格局里，我觉得那本身就会是一个非常大的市场。"
+    },
+    {
+      "i": 160,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:11",
+      "en": "Will the frontier models be better enough that people will be willing to pay that premium?",
+      "zh": "前沿模型会不会好到足以让人们愿意支付那个溢价？"
+    },
+    {
+      "i": 161,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "43:15",
+      "en": "Many users will, right? And I think there's always going to be a lot more demand for the highest intelligence models. But I think for a lot of stuff, you know, if you're doing customer support, like you don't necessarily need to solve Navy or Stokes. Like you need something that's like capable in answering questions, right? But probably a little bit cheaper is fine.",
+      "zh": "很多用户会，对吧？而且我认为对最高智能模型的需求永远会多得多。但我觉得对很多事情来说——比如你在做客服，你不一定需要去解 Navier-Stokes 方程。你需要的是一个在回答问题上有能力的东西，对吧？但大概便宜一点就够了。"
+    },
+    {
+      "i": 162,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "43:33",
+      "en": "But OpenAI recently killed their project to build a robotics-specific model because they are making the bet that the best model for robots. Now, there are companies that are building foundation models for robotics. But OpenAI is making the bet, and Anthropic is certainly making the bet, that the best model for robotics will be ChatGPT. nine or whatever it is. And claw and anthropic is making the bet that the best model for robotics and biology will be clawed. It will not be some specialized model.",
+      "zh": "但 OpenAI 最近砍掉了他们构建机器人专用模型的项目，因为他们在押注：最好的机器人模型……现在有一些公司在为机器人构建基础模型。但 OpenAI 在押注，Anthropic 当然也在押注：最好的机器人模型将会是 ChatGPT 9 或者随便什么版本。而 Anthropic 在押注的是，最好的机器人和生物学模型将会是 Claude，不会是某个专用模型。"
+    },
+    {
+      "i": 163,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "44:05",
+      "en": "So I think robotics is actually a good example because there's like robotics models that are like at different levels. And I think you kind of need all of them at a higher level. You might need a sort of planning algorithm. That's like, you know, you give a robot a task, like go fix this machine. At a slightly lower level, you need things like computer vision and motion and sensors and stuff like that. That needs to be very low latency. It probably needs to be on the edge, inside the robots itself. So I think the truth is there's going to be specialized robot models And then there's going to be general purpose models, like effectively the GPT type models.",
+      "zh": "所以我觉得机器人其实是一个好例子，因为机器人模型处在不同的层级上。我想你各种都需要。在更高的层级上，你可能需要一种规划算法，就是你给机器人一个任务，比如『去修好这台机器』。在稍低一点的层级上，你需要计算机视觉、运动、传感器之类的东西，那需要非常低的延迟，可能需要在边缘端、在机器人本体内部。所以我觉得事实是：会有专用的机器人模型，同时也会有通用模型，实际上就是 GPT 那类模型。"
+    },
+    {
+      "i": 164,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "44:38",
+      "en": "Well, let's talk about biology or something like that, because they would also make the bet, Anthropic is making the bet that the best model for biology will be whatever version of Claude exists in the future.",
+      "zh": "那么，我们来谈谈生物学之类的，因为他们也会做同样的押注——Anthropic 在押注，最好的生物学模型将会是未来某个版本的 Claude。"
+    },
+    {
+      "i": 165,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "44:49",
+      "en": "I think it's right. Similar in that case, like you might have like some sort of Claude type model sift through research and find interesting hypothesis, but you probably will have like lower level models that actually take molecules and do this sort of simulation to see what compounds bind to which molecules and is this compound toxic to humans and types like that. And that's probably not something that Claude can do, because this is not built for like sort of molecular simulations, like sort of sticks and balls type, you know, or quantum mechanics.",
+      "zh": "我觉得在那个情况下也是对的、类似的。你可能会有某种 Claude 类型的模型去梳理研究、找出有意思的假设，但你可能还是会有更低层级的模型，真正去拿分子做这类模拟，看什么化合物会和哪些分子结合、这个化合物对人类有没有毒性等等。那大概不是 Claude 能做的事，因为它不是为分子模拟——那种棍球模型（sticks and balls）或者说量子力学——而构建的。"
+    },
+    {
+      "i": 166,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:17",
+      "en": "But this is a contested question. Like you will find people who disagree with you, right? Like this is a big debate within it.",
+      "zh": "但这是一个有争议的问题。你会找到不同意你的人，对吧？这在业内是一场大辩论。"
+    },
+    {
+      "i": 167,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:21",
+      "en": "I don't think so. I think, you know, I find it hard to believe that like the Claude type models will be good at like everything, especially things that require like very low level understanding of reality. and require a very different type of... These are transformer-based models that operate on tokens. If you actually go deep and try to train a model for molecular simulations, you're operating in a very different space. It's like a three-dimensional, four-dimensional space, and you have very different training data, very different pre-processing. So you're going to have very specialized models do incredibly well on those sort of sub-problems.",
+      "zh": "我不这么认为。我觉得，很难相信 Claude 那类模型会在所有事情上都很擅长，尤其是那些需要对现实有非常底层理解的事情，而且需要一种非常不同类型的……这些是基于 transformer 的、在 token 上运算的模型。如果你真的深入进去，试图训练一个做分子模拟的模型，你是在一个非常不同的空间里操作。那是一个三维、四维的空间，你有非常不同的训练数据、非常不同的预处理。所以你会看到非常专门的模型在那些子问题上表现得极其出色。"
+    },
+    {
+      "i": 168,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:54",
+      "en": "All right, well, we'll see. Eric, thank you so much for coming on OddLots. This was a really helpful perspective to get on the whole question. Yeah, it was great being here. we were talking before, it does feel like the blind man trying to feel the elephant. And every hand helps. So thank you so much for coming on. Thank you. Tracy, I thought that was a really fun conversation. Just working backwards from some of the things, that last question of the Will the future have specialized models or will the general model actually also be good at the special? I think one of the more interesting topics right now in AI is still probably unclear where that's going.",
+      "zh": "好吧，那我们拭目以待。Erik，非常感谢你来做 Odd Lots。在整个这个问题上，这是一个非常有帮助的视角。——是的，很高兴来到这里。——我们之前就在聊，这确实感觉像盲人在摸大象，每一只手都有帮助。所以非常感谢你来。谢谢。Tracy，我觉得这是一场非常有意思的对话。就从其中一些事情倒推来看，最后那个问题——未来会有专用模型，还是通用模型实际上也会擅长那些专门的东西？我觉得这是当下 AI 里更有意思的话题之一，而且大概率仍然不清楚它会走向何方。"
+    },
+    {
+      "i": 169,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:44",
+      "en": "No, it's very undecided. But I will say we're seeing more and more anecdotal evidence. evidence of some of the larger companies shifting more towards the open weight yeah yeah totally right that's what we've seen but then the question is with everything that's happened recently cracking down on some of the like remote chinese users is that going to shift the balance towards the anthropics and open ais of the world i guess we'll see i keep thinking back to that freight brokerage analogy because when people talk about the gpu market and eric mentioned this like the vision they have in their mind is usually like, well, demand just keeps going up. It's the hockey stick. But then I think about the freight brokerage market and how cyclical that is. We used to talk about chips being an extremely cyclical business. And then we stopped doing that. But when I hear stories of like, you know, you meet random people and they're all starting neoclouds. It starts to feel very trucking market to me where like actually maybe capacity can kind of expand very quickly.",
+      "zh": "不，这非常没有定论。但我会说，我们看到越来越多的轶事证据，一些较大的公司正在更多地转向开放权重（open weight）模型。——是的，是的，完全正确，这就是我们看到的。但那么问题就是，最近发生了这么多事，对一些远程中国用户的打击收紧，这会不会把天平推向世界上的那些 Anthropic 和 OpenAI？我想我们只能拭目以待。我一直在回想那个货运经纪的类比，因为当人们谈论 GPU 市场时——Erik 也提到了这一点——他们脑子里的画面通常是：需求就会一直往上涨，是曲棍球杆。但我会想到货运经纪市场，它是多么周期性。我们过去常说芯片是一门极其周期性的生意，后来我们就不这么说了。但当我听到这样的故事——你知道，你随便遇到一些人，他们都在创办 neocloud——它就开始让我觉得非常像货运市场：实际上也许产能可以相当快地扩张。"
+    },
+    {
+      "i": 170,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "47:47",
+      "en": "And the WhatsApp groups that has like how do you source compute? And it's like, oh, you just find yourself in a random WhatsApp group. Yeah. Oh, you'll try.",
+      "zh": "还有那些 WhatsApp 群，就是『你怎么搞到算力』，然后就是：哦，你就发现自己莫名其妙在一个随机的 WhatsApp 群里。是啊。哦，你去试试。"
+    },
+    {
+      "i": 171,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:55",
+      "en": "Look on the message board.",
+      "zh": "去留言板上看看。"
+    },
+    {
+      "i": 172,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "47:56",
+      "en": "Look on the message board and, oh, let's do a little three-month contract here, et cetera. I think this idea is still, you know, it's very important, this idea that, like, you know, if we had a truly liquid, reliable futures market, it would probably be, like, quite backwardation, et cetera, because no one wants to, if you're a VC-backed startup, And VC-backed startups are still over a huge part of the compute market, clearly, as we talked about on our episode with Stanley Lee. You want to hold on to every last dollar you can in the moment. And you do not want to pay high prepayments, et cetera. So then you, for five-year deals, lock up a ton of your cash right on day one. And so then you pay these like high spot rates. But also that the spot rate doesn't really, the spot market doesn't really exist. It's still just sort of like, Some phone calls, et cetera.",
+      "zh": "去留言板上看看，哦，我们来做一个小小的三个月合约吧，等等。我觉得这个想法仍然——你知道——非常重要：如果我们有一个真正流动、可靠的期货市场，它大概会处于相当强的现货升水（backwardation）状态，等等。因为没人愿意——如果你是 VC 支持的创业公司，而 VC 支持的创业公司显然仍然占据算力市场的很大一块，就像我们在和 Stanley Lee 那期节目里谈到的——你想在当下留住能留住的每一块钱。你不想付高额预付款等等。所以如果你做五年期交易，第一天就锁死你大量现金。于是你就去付这些很高的现货价格。但同时，那个现货价格其实并不真的……现货市场并不真的存在。它仍然只是某种程度上的一堆电话，等等。"
+    },
+    {
+      "i": 173,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:49",
+      "en": "No, the idea of like the GPU rental price is actually reflecting capital decisions rather than base use case demand, I think is a very important one. But for now, shall we leave it there?",
+      "zh": "不，我觉得这个想法非常重要：GPU 租赁价格实际上反映的是资本决策，而不是基础用例需求。不过现在，我们就到这儿吧？"
+    },
+    {
+      "i": 174,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:02",
+      "en": "Let's leave it there.",
+      "zh": "就到这儿吧。"
+    },
+    {
+      "i": 175,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:03",
+      "en": "All right.",
+      "zh": "好的。"
+    },
+    {
+      "i": 176,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:03",
+      "en": "This has been another episode of the All Thoughts Podcast. I'm Traci Allaway. You can follow me at Traci Allaway.",
+      "zh": "这是又一期的 Odd Lots 播客。我是 Tracy Alloway，你可以在 Tracy Alloway 这个账号上关注我。"
+    },
+    {
+      "i": 177,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:08",
+      "en": "And I'm Joe Weisenthal. You can follow me at The Stalwart. Follow our guest, Eric Bernhardson. He's at Bernhardson. Follow our producers, Carmen Rodriguez at CarmenArmond-O'Bennett at Dashbot, Kale Brooks at Kale Brooks, and Kevin Lozano at Kevin Lloyd Lozano. And you can chat about all of these topics, including AI, including chips, in our Discord, discord.gg slash oddlods. And Tracy and I write every day in our newsletter, which you can find at bloomberg.com slash oddlods.",
+      "zh": "我是 Joe Weisenthal，你可以在 The Stalwart 这个账号上关注我。关注我们的嘉宾 Erik Bernhardsson，他的账号是 Bernhardson。关注我们的制作人 Carmen Rodriguez（@CarmenArmond）、O'Bennett（@Dashbot）、Kale Brooks（@Kale Brooks）和 Kevin Lozano（@Kevin Lloyd Lozano）。你可以在我们的 Discord 里聊所有这些话题，包括 AI、包括芯片，地址是 discord.gg/oddlots。Tracy 和我每天都在我们的 newsletter 上写作，你可以在 bloomberg.com/oddlots 找到它。"
+    },
+    {
+      "i": 178,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:38",
+      "en": "And if you enjoyed this conversation, if you like it when we dig into the GPU market, then please leave us a positive review on your favorite podcast platform. And if you're watching on video, then please like or leave a comment or better yet, subscribe.",
+      "zh": "如果你喜欢这场对话，如果你喜欢我们深挖 GPU 市场，那么请在你最爱的播客平台上给我们留一个好评。如果你是在看视频，那么请点赞或留言，或者更好的是，订阅。"
+    },
+    {
+      "i": 179,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:51",
+      "en": "And remember, if you're a Bloomberg subscriber, you can listen to all of our episodes absolutely ad-free. Just go to the Bloomberg channel on Apple Podcasts and follow the instructions there.",
+      "zh": "还有，请记住，如果你是 Bloomberg 的订阅用户，你可以完全无广告地收听我们所有的节目。只要去 Apple Podcasts 上的 Bloomberg 频道，按照那里的说明操作即可。"
+    },
+    {
+      "i": 180,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:00",
+      "en": "Thanks for joining. do do",
+      "zh": "感谢收听。（片尾音乐）"
+    }
+  ]
+}

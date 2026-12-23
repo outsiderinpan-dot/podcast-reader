@@ -1,0 +1,2568 @@
+{
+  "show": "monetary-matters",
+  "kind": "transcript",
+  "id": "monetary-matters-a478708db6",
+  "guid": "39d2b426-f850-11f1-9293-93cef8608139",
+  "slug": "2026-12-15-ai-credit-isnt-distressed-yet-why-a478708db6",
+  "date": "2026-12-15",
+  "title_en": "AI Credit Isn’t Distressed (Yet) Why Spreads Are Going Wider | Andrew West | Oaktree",
+  "title_zh": "AI信贷尚未陷入困境（至少还没有）：为何利差持续走阔 | Andrew West | Oaktree",
+  "subtitle_zh": "Oaktree价值机会策略董事总经理Andrew West解析AI信贷市场评级与利差的错位：neocloud、GPU融资、可转债、CDS与软件贷款中的风险与机会。",
+  "summary_zh": "主持人 Jack Farley 对话 Oaktree 价值机会策略董事总经理 Andrew West，聚焦 AI 融资相关信贷利差走阔。West 指出当前 AI 信贷市场的核心特征是评级与利差错位：无论是 powered shell、GPU 融资，还是 hyperscaler 与芯片商的债券，收益率都高于评级对应水平；承租方为 hyperscaler 时，neocloud 五年期全额摊还 GPU 贷款收益率约 7-8%，对手方较弱时达 10% 出头，转型 AI 数据中心的比特币矿商高收益债则在 10% 以上。信贷基金主要承销 offtake 对手方的信用质量而非 GPU 残值，但 SLA 使 neocloud 承担运营风险，故这类债券不会与 hyperscaler 的 CDS 完全同步。节目还讨论了承购协议的牢固程度、可转债波动率封顶的机会、CDS 走阔的基本面与资金流因素、neocloud 的「HELOC」式无担保融资与客户预付款、芯片商以信用担保支持 neocloud 直连企业客户，以及软件贷款、LME 债权人冲突和公开 BDC 折价。West 认为 AI 次投资级信贷尚未陷入困境，投资级一侧更具吸引力，且随发行量增加整体利差可能继续走阔。",
+  "description": "AI Credit Isn’t Distressed (Yet) Why Spreads Are Going Wider | Andrew West | Oaktree",
+  "duration": "94:51",
+  "duration_seconds": 5691,
+  "episode_url": "http://39d2b426-f850-11f1-9293-93cef8608139",
+  "audio_url": "https://traffic.megaphone.fm/EWWMN2968455317.mp3",
+  "speakers": {
+    "1": "Jack Farley（主持）",
+    "2": "Andrew West（嘉宾）"
+  },
+  "turn_count": 318,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:00",
+      "en": "This episode is brought to you by Sarmaya Partners, who manages the Return to Tangibles ETF, LENS, ticker L-E-N-S, the Sarmaya Thematics ETF, built for a Return to Tangibles. Learn more at SarmayaETF.com and see the show notes for disclosures. Let's get into it.",
+      "zh": "本期节目由 Sarmaya Partners 赞助播出，该公司管理着 Return to Tangibles ETF——LENS，代码 L-E-N-S，即 Sarmaya Thematics ETF，为「回归实物资产」（Return to Tangibles）而打造。详情请访问 SarmayaETF.com，披露信息见节目备注。我们开始吧。"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:17",
+      "en": "Today, I'm joined by Andrew West, Managing Director at the Value Opportunities Strategy at Oak Tree. Andrew, welcome to Monetary Matters. Thanks for having me, Jack. Andrew, it's such a fascinating environment in credit right now.",
+      "zh": "今天我请到的嘉宾是 Oaktree 价值机会策略（Value Opportunities Strategy）的董事总经理 Andrew West。Andrew，欢迎做客 Monetary Matters。——谢谢你邀请我，Jack。——Andrew，当下信贷市场的环境实在太有意思了。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:30",
+      "en": "Of course, you are looking at things beyond just AI financing, beyond financing chips, Neocloud loans, and the like. So you're focusing on you and your team, focusing on everything.",
+      "zh": "当然，你们关注的东西远不止 AI 融资、芯片融资、neocloud（新型云服务商）贷款这些。所以你和你团队的关注面是全方位的。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:43",
+      "en": "Of course, though, I do want to start out with the topic everyone is talking about, which is the significant widening in credit, in the credit products that are financing the AI build out. As someone who looks at items, not just to buy them at par, but to buy them when they are below par, in some cases, drastically below par.",
+      "zh": "不过，我当然还是想先从所有人都在讨论的话题聊起，那就是为 AI 建设融资的各类信贷产品出现了显著的利差走阔。作为一个看资产不只想按面值买入、还想在低于面值、有时是大幅低于面值时买入的人，"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:05",
+      "en": "I'm sure this is a time of a lot of opportunity. How about you just start off and describe the current environment right now and the risk rewards that you see in everything credit and AI? What you're seeing right now is a dislocation between the rating and the spread, where AI-related credits trade wide of the rating that they have.",
+      "zh": "我相信现在正是机会大量的时候。不如你先描述一下当前的环境，以及你在所有与 AI 相关的信贷中看到的风险回报。——你现在看到的，是评级与利差之间的错位：AI 相关信贷的交易利差要宽于其评级所对应的水平。"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:34",
+      "en": "And the rating is important as it relates to what pocket of capital can purchase that debt. And what it's telling you is, despite the rating, there is a view on the investor side that it should trade more akin to a lower rate.",
+      "zh": "而评级之所以重要，是因为它决定了哪一类资金可以购买这些债务。它在告诉你，尽管有评级，投资者一侧的看法是，它应该按照更低的评级来交易。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:52",
+      "en": "But it allows certain funds to stretch and pick up that extra yield so long as they're comfortable with that risk reward. So we're seeing that across not only power shells, but GPU financing and even the hyperscalers themselves and the chip makers themselves. It applies across the spectrum.",
+      "zh": "但这允许某些基金在接受这种风险回报的前提下，适度下沉去赚取额外的收益。所以我们在 powered shell（已通电的数据中心机壳）、GPU 融资、甚至 hyperscaler（超大规模云厂商）自身和芯片制造商自身的债券上都看到了这一点。它适用于整个光谱。"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:13",
+      "en": "And so it's a very interesting time, both in terms of the quantity of debt that's out there and the opportunity to purchase it and also the absolute yields and spreads that they offer. So hyperscalers, many of which I think are rated double A.",
+      "zh": "因此这是一个非常有趣的时期，既有存量债务的规模及其带来的买入机会，也有它们提供的绝对收益率和利差。说到 hyperscaler，我记得其中很多是 AA 评级的。"
+    },
+    {
+      "i": 8,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:28",
+      "en": "I think I've seen charts that their spreads are wider than some single A rated names that aren't in that world. That is really interesting. What else is an example of something that has a higher rating but is trading with a wider credit spread than lower rated products?",
+      "zh": "我看到过图表，它们的利差比一些不在这个圈子里的单 A 级发行人还要宽。这真的很有意思。还有没有什么例子，是评级较高、但信用利差反而比低评级产品更宽的？"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:48",
+      "en": "So the Bitcoin miners that pivoted their business strategy to building out powered shells where their opportunity was energized land that could be turned into a data center immediately. So it was not subject to all the build out and permitting risks associated with getting new power to a site.",
+      "zh": "比如那些把业务战略转向建设 powered shell 的比特币矿商，它们的机会在于已经通电的土地，可以立即改造成数据中心，因此不用承担给新站点接电所涉及的全部建设和审批风险。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:11",
+      "en": "So they seized on that opportunity and signed contracts with hyperscalers and neoclouds to convert those Bitcoin mining sites into AI data centers. And in order to fund that build out, they came to the high yield debt markets. And you're seeing, despite many of them being double B rated, those bonds trade well wide of the double B index.",
+      "zh": "于是它们抓住这个机会，与 hyperscaler 和 neocloud 签约，把比特币矿场改造成 AI 数据中心。为了给建设融资，它们来到了高收益债市场。你会看到，尽管其中许多是 BB 评级，这些债券的利差却远远宽于 BB 指数。"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:38",
+      "en": "So you're talking something like 10% plus type yields depending on the offtaker. There's an opportunity there and you're taking on construction risk in some cases, you're taking on permitting risk in some cases. So it's not all the same.",
+      "zh": "所以你说的是视承租方（offtaker）而定的 10% 以上的收益率。这里有机会，但你在某些情况下承担了建设风险，某些情况下承担了审批风险。所以情况并不都一样。"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:54",
+      "en": "It's important to differentiate between what stage of the build out that data center is in and how de-risk it is from a permitting perspective and how good one feels about the cash flows from the ultimate offtaker. Do you feel good that a quarry, for example, is going to continue to pay rent in five years, 10 years?",
+      "zh": "重要的是区分该数据中心处于建设的哪个阶段、在审批层面去风险化到什么程度，以及你对最终承租方现金流的信心如何。比如说，你觉得 CoreWeave 五年、十年后还会继续付租金吗？"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:11",
+      "en": "Or do you feel better that Amazon is going to be there to pay rent in five years, 10 years? So there's certain differentiation that one has to make, but the opportunity set as a whole across that sub-sector is reflective of the disconnect between ratings and yields. And you said that is true in the high yield bond market.",
+      "zh": "还是说你觉得 Amazon 五年、十年后还会在那里付租金更靠谱？所以必须做出一定的区分，但这个子板块整体的机会集，正反映了评级与收益率之间的脱节。——你说过这在高收益债市场是成立的。"
+    },
+    {
+      "i": 14,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:30",
+      "en": "Is it also true of other venues of capital financing such as the broadly syndicated loan market, the bank loan market, and private credit? Yeah, absolutely. Jack, we're seeing it across all pockets of credit capital. In the leverage loan space, you've seen issuance of GPU back debt.",
+      "zh": "在其他融资渠道，比如广泛银团贷款（broadly syndicated loan）市场、银行贷款市场和私募信贷，是不是也成立？——是的，绝对成立。Jack，我们在所有类型的信贷资金中都看到了这一点。在杠杆贷款领域，你看到了以 GPU 为抵押的债务发行。"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:56",
+      "en": "So that's been more the market that's absorbed, that type of financing. So that's a neocloud as a contract with a hyperscaler or a neocloud, or rather a hyperscaler or an AI lab. And they've got to finance a $40 billion gigawatt type check, and that it needs to come from the syndicated debt markets.",
+      "zh": "那更多是吸收了这类融资的市场。比如说一个 neocloud 与 hyperscaler 或 AI 实验室签了合同，要为每吉瓦 400 亿美元级别的开支融资，这笔钱需要来自银团债务市场。"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:25",
+      "en": "So in a couple of instances, again, the market differentiates between is the counterparty that's paying rent on those chips. Are they a hyperscaler or then AI lab without a rating or a startup also without a rating reliant upon venture capital funding?",
+      "zh": "在几个案例中，市场同样会区分：为这些芯片付租金的对手方，究竟是有评级的 hyperscaler，还是没有评级、依赖风险投资输血的初创 AI 实验室。"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:44",
+      "en": "And what we've seen is that debt can get placed even with less credit worthy counterparties, just at a higher cost. That can be placed in the low teens type yields. And when you've got a hyperscaler as an offticker, you're seeing 7-8% yields as recently as last week. 7-8% yield on hyperscaler. That's correct. Yes, yes.",
+      "zh": "我们看到的是，即便对手方资质较弱，这类债务也能 placement 出去，只是成本更高，收益率可以达到 10% 出头的水平。而当承租方是 hyperscaler 时，最近就在上周，你看到的是 7-8% 的收益率。——hyperscaler 承租、7-8% 的收益率？——没错。——是的，是的。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:14",
+      "en": "And it's important to remember when we're talking about this type of debt, this is debt that amortizes fully, typically within the contract period. So we're talking five years to full pay down about a three and a half year weighted average life.",
+      "zh": "而且要记住，我们讨论的这类债务，通常在合同期内全额摊还。也就是说五年期全额偿清，加权平均存续期大约三年半。"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:31",
+      "en": "So it's not necessarily taking a view as to whether or not the residual value of GPUs is X, Y, or Z. Rather, it's can that counterparty pay for the GPU offtake for five years? This is for financing neoclouds.",
+      "zh": "所以这不一定是在对 GPU 的残值是 X、Y 还是 Z 下注。真正的问题是：对手方能否为五年的 GPU 承购付款？——这是给 neocloud 融资的。"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:56",
+      "en": "You're basically saying that neoclouds or Lamparachel, who have customers that are hyperscalers, you're basically, it's a view on can the hyperscalers pay. So the credit markets have been paying lots of attention on who the offtake agreement is with, i.e. who the customer is. That's exactly right, Jack.",
+      "zh": "你其实是在说，对于客户是 hyperscaler 的 neocloud 或 Lambda 这样的公司，本质上是在判断 hyperscaler 能不能付钱。所以信贷市场一直非常关注承购协议（offtake agreement）的签约方是谁，也就是客户是谁。——完全正确，Jack。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:16",
+      "en": "So I would think about it as there is the value of the GPU itself, for sure. There's some value in the hard asset as downside protection. But what credit funds are primarily underwriting is the quality of the credit counterparty.",
+      "zh": "我会这样理解：GPU 本身当然有价值，这些硬资产作为下行保护有一定价值。但信贷基金主要承销的，是信用对手方的质量。"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:34",
+      "en": "Now, there is an important additional risk associated with this debt, which is why it does not trade exactly the same spread or yield as the hyperscaler. And that is that the neocloud has service level agreements that obligate them to operate the cluster to a certain standard.",
+      "zh": "不过，这类债务还有一项重要的额外风险，这也是它的利差或收益率不会与 hyperscaler 完全一致的原因：neocloud 签有服务级别协议（SLA），有义务把集群运营到特定标准。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:55",
+      "en": "So for example, if they can't get the GPUs up and running, the risk that the creditor has lies with the neocloud. Once that cluster is up and running to the level determined in the contract, then the risk sits with the ability to pay of the hyperscaler.",
+      "zh": "举例来说，如果他们没法让 GPU 顺利上线运转，债权人的风险就落在 neocloud 身上。一旦集群按合同规定的水平上线运行，风险就转到了 hyperscaler 的偿付能力上。"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:12",
+      "en": "So it is unlikely that it will trade in line with the hyperscaler CDS, and that's a way that the market can pick up additional yield. But there are risks associated with it, whether it's construction and building risks or operating risks.",
+      "zh": "所以它不太可能与 hyperscaler 的 CDS 同步交易，而这正是市场赚取额外收益的方式。但与之相伴的也有风险，无论是建设施工风险还是运营风险。"
+    },
+    {
+      "i": 25,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:28",
+      "en": "Right, CDS credit default swap and your strategy is involved in all these markets we're talking about, including CDS. Yeah, just I guess that basis between the credit risk of the neocloud and the credit risk of the hyperscaler who is the offtake agreement partner.",
+      "zh": "好，CDS 就是信用违约互换（credit default swap），你们的策略参与我们谈到的所有这些市场，包括 CDS。——是的。我想说的就是 neocloud 的信用风险与作为承购协议伙伴的 hyperscaler 的信用风险之间的那个利差。"
+    },
+    {
+      "i": 26,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:48",
+      "en": "You know, I did an interview probably, you know, five months ago or so with a private credit lender who was making originating some of these loans that we're talking about.",
+      "zh": "大概五个月前，我采访过一位私募信贷放贷人，他当时正在发放我们正在讨论的这类贷款。"
+    },
+    {
+      "i": 27,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:57",
+      "en": "And he said, you know, I think this is a quote was I sat down like the most expensive lawyers in New York and just these offtake agreements and I'm like just how rock solid is the is are these agreements and he said they were very rock solid.",
+      "zh": "他说——我大概引用一下原话——「我请纽约最贵的律师坐下来审这些承购协议，我就问，这些协议到底有多铁？」他说它们非常铁。"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:09",
+      "en": "I wonder what your view and, you know, the lawyers you talk to have just how rock solid these agreements are because obviously in a bull market, these contracts of course, like, you know, very, very exceptionally high chance that they're going to be honored.",
+      "zh": "我很好奇，你自己以及你接触过的律师们，认为这些协议到底有多牢靠。因为很显然，在牛市里，这些合同当然被履行的概率非常非常高。"
+    },
+    {
+      "i": 29,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:20",
+      "en": "But if things sour in the U.N. the market turns, just what are these the recourse that these neoclouds have and you know, can the hyperscalers kind of wriggle out of them, you know, act of God clauses and the like curious here at your view here.",
+      "zh": "但如果情况恶化、市场转向，这些 neocloud 有什么追索手段？hyperscaler 能不能钻空子摆脱合同，比如援引不可抗力条款之类的？很好奇你怎么看。"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:37",
+      "en": "Yeah, you bring up a good point, Jack, with the supply and demand dynamics today, even if those SLAs are being violated, the demand for the GPUs is so voracious that the counterparty is not exiting the contract on the basis of not living up to the standards of the of the SLA.",
+      "zh": "是的，Jack，你提出了一个好问题。以今天的供需动态来看，即便那些 SLA 被违反了，对 GPU 的需求依然极其旺盛，对手方并不会因为 SLA 未达标就退出合同。"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:00",
+      "en": "And that certainly is the environment ran, it could very well change and unfortunately every SLA is different as the companies work with like to tell us. And so, and it's also a new market. So, with respect to what's, what's quote unquote market or what standard, again, it's, it's, it's, you have to dig into the details of each contract.",
+      "zh": "这当然是眼下的环境，情况完全可能改变。而且很遗憾，每一份 SLA 都不一样——就像这些公司喜欢告诉我们的那样。这也是一个新市场，所以关于什么才算「市场标准」，你必须深入每一份合同的细节。"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:25",
+      "en": "But as you said, as should the supply and demand dynamics change, it will be a matter of what can the counterparty look in, look at or look to in the contract as a way to get out.",
+      "zh": "但正如你所说，一旦供需格局改变，问题就会变成：对手方可以在合同里寻找什么条款作为脱身之道。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:38",
+      "en": "It's probably also worth considering the holistic relationship, right, if you have a contract with a single cluster, you know, with one neocloud, but you have 10 clusters with another neocloud. You may think differently about which contracts you want to stay in or get out of. And so it's something we think about a lot.",
+      "zh": "可能还要考虑整体关系，对吧？如果你在一家 neocloud 只有一个集群的合同，但在另一家 neocloud 有 10 个集群，你对哪些合同想留、哪些想走的考量可能就不同。所以这是我们经常思考的问题。"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:01",
+      "en": "And again, it's very contract specific. And it's also a matter of what risk you're taking when, you know, how, how, what's the history of the neoclouds operational performance. What's the history of the counterparties willingness to work with that, that neocloud to get over the issues that they have. So it's, it's a range. Absolutely.",
+      "zh": "再说一次，这非常取决于具体合同。也取决于你承担的是什么风险：neocloud 的运营表现历史如何？对手方与该 neocloud 合作解决问题、共渡难关的意愿历史如何？所以这是一个区间。——绝对是的。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:25",
+      "en": "It's a range. And as you pointed out, as this market develops, perhaps we may get more quote unquote market terms that folks can use, you know, rip in place into into each contract. But for now, it's it, it is fairly bespoke.",
+      "zh": "这是一个区间。而且正如你指出的，随着这个市场发展，也许我们会得到更多可以「复制粘贴」进每份合同的所谓市场标准条款。但眼下，它们还是相当定制化的。"
+    },
+    {
+      "i": 36,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:41",
+      "en": "Is it your view that the market, the market is correctly assigning the wriggliness of these contracts into the credit spread? Or is it your view that, yes, there are some wriggly contracts that the market spreads are widening there, but also spreads are widening almost as much on contracts that are very, very rock solid.",
+      "zh": "你认为市场有没有把合同的「可钻空子程度」正确计入信用利差？还是说，确实有一些容易钻空子的合同，市场利差在那里走阔，但那些非常非常牢固的合同，利差也几乎同样在走阔？"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:04",
+      "en": "So Jack, on the syndicated market side. There is not necessarily as much visibility into the contracts themselves. Those contracts are very rarely publicly disclosed as many, both the counterparty and the neocloud view them as proprietary.",
+      "zh": "Jack，在银团市场这一侧，对合同本身并没有那么多可见度。这些合同很少公开披露，因为对手方和 neocloud 双方都把它们视为商业机密。"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:21",
+      "en": "So it's, it's in fact quite hard to distinguish between the quality of the contract and syndicated markets. What I would say is the market is at this point in time distinguishing more on the counterparty and the history of the neocloud. Does it have a long operational history? Does it have many clusters that it's gotten up and running?",
+      "zh": "所以在银团市场上，其实很难区分合同质量的优劣。我会说，市场目前更多是根据对手方和 neocloud 的历史来区分：它有没有长期的运营历史？有没有成功上线运行过很多集群？"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:43",
+      "en": "Therefore it is likely they will be able to hit the SLA requirements or is it a neocloud with not as much of a track record? So I would say it's the track record of the neocloud and it is the credit quality of the counterparty that are determining the spreads or yields in today's market. That is interesting.",
+      "zh": "因而它是否更有可能达到 SLA 要求，还是说这是一家履历没那么丰富的 neocloud？所以我会说，是 neocloud 的过往记录和对手方的信用质量，在决定今天市场上的利差或收益率。——这很有意思。"
+    },
+    {
+      "i": 40,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:01",
+      "en": "So because the market doesn't have as much visibility into these contracts, the market is not able to fully determined the degree of dispersion with these contracts of how ironclad versus really they are. The market is saying, oh, it's giant hyperscalar that has $100 billion in cash that's immensely profitable. They're good for it.",
+      "zh": "也就是说，因为市场对这些合同没有足够的可见度，市场无法完全判定这些合同在「铁到什么程度」上的分化。市场只是在说：哦，这是一家账上趴着 1000 亿美元现金、盈利极其丰厚的巨型 hyperscaler，他们付得起。"
+    },
+    {
+      "i": 41,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:24",
+      "en": "That is interesting. So as someone who's running a strategy and managing capital, where does that leave you? Are you able to have a differentiated view on these contracts or are you saying, hey, like the market, we just don't have visibility into this. So not going to play.",
+      "zh": "这很有意思。那么作为一个管理策略、管理资金的人，这让你处于什么位置？你能对这些合同形成差异化观点吗？还是说，嘿，跟市场一样，我们就是没有可见度，所以不参与？"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:45",
+      "en": "I think, by and large, given the philosophy of the strategy for us, many things we do put in the too hard bucket. One way to approach it, though, is are there ways to get to diversify this risk rather than sitting within a single cluster that has certain SLA obligations?",
+      "zh": "我认为，总体而言，基于我们策略的理念，很多东西我们会扔进「太难」桶。不过有一种切入方式，是看有没有办法分散这种风险，而不是只押在承担特定 SLA 义务的单一集群上。"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:14",
+      "en": "So you can move into the corporate credit as an example that benefits from the equity value created at all of the clusters. So there are different ways to mitigate that risk, depending on where in the capital stack one chooses to sit. And that's sort of the way that we've approached it. Now, again, all situations are different.",
+      "zh": "举例来说，你可以上移到公司信用层面，它受益于所有集群创造的股权价值。所以取决于你选择在资本结构中坐在哪一层，有不同的方式来缓释这种风险。这大致就是我们的思路。当然，所有情况都不相同。"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:42",
+      "en": "But we, to the extent it's possible to diversify that risk among multiple clusters with a neocloud that does have operational history and quality credit counterparties. That's a way that we've found to play the space despite that risk.",
+      "zh": "但只要可能，把风险分散到多个集群上，选择有运营历史、对手方信用优质的 neocloud，这就是我们在这个领域博弈的方式，尽管存在这种风险。"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:01",
+      "en": "Okay, and there are neoclouds, which are often tenants of land power shells that are buying chips with debt. And then there's, you can make by, you know, the unsecured debt of the neocloud, or you could, you know, their private credit and bank transactions that are actually senior to those unsecured claims and are backed by GPUs.",
+      "zh": "好的。neocloud 往往是土地和 powered shell 的租户，它们靠债务买芯片。你可以买 neocloud 的无担保债，也有私募信贷和银行交易，它们在这些无担保债权之前受偿、并以 GPU 作抵押，"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:24",
+      "en": "So I'll call those GPU financings. Then there are loans that are backed by land power shell or by the equity of land power shell. Broadly, how would you assess the risk reward of those two trades, one lending against GPUs and the second lending against land power shell and how are they different? Yeah, that's a good question, Jack.",
+      "zh": "我把后者称为 GPU 融资。然后还有以土地加电力加机壳、或以其股权作抵押的贷款。大体上，你怎么评估这两类交易的风险回报——一类是贷款换 GPU 抵押，另一类是贷款换机壳抵押——它们有何不同？——好问题，Jack。"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:46",
+      "en": "We like to think about it in terms of an analogy, which is think of a building and a operator is attempting to purchase that building and then rent it out. So if we apply this analogy to the AI ecosystem, it is a little flipped in the sense that the shell is worth less than the inside or the furniture, the building, which is the GPUs.",
+      "zh": "我们喜欢用一个类比来思考：想象一栋楼，运营商试图买下这栋楼然后出租。把这个类比套到 AI 生态上，情况有点反过来：机壳的价值低于里面的「家具」，也就是 GPU。"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:14",
+      "en": "So as you mentioned, the considerations are different between the shell and the inside or the GPUs. So the shell, as we apply the analogy to the AI ecosystem is about 10 to 15 billion dollars of capital required to stand it up per gigawatt. On the GPU side, the capital required is something like 30 to 40 billion dollars per gigawatt.",
+      "zh": "如你所说，机壳和内部（GPU）的考量是不同的。套用到 AI 生态，机壳这边每吉瓦大约需要 100 亿到 150 亿美元的资本才能建起来。GPU 那边，每吉瓦所需资本大约是 300 亿到 400 亿美元。"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:42",
+      "en": "And as you said, the considerations are different, first and foremost, the life of the GPU and the way it is financed is quite different. So as we discussed earlier, the GPU financing is typically a five year loan that is fully paid down within that five years and results in a three and a half year or so weighted average life.",
+      "zh": "而且如你所说，两者的考量不同。首先是 GPU 的寿命及其融资方式很不一样。正如我们前面讨论的，GPU 融资通常是五年期贷款，五年内全额偿清，加权平均存续期约三年半。"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:06",
+      "en": "That is typically financed between zero to 80%, even 90% loan to cost with the other 10%, which we like to refer as the down payment funded by cash on the operator's balance sheet or another loan, which could be thought of as a HELOC. Or in some cases, if demand is so strong, it's paid for by the customer.",
+      "zh": "通常融资比例在贷款成本比（loan-to-cost）0% 到 80%、甚至 90%，剩下的 10%——我们喜欢称之为「首付」——由运营商资产负债表上的现金或另一笔贷款来出资，后者可以理解为 HELOC（房屋净值信用额度）。在某些需求极强的情况下，甚至由客户来付。"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:31",
+      "en": "So imagine a tenant wants to get into that building so badly they're willing to pay a year or two upfront of rent.",
+      "zh": "想象一下，一个租户太想搬进那栋楼了，愿意预付一两年的租金。"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:37",
+      "en": "And that's what we're seeing right now, where the customer is so eager to lock down that cluster or get those GPUs operating on their behalf that they're willing to pay one to two years, even three years of rent upfront, which defuses the need for capital come from that operators balance sheet. So that's the GPU side.",
+      "zh": "这正是我们现在看到的：客户太渴望锁定那个集群、让 GPU 尽快替自己运转，愿意预付一到两年甚至三年的租金，这就化解了运营商资产负债表出资的需要。这是 GPU 这一侧。"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:00",
+      "en": "Now on the powered shell side, what's different is the market tends to it is thought of akin to real real estate market in the sense that folks look at yield on cost. So what's the CapEx associated with building that building and what's the rent that I can earn against that building.",
+      "zh": "而在 powered shell 这一侧，不同之处在于市场倾向于把它当作房地产市场来看，也就是看成本收益率（yield on cost）：建这栋楼的资本开支是多少，我能靠它赚到多少租金。"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:22",
+      "en": "Now the contract terms rather than three to five years typically on the GPU side tend to be 10 to 20 year terms. So you're underwriting a longer dated payment stream, which means that the counterparty in the credit risk is pretty important, depending on the yield on costs that you're garnering. Now there are different flavors.",
+      "zh": "合同期限方面，GPU 那边通常是三到五年，机壳这边则往往是 10 到 20 年。所以你承销的是一笔更长期的付款流，这意味着对手方信用风险相当重要，具体还取决于你获得的成本收益率。这里还有不同的形态。"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:46",
+      "en": "What we've seen more recently is rather than building a extremely detailed and robust building with tons of redundancies, what we're seeing is contracts where the building itself is more modular, which means that it costs less. So the cost comes down from $15 million a megawatt to low as $6 million.",
+      "zh": "我们最近看到的趋势是：与其建造极其精细、冗余度很高的大楼，现在的合同里建筑本身更模块化，这意味着造价更低。成本从每兆瓦 1500 万美元降到低至 600 万美元。"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:17",
+      "en": "So you can diffuse the credit risk you're taking by reducing the CapEx dollars and increasing the rent. So if I can earn a 20 to 30% yield on my costs in year one, that means I need to believe that the tenant is going to be there for only three years to get my money back.",
+      "zh": "所以你可以通过压低资本开支、提高租金来化解你承担的信用风险。如果我第一年的成本收益率能有 20% 到 30%，那就意味着我只需要相信租户会待满三年，就能收回本钱。"
+    },
+    {
+      "i": 57,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:34",
+      "en": "So there are different ways to manage the credit risk that we're seeing in the market and we're seeing deals that are being shocked to account for that. Hey everyone, hope you're finding value in my questions. I've got a quick question for you. How much of your portfolio actually depends on the physical world?",
+      "zh": "所以我们在市场上看到不同的方式来管理信用风险，也看到交易在结构设计上把这些因素考虑了进去。——大家好，希望你们觉得我的提问有价值。我先快速问大家一个问题：你的投资组合有多少实际上依赖于物理世界？"
+    },
+    {
+      "i": 58,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:49",
+      "en": "If you own the S&P 500 more than a third is 10. Energy, materials and precious metals about 5%. Sarmaya Partners believes the next cycle belongs to tangibles. The energy and metal sectors have been underinvested and underloved for a decade.",
+      "zh": "如果你持有 S&P 500，超过三分之一集中在 10 只（大型科技）股票上，而能源、材料和贵金属加起来只占约 5%。Sarmaya Partners 认为下一个周期属于实物资产。能源和金属板块在过去十年里投资不足、无人问津。"
+    },
+    {
+      "i": 59,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:05",
+      "en": "They call it Return to Tangibles and Lens, ticker LENS, the Sarmayur ETF is an actively managed ETF that they manage to express this view. And active is the point. The team follows the theme across sectors, market caps and borders as the cycle evolves, adding where they see opportunity and trimming themes that look overextended.",
+      "zh": "他们称之为 Return to Tangibles（回归实物资产）。LENS，代码 LENS，Sarmaya ETF，是他们为表达这一观点而管理的一只主动管理型 ETF。主动管理正是关键所在。随着周期演进，团队跨板块、跨市值、跨国界追踪这一主题，在发现机会时加仓，对看起来过度扩张的主题减仓。"
+    },
+    {
+      "i": 60,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:25",
+      "en": "Miners, energy, precious metals, critical metals, all in one actively managed ticker, LENS. When inflation runs, stocks and bonds can fall together. LENS adds real asset exposure with the potential to diversify both the stock side and the bond side against inflation and geopolitical risk.",
+      "zh": "矿商、能源、贵金属、关键金属，全部纳入一个主动管理的代码：LENS。当通胀升温时，股票和债券可能一起下跌。LENS 增加了实物资产敞口，有潜力在股票端和债券端同时对冲通胀和地缘政治风险。"
+    },
+    {
+      "i": 61,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:42",
+      "en": "Learn more about the LENS ETF and their full data and comparison, including performance at SarmayaETF.com. Investing involves risk, including possible loss of principal. The fund's investment objectives, risk, charges and expenses must be considered carefully before investing.",
+      "zh": "了解更多关于 LENS ETF 的完整数据和比较（包括业绩表现），请访问 SarmayaETF.com。投资涉及风险，包括可能损失本金。投资前必须认真考虑基金的投资目标、风险、费用及开支。"
+    },
+    {
+      "i": 62,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:55",
+      "en": "This and other important information is contained in the prospectus, which may be obtained at SarmayaETF.com. Please read the prospectus carefully before investing. Thanks for listening. Let's get back to today's interview.",
+      "zh": "这些及其他重要信息载于招募说明书，可在 SarmayaETF.com 获取。投资前请仔细阅读招募说明书。感谢收听，让我们回到今天的访谈。"
+    },
+    {
+      "i": 63,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:03",
+      "en": "So I've heard a lot of engineers and data center people, semiconductor AI people talk about these modular data centers. And I thought, okay, they matter for the engineering, but you're saying that actually they make it cheaper and therefore financiers such as yourself are paying attention.",
+      "zh": "我听很多工程师、数据中心行业的人、半导体和 AI 圈的人谈过模块化数据中心。我原以为它们只是对工程重要，但你说的意思是，它们其实让成本更低，因此像你这样的融资方也在关注。"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:21",
+      "en": "So that actually matters for the financing as well. Absolutely. What's so interesting about the proliferation of the AI ecosystem is how dependent it is on financing.",
+      "zh": "所以这实际上对融资也很重要。——绝对如此。AI 生态的扩张如此有意思的一点，就是它对融资的依赖程度之深。"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:34",
+      "en": "And so a lot of these decisions at the operational level have to take into account the financing availability, particularly as we move forward where the CAPX numbers get bigger and bigger. The returns matter and the credit considerations matter when you think about how much of this build out is going to be funded by credit.",
+      "zh": "所以很多运营层面的决策都必须把融资可得性考虑进去，尤其是往后走，资本开支数字越来越大。回报率和信用因素都很重要，因为你要考虑这轮建设中有多少会靠信贷来出资。"
+    },
+    {
+      "i": 66,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:57",
+      "en": "So for financing the chips, GPUs, you said that they're often five year loans and they're paid back in three and three and a half years. To what degree is that taking a view on the weighted average life of a chip? Because as you know, I'm sure you encounter this and see this argument.",
+      "zh": "说到给芯片、GPU 融资，你说它们往往是五年期贷款、大约三年到三年半偿清。这在多大程度上是对芯片寿命（加权平均存续期）下注？因为你肯定也遇到并见过这种论点——"
+    },
+    {
+      "i": 67,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:17",
+      "en": "Often there are folks who are depreciation bears on the chip. They make the following argument that if AI is so powerful and the top GPU designers are so brilliant, which of course they are, and they're increasing the power of the chip.",
+      "zh": "常有一些对芯片持「折旧熊派」观点的人，他们的论证是这样的：如果 AI 如此强大，顶级 GPU 设计者如此聪明——他们当然是——而且他们每 12 到 18 个月就在提升芯片的算力，"
+    },
+    {
+      "i": 68,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:33",
+      "en": "So every 12 to 18 months, which of course they are, then the value of these chips should depreciate in value and that often a five year life or a six or seven year life is too much.",
+      "zh": "那么这些芯片的价值理应折旧得很快，五年、六年或七年的寿命假设往往太长了。"
+    },
+    {
+      "i": 69,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:47",
+      "en": "Now I will make this argument that over the past 18 months, those GPU depreciation bears, I'll call them, they have been wrong, but of course that doesn't mean that they will continue to be wrong.",
+      "zh": "我要说的是，过去 18 个月里，那些我称之为 GPU 折旧熊派的人一直被打脸，但这当然不意味着他们会继续错下去。"
+    },
+    {
+      "i": 70,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:57",
+      "en": "So I just want, what is your response to that as a lender who is making loans against the GPUs and just how rapid do these weighted average lives of depreciation have to be before it becomes an issue for the credit? So to clarify a couple of things, the average, the stated maturity of these loans is about, is five years.",
+      "zh": "所以我想知道，作为一个以 GPU 为抵押放贷的人，你怎么回应？折旧的加权平均寿命要快到什么程度，才会成为信贷的问题？——先澄清几点：这些贷款的名义期限约为五年。"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:24",
+      "en": "The full amount of the loan is typically paid down in five years. So you loan $100, you get fully paid back in five years. The weighted average life is about three and a half when you think about the amount outstanding over the period of time that the loan is outstanding.",
+      "zh": "贷款全额通常在五年内偿清。也就是说你借出 100 美元，五年内全额收回。而按贷款存续期间的未偿余额计算，加权平均存续期约为三年半。"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:41",
+      "en": "Now, on the depreciation question or the residual value question, it is a great debate. No one knows the answer. So then the question is, well, what is the risk that the lender is really taking here? What does the lender have to believe?",
+      "zh": "至于折旧问题，或者说残值问题，这是一场大辩论，没人知道答案。那么问题就变成了：放贷人在这里真正承担的风险是什么？放贷人需要相信什么？"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:59",
+      "en": "And if the loan is tied to a contract that has that same life of five years, the bet is, will that counterparty be there? To pay that rent over the five years? If that counterparty is there, it doesn't necessarily matter what happens to the residual value of GPUs.",
+      "zh": "如果贷款绑定的合同期限同样是五年，那赌的就是：对手方会不会在这五年里持续付租金？如果对手方一直在，GPU 残值发生什么其实并不那么重要，"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:18",
+      "en": "If the loan is repaid during the contractual period in which the counterparty owes those payments because your loan goes to zero over that time period. There is operational risk as we discussed. The neocloud needs to operate that cluster up to the standards of the hyperscale or whoever the counterparty is paying for those GPUs.",
+      "zh": "因为在对手方应付这些款项的合同期内，贷款会被偿清——你的贷款余额在那段时间内归零。当然还有我们讨论过的运营风险：neocloud 需要把集群运营到 hyperscaler（或为这些 GPU 付款的对手方）要求的标准。"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:37",
+      "en": "So long as you get those two things right, you are not making a bet on residual values of GPUs. They are guaranteed by the GPUs and the residual value, but more senior to that guarantee is the guarantee of the hyperscale or offtake agreement.",
+      "zh": "只要这两点你都做对了，你就不是在赌 GPU 的残值。贷款由 GPU 及其残值作担保，但排在这个担保之前、更优先的，是 hyperscaler 或承购协议的担保。"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:51",
+      "en": "So if the offtake agreement fails, you have the GPUs as an additional security, but that's not the only security. That's right, Jack.",
+      "zh": "所以如果承购协议失效，你还有 GPU 作为额外担保，但那不是唯一的担保。——没错，Jack。"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:00",
+      "en": "And what's interesting just to take a step back and think about the broader markets and what we're seeing real time, there is a recent SPV that was structured to purchase GPUs and that SPV has a lease with what could be considered a hyperscaler.",
+      "zh": "退一步看更大的市场、看我们实时观察到的东西，也很有意思。最近有一单 SPV（特殊目的载体），结构上是用来购买 GPU 的，这个 SPV 与一家可以算作 hyperscaler 的公司签了租约。"
+    },
+    {
+      "i": 78,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:30",
+      "en": "And that lease has, of course, to raise debt to purchase the GPUs that sit inside that SPV, which is then leased back to the hyperscaler.",
+      "zh": "为了购买放在这个 SPV 里的 GPU，它当然要举债，然后再把 GPU 回租给 hyperscaler。"
+    },
+    {
+      "i": 79,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:40",
+      "en": "Now, what's interesting about this particular deal is there isn't the same sort of requirements on the operational side that we were talking about earlier, which is to say there is a provision where the hyperscaler has to pay the rent so long as the clusters are stood up. There's no SLA associated with this particular cluster.",
+      "zh": "这笔交易有意思的地方在于，它没有我们之前谈到的那种运营层面的要求——也就是说，条款规定只要集群搭建起来，hyperscaler 就必须付租金。这个特定集群没有挂钩 SLA。"
+    },
+    {
+      "i": 80,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:08",
+      "en": "And furthermore, the lenders to that SPV have a deficiency claim should they not get their money back at the end of those five years or so, back up to the investment grade rated parent. And that deal came just over 8%.",
+      "zh": "此外，如果五年左右到期时 SPV 的放贷人拿不回钱，他们对投资级评级的母公司有不足额追索权（deficiency claim）。这笔交易的收益率刚刚超过 8%。"
+    },
+    {
+      "i": 81,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:31",
+      "en": "So when we're thinking about cost of capital and what it will take to finance incremental deals, there is that consideration if a hyperscaler is issuing debt with those, rather an SPV tied to the hyperscalers issuing debt with those provisions at that rate. One does have to ask oneself, where does cost of capital go?",
+      "zh": "所以当我们思考资本成本、思考为增量交易融资需要什么条件时，就要考虑这一点：如果一个与 hyperscaler 挂钩的 SPV 带着这些条款发债，利率就是那个水平，那就得问自己：资本成本会走向哪里？"
+    },
+    {
+      "i": 82,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:52",
+      "en": "If I can get those protections in this particular instance, it is likely to go wider should this issuance continue? Probably a different deal, but there was a deal that was done just before I believe the Tomorrowx conference where I caught your panel, which was excellent.",
+      "zh": "如果我能在这一单里拿到那些保护条款，而这类发行还在继续，利差很可能走得更宽。——可能是另一笔交易，但在我看到你的那场精彩小组讨论的 TomorrowX 大会之前不久，有一笔交易，"
+    },
+    {
+      "i": 83,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:12",
+      "en": "And it was a deal of a Primo hyperscaler that basically was selling a joint venture interest in some of its data centers. So basically it was monetizing some of the data centers that it owns. And I believe the like stated yield was 7%. And I know it's more complicated than that.",
+      "zh": "是一家顶级 hyperscaler 出售其部分数据中心的合资权益。基本上是把它自有的一些数据中心变现。我记得披露的收益率是 7%。我知道事情比这更复杂。"
+    },
+    {
+      "i": 84,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:31",
+      "en": "But to me, it's just like on the one hand, I guess you could say it's bullish because okay, the market's evolving and hyperscalers are able to access this capital by doing this somewhat bespoke ish transaction. But on the other hand, it's like, well, the hyperscalers are raising at 7%.",
+      "zh": "但在我看来，一方面，你可以说这是利好，因为市场在演进，hyperscaler 能够通过这种偏定制化的交易获得这类资本。但另一方面，又会想：hyperscaler 自己融资都要 7% 了。"
+    },
+    {
+      "i": 85,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:45",
+      "en": "So any other entity who is not a hyperscaler who was expecting to be borrowing at 6.5% or 7%, they should pour cold water on their face. Yeah, Jack, you bring up a good point. The cost of capital is widening.",
+      "zh": "所以任何其他不是 hyperscaler、还指望以 6.5% 或 7% 借款的主体，都该给自己泼盆冷水。——是的，Jack，你说得对。资本成本正在走阔。"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:00",
+      "en": "Now that deal that you're referencing to be clear, the 7% or so is the cap rate associated with that specific set of assets that were purchased. So the way to think about that is that's what the market or the purchasers believe is the total value of that collection of data centers.",
+      "zh": "要澄清一下，你提到的那笔交易，7% 左右是所购那组特定资产对应的资本化率（cap rate）。可以这样理解：这是市场或买家认为那一组数据中心的总价值所对应的水平。"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:24",
+      "en": "Now the way in which they finance it, I believe they chose the CNBS markets to finance it at a relatively lower loan to cost than we have seen in the Powered Shell space. And that cost of capital came at pretty reasonable rates, probably mid to high single digits.",
+      "zh": "至于融资方式，我记得他们选择了 CMBS（商业房地产抵押贷款支持证券）市场，贷款成本比低于我们在 powered shell 领域常见的水平，资金成本在相当合理的利率上，大概是中高个位数。"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:47",
+      "en": "But the point remains, a 7% cap rate is more reflective of the market's value of those data centers, which could be taken as a fairly bullish data point. We haven't really seen many transactions with respect to purchases of AI data centers.",
+      "zh": "但要点仍然成立：7% 的 cap rate 更多反映的是市场对这些数据中心价值的判断，这可以算是一个相当利好的数据点。我们还没有真正看到多少 AI 数据中心收购类的交易。"
+    },
+    {
+      "i": 89,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:07",
+      "en": "How are you assessing the risk and reward within this space generally? Obviously, the strategy is looking at everything, not just AI and data centers. So if x% was an allocation to this sector and the widespread's widened so much, you might take an allocation that's 1.2x or 1.5x or whatever.",
+      "zh": "你总体上怎么评估这个领域的风险回报？显然你们的策略看的是所有东西，不只是 AI 和数据中心。所以如果原来对这个板块的配置是 x%，而利差走阔了这么多，你们可能会把配置提到 1.2 倍、1.5 倍之类的。"
+    },
+    {
+      "i": 90,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:35",
+      "en": "I'm not going to ask you to give numbers, but can you qualitatively say your view of the space? What was it in May when spreads were not that wide and what is it now that spreads are quite wide?",
+      "zh": "我不会要求你给出具体数字，但你能不能定性地谈谈你对这个领域的看法：在利差还没那么宽的 5 月份是什么样子，而现在利差已经相当宽了又是什么样子？"
+    },
+    {
+      "i": 91,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:49",
+      "en": "I think what we're seeing today versus 6 to 12 months ago really is this dynamic where one can earn relatively high yields, say high single digits with investment grade type backing.",
+      "zh": "我认为今天与 6 到 12 个月前相比，我们看到的真正是这样一种动态：你可以获得相对高的收益率，比如高个位数，而且背后是投资级类型的支撑。"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:05",
+      "en": "So that's pretty compelling. What it does make one question is risk reward in the sub-investment grade market where you're capped on your upside, you're earning your coupon and perhaps some appreciation up to par.",
+      "zh": "这相当有吸引力。它真正让人质疑的，是次投资级市场的风险回报：在那里你的上行空间是封顶的，你赚的是票息，也许再加上到面值为止的一些升值。"
+    },
+    {
+      "i": 93,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:19",
+      "en": "And your downside is a little bit harder to cuff in some of these instances if you are in fact taking residual value risk or you're taking counterparty risk with a counterparty that is not a hyperscalar.",
+      "zh": "而在某些情况下，如果你实际上承担了残值风险，或者承担的对手方风险来自一个不是 hyperscaler 的对手方，你的下行就更难封顶。"
+    },
+    {
+      "i": 94,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:32",
+      "en": "So it's really a lens on where can you earn above market yields and where is the upside downside in that opportunity relative to what we've seen in the high yield and leverage loan space.",
+      "zh": "所以真正的问题是一个视角：在哪里能赚到高于市场的收益率，那个机会的上行与下行相比如何——相对于我们在高收益债和杠杆贷款领域所见的水平。"
+    },
+    {
+      "i": 95,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:47",
+      "en": "So what's gotten more compelling is the investment grade side of the market and it I believe will continue to push yields out in the sub-investment grade side of the market, which at some point makes those interesting as well so long as the risk reward is there.",
+      "zh": "所以变得更有吸引力的是市场的投资级一侧，而且我相信它会继续把收益率推向次投资级一侧，到某个时点，只要风险回报合适，次投资级也会重新变得有意思。"
+    },
+    {
+      "i": 96,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:04",
+      "en": "So I would say on the whole the investment grade side has gotten more interesting. We would expect more issuance as this build out continues, which should push yields wider across the board and that should compel interest back in the sub-investment grade side of the market.",
+      "zh": "所以我会说，总体上投资级一侧变得更有意思了。我们预计随着这轮建设继续，发行量会增加，应该会推动收益率全面走阔，那应该会让次投资级一侧重新出现有吸引力的机会。"
+    },
+    {
+      "i": 97,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:21",
+      "en": "Okay, so right now you're constructive on the investments grade side of the market where spreads are wide compared to history, perhaps a little bit more cautious on the sub-investment grade.",
+      "zh": "好，所以目前你对投资级一侧持建设性看法——那里的利差相比历史水平已经很宽——而对次投资级可能稍微谨慎一些。"
+    },
+    {
+      "i": 98,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:34",
+      "en": "Why is that the case and how would you qualitatively describe the distress in the sub-investment grade market? I believe the firm Oak Tree is a massive pioneer, basically invented the space, distress debt.",
+      "zh": "为什么会这样？你会怎么定性描述次投资级市场里的困境状况？我想你们公司 Oaktree 是这个领域巨大的先驱，基本上发明了困境债（distressed debt）这个领域。"
+    },
+    {
+      "i": 99,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:49",
+      "en": "Are we not at those levels yet? Because certainly in events like 2008, obviously buying up distress paper can be a very compelling opportunity.",
+      "zh": "我们还没到那种程度吗？因为很显然，在 2008 年这样的事件中，买入困境债券可以是极具吸引力的机会。"
+    },
+    {
+      "i": 100,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:00",
+      "en": "I wouldn't characterize the AI sub-investment grade space as distressed yet or at this point in time. So it's more a matter of if you think about a bond issued at 9 or 10% last year, it's now trading at let's say 13%.",
+      "zh": "我不会说 AI 相关的次投资级领域目前或此刻已经陷入困境。更多是这样：想想去年以 9% 或 10% 发行的债券，现在假设按 13% 交易。"
+    },
+    {
+      "i": 101,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:20",
+      "en": "The total return opportunity is your coupon, so 8% plus a couple points of appreciation to maturity. So it's not necessarily hitting the equity like returns one would expect in distress debt. So it's just a matter of when this paper was issued and what the upside profile looks like relative to the downside.",
+      "zh": "总回报机会就是你的票息，比如 8%，再加上到面值之间的几个点的升值空间。所以它并不一定能带来人们在困境债中期望的那种股票式回报。关键只是这些债券是什么时候发行的，以及上行空间相对下行空间是什么样子。"
+    },
+    {
+      "i": 102,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:42",
+      "en": "And so certainly a lot of that paper will be just fine. You will have, in the case of the power shells we're talking about, the construction risk will get mitigated as that site gets up and running.",
+      "zh": "当然，其中很多债券最终会安然无恙。就以我们谈到的 powered shell 为例，随着站点建成投运，建设风险会被化解，"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:57",
+      "en": "And the counterparty will still be there to pay. That will be fine. It's just a matter of total return opportunity that's available at the prices that we see today. I will caveat the answer, Jack, to say that it's not to say that we don't find this space compelling. It's more about the fact that loans and bonds are capped in the upside.",
+      "zh": "对手方也还会在那里付款，那就没问题。问题只是在今天的价格水平下，可获得的总回报机会有多大。Jack，我要给这个答案加个限定：并不是说我们觉得这个领域没有吸引力，更多是因为贷款和债券的上行空间是封顶的。"
+    },
+    {
+      "i": 104,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:22",
+      "en": "So where we are finding interesting opportunities is in the convertible bond market where in many cases you have your downside protection in the form of the bond.",
+      "zh": "所以我们真正发现有趣机会的地方是可转债市场。在很多情况下，你以债券的形式获得下行保护。"
+    },
+    {
+      "i": 105,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:33",
+      "en": "Remember, a convert has an equity option attached to it. And so in that instance, if you disagree with the market and you're right, you can make multiples of your money through that instrument as opposed to being capped in a bond or a loan.",
+      "zh": "记住，可转债附带一个股票期权。所以在这种情形下，如果你与市场看法不同而且你是对的，你可以通过这个工具赚到数倍于本金的回报，而不是像债券或贷款那样上行封顶。"
+    },
+    {
+      "i": 106,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:49",
+      "en": "And many of these Bitcoin miners converted into powered shell providers have issued convertible bonds as well as the neoclouds. So that's an area where you can have the downside protection and the asymmetric upside in the same instrument.",
+      "zh": "而且很多转型做 powered shell 的比特币矿商，以及 neocloud，都发行过可转债。所以这是一个你可以在同一个工具里兼得下行保护和不对称上行空间的领域。"
+    },
+    {
+      "i": 107,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:05",
+      "en": "Yes. And those convertible bonds are the claims often at the same level as unsecured bonds or are they junior to those unsecured or senior? And how do the yields in those markets compare if it was just the loan and had no call option embedded in it? Yeah. So the way typically these converts have been issued is up at the parent level.",
+      "zh": "好。那些可转债的求偿权通常与无担保债处于同一层级，还是次级或优先于它们？如果单纯是一笔不含嵌入看涨期权的贷款，这些市场的收益率相比如何？——是这样，这些可转债通常发行在母公司层面。"
+    },
+    {
+      "i": 108,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:36",
+      "en": "So when you think about either a neocloud or a data center operator, you have the parent and then below that you have each specific site, whether that's an SPV with the GPUs in it that go to the offtaker or a specific data center say in Texas or Pennsylvania as an example.",
+      "zh": "想想一个 neocloud 或数据中心运营商：上面是母公司，下面是一个个具体站点，可能是装着 GPU、对应承租方的 SPV，也可能是比如位于 Texas 或 Pennsylvania 的某个具体数据中心。"
+    },
+    {
+      "i": 109,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:54",
+      "en": "So each of those subsidiaries is financed. That's got the, like we were talking about the analogy earlier, that's got the financing for the shell itself or it's got the financing for the GPU.",
+      "zh": "每一个这样的子公司都有融资。就像我们之前那个类比里说的，有的是机壳本身的融资，有的是 GPU 的融资。"
+    },
+    {
+      "i": 110,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:05",
+      "en": "Now, the equity that sits on top of or behind the GPU level that that's funded up by the parent, the way that many of them funded that equity to stand up the power shell or stand up the GPU was done through converts at the parent level.",
+      "zh": "而坐在 GPU 层面之上或之后的股权，是由母公司出资的。很多公司当初为搭建 powered shell 或 GPU 筹集那部分股权资金，用的就是母公司层面的可转债。"
+    },
+    {
+      "i": 111,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:23",
+      "en": "So the claim is an unsecured claim up at the parent, which means it is the equity that is created down at the subsidiary levels, whether that's a five powered shells or it's five different GPU clusters.",
+      "zh": "所以求偿权是母公司层面的无担保债权，这意味着它对应的是子公司层面创造出来的股权价值——无论是五个 powered shell，还是五个不同的 GPU 集群。"
+    },
+    {
+      "i": 112,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:37",
+      "en": "So when I reference earlier, you're sort of diversifying the risk, perhaps one GPU cluster or one powered shell doesn't work out, but you have the benefit of diversification, diversification amongst many different projects.",
+      "zh": "所以我之前说的分散风险就是这个意思：也许某一个 GPU 集群或某一个 powered shell 出了问题，但你受益于在众多不同项目之间的分散化。"
+    },
+    {
+      "i": 113,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:50",
+      "en": "Another frequent user of the convertible market is a Bitcoin treasury. And they like often I remember like during the 2021 like those the like if you the the the loans of the unsecured.",
+      "zh": "可转债市场的另一个常客是比特币储备公司（Bitcoin treasury）。我记得 2021 年前后，那些公司的无担保——"
+    },
+    {
+      "i": 114,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:02",
+      "en": "I'm sorry, the convertible bonds coupon was like 1% or maybe even 0% like very low. Is that also true where in convertible markets where like basically the value is really an embedded option, not that not the yield.",
+      "zh": "抱歉，是那些可转债的票息低到 1% 甚至可能是 0%，非常低。可转债市场是不是也这样——价值主要在于嵌入的期权，而不是收益率？"
+    },
+    {
+      "i": 115,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:15",
+      "en": "That has historically been true and and Jack the the convertible bond market has been a very popular sub sector to issue in for AI related companies.",
+      "zh": "历史上确实如此。而且 Jack，可转债市场一直是 AI 相关公司非常热门的一个发行子板块，"
+    },
+    {
+      "i": 116,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:28",
+      "en": "For the reasons that that you called out the volatility of these stocks has been in many cases upwards of 100% and so the value of the option that the convert market gives them brings the coupon down that they have to pay in as well.",
+      "zh": "原因正是你说的那些：这些股票的波动率在很多情况下高达 100% 以上，所以可转债市场给它们的期权价值，把它们要付的票息压了下来。"
+    },
+    {
+      "i": 117,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:44",
+      "en": "So you think about it as what I'm buying is partly a dead instrument, partly an equity option. And because the volatility of the equity markets in these companies has been so high, the equity option was a significant component of the value.",
+      "zh": "可以这样理解：你买的一部分是债务工具，一部分是股票期权。因为这些公司股票市场的波动率太高，股票期权成了价值中相当大的一部分。"
+    },
+    {
+      "i": 118,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:56",
+      "en": "And that meant that the coupon in many cases was small. Now what you've seen with more recent issuance is that the coupon has stepped up a little bit. So there is more than zero coupon say one and a half to 3%.",
+      "zh": "这就意味着很多情况下票息很小。而你在较新的发行中看到的变化是，票息有所抬升，不再是零票息，比如 1.5% 到 3%。"
+    },
+    {
+      "i": 119,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:12",
+      "en": "And so there is a cash component of these bonds. And as these these converts have traded below par, the yield is akin to what you see in the unsecured dead markets because it is the same collateral in these in the clouds or the power shell providers.",
+      "zh": "所以这些债券有了现金收益的部分。而随着这些可转债跌到面值以下交易，其收益率已经接近无担保债市场——因为担保物是一样的，都是这些 neocloud 或 powered shell 提供商。"
+    },
+    {
+      "i": 120,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:31",
+      "en": "So you get the benefit of the credit yield, plus the equity option. And so, yes, at new issue the coupon was low, but given the dollar price move in many of these convertible bonds, the yield is now more like a credit instrument.",
+      "zh": "所以你兼得信用收益率和股票期权的好处。是的，新发行时票息很低，但鉴于很多可转债的美元价格已经下跌，现在的收益率更像信用工具了。"
+    },
+    {
+      "i": 121,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:50",
+      "en": "I know to institutional investors and this was referenced on the stage at Tomorrow X convertible bonds have an opportunity because of that embedded option basically, you know, is possible for strategies to trade around it and you know harvest alpha and do that and I guess technically that is",
+      "zh": "我知道对机构投资者来说——TomorrowX 大会的舞台上也提到过——可转债因为那个嵌入期权，策略上可以围绕它交易、收割超额收益。我想严格来说，"
+    },
+    {
+      "i": 122,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:06",
+      "en": "available to retail investors as well but you know folks better be prepared to like be on the computer all day long. So is that also something that your strategy finds interesting is that is that opportunity.",
+      "zh": "散户投资者也能参与，但最好做好整天守在电脑前的准备。那么，这种机会也是你们策略觉得有意思的吗？"
+    },
+    {
+      "i": 123,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:16",
+      "en": "So we found interesting is the convertible market when they price these converts. They typically cap the volatility component of the equity option to 60%.",
+      "zh": "我们觉得有意思的是可转债市场本身。给这些可转债定价时，股票期权的波动率部分通常被封顶在 60%。"
+    },
+    {
+      "i": 124,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:30",
+      "en": "And as I mentioned, the equity volatility that you see in the options market or the equity itself has been north of 100%. So there is a divergence between the equity option that is priced into the convert and the option value that's priced into the equity markets.",
+      "zh": "而我提到过，你在期权市场或股票本身上看到的股票波动率超过 100%。所以可转债中定价的股票期权，与股票市场中定价的期权价值之间存在背离。"
+    },
+    {
+      "i": 125,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:47",
+      "en": "Now one important component is typically the maturity of the convertible bond is three to five years and options markets for equities are typically liquid really only out at most to a year.",
+      "zh": "其中一个重要因素是，可转债的期限通常是三到五年，而股票期权市场的流动性通常最多只到一年。"
+    },
+    {
+      "i": 126,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:04",
+      "en": "So there is a difference in in the time value of these options, which is part of the reason why one would argue that the volatility should be capped in the convertible bond.",
+      "zh": "所以这些期权的时间价值存在差异，这也是有人认为可转债里波动率应该封顶的部分原因。"
+    },
+    {
+      "i": 127,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:16",
+      "en": "But if you have a fundamental view on what the stock should be worth, you can arbitrage the difference in volatility priced into both of these markets. And so you there are interesting ways to reduce your cost basis in these convertibles.",
+      "zh": "但如果你对股票应有的价值有基本面判断，你就可以在两个市场定价的波动率差异之间套利。所以有一些很有意思的方式可以降低你持有这些可转债的成本基础，"
+    },
+    {
+      "i": 128,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:38",
+      "en": "If you want to take a fundamental view on on the stock price. So there have been instances where we've we've expressed that view. But as you mentioned, Jack, these are volatile markets, and you really have to be nimble to be able to take advantage of these dislocations.",
+      "zh": "前提是你要对股价采取基本面观点。确实有一些案例，我们表达过这种观点。但正如你所说，Jack，这些市场波动很大，你必须非常敏捷，才能利用这些错位。"
+    },
+    {
+      "i": 129,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:01",
+      "en": "Explain just again, and perhaps maybe a little bit more simply what you meant by vol volatility being captured. Do you mean that like let's say if there is a stock that on average it's it trades you 5% up or down which you know multiplied by 16 or like 15.87 whatever is like an 80 vol that actually the option",
+      "zh": "能不能再解释一下，也许更简单一点，你说的波动率被封顶是什么意思？你是说，比如一只股票平均每天涨跌 5%，乘以 16 或者 15.87 之类的，就是 80 的波动率，而实际上"
+    },
+    {
+      "i": 130,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:25",
+      "en": "that you know that someone could get in a convertible market is capped at 60 meaning that the option is underpriced. Is that what you're saying.",
+      "zh": "有人在可转债市场里拿到的期权被封顶在 60，意味着这个期权被低估了。你是这个意思吗？"
+    },
+    {
+      "i": 131,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:33",
+      "en": "So on its surface, yes, but remember that the value of the option is a function of many different components, which also includes the time value of that option, and the risk of that option being able to be exercised meaning is the company going to be around.",
+      "zh": "从表面上看，是的。但记住，期权的价值是许多不同因素的函数，其中还包括期权的时间价值，以及期权能否被行权的风险——也就是这家公司还能不能活着。"
+    },
+    {
+      "i": 132,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:51",
+      "en": "So with a highly volatile stock, the likelihood that a near term near dated option, which in the equity markets as you said in your examples, let's say it's an 80 vol stock.",
+      "zh": "对于一只高波动率的股票来说，近期到期的期权——就像你例子里说的股票市场，假设是一只 80 波动率的股票，"
+    },
+    {
+      "i": 133,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:04",
+      "en": "Well, if I'm buying a three or six month option, the company will probably be around my my options will expire and I'll be able to, you know, I will have exercises or not.",
+      "zh": "如果我买的是三个月或六个月的期权，公司大概率还活着，期权会到期，我可能行权也可能不行权。"
+    },
+    {
+      "i": 134,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:15",
+      "en": "Within the convert markets, that option, the ability to exercise it is longer dated, right? It's three to five year maturity. So again, assigning that ability to exercise over that time period is really a fun, a fundamental question is the company going to be around.",
+      "zh": "但在可转债市场里，那个期权的行权窗口更长，对吧？是三到五年的期限。所以在那段时间里能否行权，其实是一个基本面问题：公司还能不能活到那时候。"
+    },
+    {
+      "i": 135,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:31",
+      "en": "So that is more difficult to price. And the way that that is expressed in a shorthand manner is by capping the ball. That's very interesting. Tell us about talk to us about the conditions in the credit default swap market. CDS.",
+      "zh": "这就更难定价了。而用简化的方式表达这一点，就是给波动率封顶。——非常有意思。跟我们讲讲信用违约互换（CDS）市场的情况吧。"
+    },
+    {
+      "i": 136,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "41:50",
+      "en": "These, these instruments are credit protection on on on bonds can be on other things as well. Certainly folks who are on financial Twitter on on XC, the very popular charts of these credit default spreads widening meaning that the implied default rate that the market is",
+      "zh": "这些工具是对债券（也可以是其他标的）的信用保护。经常在金融 Twitter、也就是 X 上混的人，肯定见过那些信用违约利差走阔的热门图表，意味着市场隐含的违约率——"
+    },
+    {
+      "i": 137,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:12",
+      "en": "expecting is going up, although I'm sure there's lots of flow dynamics that are are relevant here. What what would you say is causing these CDS spreads to widen back to the example that we talked about of let's take this real estate operator.",
+      "zh": "预期在上升——尽管我确信这里也有很多相关的资金流动态。你会说是什么导致这些 CDS 利差走阔？——回到我们之前谈过的那个例子，就拿这个房地产运营商来说。"
+    },
+    {
+      "i": 138,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:32",
+      "en": "The CDS spread in this instance of a neocloud is a reflection of the, the credit risk up at the hold code. So said neocloud has 1020 different projects at the GPU cluster level, you know, contract with hyperscalar contract with AI native contract with AI lab, all those contracts sit underneath",
+      "zh": "在这里，neocloud 的 CDS 利差反映的是控股公司（holdco）层面的信用风险。假设这家 neocloud 在 GPU 集群层面有 10 个、20 个不同的项目：与 hyperscaler 签的合同、与 AI 原生公司签的合同、与 AI 实验室签的合同，所有这些合同都在下面，"
+    },
+    {
+      "i": 139,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:54",
+      "en": "and those are financed with GPU financing and then equity that comes from the parent. So the credit risk up here again is the equity of all those different clusters, which is to say, effectively, the residual value of GPUs.",
+      "zh": "由 GPU 融资加上来自母公司的股权出资。所以控股公司层面的信用风险，其实就是所有这些不同集群的股权价值——换句话说，实际上就是 GPU 的残值。"
+    },
+    {
+      "i": 140,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:10",
+      "en": "If I can rent that GPU out after year five after all the debt is paid down, then all that cash flow flows up to the parent. But in the meantime, in the, in the intervening three years, what is that neocloud doing? They're raising capital to go build out more clusters.",
+      "zh": "如果五年之后、所有债务偿清之后我还能把 GPU 租出去，那所有现金流都会上归母公司。但在此期间，在中间的三年里，neocloud 在做什么？它们在融资去建更多集群。"
+    },
+    {
+      "i": 141,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:26",
+      "en": "So all the cash flow that will flow up to the parent is pretty long dated, which means again, it's a long dated view on the value of GPUs in years three to five. And when you think about what, how to take a view or how that's expressed, well, you've got a financially levered cluster down here.",
+      "zh": "所以所有将上归母公司的现金流都相当远期，这又意味着，它是对第三到第五年 GPU 价值的一个远期判断。而当你思考如何对这个问题下判断时：下面是一个财务杠杆很高的集群。"
+    },
+    {
+      "i": 142,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:50",
+      "en": "Remember, we talked about the GPU debt, 80% of the cost or even 90% of the cost. And you're not going to see the value accrue to the equity for, for a couple of years. So it's financially levered and it is also operationally levered as more and more clusters are stood up.",
+      "zh": "记住我们说过的 GPU 债务——成本的 80% 甚至 90%。而且你要过几年才能看到价值向股权累积。所以它既有财务杠杆，随着越来越多集群上线，还有经营杠杆——"
+    },
+    {
+      "i": 143,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:08",
+      "en": "Well, my GNA goes down as a percentage of my revenue and hopefully the cash flows start to inflect thereafter. But it's, it's really hard to know today what the value of those cash flows will be in the future, which is all to say that it is a volatile underwrite,",
+      "zh": "随着规模扩大，销货成本（COGS）占收入的比例下降，之后现金流有望迎来拐点。但今天真的很难知道这些现金流在未来会值多少钱。所有这些想说的是，这是一个波动性很高的承销标的，"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:28",
+      "en": "which means that the spread should reflect the uncertainty associated with knowing that number. So it's not necessarily, in our opinion, a view on whether or not the company has immediate default risk, but rather it's hard to say what that the holdco is going to be worth in three to five years once we see those cash flows.",
+      "zh": "意味着利差应该反映「无法确定那个数字」所带来的不确定性。所以在我们的观点里，这不一定是对公司是否存在即时违约风险的判断，而是很难说三到五年后、当我们看到那些现金流时，这家控股公司会值多少钱。"
+    },
+    {
+      "i": 145,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:51",
+      "en": "So the question really is everything up here at the holdco level is a view on the equity value or the residual value of the GPUs. And that is a hotly contested and hard to know answer. And so the yield that one should expect or what do I need to earn to take that risk?",
+      "zh": "所以问题其实是：控股公司层面的一切，都是对股权价值或者说 GPU 残值的判断。而这是一个争论激烈、难以知道答案的问题。那么，承担这个风险应该期待多少收益率、我需要赚多少？"
+    },
+    {
+      "i": 146,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:15",
+      "en": "It's reasonable to me that that's a higher number than it was six months ago, because there's more uncertainty in the market with respect to that question. And so to an equity person, an unsecured bond is a bonded senior, but to a credit person who's looking at SPVs and leveraged loans, bank loans, an unsecured bond is junior.",
+      "zh": "对我来说，这个数字比六个月前更高是合理的，因为市场在这个问题上的不确定性更大了。所以对股票投资者来说，无担保债是债券、是优先的；但对看着 SPV、杠杆贷款、银行贷款的信贷投资者来说，无担保债是次级的。"
+    },
+    {
+      "i": 147,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:37",
+      "en": "So it is equity like and junior to those more senior cash flows in the same way that equity is junior to the unsecured bond. That's interesting. Okay, so that is a fundamental view that you just laid out. In terms of a flow view, how much do you think that the significant widening in some instances,",
+      "zh": "所以它更像股权，次级于那些更优先的现金流，就像股权次级于无担保债一样。——有意思。好，这是你刚刚阐述的一个基本面观点。从资金流的角度看，你认为显著的走阔——有些时候"
+    },
+    {
+      "i": 148,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:59",
+      "en": "in some instances, hyperscalar, but also Neocloud, CDS, how much of it is from that fundamental view you said, or from a flow view? And I'll say this is quite a liquid and opaque market, even though it's on Twitter all the time.",
+      "zh": "是 hyperscaler 的 CDS，但也是 neocloud 的 CDS——其中有多少来自你说的那个基本面观点，多少来自资金流视角？而且我想说，这是一个相当不透明、流动性又差的市场，尽管它整天出现在 Twitter 上。"
+    },
+    {
+      "i": 149,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:14",
+      "en": "And like there was a prominent German bank, for example, like three years ago, its credit CDS was widening and everyone was making this big deal about it. But I learned from a contact that actually like the number of trades in a month were like 40.",
+      "zh": "比如说三年前有一家知名的德国银行，它的 CDS 在走阔，所有人都在大做文章。但我从一位联系人那里了解到，其实一个月的成交笔数也就 40 笔左右。"
+    },
+    {
+      "i": 150,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:26",
+      "en": "So it's obviously an incredibly illiquid instrument that is, you know, the price might not reflect exactly like a consensus bearishness that it might see. And in other words, is it like the multi-strategy, long short folks who own a ton of semiconductor stocks and they're buying the CDS as a hedge,",
+      "zh": "所以这显然是一种流动性极差的工具，价格未必真的反映它看似承接的那种共识性看空。换句话说，是那些持有大量半导体股票、买 CDS 做对冲的多策略多空基金在买，"
+    },
+    {
+      "i": 151,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:43",
+      "en": "or is it, you know, credit funds who have launched their hedging, or is it the people who are issuing the CDS or selling the CDS, taking the credit risk, they've stepped out of the market because they're concerned.",
+      "zh": "还是启动了对冲的信贷基金在买？还是说那些发行 CDS、卖出 CDS、承担信用风险的人因为担心而退出了市场？"
+    },
+    {
+      "i": 152,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:58",
+      "en": "Exactly like how would you attribute from a flow view, not just a fundamental view, why, you know, how this market space has been evolving with the CDS widening over the past few months? It is generally a less liquid market, but it is tied to the spread of a given company.",
+      "zh": "具体来说，从资金流的角度而不只是基本面的角度，你会怎么归因——为什么过去几个月这个市场的 CDS 一直在走阔？——它总体上是一个流动性较差的市场，但与特定公司的债券利差挂钩。"
+    },
+    {
+      "i": 153,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:16",
+      "en": "So one reference point is if a given hyperscaler has billions and billions of investment grade debt that's outstanding or debt of any kind, unsecured debt of any kind, the CDS should roughly tie to the spreads one can find in purchasing or selling the bonds of that same company. So that's your, let's say, fundamental reference point.",
+      "zh": "所以一个参照点是：如果某家 hyperscaler 有数十亿乃至数百亿美元的投资级债务或其他任何无担保债务在外，其 CDS 应该大致对应买卖同一家公司债券所能找到的利差。这算是你的基本面参照点。"
+    },
+    {
+      "i": 154,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:43",
+      "en": "On the technical side, a couple of things to note. You may see banks with exposure to a company, let's say they provide a construction loan or a revolver of some sort as they do in their day-to-day business, and they want to protect themselves or hedge a little bit of their credit risk they're taking with that company.",
+      "zh": "在技术层面，有几点值得注意。你可能会看到对某公司有敞口的银行——比如它们在日常业务中提供了建设贷款或某种循环授信——想要保护自己，对冲一点它们承担的信用风险，"
+    },
+    {
+      "i": 155,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:07",
+      "en": "They may be buying the CDS without necessarily a fundamental view, but rather a risk mitigation portfolio strategy. Yeah, it's like if you have a house and you live next to a body of water, you buy flood insurance, not because you expect your house to be flooded, but just kind of got to do it. Yeah, absolutely, absolutely.",
+      "zh": "它们可能在买 CDS，未必出于基本面观点，而是一种风险缓释的组合策略。——是啊，就像你房子挨着水边就买洪水保险，不是因为你觉得房子会被淹，而是不得不买。——是的，绝对如此。"
+    },
+    {
+      "i": 156,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:27",
+      "en": "And so should these banks want to do more business with a company involved in the space, they may have to purchase that CDS. The same may go for an insurance company that has exposure to that same credit.",
+      "zh": "所以如果这些银行想与该领域的公司做更多业务，它们可能就得买入 CDS。对同一信用有敞口的保险公司可能也是如此。"
+    },
+    {
+      "i": 157,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:43",
+      "en": "So there's certainly a technical flow associated with it that comes from exposure, and it could also extend to vendors that do business with a company that are interested in purchasing CDS.",
+      "zh": "所以确实存在由敞口带来的技术性资金流，而且这可能延伸到与该公司有业务往来的供应商，它们也有兴趣买 CDS。"
+    },
+    {
+      "i": 158,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:57",
+      "en": "And certainly as it becomes more topical, perhaps a vendor who didn't know about that as a way to hedge the risk, maybe now they're participating in the market. So it's partly that Jack, and it's partly just the flood of issuance across the space in terms of just quantum of debt that's outstanding and will continue to be issued.",
+      "zh": "而且随着这个话题越来越热，也许某个原本不知道可以用这种方式对冲风险的供应商，现在也参与到市场里来了。所以一部分是这个原因，Jack；另一部分就是整个领域债务发行的洪流——存量债务的规模以及将持续发行的规模。"
+    },
+    {
+      "i": 159,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:19",
+      "en": "As that increases the required return from the incremental buyer, the investment grade buyer, it naturally will then push out the CDS and it could become a little reflexive. The unsecured market looks at the CDS and vice versa, and it could push things wider.",
+      "zh": "随着存量增加，边际买家（投资级买家）要求的回报上升，自然就会推高 CDS，而且可能变得有点反身性：无担保债市场看着 CDS，CDS 又看着无担保债市场，互相把利差推得更宽。"
+    },
+    {
+      "i": 160,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:36",
+      "en": "I also want to ask, who are kind of the buyers or where is the home for a lot of this non-investment grade build out debt? So, you know, certainly you have your huge credit ETFs for investment grade as well as high yield. Those are, you know, accessible to RIAs and retail investors.",
+      "zh": "我还想问，谁是这些非投资级建设债务的买家，或者说它们的归宿在哪里？当然，投资级和高收益都有巨型信用 ETF，那是 RIA（注册投资顾问）和散户投资者可以接触到的。"
+    },
+    {
+      "i": 161,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:58",
+      "en": "Then you have your large funds, you have your endowments in those across the strategies and the investment grade and the like. And certainly there are credit funds that are hunting for distress.",
+      "zh": "然后有大型基金、捐赠基金，横跨各种策略和投资级之类的。当然也有专门猎捕困境机会的信贷基金。"
+    },
+    {
+      "i": 162,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:13",
+      "en": "Your strategy is, you know, one of several at Oak Tree, but it just makes me think, like, if you're, you know, a value opportunity strategy and you're looking at distressed opportunities and you're saying that you actually prefer investment grade over non-investment grade,",
+      "zh": "你们的策略是 Oaktree 若干策略之一，但这让我想到：如果你们是一个价值机会策略，寻找困境机会，而你们又说其实更偏好投资级而非非投资级，"
+    },
+    {
+      "i": 163,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:30",
+      "en": "I'm just like, well, who is, what strategies are owning non-investment grade, you know? As I said before, it is a matter of, you know, our strategy because we run concentrated, we can put a lot of things in the too hard bucket. We're concentrated fund and we have the ability to put things in the too hard bucket.",
+      "zh": "我就会想：那么是谁、什么策略在持有非投资级？——正如我之前说的，这是策略属性的问题。我们的策略因为集中持仓，可以把很多东西扔进「太难」桶。我们是集中型基金，有能力把东西放进「太难」桶。"
+    },
+    {
+      "i": 164,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "50:53",
+      "en": "Now, if you're managing a fund that is tied to an index, you're explicitly underweight that specific bond or that subsector if you're not taking it. And that in of itself presents a different kind of risk. So to answer your question more directly, there is still trillion and a half of high yield bond AUM out there.",
+      "zh": "但如果你管理的基金挂钩某个指数，不买某只债券或某个子板块，你就是显性地低配它，这本身就构成另一种风险。更直接地回答你的问题：市场上仍有 1.5 万亿美元的高收益债管理规模，"
+    },
+    {
+      "i": 165,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:15",
+      "en": "There's a trillion and a half or so of loans, so three trillion of sub-investment grade across high yield and leverage loan on the syndicated side, probably another two trillion of private credit investment grade capital.",
+      "zh": "还有约 1.5 万亿美元的贷款，也就是银团端高收益加杠杆贷款合计 3 万亿美元的次投资级市场，私募信贷大概还有 2 万亿美元的投资级资金。"
+    },
+    {
+      "i": 166,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:28",
+      "en": "And then what we call the asset-backed finance market, which is a little harder to size, but something like three to five billion. So there's plenty of capital out there to address this sub-investment grade market.",
+      "zh": "再加上我们所说的资产支持融资（asset-backed finance）市场——这个规模较难估算，大概在 30 亿到 50 亿美元之间。所以市场上有充足的资金来对接这个次投资级市场。"
+    },
+    {
+      "i": 167,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:41",
+      "en": "And remember, as we stand today, most of this debt, although it has a sub-investment grade rating, does have either a backstop or a direct contract with a hyperscalar counterparty. So it's not necessarily a proclamation that this is uninvestable.",
+      "zh": "而且记住，站在今天，这些债务大多虽然评级在投资级以下，但要么有兜底方，要么直接与 hyperscaler 对手方签有合同。所以这不一定等于宣称它们不可投资。"
+    },
+    {
+      "i": 168,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:01",
+      "en": "It's rather a question of risk reward for a fund like ours that has a very high absolute return focus. It's just not necessarily a fit for our strategies. There is, as I mentioned before, plenty of this debt that will be just fine, that has an investment grade backstop or a contract that will be funded by these markets.",
+      "zh": "对像我们这种绝对回报要求非常高的基金来说，这更多是一个风险回报是否合适的问题——只是不一定契合我们的策略。正如我之前提到的，其中有大量债务会安然无恙，有投资级兜底或合同，会被这些市场消化。"
+    },
+    {
+      "i": 169,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:32",
+      "en": "Are the debt markets big enough to handle the huge amount of supply to finance this buildout? So when we talk about this market as a whole, most of the debt is issued in the investment grade markets. And the investment grade markets are something like $10 trillion on the U.S. side and something like $8 trillion on the non-U.S. side.",
+      "zh": "债务市场够不够大，能否承接为这轮建设融资的海量供给？——谈论整个市场时，大部分债务发行在投资级市场。投资级市场在美国这边大约 10 万亿美元，非美这边大约 8 万亿美元。"
+    },
+    {
+      "i": 170,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:58",
+      "en": "So call it almost $20 trillion of investment grade capital or AUM that's out there. And today the hyperscalars still represent a fairly low percentage of the outstanding debt, number one. And number two, when we look at the hyperscalar balance sheets, they are relatively lowly levered.",
+      "zh": "所以说市场上有近 20 万亿美元的投资级资金或管理规模。而今天 hyperscaler 在存量债务中的占比仍然相当低，这是第一点。第二点，看 hyperscaler 的资产负债表，它们的杠杆率相对较低。"
+    },
+    {
+      "i": 171,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:22",
+      "en": "So if we take into account the consensus cap X next year and the fact that it implies the hyperscalar is going to be cashflow negative, it would imply that they will be coming to the market.",
+      "zh": "如果把明年市场共识的资本开支考虑进去，以及它意味着 hyperscaler 将转为现金流为负，那就意味着它们会来到债券市场融资。"
+    },
+    {
+      "i": 172,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:34",
+      "en": "But when you roll those numbers up, it does appear that the investment grade markets can accommodate the amount of debt that they will issue next year.",
+      "zh": "但把这些数字汇总起来看，投资级市场似乎有能力承接它们明年将要发行的债务规模。"
+    },
+    {
+      "i": 173,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:45",
+      "en": "And again, a lot of the debt that is not going to the investment grade markets has some sort of investment grade association probably that allows it to get over the finish line in the sub-investment grade market. And again, that's going to be a much smaller portion.",
+      "zh": "同样，那些不进入投资级市场的债务，很多都有某种投资级关联，大概率能帮助它们在次投资级市场完成发行。而且这部分的规模会小得多。"
+    },
+    {
+      "i": 174,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "53:59",
+      "en": "So when we think about it, the vast majority is investment grade backed or direct investment grade. And a small portion doesn't have some kind of investment grade counterparty or backstop. And that's the market that will be a focus and a question as to whether or not the markets can absorb it.",
+      "zh": "所以我们思考这个问题时，绝大部分债务要么由投资级背书、要么本身就是投资级；只有一小部分没有投资级对手方或兜底。而那部分市场才是焦点，才是市场能否吸收的疑问所在。"
+    },
+    {
+      "i": 175,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:19",
+      "en": "More a question of credit risk than necessarily ability of the market to handle it from a portfolio perspective. So before the election and kind of the panic about are these data centers going to be built? I think the main concern in the market is, you know, is AI real? Are these chips going to decline in value?",
+      "zh": "这更多是信用风险的问题，而不是市场从组合角度能否承接的问题。——所以在早前，在关于这些数据中心的恐慌出现之前，我想市场的主要担忧是：AI 是不是真的？这些芯片的价值会不会下跌？"
+    },
+    {
+      "i": 176,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:40",
+      "en": "Now, you know, a newer risk has emerged, not that it's the risk is new, but that the perception of the risk is certainly new of operational risk about these these data centers.",
+      "zh": "现在，一个较新的风险浮现了——不是说风险本身新，而是对风险的认知肯定是新的——就是这些数据中心的运营风险。"
+    },
+    {
+      "i": 177,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:49",
+      "en": "How would you, in terms of your concerns and your assessment of the risk, which is kind of a greater risk, the risk that, you know, the AI boom is going to reverse broadly, kind of a macro bet, or that, no, actually, it continues.",
+      "zh": "就你的担忧和你对风险的评估而言，哪个是更大的风险：是 AI 热潮整体逆转的风险——一种宏观层面的押注；还是说热潮其实会延续，"
+    },
+    {
+      "i": 178,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "55:06",
+      "en": "It's just that a lot of these data centers that we thought were going to be built that there's loans outstanding to aren't going to be built for regulatory reasons, permit reasons, and actually it's going to be, you know, drastically extended.",
+      "zh": "只是很多我们原以为会建成、并且有贷款在外的数据中心，会因为监管原因、审批原因而根本建不起来，实际上会被大幅拖延？"
+    },
+    {
+      "i": 179,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:17",
+      "en": "The risk, certainly, or the debate rather is around the speed of the build out relative to the speed of adoption or seeing ROI or the diffusion, if you will. We're seeing a collision of the physical realities of building very large projects with the speed and the improvements of these models.",
+      "zh": "风险——或者说争论——当然围绕着建设速度相对于采用速度、看到 ROI 的速度、或者说扩散速度的问题。我们正在看到建造超大型项目的物理现实，与模型改进的速度发生碰撞。"
+    },
+    {
+      "i": 180,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:45",
+      "en": "Also, in contrast to the speed at which, let's say, an enterprise changes its work habits. So the mismatch, should there be one, is certainly, you know, that risk is top of mind for us.",
+      "zh": "还要对比比如一家企业改变其工作习惯的速度。所以那种错配——如果真有的话——这个风险当然是我们最挂在心上的。"
+    },
+    {
+      "i": 181,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:02",
+      "en": "Interestingly, the question on the physical build out, it's likely that the buildings that are permitted that already have zoning and the agreements with the utilities, we think they're likely to get built.",
+      "zh": "有意思的是，关于物理建设这个问题：那些已经获得许可、已经有分区规划和公用事业协议的建筑，我们认为它们大概率会建成。"
+    },
+    {
+      "i": 182,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:22",
+      "en": "And what is an interesting outcome or a node here is if we've slowed down the building that's further out, say, 28, 29, it may allow for more time for enterprises and society as a whole to digest and diffuse the AI in a way where we start to see the ROI in a more paced manner that allows for sort of proof of concept",
+      "zh": "这里一个有意思的结果或观察点是：如果我们放慢更远期——比如 28 年、29 年——的建设，可能会给企业和整个社会更多时间去消化和扩散 AI，让我们开始以一种更有节奏的方式看到 ROI，允许某种概念验证（proof of concept）"
+    },
+    {
+      "i": 183,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:51",
+      "en": "that aligns supply and demand a little better. So certainly it's a risk. The pace at which these models are improving is just incredible and getting that, you know, from that adoption, they see it at the labs to adoption in our workplace or your workplace is a different question.",
+      "zh": "使供给和需求对齐得更好。所以这当然是一个风险。这些模型改进的速度简直不可思议，而从实验室看到的采用，走到我们 workplace 或你的 workplace 里的采用，是另一个问题。"
+    },
+    {
+      "i": 184,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "57:10",
+      "en": "Earlier you referenced the Neocloud unsecured bonds as a HELOC, home equity line of credit, I believe is the acronym, and you said that on stage at the event. I'm curious, why do you call it a HELOC, and what are the consequences of it being so within the stack?",
+      "zh": "刚才你把 neocloud 的无担保债比作 HELOC——我记得是房屋净值信用额度（home equity line of credit）的缩写——你在那场活动的舞台上也是这么说的。我很好奇，为什么叫它 HELOC？它在资本结构中处于这个位置会带来什么后果？"
+    },
+    {
+      "i": 185,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "57:33",
+      "en": "It's really a matter of trying to clarify or simplify the way that this build out is financed. So back to the analogy, the inside of the house is the more expensive component of the house of the entire build out. So 30 to 40 billion dollars of CapEx per gigawatt. It is very difficult to come up with 30 to 40 billion dollars if you're a business that's been around one to two years.",
+      "zh": "这其实是为了厘清、简化这轮建设的融资方式。回到那个类比：房子里面是整个建筑中最贵的部分。也就是每吉瓦 300 亿到 400 亿美元的资本开支。如果你是一家只有一两年历史的公司，要拿出 300 亿到 400 亿美元是非常困难的。"
+    },
+    {
+      "i": 186,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:01",
+      "en": "So debt is an important component of financing this build out. And so for that 30 to 40 billion dollars, as we spoke about, the amount of which that CapEx that you can fund with debt is partly dependent upon the counterparty. Is it a hyperscaler? Is it a frontier lab? Does it have investment grade backing behind that? Et cetera.",
+      "zh": "所以债务是这轮建设融资的重要组成部分。对于那 300 亿到 400 亿美元，正如我们谈过的，其中能用债务融资的资本开支部分，一定程度上取决于对手方：是 hyperscaler 吗？是前沿实验室（frontier lab）吗？背后有投资级支撑吗？等等。"
+    },
+    {
+      "i": 187,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:28",
+      "en": "And so for that 80%, that's going to be debt. Now the other 20% of that 30 to 40 billion dollars of CapEx has to be funded by the operator. And if that operator is a relatively new business, it's not necessarily true that they'll have 10 billion or 5 billion of cash sitting around to complete that CapEx check that they have to cut.",
+      "zh": "那 80% 会是债务。而 300 亿到 400 亿美元资本开支中剩下的 20% 必须由运营商出资。如果这个运营商是一家相对新的公司，它未必有 100 亿或 50 亿美元现金闲置在那里，去完成它必须开出的那张资本开支支票。"
+    },
+    {
+      "i": 188,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "58:53",
+      "en": "So in order for them to fully finance that, there is this equity component of 5 to 10 billion. And either they can put their own cash in, they can do that by raising equity, selling shares, or they can borrow against it, effectively borrow against the equity of that slice of GPUs that they're going to finance.",
+      "zh": "所以为了全额融资，就有了这个 50 亿到 100 亿美元的股权部分。它们要么投入自有现金，要么通过发行股票、出售股份来募集股权，要么就可以借款——实际上是拿它们要融资的那部分 GPU 的股权来借款。"
+    },
+    {
+      "i": 189,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:19",
+      "en": "And that's what we refer to as the HELOC. So effectively, one way to think about it is unsecured debt that sits on top of your mortgage, if you will. And that's a lever that you can choose to finance. And now what we're seeing today is, as that HELOC, in our example, gets more expensive, called teens yields.",
+      "zh": "这就是我们所说的 HELOC。所以可以这样理解：它是坐在你的按揭贷款之上的无担保债务，是你可以选择用来融资的一个杠杆。而今天我们看到的是，随着这个例子中的 HELOC 变得更贵——10% 出头的收益率，"
+    },
+    {
+      "i": 190,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "59:41",
+      "en": "The NEO Cloud has different options available to them. They can raise equity, just as we saw today in one of the big NEO Clouds. Or if the customer is, if the demand is there and the customer really wants to get their hands on that cluster, they may pay a couple of years of rent in advance, which is known as a prepayment.",
+      "zh": "neocloud 有不同的选项可用。它们可以募集股权，就像今天我们刚在其中一家大型 neocloud 身上看到的。或者如果需求在那里、客户真的想拿到那个集群，客户可能预付几年租金，这就是所谓的预付款（prepayment）。"
+    },
+    {
+      "i": 191,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "60:00",
+      "en": "So those three options are available in the NEO Cloud. The HELOC is one of them that was tapped when that market was attractive, and now it's less attractive. But demand is so strong, they're able to pay it with customer funds.",
+      "zh": "所以 neocloud 手上有这三个选项。HELOC 是其中之一，在那个市场有吸引力的时候被启用了，现在它吸引力下降了。但需求如此强劲，它们可以用客户的钱来付。"
+    },
+    {
+      "i": 192,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:13",
+      "en": "Okay, so if the NEO Clouds, if they're a fleet of ships, and they have several engines, three engines, one of the engines, the HELOC unsecured market, that engine is kind of like faltering a little bit. But that doesn't mean that the ship is necessarily going to stop running.",
+      "zh": "好，所以如果 neocloud 是一艘船，有好几台引擎，三台引擎，其中一台——HELOC 无担保市场——这台引擎有点熄火的意思。但这不意味着船就一定会停止前进。"
+    },
+    {
+      "i": 193,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:31",
+      "en": "There are other engines in the ship. This prepayment thing, yes. The customers are prepaying them. One of the NEO Clouds that's not the biggest one was kind of a pioneer in the prepayments.",
+      "zh": "船上还有别的引擎。这个预付款的事，是的，客户在给它们预付款。其中一家不是最大的 neocloud，算是预付款模式的先驱。"
+    },
+    {
+      "i": 194,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:42",
+      "en": "And now the bigger one is doing more prepayments. My question when I was reading those headlines is, how come you weren't doing that all the time of getting the hyperscalers to prepay? How much are they giving up in terms of prepayment?",
+      "zh": "而现在更大的那家也在做更多预付款。我看到那些新闻标题时的问题是：怎么不一直这么做，让 hyperscaler 预付呢？它们在预付款上让渡了多少利益？"
+    },
+    {
+      "i": 195,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:55",
+      "en": "And I guess how welcome I suppose vary is that in the credit markets because it kind of de-risks things to some degree.",
+      "zh": "而且我想，这在信贷市场有多受欢迎？因为它在某种程度上降低了风险。"
+    },
+    {
+      "i": 196,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:01",
+      "en": "This is all a function of balancing the levers that one has in terms of return on assets. And so a trade-off of receiving a higher prepayment from the customer typically means that the rate that the customer pays on a GPU per hour basis is lower over the entirety of the contract.",
+      "zh": "这一切都是在权衡你手上关于资产回报的各种杠杆。取舍在于：从客户那里收到更高的预付款，通常意味着客户在整个合同期内按小时支付的 GPU 费率会更低。"
+    },
+    {
+      "i": 197,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:22",
+      "en": "So that is typically the trade-off. So frankly it's a matter of putting into the spreadsheet what your cost of debt is or your cost of equity is and measuring that against the trade-off of doing a prepayment instead of funding with debt or equity.",
+      "zh": "所以这通常就是那个取舍。坦白说，这就是把你的债务成本或股权成本填进电子表格，与做预付款（而不是用债务或股权融资）的取舍进行比较。"
+    },
+    {
+      "i": 198,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:38",
+      "en": "And as it stands right now, that prepayment, despite the fact that it likely results in lower dollars per hour per GPU in terms of rental rates, it's more attractive than borrowing at 10%, 15%.",
+      "zh": "而就目前的情况，预付款虽然可能导致每 GPU 每小时的租金收入更低，但它比以 10%、15% 的利率借款更有吸引力。"
+    },
+    {
+      "i": 199,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:52",
+      "en": "And again, it's just a matter of the equation has changed that the number you put in your spreadsheet when it was 8% cost of debt before for that HELOC now that's almost doubled.",
+      "zh": "再说一次，这只是等式变了：以前那个 HELOC 的债务成本是 8%，你在电子表格里填的是那个数字，而现在它几乎翻倍了。"
+    },
+    {
+      "i": 200,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:01",
+      "en": "So they are just using all levers available to them. So in short, it was more attractive to do the HELOC. And today it's more attractive to do the prepayment from a total return basis.",
+      "zh": "所以他们只是在动用所有可用的杠杆。简言之，当时做 HELOC 更有吸引力，而今天从总回报的角度看，做预付款更有吸引力。"
+    },
+    {
+      "i": 201,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "62:12",
+      "en": "How closely are you and the team at your strategy are paying attention to GPU rental rates? There's the spot rate and then the term rate, the one-year rate, the two-year rate, and then of course the contracts that the hyperscalers are doing with the giant labs are many, many years.",
+      "zh": "你和你的策略团队对 GPU 租赁费率的关注有多密切？有现费率，有期限费率——一年期、两年期——当然还有 hyperscaler 与那些巨型实验室签的合同，期限往往是很多很多年。"
+    },
+    {
+      "i": 202,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "62:26",
+      "en": "So how close are you paying attention to this rate and what is your characterization of the change in the rates over the past three months as equity prices have declined and credit has widened?",
+      "zh": "那么你们对这个费率的关注有多密切？而且在股价下跌、信用利差走阔的过去三个月里，你会如何描述费率的变化？"
+    },
+    {
+      "i": 203,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:39",
+      "en": "What we've seen in rates for GPUs has generally been a little bit of a faltering called mid-year and that's generally increased. What's important to recognize though is the indices are somewhat limited in the amount of data that they have access to that participants in the market are making available.",
+      "zh": "我们在 GPU 费率上看到的情况，总体上是年中之时有点走软，之后普遍有所回升。但要认识到很重要的一点：这些指数能拿到的数据相当有限——市场参与者愿意披露的数据就那么多。"
+    },
+    {
+      "i": 204,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:03",
+      "en": "So the vast majority of the GPU rental market is long-term bilateral contracts between a neocloud and hyperscaler or an AI lab that don't necessarily get reported.",
+      "zh": "GPU 租赁市场的绝大部分，是 neocloud 与 hyperscaler 或 AI 实验室之间的长期双边合同，这些合同未必会被上报。"
+    },
+    {
+      "i": 205,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:14",
+      "en": "So this spot market, if you wanted to go and rent a GPU for an hour, you could go to a website and you could potentially rent it in the next hour. That market exists, but it is a small fraction of the overall market.",
+      "zh": "至于现货市场——如果你想租一块 GPU 用一小时，你可以上一个网站，可能下一个小时就能租到。这个市场是存在的，但只占整体市场很小的一部分。"
+    },
+    {
+      "i": 206,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:32",
+      "en": "So we try not to extrapolate too much. Now you have to take in all pieces of the mosaic to make sure that you're aware of all data points, but it's not necessarily the only data point just because of the low volumes that are shown and the fact that every cluster and every GPU is different.",
+      "zh": "所以我们尽量不做过度外推。当然，你必须把拼图的每一块都纳入进来，确保自己了解所有数据点，但它未必是唯一的数据点——正因为显示的成交量很低，而且每个集群、每块 GPU 都不一样。"
+    },
+    {
+      "i": 207,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "63:55",
+      "en": "The next generation of GPUs is going to cost more, which means that the dollar per hour that is required to achieve the same return on assets is going to be higher. So it's more a function of the implied return that an operator is earning than it is necessarily the dollar price itself.",
+      "zh": "下一代 GPU 的成本会更高，这意味着要实现同样的资产回报，所需的每小时美元价格也会更高。所以这更多是运营商赚取的隐含回报的问题，而不一定是美元价格本身的问题。"
+    },
+    {
+      "i": 208,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "64:13",
+      "en": "So we talked a lot about the investment grade component that's backing some of these non-investment grade deals. It's important to think about the game theory that drives a lot of this ecosystem.",
+      "zh": "我们已经谈了很多为这些非投资级交易提供支撑的投资级成分。重要的是要思考驱动这个生态大量行为的游戏理论。"
+    },
+    {
+      "i": 209,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "64:28",
+      "en": "So on the part of the hyperscalers and the labs, it's the goal of reaching RSI or the best model that's going to garner them more and more market share.",
+      "zh": "在 hyperscaler 和实验室这边，目标是实现 RSI（递归式自我改进）或做出最好的模型，从而赢得越来越多的市场份额。"
+    },
+    {
+      "i": 210,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "64:38",
+      "en": "So that's one battle of the giants that's going on. Another really important one to consider is that of the Silicon Makers. So you've got an incumbent with very high gross margins and you've got a lot of challengers out there.",
+      "zh": "这是正在进行的一场巨头之战。另一场非常值得关注的，是芯片制造商之间的战争：你有一家毛利率非常高的在位者，外面还有一大堆挑战者。"
+    },
+    {
+      "i": 211,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "64:55",
+      "en": "And at this point in time, the balance sheet of those Silicon Makers is pretty healthy. And one way they've used their balance sheet is to support these sub-investment grade deals.",
+      "zh": "而眼下，这些芯片制造商的资产负债表相当健康。它们使用资产负债表的方式之一，就是支持这些次投资级交易。"
+    },
+    {
+      "i": 212,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "65:07",
+      "en": "And I believe we're going to continue to see that. And so when we think about the viability of these sub-investment grade deals, a lot of it may come down to the support that the Silicon Makers provide.",
+      "zh": "而且我相信我们会继续看到这一点。所以当我们思考这些次投资级交易的可行性时，很大程度上可能取决于芯片制造商提供的支持。"
+    },
+    {
+      "i": 213,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "65:21",
+      "en": "And this is a way for them to ensure that their Silicon is used and adopted by the market, number one. And number two, the use of the Neoclouds is or the partnership with the Neoclouds that they've stood up is, in our view, a way to reach the enterprise customer rather than the hyperscaler.",
+      "zh": "第一，这是它们确保自己的芯片被市场使用和采用的方式。第二，在我们的观点里，它们对 neocloud 的利用、或与之建立的合作关系，是触达企业客户——而不是 hyperscaler——的一条路径。"
+    },
+    {
+      "i": 214,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "65:45",
+      "en": "So over time, if this strategy is successful, we would expect more contracts directly between the Neoclouds and enterprise customers as opposed to the hyperscalers that they were signing contracts with, which were necessary for them to get the credit.",
+      "zh": "所以随着时间推移，如果这个策略成功，我们预计 neocloud 与企业客户之间的直接合同会越来越多，取代它们当初为获得信用支持而不得不与 hyperscaler 签的合同。"
+    },
+    {
+      "i": 215,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "66:01",
+      "en": "So if the Silicon Makers can stand between and provide that credit component, then those Neoclouds can build a business going directly to enterprise and thus diversify themselves and reach perhaps escape velocity with a book of business with enterprise direct.",
+      "zh": "也就是说，如果芯片制造商能站在中间提供信用成分，那些 neocloud 就能建立直接面向企业客户的业务，从而实现自身多元化，并可能凭借直连企业的业务簿达到「逃逸速度」。"
+    },
+    {
+      "i": 216,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "66:21",
+      "en": "I'm glad you brought this up. I wanted to ask you about this, that the chip makers, the chip designers are adding credit support in some cases. They invested in Neoclouds. Other times they provide a credit guarantee.",
+      "zh": "很高兴你提到这一点，我正想问：芯片制造商、芯片设计者在某些情况下正在增加信用支持。有时它们投资 neocloud，有时它们提供信用担保，"
+    },
+    {
+      "i": 217,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "66:33",
+      "en": "Other times they say, okay, yeah, yeah, if there's issues, we will, you know, guarantee the payment. You're saying that in the beginning they were doing that for hyperscalers.",
+      "zh": "有时它们说「好的好的，出了问题我们担保付款」。你说的是，一开始它们是为 hyperscaler 这么做，"
+    },
+    {
+      "i": 218,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "66:45",
+      "en": "Now they're doing it for Neoclouds. And ultimately, they are doing that with the end customer. So that would be the two big labs, although perhaps also, you know, Grockbot or something else like that. And you bring that up wide.",
+      "zh": "现在是为 neocloud 这么做，而最终，它们会面向终端客户这么做——也就是那两大实验室，不过也许还有 Grok 或类似的东西。你把这一点讲得很宽泛。"
+    },
+    {
+      "i": 219,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:01",
+      "en": "So a lot of the debate on the Neoclouds is, of course, residual value of GPUs. But it's also, can they stand up a business that's not reliant upon the hyperscalers? So at the inception of this Neoclouds lives, the only way that they were going to get financing again, $30 to $40 billion a gigawatt was in reliance upon the counterparty.",
+      "zh": "所以关于 neocloud 的很多争论，当然是 GPU 残值问题，但也是它们能否建立一个不依赖 hyperscaler 的业务。在这些 neocloud 生命的最初阶段，它们获得融资的唯一途径——再说一次，每吉瓦 300 亿到 400 亿美元——就是依赖对手方。"
+    },
+    {
+      "i": 220,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:23",
+      "en": "So that counterparty almost had to be the hyperscalers. So you've had these Neoclouds that were built on large contracts with hyperscalers. But the hyperscalers are building, you know, their own silicon, they're building their own data centers, and they're serving AI through their own cloud services.",
+      "zh": "所以那个对手方几乎必须是 hyperscaler。于是你看到这些 neocloud 是靠与 hyperscaler 的大合同建立起来的。但 hyperscaler 在自研芯片、自建数据中心，并通过自己的云服务提供 AI。"
+    },
+    {
+      "i": 221,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:45",
+      "en": "So one question is, well, what's the reason for the Neoclouds to be around in three to five years? Well, one is if supply and demand are so out of balance and they've got the chips in the power, that's a pretty good reason to exist.",
+      "zh": "所以一个问题是：三到五年后，neocloud 存在的理由是什么？其一，如果供需如此失衡，而它们手里有芯片和电力，那就是一个相当好的存在理由。"
+    },
+    {
+      "i": 222,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "67:58",
+      "en": "But the second reason may be that they're better at serving the enterprise customers that ultimately are the consumers of those tokens. And so one way to do that is they stand up a cluster with GPUs that are sold then to hyperscalers who then ultimately serves the tokens.",
+      "zh": "但第二个理由可能是，它们更擅长服务那些最终消费 token 的企业客户。一种做法是建一个集群，把 GPU 算力卖给 hyperscaler，由后者最终提供 token 服务。"
+    },
+    {
+      "i": 223,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "68:16",
+      "en": "Another way to do that is serve the tokens directly to an enterprise customer. And you've seen some of those deals directly with some quantitative trading shops as an example.",
+      "zh": "另一种做法是直接把 token 服务提供给企业客户。你已经看到一些这样的交易，比如与某些量化交易公司直接签约。"
+    },
+    {
+      "i": 224,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "68:30",
+      "en": "And so one way to effectuate standing up a cluster and purchasing the CapEx is by the silicon providers providing their credit so that the Neocloud doesn't have to sign a contract with a hyperscaler. Now that opens up the world for them to sign contracts directly with the end user so long as they have the software to serve those tokens.",
+      "zh": "所以，实现「搭建集群并支付资本开支」的一种方式，就是由芯片供应商提供它们的信用，这样 neocloud 就不必与 hyperscaler 签合同。这就为它们打开了直接与终端用户签约的大门——只要它们有服务这些 token 的软件。"
+    },
+    {
+      "i": 225,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "68:54",
+      "en": "So in the end state, if that hyperscaler contract comes up for renewal and the Neocloud is able to sign that not again with the hyperscaler, but rather with 10 different enterprises, that creates a lot more terminal value for that Neocloud.",
+      "zh": "所以在终局状态下，当那份 hyperscaler 合同到期续签时，如果 neocloud 能够签下的不再是 hyperscaler，而是 10 家不同的企业，那将为这家 neocloud 创造大得多的终值。"
+    },
+    {
+      "i": 226,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "69:09",
+      "en": "Yes. And looking at it from the chip designers, the two largest chip designers have been providing a lot of this support. You know, there's no secret that their chips cost an inordinate amount of money. And one way to help the ecosystem would be to lower their prices and lower their average selling price their gross margin would go down.",
+      "zh": "是的。而且从芯片设计者的角度看，两家最大的芯片设计者一直在提供大量这类支持。众所周知，它们的芯片贵得离谱。帮助生态的一种方式本来是降价、降低平均售价——但那样它们的毛利率就会下降。"
+    },
+    {
+      "i": 227,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "69:28",
+      "en": "Obviously they haven't wanted to do that. So instead they are investing in some of their customers which has led to this this allegation of circular financing. Explain how that impacts the credit markets, your world on the one hand is competition. Hey, I want to be the one providing this credit support.",
+      "zh": "显然它们不想那么做。所以取而代之，它们在投资自己的部分客户，这就引来了「循环融资」的指控。请解释一下这对信贷市场的影响。你们的世界一方面存在竞争：「嘿，提供这种信用支持的应该是我，"
+    },
+    {
+      "i": 228,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "69:46",
+      "en": "I want to get these these juicy yields. On the other hand, if you already have made these loans, it's perhaps a good thing because it's an additional cushion.",
+      "zh": "我想赚这些肥美的收益率。」另一方面，如果芯片商已经放了这些款，那也许是好事，因为这是额外的一层缓冲。"
+    },
+    {
+      "i": 229,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "69:54",
+      "en": "Yeah. So when the credit markets are underwriting a GPU deal, if if it has the the the credit support, whether it's a residual value guarantee, or in some cases, the silicon providers actually renting the chips at base price, the the credit fund XYZ is underwriting the cash flows of an investment grade chip maker.",
+      "zh": "是的。当信贷市场承销一笔 GPU 交易时，如果它有信用支持——无论是残值担保，还是某些情况下芯片供应商实际按基础价格租回芯片——那么 XYZ 信贷基金承销的其实是一家投资级芯片制造商的现金流。"
+    },
+    {
+      "i": 230,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "70:19",
+      "en": "And in this case, when you're looking at the balance sheet of the chip makers, they're in a very healthy position. So it becomes easier to underwrite a higher loan to cost and a lower rate which allows for that neocloud to then have to put in less equity but also more importantly to achieve",
+      "zh": "在这种情况下，看芯片制造商的资产负债表，它们处于非常健康的位置。所以就更容易接受更高的贷款成本比和更低的利率，这让那家 neocloud 需要投入的股权更少，而更重要的是，有助于实现"
+    },
+    {
+      "i": 231,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "70:39",
+      "en": "the goals of the chip maker, it allows them to sign that contract with a subinvestment grader, whether it's a frontier lab, or it's an AI native company.",
+      "zh": "芯片制造商的目标：让它们能与一个次投资级主体签约——无论是前沿实验室还是 AI 原生公司。"
+    },
+    {
+      "i": 232,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "70:50",
+      "en": "It's again the credit that was needed is underwriting an investment grade balance sheet, and then the business can then therefore diversify to end users that are perhaps more likely to renew the contract than a hyperscaler in five years time.",
+      "zh": "再说一次，所需要的信用本质上是在承销一张投资级资产负债表，随后业务就可以向终端用户多元化，而这些用户在五年后续约的可能性也许比 hyperscaler 更高。"
+    },
+    {
+      "i": 233,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "71:06",
+      "en": "And so to be clear, the the chip companies are not lending them the money they're providing the guarantee and that gives the credit markets confidence to lend them the money. That's right. Yes. Okay. And you your prediction is that just as this has been a rising trend in 2026, it will continue to be so in 2027.",
+      "zh": "所以说清楚一点：芯片公司并不是直接借钱给它们，而是提供担保，这让信贷市场有信心把钱借出去。——没错。——是的。——好。你的预测是，正如这在 2026 年是一个上升趋势，2027 年也将延续？"
+    },
+    {
+      "i": 234,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "71:27",
+      "en": "Yeah, Jack, I would expect there to be more of these chip financings or chip vehicles with an investment grade backer that allows the neocloud to go direct to enterprises by providing their support. You brought up a good point though.",
+      "zh": "是的，Jack，我预计会有更多这类芯片融资、或由投资级支持方背书的芯片载体，通过提供支持让 neocloud 直接面向企业客户。不过你提出了一个好观点："
+    },
+    {
+      "i": 235,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "71:43",
+      "en": "A lot of this is contingent upon high cap X dollars, which means that those gross profit margins are pretty healthy. So there is, we are humble and we're looking at all the data points available to us, available to us all the time.",
+      "zh": "这一切很多都以高额资本开支为前提，这意味着那些毛利率相当健康。所以我们保持谦逊，一直在观察所有可获得的数据点。"
+    },
+    {
+      "i": 236,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "72:00",
+      "en": "And one possibility, as you said, is perhaps gross margins fall, which which has interesting knock on effects. Certainly, in one case, it means that the ROI math gets a little easier, because the cap X dollars come down as the cost of chips come down, which",
+      "zh": "一种可能性，正如你所说，是毛利率下降，这会有很有意思的连带效应。一方面，它意味着 ROI 的算术会轻松一点，因为芯片成本下降，资本开支金额也会下降，"
+    },
+    {
+      "i": 237,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "72:18",
+      "en": "means that the revenue required to earn a return is lower. And it may have impacts on residual values of the existing fleet of GPUs. And then it's a matter of, well, is your contract with a hyperscaler is going to pay you for five years or is it backed by a silicon maker, then you probably feel pretty good.",
+      "zh": "意味着赚取回报所需的收入更低。但它也可能影响现有 GPU 机队的残值。接下来就看：你的合同是有 hyperscaler 付你五年钱，还是有芯片制造商背书——那样你大概会感觉不错。"
+    },
+    {
+      "i": 238,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "72:40",
+      "en": "So there are different ways to cut the risk and also changes to the overall economic state of the ecosystem have different repercussions depending on where you sit and how the credit is structured.",
+      "zh": "所以有不同的方式来切分风险，而且生态整体经济状况的变化，会因你所处的位置和信贷结构的不同而产生不同的影响。"
+    },
+    {
+      "i": 239,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "72:55",
+      "en": "And how do you view the quality and the just how sterling these guarantees are going to be? Like, what would you prefer an offtake agreement with a hyperscaler where you don't have that much clarity on the legal language or something",
+      "zh": "那你如何看待这些担保的质量——它们到底有多可靠？比如说，你更偏好哪一种：与 hyperscaler 的承购协议——你对法律语言的清晰度并没有那么高——还是"
+    },
+    {
+      "i": 240,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "73:14",
+      "en": "worth, you know, a public trade chip company where it is disclosed, you know, where where what what's gold and what's silver.",
+      "zh": "由一家上市芯片公司背书——那里有披露，能分清什么是金、什么是银？"
+    },
+    {
+      "i": 241,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "73:21",
+      "en": "I would say the the hesitancy to provide disclosure is about the same between the hyperscalers and the silicon makers. It's all to do with, you know, again, the competitive nature and their relationship with with the neocloud and that, you know, in that",
+      "zh": "我会说，在不愿提供披露这一点上，hyperscaler 和芯片制造商差不多。这都与竞争属性有关，也与它们同 neocloud 的关系有关——在那笔"
+    },
+    {
+      "i": 242,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "73:34",
+      "en": "specific deal that cluster. So it's not necessarily about the the visibility into the contract itself. Again, it goes back to the operating history of the neocloud and the diversity of either the cluster, or the, or",
+      "zh": "具体交易、那个具体集群里。所以这不一定是合同本身可见度的问题。还是回到 neocloud 的运营历史，以及其集群的多样性，或者说"
+    },
+    {
+      "i": 243,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "73:49",
+      "en": "the number of clusters that they're operating. So the risk doesn't necessarily change with respect to the GPU loan. The risks are the same. It's is that is that counterpart are you going to be there to either provide the guarantee to make the lender whole or to pay that contract",
+      "zh": "它们运营的集群数量。所以对 GPU 贷款而言，风险未必改变。风险是一样的：那个对手方会不会在那里——要么提供担保让放贷人获得全额偿付，要么把那份合同"
+    },
+    {
+      "i": 244,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "74:05",
+      "en": "for the full five years. What the impact that it has more of an implication for is the hold go. So if a business has 100 different customers versus five customers, I probably feel better about the longevity and the durability of that business, that business with 100",
+      "zh": "付满整整五年。影响更大的其实是控股公司（holdco）层面。如果一家公司有 100 个不同的客户而不是 5 个客户，我对那家拥有 100 个"
+    },
+    {
+      "i": 245,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "74:32",
+      "en": "customers say. So I think if the if what the the silicon provider's loans achieve is diversified customer base that increases the visibility of the duration of the company, I think that's that's the objective and that's you benefit from that up at the hold",
+      "zh": "客户的公司的长久性和韧性感观会更好。所以我认为，如果芯片供应商的支持所实现的是多元化的客户基础，提升了公司存续期的可见度，我认为那就是目标所在，而你会在控"
+    },
+    {
+      "i": 246,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "74:52",
+      "en": "go, whether that's the convert or the equity that sits up at the hold go. So as a credit investor, this, this is welcome and you do expect it to continue. And is that a part not the driver but a part of your, you know, cautious constructivism, constructive view",
+      "zh": "股公司层面受益——无论是可转债还是坐在控股公司层面的股权。——所以作为信贷投资者，这是受欢迎的，而且你预计它会持续？这是你所说的那种——不是核心驱动、但算一部分——对这个领域谨慎乐观看法的组成部分吗？"
+    },
+    {
+      "i": 247,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "75:06",
+      "en": "of the space. Yeah, I think the view comes down to thinking about where these balance sheets are in terms of how stretched they are or not. And at the investment grade level, both of the chip makers and the hyperscalers, they're not super stretch, which means that they can continue",
+      "zh": "是的。我认为这个看法归结于思考这些资产负债表处在什么位置、被拉伸到什么程度。在投资级层面，无论是芯片制造商还是 hyperscaler，它们都没有被拉得很紧，这意味着它们可以继续"
+    },
+    {
+      "i": 248,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "75:25",
+      "en": "to lean into this and use their balance sheet, whether it's issuing more debt to fund the build out on their own balance sheet or providing those guarantees to some investment grade entities. And so I do believe that between the health of their balance sheets and the game theory that applies",
+      "zh": "加码，继续使用自己的资产负债表——无论是发更多债在自家资产负债表上为建设融资，还是向一些投资级实体提供那些担保。所以我确实相信，结合它们资产负债表的健康程度和这里的博弈逻辑，"
+    },
+    {
+      "i": 249,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "75:42",
+      "en": "here, it does mean we're going to continue to see support from both hyperscalers and the chip makers, which means that you may continue to see that support be used for neoclouds, which means that there's you're probably still runway for these neoclouds to continue to build out their customer",
+      "zh": "我们将继续看到来自 hyperscaler 和芯片制造商双方的支持，这意味着你可能继续看到这种支持被用于 neocloud，也就意味着这些 neocloud 大概率仍有跑道来继续扩大它们的客户"
+    },
+    {
+      "i": 250,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "76:01",
+      "en": "basis. I just want to return to the true opacity, even to advanced, you know, S tier operators of the offtake agreements and how rock solid they are, the band, the credit band, the cycle is expanding, it's expanding, it's expanding. So even like bad loans are going to do fine",
+      "zh": "基础。——我只是想回到承购协议真正的不透明性——即便对先进的、S 级的运营商也是如此——以及它们到底有多牢固。信用周期在扩张、扩张、再扩张，所以连烂贷款也会表现不错。"
+    },
+    {
+      "i": 251,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "76:21",
+      "en": "when the cycle is expanding, the question is, you know, when the credit cycle turns, which obviously every credit cycle turns, just how rock solid these types of things are, do you feel like you have a differentiated view on, Oh, yes, I know, you know, my team knows what's in some of these contracts and actually things are more, you know, more solid",
+      "zh": "周期扩张时是这样。问题是，当信用周期转向——显然每个信用周期都会转向——这些东西到底有多牢固？你会不会觉得自己有差异化的观点，比如「哦，是的，我的团队知道其中一些合同的内容，实际上事情比一般市场、"
+    },
+    {
+      "i": 252,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "76:45",
+      "en": "than the general market, the beta players perceive, or do you think that there actually are market participants who like think that they have alpha and they think they understand these contracts but actually it's you know it is isn't too hard pile I know that's kind of a general question, but it seems to me that so much hinges upon just how rock solid",
+      "zh": "比那些贝塔玩家所感知的更牢固」；还是你认为，市场上确实有一些参与者自以为有阿尔法、自以为理解这些合同，但其实那就是「太难」桶里的东西？我知道这问题问得有点泛，但在我看来，太多东西取决于这些合同到底有多牢固。"
+    },
+    {
+      "i": 253,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "77:03",
+      "en": "these contracts are. I think it actually comes down to a different point, Jack, which we touched on earlier, which is the supply and demand dynamics. So, to the extent that demand is well in excess of supply.",
+      "zh": "——我认为这其实归结于另一个不同的点，Jack，就是我们之前谈过的供需动态。只要需求远超供给——"
+    },
+    {
+      "i": 254,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "77:17",
+      "en": "Whether that's, and it's important to remember, when we think about supply and demand, there's a really important component of internal consumption by the buyers of compute. So, anthropic, for example, you know, something like 70% of its compute is used internally.",
+      "zh": "而且要记住，我们思考供给和需求时，有一个非常重要的部分是算力买家的内部消耗。比如 Anthropic，它大约 70% 的算力用于内部。"
+    },
+    {
+      "i": 255,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "77:39",
+      "en": "And you've got other either hyperscalers or labs that are also, you know, the majority of the consumption is internal so it's hard to observe that.",
+      "zh": "还有其他一些 hyperscaler 或实验室，大部分消耗也是内部的，所以这很难观察到。"
+    },
+    {
+      "i": 256,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "77:47",
+      "en": "So you have to keep track of demand signals, not just in terms of revenue, but also understanding what the leaders at those firms are saying about their desire to continue to increase their, their, their compute over time.",
+      "zh": "所以你必须追踪需求信号，不只是收入层面，还要理解这些公司的领导者们关于持续增加算力的意愿在说些什么。"
+    },
+    {
+      "i": 257,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "78:01",
+      "en": "So, it's a question partly of, is the demand for compute both internal, non monetized and externally monetized inference compute. Does that exceed the available supply of gigawatts and that's, you know, that's something we track every day looking at data centers not just across the US and satellite imagery associated with that and power draw associated with that but it's also a global equation.",
+      "zh": "所以这部分是一个问题：对算力的需求——既包括内部非货币化的，也包括外部货币化的推理算力——是否超过可用的吉瓦供给。这是我们每天都在追踪的，观察全美各地乃至全球的数据中心、相关的卫星影像和相关的耗电量，这是一个全球性的等式。"
+    },
+    {
+      "i": 258,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "78:28",
+      "en": "Number one, and, and the second component is a chip of the newest generation installed in the next gigawatt is producing multiples of tokens that that same gigawatt with the older generation of chips produced.",
+      "zh": "这是第一点。第二个部分是，装进下一个吉瓦里的最新一代芯片，产出的 token 是同一吉瓦装上一代芯片时的许多倍。"
+    },
+    {
+      "i": 259,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "78:44",
+      "en": "So the supply is, is increasing in a stacking manner. And so you need to be wary of just how much that supply is increasing relative to demand, which is a little harder to measure.",
+      "zh": "所以供给在以叠加的方式增长。因此你需要警惕：相对于更难衡量的需求，供给到底增长了多少。"
+    },
+    {
+      "i": 260,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "78:55",
+      "en": "So in short, it's, it's building the mosaic and staying as close to the data as we can, and being humble about the fact that it could change on a moment's notice on the macro basis but as it stands today, it does appear that supply is one of the excess of demand.",
+      "zh": "简言之，就是拼好这幅马赛克，尽可能贴近数据，同时保持谦逊——宏观层面情况可能瞬息万变。但就今天的情况看，需求确实处于超过供给的状态。"
+    },
+    {
+      "i": 261,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "79:12",
+      "en": "And so if there is a faltering faltering at the cluster level, it's unlikely that the, that the counterparty will, will try to use that to walk away. But again, that could change.",
+      "zh": "所以即便集群层面出现一些磕绊，对手方也不太可能借此抽身走人。但再说一次，情况可能改变。"
+    },
+    {
+      "i": 262,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "79:21",
+      "en": "But that, that to me is the more important dynamic, as it stands today. Now, I don't want to discuss it is super important to operate your cluster well, and to have that track record.",
+      "zh": "但在我看来，这是当下更重要的动态。当然，我不想淡化这一点：把自己的集群运营好、拥有这样的过往记录，极其重要。"
+    },
+    {
+      "i": 263,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "79:33",
+      "en": "And certainly the nil clouds are extremely focused on that. I don't want to dismiss that and I don't want to deemphasize how important it is to run your business well.",
+      "zh": "neocloud 们显然极其专注于此。我不想淡化这一点，也不想淡化把公司经营好有多重要。"
+    },
+    {
+      "i": 264,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "79:42",
+      "en": "But I would say the, the, the overwhelming factor today that gives these nil clouds the opportunity to continue to optimize themselves and perform better every day is the fact that that demand is so ahead of supply at this moment. And demand is so ahead of supply.",
+      "zh": "但我会说，今天让这些 neocloud 有机会持续自我优化、每天表现得更好的压倒性因素，是此刻需求远远领先于供给这一事实。需求就是远远领先于供给。"
+    },
+    {
+      "i": 265,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "80:00",
+      "en": "Yeah, my question is, should that falter and the cycle turns just what can be known, even by, you know, the most sophisticated players such as yourself about these contracts, you know, at the tomorrow X conference there was another panel about with the memory, the CEO of micron I believe about like, can",
+      "zh": "是啊，我的问题是：如果这种状况出现动摇、周期转向，关于这些合同，即便像你这样最老练的玩家，究竟能知道多少？在 TomorrowX 大会上还有另一场小组讨论，与存储厂商有关——我记得是 Micron 的 CEO——讨论的就是"
+    },
+    {
+      "i": 266,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "80:23",
+      "en": "the long term agreements be wriggled out of. I think that's a really important question. Like, you know, I don't know, like, on the one hand, if it says in the contracts, if, if this, if the hyper scalar does not honor his contract, the CEO and the executive team of the",
+      "zh": "长期协议能不能被钻空子摆脱。我认为这是一个非常重要的问题。你知道，一方面，如果合同里写着：hyperscaler 若不履约，其 CEO 和高管团队"
+    },
+    {
+      "i": 267,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "80:38",
+      "en": "hyper scalar will go to jail. Like that's very, you know, ironclad, but I can imagine certainly less ironclad stuff. I know you said it's opaque, but just, you know, could you could you speak in, in general terms, but with as much clarity as you can because yes, of",
+      "zh": "要坐牢——那就非常铁了。但我完全能想象有远没那么铁的条款。我知道你说过这不透明，但你能不能用一般性的措辞、尽可能清晰地谈谈？因为没错，"
+    },
+    {
+      "i": 268,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "80:55",
+      "en": "demand supply matters so much. But I feel like these contracts are very important. I don't want to dismiss the importance of the contracts themselves, just that it's, it's less of a driving factor for the relationship today.",
+      "zh": "供需当然极其重要。但我觉得这些合同本身非常关键。——我不想淡化合同本身的重要性，只是在今天，它对双方关系的驱动作用没那么强。"
+    },
+    {
+      "i": 269,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "81:10",
+      "en": "In a period in which supply and demand balance has changed, it will be extremely important. I think it's not only the contract itself, but the relationship that the neocloud has built with that customer.",
+      "zh": "而在供需平衡发生变化的时期，它会变得极其重要。我认为不仅是合同本身，还有 neocloud 与那位客户建立起来的关系——"
+    },
+    {
+      "i": 270,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "81:22",
+      "en": "And, and whether, you know, whether they've done three deals, five deals with them, and there's a whole more holistic relationship. And what that means for the negotiation that will be had, because there will be, you know, there, there, there's certainly there's a letter of the document.",
+      "zh": "他们之间做过三笔、五笔交易，存在一个更整体的关系。这对将会发生的谈判意味着什么——因为一方面当然有文件的字面条文，"
+    },
+    {
+      "i": 271,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "81:37",
+      "en": "There's also the negotiation at a, on a principal basis between, you know, the operator and the off ticker that will be just as if not more important than the language of the SLA itself, which is embedding, you know, years of relationships and touch points into it.",
+      "zh": "另一方面还有运营商与承租方之间基于原则的谈判，其重要性不亚于、甚至可能超过 SLA 语言本身——后者嵌入了多年的关系和接触点。"
+    },
+    {
+      "i": 272,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "81:55",
+      "en": "Right. So I think, yes, the letter of the SLA will matter. But also, the relationship that the neocloud has built with with the counterparty or in your example, the relationship between those memory companies and the the buyers of the of that memory right it's it's",
+      "zh": "对。所以我认为，是的，SLA 的字面条文会重要，但同样重要的是 neocloud 与对手方建立的关系——或者用你的例子，那些存储公司与存储买家之间的关系。"
+    },
+    {
+      "i": 273,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "82:16",
+      "en": "those are years and years of relationships in that instance as well. So it's, it's all baked into that negotiation. Certainly there will be a term that's violated, but that will be a really negotiation at the end of the day.",
+      "zh": "在那种情形下同样是多年多年的关系积累。所以这一切都会融入那场谈判。当然会有条款被违反，但归根结底，那将是一场谈判。"
+    },
+    {
+      "i": 274,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "82:31",
+      "en": "Yeah, that makes sense. So Andrew, we spent the, you know, the whole hour talking about AI financing because that's, I mean, that's where a lot of the action is. I want to ask about the non AI work that you're doing and I suppose the most interesting spot would be software loans.",
+      "zh": "是啊，说得通。Andrew，我们花了整整一个小时谈 AI 融资，因为那是很多动作发生的地方。我想问问你们在做的非 AI 业务，我想最有意思的地方应该是软件贷款。"
+    },
+    {
+      "i": 275,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "82:50",
+      "en": "A lot of private equity deals have been in software for the past 10 years. That's no secret and obviously a lot of private credit or so called direct lending has been to finance those so they're secured by those companies.",
+      "zh": "过去 10 年，很多私募股权交易都集中在软件领域，这不是秘密；显然很多私募信贷、即所谓直接贷款，就是为这些交易融资的，所以它们以那些公司作抵押。"
+    },
+    {
+      "i": 276,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "83:02",
+      "en": "So there's a lot of this paper that's floating out of there. It's in private credit, it's in CLOs that probably it's in the credit loan market. And I suppose you saw a lot of Bloomberg headlines about the SAS apocalypse in January, February, March, April of this year.",
+      "zh": "所以市面上流通着大量这类债券：在私募信贷里，在 CLO 里，大概也在信贷贷款市场里。我想你也看到了今年 1 月、2 月、3 月、4 月 Bloomberg 关于「SaaS 末日」（SaaS apocalypse）的大量标题。"
+    },
+    {
+      "i": 277,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "83:19",
+      "en": "And obviously the software stocks were going down, there was widening in those software credit spreads. How, you know, what was your view of that market then and what is it now?",
+      "zh": "显然当时软件股在跌，软件信用利差在走阔。你当时怎么看那个市场，现在又怎么看？"
+    },
+    {
+      "i": 278,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "83:33",
+      "en": "You know, not asking for the house view, but you know, just your personal view, obviously there are other credit shops that have, you know, market themselves as being prescient for having avoided software and I'm curious kind of where on that spectrum you are.",
+      "zh": "不是要你们机构的官方观点，就是你个人的观点。显然也有一些信贷机构以「早就避开了软件」为卖点、标榜自己有先见之明，我很好奇你处在这个光谱上的什么位置。"
+    },
+    {
+      "i": 279,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "83:47",
+      "en": "Certainly there's been a lot of headlines around software loans and the fact that it was active by virtue of the volume of buyouts, right? A private equity shop is typically relying on the leverage loan markets, whether it's PDCs or syndicated loan markets to finance those buyouts.",
+      "zh": "围绕软件贷款确实有很多头条新闻，而且这个领域之所以活跃，是因为并购量太大，对吧？私募股权公司通常依赖杠杆贷款市场——无论是私募债务渠道还是银团贷款市场——来为那些并购融资。"
+    },
+    {
+      "i": 280,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "84:05",
+      "en": "And in the period in which a lot of those companies were bought, it was 2020, 2021, so rates were low, which meant that multiples were high.",
+      "zh": "而很多这类公司被收购的时期是 2020、2021 年，当时利率很低，意味着估值倍数很高。"
+    },
+    {
+      "i": 281,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "84:14",
+      "en": "And so the going in price or multiple, both through the equity and the debt was high. And it was contingent upon sort of the future being the same as it was, as the past was, which was where software was a fantastic business.",
+      "zh": "所以进入时的价格或倍数——无论从股权还是债务角度看——都很高。而这依赖的假设是未来会像过去一样——过去软件是一门极好的生意。"
+    },
+    {
+      "i": 282,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "84:33",
+      "en": "Now, as AI has changed, perhaps the business model, the question becomes, does that company that one is looking at change itself, does it self disrupt or not? And it's case by case, whether or not the company one chooses to disrupt itself.",
+      "zh": "如今 AI 也许改变了商业模式，问题就变成了：你正在看的那家公司会不会自我改变、自我颠覆？这要逐个案例看：公司是否选择自我颠覆，"
+    },
+    {
+      "i": 283,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "84:52",
+      "en": "And number two, can it, does it have the ability to disrupt itself? Is it burdened by a very high interest expense that it has to service on an annual basis, which means there's not much free cash flow to use to pivot your business model.",
+      "zh": "第二，它有没有能力自我颠覆？它是否背负着每年必须偿付的高额利息支出，以至于没有多少自由现金流可以用来转型商业模式？"
+    },
+    {
+      "i": 284,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "85:08",
+      "en": "And so, you know, we, by virtue of being a concentrated fund, have a lot of the times put that in the two part bucket. It's really hard to say what the software world is going to look like in three years.",
+      "zh": "所以我们——因为是集中型基金——很多时候把这类东西扔进了「太难」桶。真的很难说三年后软件世界会是什么样子。"
+    },
+    {
+      "i": 285,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "85:23",
+      "en": "And at $80 price on the loans in many cases, with perhaps the risk that there was going to be liability measure exercises where the debt capital structure gets cut up by virtue of weak covenants. We figured it was, it was very difficult to earn an adequate return given the risk you're taking. That's, that's the view we still have.",
+      "zh": "而且很多情况下这些贷款价格在 80 美元，还可能有负债管理操作（LME）的风险——由于契约条款薄弱，债务资本结构会被切割重组。我们判断，考虑到你承担的风险，很难赚到足够的回报。这个观点我们现在仍然持有。"
+    },
+    {
+      "i": 286,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "85:54",
+      "en": "And you compound that with the fact that there's going to be so much more debt issuance, we think there's going to be a little bit of a crowding out effect across all debt markets, given the wave of issuance on the AI side.",
+      "zh": "再叠加一个事实：未来会有多得多的债务发行。我们认为，鉴于 AI 一侧的发行浪潮，所有债务市场都会出现一定的挤出效应。"
+    },
+    {
+      "i": 287,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "86:04",
+      "en": "And so we are certainly monitoring it. There's, there is something like 400 billion plus of B minus and below rated debt plus software debt to be refinanced between now and 2030. So we expect it to be a very interesting area to find actionable opportunities. But at this point in time, we haven't found the risk reward to be there.",
+      "zh": "所以我们当然在密切关注。从现在到 2030 年，有超过 4000 亿美元的 B- 及以下评级债务外加软件类债务需要再融资。所以我们预计这将是一个寻找可执行机会的非常有意思的领域。但就目前而言，我们还没有发现合适的风险回报。"
+    },
+    {
+      "i": 288,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "86:25",
+      "en": "So it sounds like in the two interesting spaces of AI, GPU, land power, shell financing, Bucket A and Bucket B of software loans, it sounds like on the margin your view is the risk reward is better in Bucket A.",
+      "zh": "所以听起来，在这两个有意思的领域——A 桶是 AI、GPU、土地+电力+机壳融资，B 桶是软件贷款——在边际上你的看法是 A 桶的风险回报更好。"
+    },
+    {
+      "i": 289,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "86:38",
+      "en": "I would say it's important to distinguish that, you know, the subinvestment grade is not just software or AI. There are other real world sectors that have been frequent high yield issuers for years and years.",
+      "zh": "我会说，重要的是要区分：次投资级不只有软件或 AI。还有其他现实世界的板块，多年来一直是高频的高收益债发行人。"
+    },
+    {
+      "i": 290,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "86:54",
+      "en": "And some of those sectors are more cyclical than secular. And there may be opportunities in some of those more cyclical sectors within high yield and leverage loans.",
+      "zh": "其中一些板块更多是周期性而非长期结构性的。在高收益债和杠杆贷款里，那些更具周期性的板块中可能存在机会。"
+    },
+    {
+      "i": 291,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "87:06",
+      "en": "Okay, and those liability management exercises, the press Bloomberg in particular like likes to refer to that as quote creditor on creditor violence, it's where you have loans outstanding and a new lender pops in and basically makes more senior claims and oftentimes the old lenders,",
+      "zh": "好。那些负债管理操作——媒体、特别是 Bloomberg，喜欢称之为所谓「债权人对债权人的暴力」（creditor-on-creditor violence）：已有贷款在外，一个新贷方突然杀进来，基本上取得更优先的求偿权，而往往老贷方们"
+    },
+    {
+      "i": 292,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "87:23",
+      "en": "you know, aren't aren't treated amazingly well. What is your level of concern like where does that happen is are the, what old owners are most at risk is it the BSL market probably syndicated loan because theoretically, private credit loan lenders are supposed to have these strict covenants and aren't subject to that risk.",
+      "zh": "得到的待遇并不怎么好。你的担忧程度如何？这发生在哪里？哪些老贷方风险最大？是 BSL 市场吗——大概是银团贷款，因为理论上私募信贷的放贷人应该有严格的契约条款、不受这种风险影响。"
+    },
+    {
+      "i": 293,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "87:41",
+      "en": "And then also, is that why we see triple C spreads, widening, because sort of the real spread, you know, the, you're basically the market's concerned that you're going to get elimine.",
+      "zh": "另外，这是不是我们看到 CCC 级利差走阔的原因？因为「真实」的利差——基本上市场担心你会被踢出局。"
+    },
+    {
+      "i": 294,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "87:53",
+      "en": "I think that's right. You're seeing triple C spreads and yields hit levels of 2015 16 oil scare 2022 malaise. And even in some cases, you know, nearly approaching COVID levels.",
+      "zh": "我想是的。你看到 CCC 级的利差和收益率达到了 2015-16 年石油恐慌、2022 年低迷期的水平，某些情况下甚至接近疫情时期的水平。"
+    },
+    {
+      "i": 295,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "88:08",
+      "en": "And that's really your reflection of the fact that the stated yield you have on paper is not necessarily what you're going to earn, because you're not going to see that loan or bond all the way through to maturity.",
+      "zh": "这其实反映了一个事实：账面上的名义收益率未必是你将赚到的，因为你未必能把那笔贷款或债券持有到到期。"
+    },
+    {
+      "i": 296,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "88:23",
+      "en": "And so to answer your question directly, yes, I think these syndicated markets where there are many lenders involved and the sponsor can, can bifurcate the holders into different groups and play them off one and over one another is certainly a risk and part of the reason why triple C yields trade where they are.",
+      "zh": "所以直接回答你的问题：是的，我认为这些银团市场——有很多贷方参与，发起人可以把持有人分割成不同组别、让他们互相博弈——当然是一种风险，也是 CCC 级收益率交易在当前水平的原因之一。"
+    },
+    {
+      "i": 297,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "88:46",
+      "en": "On the private credit side, it depends how many lenders there are. They're often club deals. But typically you see more bilateral negotiations between the group and the company where it's more of a mutual agreement to extend the maturity and change the terms, rather than playing one credit or off the other.",
+      "zh": "在私募信贷一侧，则取决于有多少贷方，通常是俱乐部式交易。但你一般看到的是贷款人团体与公司之间更多的双边谈判，更像是双方协商一致地延长期限、修改条款，而不是让一个债权人对付另一个债权人。"
+    },
+    {
+      "i": 298,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "89:08",
+      "en": "So certainly that's a risk. It makes it difficult to earn that stated triple C yield that you see. So one of my final questions for you is about the business development company markets, specifically ones that trade the public BDCs.",
+      "zh": "所以这当然是一种风险，它使得你看到的那个名义 CCC 收益率很难赚到。——我最后的问题之一是关于业务发展公司（BDC）市场，具体说是公开交易的 BDC。"
+    },
+    {
+      "i": 299,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "89:23",
+      "en": "Without getting to specifics, you know, Oakley managers want you not asking about that but I just want to ask about the general state of the market because as someone who is obviously not a credit specialist I don't have a Bloomberg terminal, but I do have a Google and it appears to me that if I was a",
+      "zh": "不聊具体标的——Oaktree 的管理人们，我不问那个——我只想问问市场的总体状况。因为作为一个显然不是信贷专家的人，我没有 Bloomberg 终端，但我有 Google。在我看来，如果我是一个"
+    },
+    {
+      "i": 300,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "89:41",
+      "en": "a stressed investor, certainly in terms of cheapness, in terms of implied yield, in terms of how much pulled apart, I would think that pockets of the public BDC market are among the most stressed and therefore the most attractive in the universe.",
+      "zh": "困境投资者，无论从便宜程度、隐含收益率、还是被抛售拉开的幅度来看，我都会觉得公开 BDC 市场的某些角落，是整个宇宙中最有困境感、因此也最有吸引力的地方。"
+    },
+    {
+      "i": 301,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "89:59",
+      "en": "I'm curious your views on this matter and again, you know, it's a talk about the look through math in general terms. The BDCs equity is exactly as you said, it's a collection of loans, and the equity is a reflection of the look through to that specific collection of loans.",
+      "zh": "我很好奇你对这件事的看法。同样，就用一般性的措辞谈谈那个穿透（look-through）算术吧。——BDC 的股权正如你所说，它是一组贷款，而股权是对穿透到那组特定贷款之后的反映。"
+    },
+    {
+      "i": 302,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "90:22",
+      "en": "When you see the equity trading at a discount to NAV, what you really should think about is what does that mean in terms of where I'm purchasing said loan or bucket or portfolio of loans.",
+      "zh": "当你看到股权以低于 NAV（净资产价值）的折价交易时，你真正应该思考的是：这意味着我买入那笔贷款、那一篮子或那个贷款组合的价格处在什么水平。"
+    },
+    {
+      "i": 303,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "90:37",
+      "en": "And the, because of the leverage that BDCs have meaning they take out a loan to go purchase that set of loans that equity slice is a smaller piece of the total loan that an equity buyer is purchasing.",
+      "zh": "而且由于 BDC 带有杠杆——也就是它们借一笔钱去买那一组贷款——股权那一片，只是股权买家所购入的总敞口中较小的一部分。"
+    },
+    {
+      "i": 304,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "90:54",
+      "en": "So said another way the discount to NAV is only a small fraction of the discount you're one beginning on the purchase of the underlying loan itself.",
+      "zh": "换句话说，相对 NAV 的折价，只占你买入底层贷款本身所获折价的一小部分。"
+    },
+    {
+      "i": 305,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "91:06",
+      "en": "So it then looks to, okay, can you do the credit underwriting on the hundreds of loans that that BDC owns taken to kind of the vintage, when were they underwriting these loans where the markets competitive or the less competitive what sectors are they in.",
+      "zh": "所以接下来就看：你能不能对那家 BDC 持有的几百笔贷款做信用承销？追溯到年份（vintage）——它们是在什么时候承销这些贷款的？当时市场竞争激烈还是不激烈？它们处在哪些行业？"
+    },
+    {
+      "i": 306,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "91:21",
+      "en": "So certainly it's an area of interest, but when you when you cut the math on a look through basis, the discount at which you're purchasing the loan is not necessarily as attractive as going and directly buying a single loan that we can underwrite with more specificity, perhaps at an even higher discount to par.",
+      "zh": "所以这当然是一个值得关注的领域。但当你按穿透口径算这笔账时，你买入贷款的折价，未必比直接买入单笔贷款更有吸引力——后者我们可以更具体地承销，而且折价可能比面值更深。"
+    },
+    {
+      "i": 307,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "91:42",
+      "en": "So it is it is certainly an area of interest. I think one result of the fact that many of these BDCs trade at the discounts NAV means it may be more difficult for them to to fund more loans, which means that loans that were in that market move to the syndicated markets, which again speaks to the potential for crowding out here, more issuance coming to the syndicated markets, means perhaps that that yields and spreads have to continue to go wider.",
+      "zh": "所以这当然是一个值得关注的领域。我认为，许多 BDC 以 NAV 折价交易的一个结果是，它们为更多贷款融资可能变得更难，这意味着原本留在那个市场里的贷款会转移到银团市场——这又印证了这里的挤出效应：更多发行涌向银团市场，意味着收益率和利差可能不得不继续走阔。"
+    },
+    {
+      "i": 308,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "92:11",
+      "en": "As everyone can see volatility in the equity market particularly semiconductors neoclouds has been quite high, based on my read of this has been a fantastic conversation of how you invest I suspect you are more on the fundamental worldview which to be honest, you know I actually am as well.",
+      "zh": "正如大家所见，股票市场——尤其是半导体和 neocloud——的波动率一直相当高。基于我的解读，这是一场关于你如何投资的精彩对话。我猜你更偏向基本面世界观——说实话，我其实也是。"
+    },
+    {
+      "i": 309,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "92:27",
+      "en": "However, I do think a quantitative argument is that equity volatility tends to cluster when equity volatility is high it tends to stay high equity volatility and credit volatility tend historically have been correlated as a credit investor.",
+      "zh": "不过，我确实认为存在一个量化论点：股票波动率倾向于聚集——当股票波动率高时，它倾向于保持高位。而且历史上股票波动率与信用波动率往往相关。作为信贷投资者，"
+    },
+    {
+      "i": 310,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "92:42",
+      "en": "You are short a put on the residual value of the company and therefore your short puts and as implied volatility goes up, you know you should get a little bit more cautious there I'm curious to what degree is that quantitative arguments, spreading around you know your desk and perhaps other",
+      "zh": "你相当于做空一份公司残值的看跌期权——因此你做空了看跌期权，而当隐含波动率上升时，你应该变得更谨慎一点。我很好奇，这个量化论点在你们的交易台、也许还有其他"
+    },
+    {
+      "i": 311,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "92:58",
+      "en": "things that you know and how you marry that with your, you know, cautiously optimistic fundamental view of these investment grade GPU credits. Yeah, it's a great question and a good way to frame the credit markets Jack.",
+      "zh": "你了解的地方传播到什么程度？你如何把它与你对这些投资级 GPU 信贷「谨慎乐观」的基本面观点结合起来？——是啊，这是个好问题，也是理解信贷市场的好框架，Jack。"
+    },
+    {
+      "i": 312,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "93:15",
+      "en": "And I think that what it does is it the, certainly I would agree as volatility increases, it means the price of that put should go up. So this speaks back to the theme of, if there's more issuance and more volatility, it means that spreads and yields should go wider.",
+      "zh": "我认为，我当然同意：随着波动率上升，那份看跌期权的价格应该上涨。所以这又回到那个主题——如果发行更多、波动更大，就意味着利差和收益率应该走得更宽。"
+    },
+    {
+      "i": 313,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "93:33",
+      "en": "So to the extent that this capex build out continues full steam ahead, and there's more debt to be issued in in in our markets, then it does imply that that spreads and yields should go wider. And therefore, the deep bottom up fund right bottom up fundamental",
+      "zh": "所以只要这轮资本开支建设继续全速推进、我们市场中有更多债务要发行，那就确实意味着利差和收益率应该走阔。因此，深度的自下而上——对，自下而上的基本面"
+    },
+    {
+      "i": 314,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "93:52",
+      "en": "thing to do is is more important as the differentiation between credits is what generates the real return is finding the names that have been thrown at you know the baby that's been thrown out of the bathwater if you will, because what we've seen is it impacts all the",
+      "zh": "功课变得更加重要，因为信用之间的分化才是产生真正回报的东西：找到那些被抛弃的标的——可以说是连同洗澡水被扔出去的婴儿——因为我们看到的是，冲击对所有标的是"
+    },
+    {
+      "i": 315,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "94:11",
+      "en": "same, but they're not all the same. And so if you have the ability to to dive deep and understand exactly what differentiates one credit from another. That's where you can earn real return, particularly in a concentrated portfolio.",
+      "zh": "一样的，但它们并不都一样。所以如果你有能力深挖、精确理解一个信用与另一个信用的差异所在，那就是你能赚到真实回报的地方——尤其是在一个集中型组合里。"
+    },
+    {
+      "i": 316,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "94:24",
+      "en": "Andrew, thank you so much for coming on it's it's been a joy of blast. Thank you everyone for watching please leave a rating and review for monetary matters on Apple podcast and Spotify. Until next time.",
+      "zh": "Andrew，非常感谢你来上节目，这是一次愉快而尽兴的对话。感谢各位收看，请在 Apple Podcasts 和 Spotify 上为 Monetary Matters 打分和评论。下次再见。"
+    },
+    {
+      "i": 317,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "94:34",
+      "en": "Thanks for coming Jack. Hope you enjoyed that want to say a big thank you to today's sponsor lens ticker LENS the Sarmaya thematic ETF, which gives real acid exposure and the potential to diversify a 6040 portfolio. Read the prospectus at Sarmaya ETF.com. Disclosures in the show notes. Thanks for watching.",
+      "zh": "——谢谢你，Jack，希望你聊得开心。——要特别感谢今天的赞助商：LENS，代码 LENS，Sarmaya thematic ETF，它提供实物资产敞口，并有潜力让 60/40 组合更加多元化。请在 SarmayaETF.com 阅读招募说明书，披露信息见节目备注。感谢收看。"
+    }
+  ]
+}

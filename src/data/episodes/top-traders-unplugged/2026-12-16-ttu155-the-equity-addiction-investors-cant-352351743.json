@@ -1,0 +1,1585 @@
+{
+  "show": "top-traders-unplugged",
+  "kind": "transcript",
+  "id": "352351743",
+  "slug": "2026-12-16-ttu155-the-equity-addiction-investors-cant-352351743",
+  "date": "2026-12-16",
+  "title_en": "TTU155: The Equity Addiction Investors Can't Quit ft. Pete Hecht",
+  "title_zh": "TTU155：投资者戒不掉的「股票依赖」——对话 AQR 的 Pete Hecht",
+  "subtitle_zh": "AQR 组合解决方案联席主管 Pete Hecht 谈分散化幻觉、总组合方法、可移植阿尔法与趋势跟踪的尾部保护价值。",
+  "summary_zh": "AQR 董事总经理、投资组合解决方案团队联席主管 Pete Hecht 做客 Top Traders Unplugged，与主持人 Niels Kaastrup-Larsen 及联合主持 Alan Dunne 探讨投资者难以戒掉的「股票依赖」。他指出，多数组合看似分散，实则约 90% 的风险来自股票，无论叠加私募股权还是私募信贷，都难以真正对冲衰退或通胀冲击。他倡导重拾 Harry Markowitz 的现代组合理论，用总组合方法（TPA）以整体视角评估每项投资对回报与风险的增量贡献，并推荐用在 Excel 里一分钟即可算出的「评估比率」（appraisal ratio）来挑选最能改善组合的策略。谈及杠杆，他主张区分不同形式，优先采用把杠杆内嵌其中的一站式（turnkey）可移植阿尔法（Portable Alpha），避免复杂方式带来的现金管理与 beta 滑移风险。他还剖析了对冲基金复制产品的局限、趋势跟踪（trend following）的尾部保护特性与容量问题，强调应用债券而非股票为多空策略融资、事先向董事会解释策略何时会跑输，才能长期坚持真正分散化的配置。",
+  "description": "TTU155: The Equity Addiction Investors Can't Quit ft. Pete Hecht",
+  "duration": "67:03",
+  "duration_seconds": 4023,
+  "episode_url": "https://www.iheart.com/podcast/256-top-traders-unplugged-31027498/episode/ttu155-the-equity-addiction-investors-cant-quit-ft-pete-hecht-352351743",
+  "audio_url": "https://episodes.captivate.fm/episode/b34b3277-24c6-4d2d-88cb-40d5e657ac9a.mp3?source=iheart",
+  "speakers": {
+    "1": "Pete Hecht（嘉宾）",
+    "2": "Niels Kaastrup-Larsen（主持）",
+    "3": "Alan Dunne（主持）",
+    "4": "片花/广告（旁白）"
+  },
+  "turn_count": 195,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:01",
+      "en": "Let's celebrate the past. We've crushed it with equities, but we're probably not going to get those types of returns over the next decade. And people just have to go back to the drawing board and try to give up that pacifier of just equities to hit their returns and deal with the fact that right now their portfolio",
+      "zh": "让我们来庆祝过去吧。我们在股票上赚得盆满钵满，但未来十年恐怕再也拿不到那种回报了。人们必须回到起点，试着放弃「只靠股票就能达标回报」这个安慰奶嘴，直面当下他们的投资组合"
+    },
+    {
+      "i": 1,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:22",
+      "en": "is exposed to an inflation shock.",
+      "zh": "正暴露于通胀冲击（inflation shock）之下这一事实。"
+    },
+    {
+      "i": 2,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:26",
+      "en": "Welcome to Top Traders Unplugged. In markets, success doesn't come from predicting what happens next. It comes from being prepared for what you can't predict. In each episode, we go deep with some of the world's most thoughtful minds in investing, economics and beyond to understand how they think, how they prepare and",
+      "zh": "欢迎收听 Top Traders Unplugged。在市场里，成功并不来自预测接下来会发生什么，而是来自为你无法预测的事做好准备。在每一期节目中，我们都会与投资、经济及其它领域里世界上最善于思考的一些头脑深入交流，理解他们如何思考、如何准备、"
+    },
+    {
+      "i": 3,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:41",
+      "en": "how they decide, and the experiences that shaped how they see the world. No noise, no shortcuts, just real conversations to help you think better and invest with confidence.",
+      "zh": "如何决策，以及那些塑造了他们看待世界方式的经历。没有噪音，没有捷径，只有真实的对话，帮助你更好地思考、更有信心地投资。"
+    },
+    {
+      "i": 4,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:00",
+      "en": "Pete, what is the biggest risk investors are not preparing for as we head into the new year?",
+      "zh": "Pete，在迈入新年之际，投资者没有为之做好准备的最大风险是什么？"
+    },
+    {
+      "i": 5,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:08",
+      "en": "Unfortunately, it's the classic lack of diversification. They have relied on long-only portfolios for most of their return sources. And long-only portfolios, debt and equity, stocks, bonds, are exposed to the macro economy, whether it's a recession shock or an inflation shock.",
+      "zh": "很遗憾，就是老生常谈的分散化不足。他们的大部分回报来源都依赖于纯多头（long-only）组合。而纯多头组合——债和股、股票、债券——都暴露于宏观经济，无论是衰退冲击还是通胀冲击。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:29",
+      "en": "Today, Alan and I are joined by Pete Hecht, managing director at AQR and co-head of the Portfolio Solutions team. And for those who may be newer to the show, AQR is one of the leading quantitative investment firms in the world with about US$275 billion in assets under management across traditional and alternative investments,",
+      "zh": "今天，Alan 和我请到了 Pete Hecht，他是 AQR 的董事总经理，也是投资组合解决方案（Portfolio Solutions）团队的联席主管。对于刚接触本节目的朋友，AQR 是全球领先的量化投资机构之一，在传统和另类投资领域管理着约 US$275 billion 的资产，"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:53",
+      "en": "and one of the firms we love to refer to when we look for new research papers. Pete, welcome to the show. It's great to have you here and Alan and I have very much been looking forward to talking to you today. Thanks for having me. It's a pleasure. Now, before we get into today's topics, I'd like to understand",
+      "zh": "也是我们在寻找新研究论文时最爱引用的机构之一。Pete，欢迎来到节目，很高兴你能来，Alan 和我都非常期待今天和你聊聊。谢谢邀请，很荣幸。那么，在进入今天的话题之前，我想先了解一下"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:08",
+      "en": "how you came to see investing in a quant way, so to speak. You joined AQR in 2016. What brought you there and what, in your career at that point, had shaped you to decide that AQR would be a good opportunity for you? Well, I actually think it all starts back with graduate school,",
+      "zh": "你是如何走上以量化方式看待投资这条路的。你在 2016 年加入 AQR，是什么把你带到那里？在你职业生涯的那个阶段，又是什么让你判断 AQR 会是个好机会？嗯，我觉得这一切其实要追溯到研究生院时期，"
+    },
+    {
+      "i": 9,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:38",
+      "en": "being a Gene Fama student and teaching assistant. The way they taught finance at the University of Chicago was akin to being a systematic investor coming up with indicators, signals that track expected returns. Now, from the perspective of a Gene Fama, he thought that these particular characteristics or signals",
+      "zh": "当时我是 Gene Fama 的学生和助教。芝加哥大学（University of Chicago）教金融的方式，很像一个系统化投资者：构建各种指标、各种信号来追踪预期回报。从 Gene Fama 的视角看，他认为这些特定的特征或信号"
+    },
+    {
+      "i": 10,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:39",
+      "en": "were related to risk. And it was a reward, that extra average return. And it was thus natural, being trained at the University of Chicago, doing empirical asset pricing that, in my career, to actually pursue a systematic and investing track versus something that was more discretionary.",
+      "zh": "与风险相关，那份额外的平均回报是一种补偿。因此，在芝加哥大学接受训练、做实证资产定价，很自然地让我在职业生涯中走上了系统化投资这条路，而不是更偏主观判断（discretionary）的方向。"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:16",
+      "en": "Yeah, absolutely great. Now, for today's conversation, as we always do, we chip in a little bit, everyone, with the terms of list of topics. So, we’ve got quite a great lineup today. Alan and I will just jump in and out of the various topics. There's no big plan for the conversation. We see how it goes. But I do think,",
+      "zh": "好，非常棒。今天的对话，我们照例会请大家都贡献一点话题清单。所以我们今天有很不错的阵容。Alan 和我会在各个话题之间随时穿插进来。这次对话没有什么大致的脚本，我们看情况走。不过我确实觉得，"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:19",
+      "en": "maybe, the first sort of main area we should talk about is portfolio construction and diversifiers, as you rightly pointed out. When you think about the risks that you kind of mentioned, what are the main risks, in your view, that investors are facing today? We hear about inflation, we hear about AI concentration, there's a long",
+      "zh": "也许我们该谈的第一个主要领域就是组合构建和分散化工具，正如你刚才正确指出的。当你想到你提到的那些风险时，在你看来，投资者今天面临的主要风险有哪些？我们听到通胀，听到 AI 集中度，还有一长串"
+    },
+    {
+      "i": 13,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "03:59",
+      "en": "list of things, geopolitical concerns. What are the things you think people should be really worried about? Sure, so, again, you've listed them. So, when you think about the main risks in general, an unexpected recession, sort of a GDP negative growth shock, an inflation shock. Okay, so, when we",
+      "zh": "东西，地缘政治的担忧。你认为人们真正应该担心的是什么？当然，你其实已经把它们列出来了。总体来看主要风险，一个是意料之外的衰退，也就是 GDP 负增长冲击，一个是通胀冲击。好，那么当我们"
+    },
+    {
+      "i": 14,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:09",
+      "en": "think of recessions, people are worried like, what happens if this AI is a bubble and it unwinds? That could actually lead to an unexpected recession. What's going to happen in your equity dominated portfolio, no matter what you think in terms of the number of line items you're holding in your portfolio, it still tends",
+      "zh": "想到衰退时，人们会担心，如果 AI 是个泡沫并且破裂会怎样？那实际上可能导致一场意料之外的衰退。在你以股票为主的投资组合里会发生什么？无论你认为自己持有多少个不同的投资条目，它往往仍然"
+    },
+    {
+      "i": 15,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:55",
+      "en": "to be 90% correlated with equities. You're in huge trouble if that unexpected recession occurs. Now if you have some high-quality bonds, like treasuries, that can soften the blow a little bit. But most people, again, 90% of the risk is equities. And then we turn to the inflation shock that we know is on the table. Prior",
+      "zh": "与股票有 90% 的相关性。如果那场意外衰退真的发生，你就麻烦大了。当然，如果你持有一些高质量债券，比如国债（treasuries），可以稍微缓冲一下冲击。但对大多数人来说，风险里 90% 还是股票。然后我们再来看我们知道摆在桌面上的通胀冲击。在 2022 年之"
+    },
+    {
+      "i": 16,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:36",
+      "en": "to 2022, investors thought central bankers were just so smart, they figured out a way that inflation risk no longer existed. And then they woke up and said, wow, if it's an inflation shock, that is the catalyst for a challenging market environment, that means my stock and bond portfolio gets smoked. Okay. And",
+      "zh": "前，投资者以为央行行长们聪明绝顶，找到了让通胀风险不复存在的办法。然后他们一觉醒来发现，哇，如果是通胀冲击成为艰难市场环境的催化剂，那意味着我的股债组合会被狠狠打击。好，"
+    },
+    {
+      "i": 17,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "04:14",
+      "en": "we know today with the tariff uncertainty, the policy uncertainty with respect to tariffs, the geopolitical risk with respect to energy prices, that there is inflation risk out there. So, both of those types of risks are clear. And if you are holding mainly a long-only stock and bond portfolio, you are exposed.",
+      "zh": "而今天我们知道，随着关税的不确定性、关税方面的政策不确定性、能源价格方面的地缘政治风险，通胀风险是真实存在的。所以这两类风险都很清楚。如果你主要持有的是纯多头的股债组合，你就是暴露的。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:55",
+      "en": "Yeah, I know, Alan will probably dive a little bit deeper. What I would like to do is just continue a little bit in terms of this portfolio construction theme. You speak to a lot of really large institutional investors. And one of the things that we read now, a little bit more often, in the press is this total portfolio",
+      "zh": "是的，我知道，Alan 可能还会再深入一些。我想做的是就这个组合构建的主题再往下聊一点。你和很多非常大型的机构投资者打交道。我们如今在媒体上越来越经常读到的一个东西，就是这种总组合"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:18",
+      "en": "approach. How do you think this changes how investors allocate, and in your view, which strategies might benefit and which might lose out on this potential shift in the way people think about asset allocation, portfolio construction? Sure., so just stepping back, I actually think total portfolio",
+      "zh": "方法（total portfolio approach）。你认为这会如何改变投资者的配置方式？在你看来，哪些策略可能受益于人们思考资产配置、组合构建方式的这种潜在转变，哪些又可能受损？当然，退一步说，我其实认为总组合"
+    },
+    {
+      "i": 20,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:50",
+      "en": "approach, we need to sort of separate out what's marketing and just repackaging words versus organizations that were just sub optimally implementing what Harry Markowitz, the father of modern portfolio theory, told us to do back in the 1950s. So, I do think a lot of what's going on with the total portfolio approach, I could",
+      "zh": "方法，我们需要区分哪些是营销、是重新包装的辞令，哪些是机构在次优地执行 Harry Markowitz——现代投资组合理论之父——早在 1950 年代就告诉我们的做法。所以我确实认为，围绕总组合方法正在发生的很多事情，我可以"
+    },
+    {
+      "i": 21,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:21",
+      "en": "rebrand it as, let's bring back the respect for Harry Markowitz and let's actually try to put together the best portfolio versus, like, oh, it's this new innovative thinking. It says add investments that improve the portfolio the most. Oh wow, that's revolutionary. And that you should break down silos at the organization",
+      "zh": "把它重新命名为：让我们重拾对 Harry Markowitz 的尊重，让我们真正去拼出最好的组合，而不是——哦，这是某种创新的思维，它说「加入最能改善组合的投资」。哇，好革命性啊。还有说你应该打破机构内部的筒仓（silo），"
+    },
+    {
+      "i": 22,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:48",
+      "en": "because they may be inefficient. So, the total portfolio approach, the guiding principles I believe in. As the name implies, when you are building the portfolio, when you are organizing the investment staff, when you are thinking of risk, it is all through the lens of the total portfolio. Right? Adding this investment,",
+      "zh": "因为它们可能效率低下。所以，总组合方法，它的指导原则我是认同的。顾名思义，当你在构建组合、组织投资团队、思考风险时，一切都是透过总组合这个镜头来看的。对吧？加入这项投资，"
+    },
+    {
+      "i": 23,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:16",
+      "en": "what's its incremental impact on return? What's its incremental impact on risk? And then from an organizational standpoint, have I organized my investment team in such a way that facilitates that TPA thinking versus the classic… Today, you have your public equity team, and they only do public equities. And then you have",
+      "zh": "它对回报的增量影响是什么？对风险的增量影响又是什么？然后从组织的角度看，我组织投资团队的方式，是否促进了这种 TPA 思维，而不是那种经典的……今天，你有一个公开股票团队，他们只做公开股票。然后你有"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:51",
+      "en": "the hedge fund team, and they only do hedge funds. And let's say someone says there's this concept called Portable Alpha where you take a hedge fund, and you add in an equity futures overlay, and it feels like public equity plus hedge funds, and in a silo-based organization they can't talk to one another. So, even",
+      "zh": "对冲基金团队，他们只做对冲基金。假设有人说有个叫可移植阿尔法（Portable Alpha）的概念，你拿一个对冲基金，再叠加一个股票期货 overlay，感觉就像公开股票加对冲基金，而在一个基于筒仓的组织里，他们彼此没法沟通。所以，即便"
+    },
+    {
+      "i": 25,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:37",
+      "en": "if that's the right thing to do, it gets dismissed. So, I do think, again, the guiding principles of TPA make sense. I think it's going to lead to more diversification. Because if you are looking at the total portfolio, then you realize adding in a lot of, like, if you already think you have a lot of equities",
+      "zh": "那是对的做法，也会被否定掉。所以我确实认为，TPA 的指导原则是说得通的。我认为它会带来更多分散化。因为如果你着眼于整个组合，你就会意识到加入很多——比如说，如果你已经认为自己有大量股票"
+    },
+    {
+      "i": 26,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:57",
+      "en": "and you need diversifiers, you think by adding in private equity, when you have a ton of public equity, if you take a total portfolio approach and you measure risk properly, it's going to… That doesn't mean you shouldn't do private equity, but it's not going to be a major diversifier. Just like I hold a lot of public credit, so",
+      "zh": "而你需要分散化工具，你以为在持有大量公开股票的同时加入私募股权（private equity）就行，但如果你采用总组合方法并正确度量风险，它会……这并不意味着你不该做私募股权，但它不会是一个主要的分散化工具。就像我持有大量公开信用债，于是"
+    },
+    {
+      "i": 27,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "09:41",
+      "en": "let's do a lot of private credit for diversification. So, I do think it opens up hedge funds, strategies that are long and short, that don't have the betas. They will be seen as a unique return source that, when you apply the competition for capital principle that TPA users always talk about, you will find",
+      "zh": "就说「让我们做大量私募信贷（private credit）来分散」。所以我确实认为，它会为对冲基金、那些多空策略、不带 beta 的策略打开大门。它们会被视为一种独特的回报来源，当你运用 TPA 使用者总爱谈的「资本竞争」（competition for capital）原则时，你会发现"
+    },
+    {
+      "i": 28,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "07:55",
+      "en": "that a lot of high quality long/short strategies are going to want to be waved into the portfolio because they don't have the stock and bond beta that is dominated in the actual portfolio. And then again, as I said, it will allow people to think through concepts like Portable Alpha and other active extension things",
+      "zh": "很多高质量的多空策略会被招手纳入组合，因为它们不带那种主导实际组合的股票和债券 beta。然后，正如我说的，它会让人们能够想清楚像可移植阿尔法这样的概念，以及其它主动扩展（active extension）的做法，"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:32",
+      "en": "that typically get bogged down in the bureaucracy and silos of a typical organization. Yeah. Before I turn it over to Alan, I do have one more question on this theme and that is one of the things that we talk about on the podcast from time to time is that we're a little bit worried",
+      "zh": "这些通常在典型机构的官僚和筒仓里陷入泥潭。是的。在把话筒交给 Alan 之前，我在这个主题上还有一个问题，那就是我们时不时在播客里谈到的一点：我们有点担心"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:12",
+      "en": "that we're using the wrong metrics in the sense that some of the things that people have really gravitated towards, in terms of how to judge like a specific investment like the Sharpe or something like that, because it optimizes for smoothness, it's a nice ride, and so on, so forth. But if you had a magic",
+      "zh": "我们在用错误的指标，也就是说，人们真正青睐的一些东西——比如如何评判某项具体投资，像夏普比率（Sharpe）之类——因为它优化的是平滑度，是「坐起来舒服的一段旅程」，等等等等。但如果你有一根魔法"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:33",
+      "en": "wand and you were able to suggest to some of these institutions now who are moving towards the TPA approach, which metrics they should be looking at to judge all of this, does anything sort of spring to mind that you think, well, actually this makes a lot of sense if you think about it in a slightly different way?",
+      "zh": "魔杖，能够向如今这些正转向 TPA 方法的机构建议，他们应该用哪些指标来评判这一切，有没有什么会突然冒到你脑海里，让你觉得「嗯，如果换个稍微不同的角度想，这其实很有道理」？"
+    },
+    {
+      "i": 32,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:55",
+      "en": "Yeah, so, first thing, you have to treat privates and illiquids different because you can't trust the data. It's not because the managers are nefarious, it's the nature of a private market. We don't know what the true price is. And inevitably there's price smoothing which any type of diversification measurement or",
+      "zh": "是的，第一点，你必须区别对待私募和非流动性资产，因为那些数据你信不过。不是因为管理人有多坏，而是私募市场的本性使然。我们不知道真实价格是多少。而且不可避免地存在价格平滑（price smoothing），任何类型的分散化度量或"
+    },
+    {
+      "i": 33,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:08",
+      "en": "risk measurement is going to be understated. So, but let's just put that to the side. So, let's assume I have a bunch of return series where I could trust the prices. What you want to be thinking about, if you're doing this competition for capital is, let's say you're considering two new investments and you have a current",
+      "zh": "风险度量都会被低估。好，先把这点放一边。假设我有一堆回报序列，其价格是可信的。如果你在做这种「资本竞争」，你该思考的是：假设你在考虑两项新投资，而你有一个当前的"
+    },
+    {
+      "i": 34,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:52",
+      "en": "portfolio. You want to know which of the two investments, if you had access to them, would improve your overall portfolio the most. And you could say, hey, at a first order, I care about risk adjusted returns for my overall portfolio. So, anything that improves the expected return without increasing risk, that's the",
+      "zh": "组合。你想知道这两项投资里，哪一项如果能拿到，会最大程度地改善你的整体组合。你可以说，嘿，在一阶近似上，我关心的是整体组合的风险调整后回报。所以，任何能在不增加风险的情况下提升预期回报的东西，那就是"
+    },
+    {
+      "i": 35,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:03",
+      "en": "investment I want to go with. And the natural thing people say is that thought experiment is what I want to do. But there isn't an easy-to-use metric that implements that. And they're actually wrong. There's something called the appraisal ratio, and I've written about it before. It was something that I actually learned",
+      "zh": "我想要选的投资。人们自然会说，那个思想实验正是我想做的，但并没有一个好用的指标来实现它。而他们其实错了。有一个叫评估比率（appraisal ratio）的东西，我以前写过。这其实是我"
+    },
+    {
+      "i": 36,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:26",
+      "en": "again back at the University of Chicago, going through a theoretical asset pricing class with George Constantinides (I never thought I'd be using something from his class in a very practical way). But the appraisal ratio basically says, what part of this new investment's return is unique to what you already hold?",
+      "zh": "当年在芝加哥大学重新学到的，上一门 George Constantinides 的理论资产定价课时学的（我真没想到会以如此实用的方式用上他课里的东西）。评估比率基本上问的是：这项新投资的回报中，哪一部分相对于你已经持有的东西是独特的？"
+    },
+    {
+      "i": 37,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:50",
+      "en": "Because if part of what makes this investment compelling is already in your current portfolio, so it's common to what you already have access to, you don't need it anymore because you already have it. Right? So, what the appraisal ratio does is it isolates the unique part of the new investment (unique to you and your",
+      "zh": "因为如果让这项投资有吸引力的部分，已经存在于你当前的组合里，也就是与你已经能拿到的东西共通，那你就不需要它了，因为你已经有了。对吧？所以评估比率所做的，是分离出新投资中独特的那部分（对你和你"
+    },
+    {
+      "i": 38,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:24",
+      "en": "existing portfolio), and will automatically calculate how much improvement in the overall portfolio's risk adjusted return you can get by having access to this new investment versus some other new investment. And all you have to do is rank the appraisal ratios and the one with the highest appraisal ratio is the one",
+      "zh": "现有组合而言独特），并会自动计算出：相比另一项新投资，拿到这项新投资能让整体组合的风险调整后回报改善多少。你要做的只是把各评估比率排个序，评估比率最高的那个就是"
+    },
+    {
+      "i": 39,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:35",
+      "en": "that has the highest quality unique return for your existing portfolio and thus will increase the expected return the most without increasing risk. So, that would be the one metric, if someone said you can only go with one, because it operationalizes that thought experiment everyone wants to do but doesn't think it exists. And",
+      "zh": "对你现有组合而言拥有最高质量独特回报的那个，因而在不增加风险的情况下最能提升预期回报。所以，如果有人说你只能选一个指标，那就是它，因为它把那个大家都想做、却以为不存在的思想实验落地成了可操作的东西。而且"
+    },
+    {
+      "i": 40,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "11:00",
+      "en": "the other nice thing about the appraisal ratio, it doesn't require a team of PhDs to run it. It's something you can do in Excel in one minute. So, that's what I like. So, it's foundational, and it's practical, and accessible. That's wonderful. And maybe after we've recorded, someone from",
+      "zh": "评估比率另一个好处是，它不需要一支博士团队来跑。这是你在 Excel 里一分钟就能做的事。所以这就是我喜欢的地方。它既有理论基础，又实用、又易上手。太好了。也许在我们录完之后，你团队里的某人或者你自己"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:53",
+      "en": "your team or yourself would email that paper to me so I can actually share it with our community, that's fantastic.",
+      "zh": "能把那篇论文发邮件给我，好让我真正分享给我们的社区，那就太棒了。"
+    },
+    {
+      "i": 42,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:03",
+      "en": "Well, I'm just curious about what you said about that most portfolios are dominated by equity risk, which I think is fair to say. You mentioned maybe 90% of the risk or probably of the volatility is driven by equity risk. And I'm just curious, obviously you're speaking with a lot of investors of different degrees of",
+      "zh": "嗯，我很好奇你刚才说的，大多数组合都被股票风险主导，我觉得这个说法站得住脚。你提到也许 90% 的风险，或者说波动，是由股票风险驱动的。我很好奇，显然你在和很多不同成熟程度的"
+    },
+    {
+      "i": 43,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:11",
+      "en": "sophistication. Do you think, is that a choice that institutions make? Do they realize they're carrying that kind of level of equity economic risk when they look across their portfolio and they see equity, private equity, credit, private credit, infrastructure, etc. Or do they think the portfolios are more diversified?",
+      "zh": "投资者交流。你觉得，这是机构做出的一个选择吗？当他们环视自己的组合，看到股票、私募股权、信用债、私募信贷、基础设施等等时，他们是否意识到自己承担着那种程度的股票经济风险？还是说他们以为组合更加分散？"
+    },
+    {
+      "i": 44,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "14:39",
+      "en": "Is it just an output of their portfolio construction process?",
+      "zh": "这仅仅是他们组合构建流程的一个产出结果吗？"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "14:46",
+      "en": "Yeah. So, I mean, obviously there are some differences across the board, but I would say, in general, most people think they're more diversified than they actually are. Right? I think someone… You know what, private equity, Pete, there are hundreds of thousands of private equity opportunities, and there's only 8,000",
+      "zh": "是的。我是说，显然各方之间存在差异，但总体上我会说，大多数人以为自己比实际更分散。对吧？我想有人……你知道吗，「私募股权，Pete，有几十万个私募股权机会，而 MSCI ACWI 里只有 8,000 只"
+    },
+    {
+      "i": 46,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:19",
+      "en": "stocks in MSCI ACWI. Like, just think about everything that's out there that's not in the public markets. It's got to be diversifying. And they're still just missing the point that there is still, like, the first principal component that moves is like equities, whether it's private equity or public equity. It's still the same foundational",
+      "zh": "股票。想想所有那些不在公开市场里的东西吧，它肯定能分散。」但他们还是没抓住要点：真正首先变动的第一主成分仍然是股票，无论是私募股权还是公开股票，它还是同样的基础"
+    },
+    {
+      "i": 47,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:31",
+      "en": "economics. And I do think people, they literally judge diversification, to some extent, based on how many different line items they have in the portfolio, and they're not thinking about it in risk space. Again, thoughtful investors know that, let's say, again, we're using private equity, that even though the correlations using",
+      "zh": "经济学。我确实认为，人们在某种程度上是字面上根据组合里有多少个不同条目来判断分散化的，并没有在风险空间里思考它。同样，深思熟虑的投资者知道，比如说，还是拿私募股权举例，即便用"
+    },
+    {
+      "i": 48,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:43",
+      "en": "measured return show up low, they know it's due to price smoothing. Okay. But there are, I would say, some stakeholders and board members that, because I've heard managers, because I've been on panels where these long-only private equity and private credit, they're selling them as diversifiers. Right? So, they're",
+      "zh": "测算出来的回报算出的相关性显得很低，他们知道那是价格平滑造成的。好。但我会说，也有一些利益相关者和董事会成员——因为我听过一些管理人，因为我上过一些座谈小组，那些纯多头的私募股权和私募信贷，他们把它们当分散化工具在卖。对吧？所以他们"
+    },
+    {
+      "i": 49,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:47",
+      "en": "selling the low correlation. So, I do think there is a decent amount of allocators that genuinely think they're diversifiers and they're not. And I think some of the managers are not in some ways being transparent because they're also making that argument because they're thinking about, okay, I'm going in front of",
+      "zh": "卖的就是低相关性。所以我确实认为，有相当数量的配置者真心以为它们是分散化工具，而其实不是。而且我认为一些管理人在某种程度上并不透明，因为他们也在做那套论证，因为他们心里想的是，好，我要去面对"
+    },
+    {
+      "i": 50,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:46",
+      "en": "new potential investors. I’ve got to keep this simple. Is this mainly a return growth story or is this like, yeah, you're going to get a competitive return, but it's about diversification. And they're leaning in on that diversification story. And so, again, it depends on the level of thoughtfulness and sophistication",
+      "zh": "新的潜在投资者了，我得把这事说得简单。这主要是一个回报增长的故事，还是说「是的，你会拿到有竞争力的回报，但重点在于分散化」。而他们在往那个分散化故事上靠。所以，还是那句话，这取决于投资者的思考深度和成熟"
+    },
+    {
+      "i": 51,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "16:48",
+      "en": "of the investor. But definitely people are drinking the Kool-Aid. Yeah. I mean, kind of a question that's linked to that is, I mean, you mentioned Markowitz, and portfolio construction, in theory, should be about finding that most diversifying portfolio and then levering up and leveraging down. That's the kind",
+      "zh": "程度。但确实有人在喝这碗「迷魂汤」（drinking the Kool-Aid）。是的。我是说，与此相关的一个问题是，你提到了 Markowitz，而组合构建在理论上应该是找到那个最能分散的组合，然后加杠杆或减杠杆。那才是那种"
+    },
+    {
+      "i": 52,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "17:13",
+      "en": "of tangencial portfolio that has the highest return for a given level of risk. But very few people seem to do it that way. I mean, why do you think that is? Is it a structural constraint in the industry or what? Yeah, so again, maybe 80 years ago we could understand it was harder to get access to prudent leverage. But leverage is a dirty",
+      "zh": "在给定风险水平下回报最高的切线组合（tangential portfolio）。但似乎很少有人那样做。你觉得这是为什么？是行业里的结构性约束，还是别的什么？是的，所以，也许 80 年前我们还能理解，那时更难获得审慎的杠杆。但「杠杆」是个脏"
+    },
+    {
+      "i": 53,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:35",
+      "en": "word. To me, just saying the word leverage is about as detailed as saying I had food for dinner. That's not really descriptive. Right? You want to know, did you have fish? Did you have salmon? And how did you bake the salmon? Leverage, there are so many ways of using leverage and whether it's safe. Like did you borrow",
+      "zh": "字。对我来说，光是说出「杠杆」这个词，其详细程度就跟说「我晚饭吃了食物」差不多，那根本算不上描述。对吧？你想知道的是，你吃的是鱼吗？是三文鱼吗？三文鱼是怎么烤的？杠杆有很多用法，安全性也各不相同。比如你是从银行"
+    },
+    {
+      "i": 54,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:08",
+      "en": "from a bank? Is it term financed, is it overnight leverage, is it long/short leverage? Right? Like I'm long Coca-Cola, short Pepsi-Cola - that's a low-risk trade because I'm market neutral and industry neutral versus I borrowed, I bought a million dollar house with only US$100,000 long. That's super long leverage;",
+      "zh": "借的吗？是定期融资，是隔夜杠杆，还是多空杠杆？对吧？比如我做多可口可乐、做空百事可乐——那是个低风险交易，因为我在市场和行业上都是中性的；相比之下，我借钱、只出了 US$100,000 就买了一栋一百万美元的房子，那是超级多头杠杆；"
+    },
+    {
+      "i": 55,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:08",
+      "en": "private equity - long leverage; private credit - long leverage. So, people just put it all in one pot, leverage. Leverage is scary. I would encourage people to be a little bit curious. Ask some questions when someone says they use the word leverage. Because there are certain forms of leverage that are really dangerous, and leverage",
+      "zh": "私募股权——多头杠杆；私募信贷——多头杠杆。所以人们就把这一切都扔进一个锅里，叫「杠杆」。杠杆很吓人。我会鼓励大家保持一点好奇。当有人用「杠杆」这个词时，多问几个问题。因为有些形式的杠杆确实很危险，而杠杆"
+    },
+    {
+      "i": 56,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:58",
+      "en": "can be dangerous. So, I do think that's the first thing. And then, like, it's so funny that when I think of institutional investors, that public equity, their allocations have somehow started off just being long-only. Right? There was nothing that said it. It just said they had to be beta 1. So, I think it's amazing",
+      "zh": "可能是危险的。所以我确实认为那是第一点。然后，很有意思的是，当我想到机构投资者，他们的公开股票配置不知怎么的一开始就只是纯多头。对吧？并没有什么规定说必须如此，只是说他们必须是 beta 1。所以我觉得很神奇，"
+    },
+    {
+      "i": 57,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:20",
+      "en": "how, like, first mover advantage, well, we just started off long-only because someone said shorting. If you short a stock and that stock goes to infinity, you're in trouble. Okay? So again, be curious. (Because when you short, you're using leverage.) Be curious about how are they using shorting? Is it being done",
+      "zh": "怎么说呢，先动优势，「嗯，我们一开始就是纯多头，因为有人说过做空这事。如果你做空一只股票，而那只股票涨到无穷大，你就麻烦了。」好吗？所以还是要好奇。（因为当你做空时，你在用杠杆。）要好奇他们是怎么使用做空的？它是以"
+    },
+    {
+      "i": 58,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:57",
+      "en": "in a prudent way? Because shorting is a better way to execute active management. Just like incorporating leverage is a better way of building portfolios. Then I would say, just conventionality. It's just, you know what, we've been blessed, in the US, where we've won world wars that we didn't have to win. Right? We turned",
+      "zh": "审慎的方式做的吗？因为做空是执行主动管理的一种更好方式，就像运用杠杆是构建组合的一种更好方式。然后我会说，就是守旧惯例罢了。就是，你知道吗，在美国我们一直被眷顾，我们赢下了本来不必赢的世界大战。对吧？我们结果"
+    },
+    {
+      "i": 59,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:38",
+      "en": "out to be a success and thus our equity market ex post corruption. And so, you're sitting there thinking, why do I need to do all these bells and whistles and respect Harry Markowitz. I made a ton of dough doing boring stuff. So, I do think there's that element too. And so, I think people need to like miss their target",
+      "zh": "成了一个成功案例，因而我们的股票市场事后看来一路向好。所以你坐在那儿想，我为什么需要搞这些花里胡哨的东西、去尊重 Harry Markowitz？我做那些无聊的玩意儿就赚了一大笔钱。所以我确实认为也有那个因素。因此，我觉得人们需要多次错过他们的目标"
+    },
+    {
+      "i": 60,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:57",
+      "en": "returns for enough times before they're willing to think outside the box. Everyone claims to be like, I want a leader to lead my investment organization. And the first thing they do is look around to see what all their competitors are doing. I want to be just like them. So, that's sort of my view on the topic.",
+      "zh": "回报，才愿意跳出框框思考。每个人都声称「我想要一个领导者来带领我的投资组织」，而他们做的第一件事，就是环顾四周看看所有竞争对手在做什么，「我想跟他们一模一样」。所以这大概就是我对这个话题的看法。"
+    },
+    {
+      "i": 61,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:36",
+      "en": "I mean, you mentioned leverage obviously a lot there. And I mean it's kind of, with the growth of Portable Alpha, the growth of other types of strategies like that use leverage, I mean, it does present a lot more flexibility for investors. I mean, it seems to me investors are okay, to an extent, with hedge funds using maybe",
+      "zh": "我是说，你显然在那里大量谈到了杠杆。而且，随着可移植阿尔法的增长、随着其它使用杠杆的这类策略的增长，它确实为投资者提供了多得多的灵活性。我是说，在我看来，投资者在某种程度上可以接受对冲基金使用"
+    },
+    {
+      "i": 62,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:58",
+      "en": "leverage in that element, but they don't necessarily use leverage themselves to lever up their own portfolio. The view is that sum of the parts sums to 100. That doesn't have to be the case now with Portable Alpha and strategies like that. Do you think there's a structural shift underway in how investors now use the building blocks?",
+      "zh": "杠杆，但他们自己不一定用杠杆去给自己的组合加杠杆。那种观念是「各部分加起来等于 100」。但有了可移植阿尔法这类策略，情况不必如此。你觉得投资者如今使用这些「积木」的方式，是否正在发生一场结构性转变？"
+    },
+    {
+      "i": 63,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:20",
+      "en": "So, especially if you're new to leverage, I would always encourage people to access it where it's sort of embedded within the strategies or using turnkey solutions where the leverage is packaged in with the investment strategy so that they're not taking any sort of direct on balance sheet leverage risk where they have to",
+      "zh": "所以，尤其如果你刚接触杠杆，我总是鼓励人们通过那种内嵌于策略之中的方式去获取它，或者使用打包好的一站式（turnkey）方案，把杠杆和投资策略打包在一起，这样他们就不承担任何直接的、资产负债表上的杠杆风险，不必自己去"
+    },
+    {
+      "i": 64,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:35",
+      "en": "manage it. Okay. So, I think one of the big differences today is there are so many ways to access leverage in a safe way where the investor doesn't face the, well, if I lose money on this investment, they're going to come to my office and take the keys to the building that we work in. Right? So, let's actually, let's throw private",
+      "zh": "管理它。好。所以我认为今天与过去的一个大不同在于，有那么多方式可以安全地获取杠杆，投资者不会面临那种——「如果我在这笔投资上亏了钱，他们就会来我办公室，把我们办公大楼的钥匙收走」。对吧？所以，我们其实，给私募"
+    },
+    {
+      "i": 65,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:30",
+      "en": "equity a bone. Private equity uses leverage, but it's self-contained within that private equity fund. And therefore, if you're like, when I build a portfolio, I have an equity allocation and I have to make a decision on how much is public and how much is private. One of the benefits of private is because they use leverage, I get",
+      "zh": "股权说句好话。私募股权确实用杠杆，但它是自包含在那只私募股权基金之内的。因此，如果你是这样想的：当我构建组合时，我有一个股票配置，我得决定多少放公开、多少放私募。私募的一个好处就是，因为他们用杠杆，我能"
+    },
+    {
+      "i": 66,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:05",
+      "en": "more bang for the buck. So, by allocating some of my equity to private equity, I'm getting some of my safe leverage that I need (to respect Harry Markowitz), for example. Portable Alpha you mentioned, there are very complicated operationally risk ways of doing Portable Alpha where the investor, the allocator, does on",
+      "zh": "花同样的钱买到更多回报（more bang for the buck）。所以，把我的一部分股票配置到私募股权，我就获得了一些我需要的安全杠杆（比如说，为了尊重 Harry Markowitz）。至于你提到的可移植阿尔法，有一些运作上非常复杂、风险很高的做法，投资者、配置者自己在资产负债表上"
+    },
+    {
+      "i": 67,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:46",
+      "en": "balance sheet derivatives themselves and they take that risk. Or you can go invest with a turnkey Portable Alpha manager where it looks like just a standard fund you would invest in, like long-only, they put the derivative inside the fund for you and the hedge fund allocation. And again, you get the benefits of leverage, but it's",
+      "zh": "做衍生品，自己承担那个风险。或者你可以去投一个一站式的可移植阿尔法管理人，它看起来就像你会投的一只标准基金，像纯多头那样，他们替你把衍生品放进基金里、放进对冲基金配置里。同样，你得到了杠杆的好处，但它被"
+    },
+    {
+      "i": 68,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "22:54",
+      "en": "packaged in an operationally safe way. Like risk parity, which is trying to give you this risk balanced portfolio to stocks, bonds, commodities, inflation protected securities. To implement that you need to have some leverage. But when you access that strategy, if you're interested in it, it could be in a fund. So,",
+      "zh": "以运作上安全的方式打包好了。比如风险平价（risk parity），它试图给你一个股票、债券、大宗商品、通胀保护证券之间风险均衡的组合。要实现它你需要一些杠杆。但当你去获取那个策略时，如果你感兴趣，它可以装在一只基金里。所以，"
+    },
+    {
+      "i": 69,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:24",
+      "en": "I think today there are so many ways of respecting Harry Markowitz and using prudent leverage to monetize the benefits of diversification. That's what's different today than maybe 30 to 40 years ago. And so, I think now allocators don't have an excuse.",
+      "zh": "我认为今天有太多方式可以尊重 Harry Markowitz、运用审慎的杠杆来把分散化的好处变现。这就是今天与也许 30 到 40 年前的不同之处。所以我觉得，如今配置者已经没有借口了。"
+    },
+    {
+      "i": 70,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:57",
+      "en": "Well, just maybe just staying on this topic a little bit. And it's not that I'm against Portable Alpha, but I do want to play devil's advocate a little bit here. We often hear that one of the great benefits of Portable Alpha is that it becomes very capital efficient. And we hear this word efficiency a lot. And this could",
+      "zh": "嗯，也许就在这个话题上再多待一会儿。并不是说我反对可移植阿尔法，但我确实想在这里稍微唱唱反调（play devil's advocate）。我们常听说，可移植阿尔法的一大好处是它变得非常资本高效。而「效率」这个词我们听得很多。这也许"
+    },
+    {
+      "i": 71,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:00",
+      "en": "be a completely wrong analogy, but it kind of reminds me a little bit about the movie The Big Short, where they found this way to efficiently package all these loans and then sell it off. I know there's not directly a comparison here, but still sometimes we are very, very good in the financial world of taking something",
+      "zh": "是个完全错误的类比，但它让我有点想起电影《大空头》（The Big Short），他们找到了这种高效打包所有这些贷款、然后卖出去的办法。我知道这里没有直接的对应关系，但金融世界有时候真的非常、非常擅长把某个"
+    },
+    {
+      "i": 72,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:01",
+      "en": "that is sound and then make it so efficient so spectacular great that we actually make it worse. So, my question is just, if you are trying to find, not necessarily something wrong with Portable Alpha, but it's only in the financial crisis I think that we did see some Portable Alpha products run into some trouble. So,",
+      "zh": "本身稳健的东西，做得如此「高效」、如此「精彩绝伦」，结果反而把它弄糟了。所以我的问题是，如果你试着去找——不一定是可移植阿尔法本身有什么错——但我记得只有在金融危机时，我们才确实看到一些可移植阿尔法产品遇到了麻烦。所以，"
+    },
+    {
+      "i": 73,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:31",
+      "en": "I mean, is there something still out there like a black swan when it comes to Portable Alpha products that in a world that could look very, very different, as we know, even in the next 12 months, who knows, that you still think, well, this is something we need to still pay a little bit attention to?",
+      "zh": "我是说，在可移植阿尔法产品上，是否还潜藏着某种「黑天鹅」（black swan）？在一个我们知道的、可能在接下来 12 个月就会变得非常非常不同的世界里，谁也说不准，你是否仍然觉得「嗯，这是我们需要再留意一下的东西」？"
+    },
+    {
+      "i": 74,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:20",
+      "en": "Yeah, okay, great question. So, let's step back. So, I did Portable Alpha through the global financial crisis as an allocator. And the way we did it, I am going to call the complex way. It's complex because we separated the… So, when you do Portable Alpha you identify a long/short alpha source, and you need to figure",
+      "zh": "是的，好，好问题。我们退一步说。作为一个配置者，我亲历了全球金融危机期间的可移植阿尔法。我们当时的做法，我称之为「复杂方式」。它复杂，是因为我们把……拆开了。做可移植阿尔法时，你要识别一个多空阿尔法来源，还得想"
+    },
+    {
+      "i": 75,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:47",
+      "en": "out a way to put on a beta one overlay. So, now it's a beta one benchmark oriented implementation. So, the complex approach says use two managers. Hire a hedge fund manager who doesn't even know you're doing Portable Alpha. They just see you as an alpha investor. And you, the investor, get derivative authorities",
+      "zh": "办法叠加一个 beta 1 的 overlay。所以现在它是一个 beta 1、以基准为导向的实现方式。复杂方式说，用两个管理人。雇一个对冲基金管理人，他甚至不知道你在做可移植阿尔法，他只把你当成一个阿尔法投资者。而你，投资者，从你的投资委员会那里拿到衍生品权限，"
+    },
+    {
+      "i": 76,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:30",
+      "en": "from your investment committee or go hire an overlay manager. Okay. So, you have two managers. What's the problem with that? Well, what happens when the beta overlay has a margin call and you need cash, and you go to the hedge fund and say I need cash for my beta 1 overlay and they say, go pound sand. That's not the",
+      "zh": "或者去雇一个 overlay 管理人。好。所以你有两个管理人。这有什么问题？嗯，当 beta overlay 遇到追加保证金（margin call）、你需要现金时，会怎样？你去找对冲基金说「我需要现金来维持我的 beta 1 overlay」，他们说「一边凉快去」，那不是"
+    },
+    {
+      "i": 77,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:18",
+      "en": "liquidity terms of our alpha strategy. So, that's a major problem managing the cash. Okay. So, that was a problem during the global financial crisis. The second thing is, even though we call these hedge fund managers producing alpha, we know hedge funds, at the industry level, have some equity beta. Okay? So, when you're",
+      "zh": "我们阿尔法策略的流动性条款。所以，管理现金就成了一个大问题。好。这在全球金融危机期间就是个问题。第二点是，尽管我们称这些对冲基金管理人在产出阿尔法，但我们知道对冲基金在行业层面是有一些股票 beta 的。好吗？所以当你"
+    },
+    {
+      "i": 78,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:10",
+      "en": "doing the beta 1 completion, you need to estimate, now, what's the underlying beta, equity beta, of my hedge fund pool? And I don't have transparency into the holdings, so I estimate it with a backward looking regression which has a ton of estimation error. And guess what happened when some of those hedge fund strategies",
+      "zh": "做 beta 1 的补全时，你需要估计，我的对冲基金池的底层 beta、股票 beta 是多少？而我对持仓没有透明度，所以我用一个后视回归（backward looking regression）来估计，它有大量的估计误差。猜猜当其中一些对冲基金策略"
+    },
+    {
+      "i": 79,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:57",
+      "en": "trade less liquid securities. (We talked about price smoothing and private equity.) You understate the beta. So, when people went into the global financial crisis, they thought they were sizing up the beta overlay to be beta 1 when they were really 1.4 beta because they understated the beta implicit in their hedge fund",
+      "zh": "交易的是流动性较差的证券时会怎样。（我们谈过私募股权的价格平滑。）你会低估 beta。所以当人们进入全球金融危机时，他们以为自己把 beta overlay 的规模调到了 beta 1，而实际上他们是 1.4 的 beta，因为他们低估了对冲基金"
+    },
+    {
+      "i": 80,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:58",
+      "en": "pool. So, those are examples of risks you really take when you do it the complex way. Now I already hinted at it, there's something called the turnkey way. What's the defining characteristic of the turnkey implementation for Portable Alpha? There's a single manager that does the beta overlay and the alpha. So, the cash",
+      "zh": "池里隐含的 beta。所以，这些都是你用复杂方式时真正承担的风险的例子。刚才我已经暗示过了，有一种叫「一站式方式」。可移植阿尔法的一站式实现，其决定性特征是什么？就是由单一管理人同时做 beta overlay 和阿尔法。所以现金"
+    },
+    {
+      "i": 81,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "27:23",
+      "en": "management risk is mitigated because it's a single manager. It's all under one roof. They have a holdings-based model on their alpha strategy. They know the embedded beta of that strategy. Okay? So, they're not using backward looking regressions to estimate betas and do the beta overlay. Now those turnkeys didn't really exist",
+      "zh": "管理风险被缓解了，因为是单一管理人，一切都在一个屋檐下。他们对自己的阿尔法策略有一个基于持仓的模型，他们知道那个策略内嵌的 beta。好吗？所以他们不是用后视回归去估计 beta、去做 beta overlay。而这些一站式方案很久以前"
+    },
+    {
+      "i": 82,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:52",
+      "en": "a long time ago, okay? And even to this day, I'll tell you, most people think, to do Portable Alpha, you have to do it the complex approach. And they're like, that's too complicated for my organization. So, I would say I would separate those two. If you're going to do it the complex way, you take operational",
+      "zh": "其实并不存在，好吗？即便到今天，我告诉你，大多数人以为做可移植阿尔法就必须用复杂方式。然后他们又说，那对我的机构太复杂了。所以我会说，我要把这两者分开。如果你要用复杂方式，你就承担运作"
+    },
+    {
+      "i": 83,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "26:03",
+      "en": "risk, you take that beta slippage risk. And therefore, if there are large moves in markets that have margin calls on your derivative overlay or you're screwing up the beta estimation, you're taking risks. The turnkey, the main risk you take (which is the risk you always do when you don't go passive) is the risk",
+      "zh": "风险，承担那个 beta 滑移风险。因此，如果市场出现大幅波动、导致你的衍生品 overlay 被追加保证金，或者你把 beta 估计搞砸了，你就在承担风险。而一站式方式，你承担的主要风险（也就是你不去做被动时永远要承担的风险）就是"
+    },
+    {
+      "i": 84,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:23",
+      "en": "of active management. That is the risk you take. Now, obviously succeeding in active management is very difficult, right? It's very difficult to succeed. But that is the main risk you take with turnkey. With complex, you take the active risk management plus the operational risk that we talked about.",
+      "zh": "主动管理的风险。那就是你承担的风险。当然，主动管理要成功非常难，对吧？非常难成功。但那是一站式方式下你承担的主要风险。用复杂方式，你既要承担主动风险管理，又要承担我们谈过的那种运作风险。"
+    },
+    {
+      "i": 85,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:20",
+      "en": "So, I would always encourage people, especially if they're new to Portable Alpha, they should never consider the complex approach, they should only consider turnkey. And for people who maybe could do it the complex way, I would say maybe you should give yourself better sleep at night and avoid all of the potential ulcers",
+      "zh": "所以我总是鼓励人们，尤其是刚接触可移植阿尔法的人，永远不该考虑复杂方式，只该考虑一站式方式。而对于那些也许能用复杂方式的人，我会说，也许你该让自己晚上睡得更安稳，避免所有那些潜在的胃溃疡——"
+    },
+    {
+      "i": 86,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:50",
+      "en": "you're going to have by doing the complex approach and just focus on doing the turnkey approach. Now, some people will also mention, well, if turnkey mitigates all these risks, why even do it the complex approach? The one advantage the complex approach is you get to choose any alpha manager you want. They don't have to offer turnkey",
+      "zh": "你走复杂方式就会得的那些胃溃疡，专注于一站式方式就好。当然，也有人会说，嗯，如果一站式能缓解所有这些风险，那为什么还要用复杂方式？复杂方式唯一的好处是，你可以任选任何你想要的阿尔法管理人，他们不必提供一站式"
+    },
+    {
+      "i": 87,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "28:50",
+      "en": "Portable Alpha. So, you do get more flexibility. So, that is the tradeoff. Now that makes a lot of sense. You mentioned that the word leverage that was pretty bland, meaning it was being used in many different ways. There's another term I was thinking of when I heard you say that I also find (and completely biased, I have to admit",
+      "zh": "可移植阿尔法。所以你确实得到了更多灵活性。这就是那个权衡。嗯，这很有道理。你提到「杠杆」这个词相当平淡无奇，意思是它被以很多不同的方式使用。听到你这么说，我还想到另一个词，我也觉得（而且我得承认，我完全有偏见"
+    },
+    {
+      "i": 88,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "30:17",
+      "en": "here) that I feel is being used very loosely nowadays, and that's the word replication and replicators. And I was just wondering whether you think some of these products that are coming out as “replicators”, whether they are really replicating or whether they're just another model. And also, how much tracking error",
+      "zh": "在此）——如今被用得非常松散，那就是「复制」（replication）和「复制器」（replicators）这两个词。我就想问，你觉得这些以「复制器」名义推出的产品，它们究竟是真的在复制，还是只是又一个模型。另外，跟踪误差"
+    },
+    {
+      "i": 89,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:39",
+      "en": "should you allow or should be acceptable, in your view, to even call yourself a replicator. Good question. So, the first place I would always start is what are you trying to replicate? Because even if you can replicate it, you might not want that in your portfolio. So, I think there's",
+      "zh": "在你看来，应该允许或可以接受到什么程度，才配得上自称「复制器」？好问题。所以我永远会先问的第一件事是：你到底在试图复制什么？因为即便你能复制它，你也未必想把它放进你的组合。所以我觉得存在"
+    },
+    {
+      "i": 90,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:01",
+      "en": "like this implicit assumption. Like, I remember the first wave of hedge fund replication products like 15, 20 years ago. And I always sort of made the point, if I could only access the hedge fund industry at the market level, I couldn't use my manager selection skill, you shouldn't invest in hedge funds because the",
+      "zh": "这样一种隐含假设。比如，我记得第一波对冲基金复制产品大约是 15、20 年前。我总是会指出这一点：如果我只能在市场层面获取整个对冲基金行业、用不上我的管理人挑选能力，那你就不该投资对冲基金，因为"
+    },
+    {
+      "i": 91,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:21",
+      "en": "typical hedge fund, net of fees and net of frictions, delivers, probably, negative alpha. So, there's no reason. The only reason is because you think you have a good underwriting process, you believe you have manager selection skills and you're not just going to be investing in the typical. And the same thing would",
+      "zh": "典型的对冲基金，在扣除费用和摩擦成本之后，很可能交付的是负阿尔法。所以没有理由去投。唯一的理由是，你觉得自己有一套好的甄别流程，你相信自己有管理人挑选能力，你不会只投在「典型」那一档上。同样的道理也"
+    },
+    {
+      "i": 92,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "32:28",
+      "en": "apply for long-only active. If you could only invest in the market for active long-only management, you're going to be underperforming the benchmark. So, I think, that's my first criticism of a lot of these replication products is they haven't even motivated why the thing they're trying to replicate should actually be in people's",
+      "zh": "适用于纯多头主动管理。如果你只能投资于「主动纯多头管理」这个市场整体，你将会跑输基准。所以我认为，这是我对很多这类复制产品的第一条批评：他们甚至没有论证清楚，为什么他们试图复制的那个东西，本身就应该出现在人们的"
+    },
+    {
+      "i": 93,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:00",
+      "en": "portfolio. So, that would be sort of point one. And then let's say they've passed that hurdle, right? Then I am going to ask a lot of questions about their process. Okay. And I'm going to simplify it. Let's take trend following because that's a popular replication process that's out there. There are two foundational",
+      "zh": "组合里。所以那算是第一点。然后，假设他们过了那一关，对吧？那我就会针对他们的流程问很多问题。好。我来把它简化一下。就拿趋势跟踪（trend following）来说，因为那是市面上一个很流行的复制对象。有两种基础性的"
+    },
+    {
+      "i": 94,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "31:23",
+      "en": "ways to replicate. One is a top-down backward-looking regression technique where you identify a set of managers that is your target and you use backward looking regressions. I am going to say, leveraging backward looking regressions only really works and will be safe over the long run if you are driving a car in a straight road.",
+      "zh": "复制方式。一种是自上而下（top-down）的后视回归技术：你选定一组作为目标的管理人，然后用后视回归。我要说，依赖后视回归，只有当你在一条笔直的路上开车时，才真正管用、才能在长期里安全。"
+    },
+    {
+      "i": 95,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:25",
+      "en": "Right? Where the themes just don't change over time. You're in this static world where looking backwards is a good way. And I always tell people try to drive the Italian Alps through a rear-view mirror and you're going to end up in a body bag. So, that would be one criticism of the top-down approach. And they might",
+      "zh": "对吧？在那种主题从不随时间改变的情况下。你身处一个静态世界，回头看是个好办法。我总是跟人说，你试着只看后视镜去翻越意大利阿尔卑斯山，你最后会被装进运尸袋。所以这是对自上而下方法的一条批评。他们也许"
+    },
+    {
+      "i": 96,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "30:57",
+      "en": "be able to show, like, well, but over the last three years my process produced equivalent returns as my target. And I'll be like, well, maybe you had a straight patch in the road, right? I want to know that your process is safe when you're in the Italian Alps. Okay. So that would be one criterion. And so, I",
+      "zh": "能展示说，嗯，过去三年我的流程产生了和目标相当的回报。我就会说，嗯，也许你恰好碰到了一段笔直的路，对吧？我想知道的是，当你身处意大利阿尔卑斯山时，你的流程是否安全。好。所以那会是一条评判标准。因此，我"
+    },
+    {
+      "i": 97,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:32",
+      "en": "don't like the top-down approach for that reason, for trend following or at least standalone. Then there are replication products that are like, we're going to use a bottom-up approach, so we're using trend following. I'm going to read the academic literature and, oh, I saw in the academic literature looking",
+      "zh": "就是因为这个原因不喜欢自上而下的方法——至少对趋势跟踪、或至少对它单独使用时是这样。然后还有一些复制产品是这样的：「我们要用自下而上（bottom-up）的方法」，所以拿趋势跟踪来说，「我去读学术文献，哦，我在学术文献里看到，看"
+    },
+    {
+      "i": 98,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "32:27",
+      "en": "at last month's return, last 3 months’ return and last 12 months’ return are sort of valid signals in a trend following strategy. So, I'm not going to do any of like the more sophisticated signals. I'm just going to use last month, 3 month, 12 month, and that will inform my position in the 10-year contract, the 10-year bond,",
+      "zh": "上个月回报、过去 3 个月回报和过去 12 个月回报，在趋势跟踪策略里算是有效的信号。所以我不做那些更复杂的信号，我就用上月、3 个月、12 个月，并以此来决定我在 10 年期合约、10 年期债券"
+    },
+    {
+      "i": 99,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:14",
+      "en": "and the S&P 500. There, at least, it feels more like an alternative risk premia styled product that's saying hey, we're not going to give you the bells and whistles signals, but we'll give you the academic implementation. Again, you still need to kick the tires to make sure why you think that should work",
+      "zh": "和标普 500（S&P 500）上的仓位。在那里，它至少更像一个另类风险溢价（alternative risk premia）风格的产品，它在说：嘿，我们不给你那些花里胡哨的信号，但我们给你学术上的实现方式。同样，你仍然需要仔细检验，搞清楚你凭什么认为它未来"
+    },
+    {
+      "i": 100,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "34:32",
+      "en": "on a go-forward basis and that those signals haven't been arbitraged away. So, that's how I sort of think of the two major ways. And then the amount of tracking error, I think part of it will depend on, is the target actually your benchmark? Okay, if it's just a target maybe you'll be a little bit more flexible on the tracking",
+      "zh": "应该继续有效，以及那些信号还没有被套利掉。所以我大致就是这样看待这两种主要方式的。然后关于跟踪误差的大小，我认为部分取决于：那个目标究竟是不是你的基准？好，如果它只是一个目标，也许你在跟踪"
+    },
+    {
+      "i": 101,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "32:57",
+      "en": "error. You're also going to want to make sure, does that tracking error have like tail risk? Right? It's not just that it's tracking error. It tends to really underperform the target when you actually want trend following to do well, which is in a protracted challenging market environment. So, I would look beyond",
+      "zh": "误差上会更灵活一些。你还想确认，那个跟踪误差是否带有尾部风险（tail risk）？对吧？不只是「它是跟踪误差」这么简单。它往往会在你真正希望趋势跟踪表现好的时候——也就是在旷日持久的艰难市场环境里——大大跑输目标。所以我会看得比"
+    },
+    {
+      "i": 102,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:17",
+      "en": "just tracking error. So, I think it will depend on, is it your actual benchmark? Obviously, you want it to be tighter versus loose in general, but you also want to look beyond just tracking error and make sure there's no systematic bias that you're always underperforming the target during the times when you need it the most.",
+      "zh": "跟踪误差更远。所以我认为，这取决于它是不是你真正的基准。显然，你总体上是希望它更紧而不是更松，但你还想看得比跟踪误差更远，确保不存在那种系统性偏差：在你最需要它的时候，它总是跑输目标。"
+    },
+    {
+      "i": 103,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:26",
+      "en": "Yeah, that makes sense. Now, just picking up, again, on something you said earlier which I find interesting and that is we talked about Portable Alpha came up, and so on, and so forth. But I was thinking about just the term alpha kind of in general. Is it really that super meaningful and how much does it really matter, so to",
+      "zh": "是的，说得通。那么，就再顺着你之前说的一点，我觉得很有意思：我们谈到了可移植阿尔法等等等等。但我在想的是「阿尔法」这个词本身，泛泛而言。如果我们真正关心或在乎的，只是我们投的东西如何影响整体组合，那么阿尔法是否真的那么有意义、它到底有多重要，"
+    },
+    {
+      "i": 104,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "35:50",
+      "en": "speak, if all we care for or care about is how things that we invest in affect our overall portfolio? Do you know what I mean? I mean we can get very bogged down about the words alpha, beta, whatever. But to the investor it's a very simple question, am I better off in the end? Right?",
+      "zh": "这么说吧？你懂我意思吗？我是说，我们可能会在阿尔法、beta 这些词上钻牛角尖钻得很深。但对投资者来说，这是个非常简单的问题：我最后到底有没有变得更好？对吧？"
+    },
+    {
+      "i": 105,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:12",
+      "en": "Yeah, great question. Okay, so I'm going to break it down into two views. I'm going to put on my Gene Fama hat, University of Chicago, and take the academic view. The academic view is I'm going to find all of the priced risk factors out there that are compensation for taking risk and I am going to measure alpha as this new investment",
+      "zh": "是的，好问题。好，我把它拆成两种视角。我先戴上我的 Gene Fama 帽子、芝加哥大学那一套，采取学术视角。学术视角是：我要找出市面上所有那些被定价的风险因子——它们是承担风险的补偿——然后我会把阿尔法衡量为这种新的投资"
+    },
+    {
+      "i": 106,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:29",
+      "en": "strategy that has an average return that can't be explained by all of these systematic risk priced factors. That's how we do it in academia. I was a professor at Harvard Business School in finance. So, that's one version of alpha. It's a return source that can't be explained by a model of market equilibrium that",
+      "zh": "策略，它有一个无法被所有这些系统性、被定价的风险因子所解释的平均回报。这就是我们在学术界的做法。我曾在哈佛商学院（Harvard Business School）当金融学教授。所以那是阿尔法的一个版本：它是一种无法被「控制了风险的市场均衡模型」所解释的回报来源。"
+    },
+    {
+      "i": 107,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:36",
+      "en": "controls for risk. I would argue that's not really relevant for investors. Okay, so, now it goes to the second view of what alpha means. To me, alpha is, by including this investment (it goes back to the appraisal ratio), by including this investment, does it improve my current portfolio? So, if you hold 100% stocks,",
+      "zh": "我会说，那个版本对投资者其实并不太相关。好，那么现在进入阿尔法含义的第二种视角。对我来说，阿尔法是：纳入这项投资（这又回到了评估比率），纳入这项投资，它是否改善了我当前的组合？所以，如果你持有 100% 股票，"
+    },
+    {
+      "i": 108,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:05",
+      "en": "bonds have alpha versus that portfolio because you can improve the risk adjusted return of that portfolio by including bonds and using a little bit of leverage. Okay, but someone would say bonds, bonds are alpha. That's just one of the asset classes. Right? And then if you have bonds and stocks and someone says,",
+      "zh": "那么债券相对于那个组合就有阿尔法，因为你可以通过纳入债券、并用一点杠杆来改善那个组合的风险调整后回报。好，但有人会说，债券、债券就是阿尔法。那只不过是一种资产类别罢了。对吧？然后如果你已经有了债券和股票，有人说，"
+    },
+    {
+      "i": 109,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:11",
+      "en": "like, commodities, because of their inflation protective properties, can improve that portfolio if you incorporate it, then commodities have alpha versus a stock bond portfolio. So, it's always what is alpha to you. That appraisal ratio we talked about is measuring alpha that way. It's not being dogmatic saying, Gene Fama, in his",
+      "zh": "比如，大宗商品，因为它的抗通胀属性，如果你把它纳入就能改善那个组合，那么大宗商品相对于股债组合就有阿尔法。所以，它永远是「对你而言什么是阿尔法」。我们谈过的那个评估比率，就是以这种方式在衡量阿尔法。它并不是教条地说，Gene Fama 在他的"
+    },
+    {
+      "i": 110,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:48",
+      "en": "laboratory would say, this is a non-priced source of return risk factor. It can't be explained by risk factor. It's saying this is what I currently hold. Does this strategy have a unique return source, i.e., alpha to me such that by incorporating it I've now built a portfolio that's better? What do I mean by that? At",
+      "zh": "实验室里会说，这是一个未被定价的回报风险因子来源，无法被风险因子解释。它说的是：这是我当前持有的东西。这个策略是否有一个独特的回报来源，也就是对我而言的阿尔法，以至于纳入它之后，我就构建出了一个更好的组合？我这话什么意思？在"
+    },
+    {
+      "i": 111,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:33",
+      "en": "that same level of risk, I achieve a better return. So, I do think alpha, in that latter way of thinking about it, is very relevant. Unfortunately, people throw around Greek words all over the place without being very careful. But that's how I would think about it. And again, this is again promoting that appraisal",
+      "zh": "同样的风险水平下，我实现了更好的回报。所以我确实认为，阿尔法在后一种思考方式下是非常相关的。不幸的是，人们到处乱抛这些希腊字母词，却并不很严谨。但这就是我思考它的方式。而这又是在推广那个评估"
+    },
+    {
+      "i": 112,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:14",
+      "en": "ratio because that's how it's thinking about it when making recommendations on new investments.",
+      "zh": "比率，因为在对新投资提出建议时，它就是这样思考问题的。"
+    },
+    {
+      "i": 113,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "38:56",
+      "en": "Just following up on the kind of Portable Alpha discussion and also the trend following element of that. Just curious to get your thoughts on when you take a trend program and you run it in isolation as, call it, an alpha strategy, for want of a better expression, that's one thing. But when you then bring that,",
+      "zh": "就顺着可移植阿尔法的讨论、以及其中趋势跟踪那一部分再追问一下。我想听听你的看法：当你拿一个趋势程序，把它孤立地当作一个——姑且叫——阿尔法策略来运行，那是一回事。但当你随后把它拿过来，"
+    },
+    {
+      "i": 114,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "39:15",
+      "en": "and you know it's going to be part of a Portable Alpha product or as part of a bigger portfolio that's, say, dominated by equity risk, how does that change your thinking about maybe the optimal way to construct the trend portfolio? Should you have less equity risk, or trade equities at all, cap the equity beta,",
+      "zh": "而且你知道它将成为一个可移植阿尔法产品的一部分，或者成为一个更大组合（比如说由股票风险主导的组合）的一部分时，这如何改变你对「如何最优地构建这个趋势组合」的思考？你应该少担一点股票风险、还是根本不交易股票、给股票 beta 设个上限，"
+    },
+    {
+      "i": 115,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "39:34",
+      "en": "or just let it run the way it's kind of originally constructed? Everything should be motivated at the total portfolio level. So, let's say I've built my portfolio excluding trend following (because I didn't know about it). And someone comes in and says, you really should do trend following. And let's say my framework",
+      "zh": "还是就让它按最初构建的方式运行？一切都应该在总组合层面来论证。所以，假设我已经构建好了我的组合，但不含趋势跟踪（因为我当时不知道它）。然后有人说，你真的应该做趋势跟踪。假设我评判"
+    },
+    {
+      "i": 116,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:18",
+      "en": "for judging my overall portfolio isn't just looking at average return, isn't just looking at sort of middle of the road risk measures like volatility, but it's also looking at tail risk. So, we'll look at like a GFC, you know, what happens during the GFC by not having this new strategy or having it; what happens in ‘22, in inflation",
+      "zh": "整体组合的框架，不只是看平均回报，也不只是看波动率那种中庸的风险度量，而是也看尾部风险。所以我们会看像全球金融危机（GFC）那样的情形，你知道，在没有这个新策略或有它的情况下，GFC 期间会发生什么；在 22 年、在通胀"
+    },
+    {
+      "i": 117,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "41:14",
+      "en": "shock. So, we’ve got some richness in the macro types of shocks. And I would have standard trend following. Then I might have the trend following with equity caps, if someone can, with ex ante, explain why that might be a better way of implementing it. And based on that asset allocation framework, the TPA, I",
+      "zh": "冲击中又会发生什么。所以我们在宏观冲击类型上有了一定的丰富度。我会准备一个标准的趋势跟踪。然后我可能还会有一个带股票上限的趋势跟踪版本，前提是有人能事先（ex ante）解释清楚，为什么那可能是一种更好的实现方式。基于那个资产配置框架、那个 TPA，我"
+    },
+    {
+      "i": 118,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:20",
+      "en": "would evaluate the two ways of implementing (I'm reducing it to two ways of implementing trend following, one without any sort of caps or restrictions). And I would score it out based on how does that impact the return for a given level of tail risk budget defined by, in this case, the ‘08 drawdown and the ‘22 drawdown; growth",
+      "zh": "会评估这两种实现方式（我把它简化成两种实现趋势跟踪的方式，一种不带任何上限或限制）。我会打分，评判标准是：在给定的尾部风险预算水平下——在这里由 08 年回撤和 22 年回撤、增长"
+    },
+    {
+      "i": 119,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "41:16",
+      "en": "shock and inflation shock? And that would inform it. Right? Because it would be fully TPA informed based on my asset allocation framework that incorporates tail risk, of which trend following, one of its key benefits, relative to other long/short hedge fund strategies, is it's the one that has the most evidence for those sort of tail",
+      "zh": "冲击和通胀冲击来定义——它对回报的影响如何。而那就会给出指引。对吧？因为它将完全由 TPA 来指引，基于我那个纳入了尾部风险的资产配置框架；而趋势跟踪相对于其它多空对冲基金策略的一个关键好处，就是它在那些尾部"
+    },
+    {
+      "i": 120,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "41:00",
+      "en": "risk protective properties. Some geeks call it convexity. And that's how I would evaluate it. Yeah, I mean that's fine. I suppose the perennial risk is that we have some kind of shock that we haven't seen in the data. Like maybe more like ‘87 or maybe even a more extreme version",
+      "zh": "风险保护属性方面，是证据最多的那一个。有些技术宅管这叫凸性（convexity）。这就是我评估它的方式。是的，我是说那没问题。我想那个长期存在的风险是：我们遭遇某种在数据里从没见过的冲击。比如更像 87 年那种，或者甚至是更极端的版本，"
+    },
+    {
+      "i": 121,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "41:37",
+      "en": "where you have a very sharp equity reversal after a strong run up in equities. Which trend would struggle with. So, I suppose the question would be, in that situation, how to think about that risk which is not in, say, the date in the last 30, 40 years.",
+      "zh": "也就是在股票强劲上涨之后，出现一次非常剧烈的股票反转。趋势跟踪在那种情况下会吃力。所以我想问题就是：在那种情形下，如何去思考那种并不存在于过去 30、40 年数据里的风险？"
+    },
+    {
+      "i": 122,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "41:53",
+      "en": "Yeah. So, a couple of thoughts. So, one thing is, I just want to remind folks, it's the protracted drawdowns that most impair your ability to compound wealth and hit your long-term return targets. Of course, no one wants short fast shock either, if they can avoid it. But those aren't as bad. They do not impair",
+      "zh": "是的。有几点想法。一是，我只想提醒大家，最损害你复利积累财富、达成长期回报目标能力的，是那些旷日持久的回撤。当然，如果能避免，没人想要那种短促的急速冲击。但那些没那么糟，它们对你达成长期回报目标能力的损害"
+    },
+    {
+      "i": 123,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "44:23",
+      "en": "your ability to hit your long-run return targets as much as the protracted ones. Trend following is not designed to be, like, fast shock insurance, like a put option. So, you first off just need to like go in understanding what it's designed to do and what it's not designed to do. And I think that",
+      "zh": "不如那些旷日持久的回撤大。趋势跟踪的设计初衷并不是要做那种「急速冲击保险」，比如像看跌期权那样。所以你首先就得带着理解进场：它是为什么而设计的，又不是为什么而设计的。我认为这一点"
+    },
+    {
+      "i": 124,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "43:20",
+      "en": "is critical. And I would still, again, try to evaluate it through the lens of, at the total portfolio level, how do I evaluate long-run average return? How do I evaluate risk? And it should incorporate tail risk and try to be disciplined. Now, we know, in practice, there is such a phenomenon called line-item risk.",
+      "zh": "至关重要。而且我仍然会试着从这个视角去评估它：在总组合层面，我如何评估长期平均回报？我如何评估风险？它应当纳入尾部风险，并尽量保持纪律性。我们知道，在实践中，存在一种叫「条目风险」（line-item risk）的现象。"
+    },
+    {
+      "i": 125,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:30",
+      "en": "That means even though Pete did just motivated trend following, and he got his board to sign off on the new trend following allocation based on his tail risk asset allocation framework, every quarter we have to show every investment in our portfolio with their year-to-date return. And what happens for the ones that have",
+      "zh": "意思是，即便 Pete 刚刚论证了趋势跟踪、并基于他的尾部风险资产配置框架说服董事会批准了这个新的趋势跟踪配置，每个季度我们还是得把组合里的每一项投资连同其年初至今回报都展示出来。那么，对那些出现"
+    },
+    {
+      "i": 126,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:05",
+      "en": "negative large returns? They get a lot of attention at investment committee. Trend following, unfortunately, a lot of people had tried it out and had a bad experience. It did well during the GFC, everyone got in. In the 2010s, the 2010s was a period that was unusual of low macro vol. And if you think trend following",
+      "zh": "大幅负回报的条目会怎样？它们会在投资委员会上受到大量关注。趋势跟踪，不幸的是，很多人试过它、体验很糟。它在 GFC 期间表现好，大家都涌了进去。到了 2010 年代，那是一段不同寻常的低宏观波动时期。如果你觉得趋势跟踪"
+    },
+    {
+      "i": 127,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "44:00",
+      "en": "is trying to take advantage of underreaction to news, if there isn't that much news, there isn't much to underreact to, and trend following didn't do as well. So, it got a lot of negative attention. So, how can I solve that problem, tying it back to Portable Alpha? Let's say during the 2010s trend following delivered 1%",
+      "zh": "是想利用人们对新闻的反应不足，那么如果没那么多新闻，也就没多少可供反应不足的东西，趋势跟踪就表现得不那么好。所以它招致了很多负面关注。那么，我该怎么解决这个问题、把它和可移植阿尔法联系起来？假设在 2010 年代趋势跟踪交付了 1%"
+    },
+    {
+      "i": 128,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "43:24",
+      "en": "excess of cash, which feels like a real disappointment compared to long-only traditional investing. Okay, that's getting a lot of attention. People are redeeming at the wrong time as a result of that. But now let's say I get that 1% excess of cash in a Portable Alpha program with the S&P 500 attached to it.",
+      "zh": "的超额现金回报，相比纯多头的传统投资，这感觉像是实实在在的失望。好，那正在受到大量关注，人们因此在错误的时机赎回。但现在假设我是在一个挂钩了标普 500 的可移植阿尔法项目里拿到那 1% 的超额现金回报。"
+    },
+    {
+      "i": 129,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:55",
+      "en": "So, I get S&P 500 beta 1 returns plus a 1% active return from trend following during the 2010s. Now, all of a sudden, you've posted this massive total return positive (so it gets no attention in the investment committee). And then, when you guys are trying to judge active management, in US large cap 1% active returns, your",
+      "zh": "所以我拿到的是标普 500 的 beta 1 回报，再加上 2010 年代趋势跟踪带来的 1% 主动回报。这么一来，你突然就交出了一个巨大的正总回报（于是它在投资委员会上不受任何关注）。然后，当你们要评判主动管理时，在美国大盘股里 1% 的主动回报，你就属于"
+    },
+    {
+      "i": 130,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "45:34",
+      "en": "top decile. Now you're a superstar. So, this gets to the, if you know your organization deep down can't avoid the line item thinking when thinking about highly sort of unconventional strategies (unconventional relative to long-only stocks and bonds that's a feature, not a bug), sometimes packaging it with beta",
+      "zh": "前十分之一。现在你是超级明星了。所以这就引出了：如果你深知你的组织骨子里无法避免「条目思维」，在面对高度非常规的策略时（相对于纯多头股债而言非常规——这是一种特性，不是缺陷），有时候把它和 beta"
+    },
+    {
+      "i": 131,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "43:25",
+      "en": "in Portable Alpha allows you to get access to the return source you want from a TPA perspective, but also allows you to hold onto it when it's behaving unconventionally. And you can't easily explain to your board. CNBC and Bloomberg TV aren't telling you why the trend following is doing poorly like they",
+      "zh": "打包进可移植阿尔法，既能让你从 TPA 角度获得你想要的回报来源，又能让你在它表现得非常规、你又难以向董事会解释时，仍然拿得住它。CNBC 和 Bloomberg TV 没法告诉你趋势跟踪为什么表现差，就像它们"
+    },
+    {
+      "i": 132,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "45:09",
+      "en": "can tell you that equities are doing poorly. So, those are some thoughts on that topic. Can I ask a related question to that actually? Because we're kind of thinking about Portable Alpha product as this, yeah, great return because anything you combine with the S&P 500 right now,",
+      "zh": "能告诉你股票为什么表现差一样。所以这就是我在那个话题上的一些想法。我其实能就此问一个相关的问题吗？因为我们在想，可移植阿尔法产品是这样的——是的，回报很棒，因为眼下任何东西只要和标普 500 组合在一起，"
+    },
+    {
+      "i": 133,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "46:21",
+      "en": "it's going to look great. But let's not forget that maybe we're going to have a decade of no equity returns or negative equity returns. And I'm just wondering whether this natural recency bias might mean that a lot of these products might actually leave the portfolio. Again, not really because of their own fault,",
+      "zh": "它看起来都会很棒。但别忘了，也许我们未来十年会经历零股票回报或负股票回报。我就在想，这种天然的近因偏差，是否可能意味着很多这类产品实际上会被剔出组合。同样，并不是因为它们自身有什么过错，"
+    },
+    {
+      "i": 134,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:11",
+      "en": "but because people say, well, I'm done with equities. I'm not going to have this equity risk anymore. I mean, is that a real possibility? Yeah, so, it is very possible that equities could be very disappointing over the next decade. So, I'm not saying they're going to do well,",
+      "zh": "而是因为人们说，好了，我受够股票了，我再也不要承担这种股票风险了。我是说，这是一种真实的可能性吗？是的，股票在未来十年非常令人失望，是很有可能的。所以我并不是说它们会表现好，"
+    },
+    {
+      "i": 135,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:45",
+      "en": "but what equities have, that trend following or other long/short strategies don't have, is conventionality. And people, while they don't like to lose money, are okay failing conventionally. Right? Because they can turn on CNBC. Oh my gosh, the war in Iran got out of hand. That's horrible for my wealth. But I understand",
+      "zh": "但股票所拥有、而趋势跟踪或其它多空策略所没有的，是「常规性」。而人们，虽然不喜欢亏钱，却可以接受「以常规方式失败」。对吧？因为他们可以打开 CNBC。天哪，伊朗的战争失控了，这对我的财富太糟糕了。但我理解"
+    },
+    {
+      "i": 136,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "47:24",
+      "en": "it. Right? Everyone's in it with me. We're all commiserating together. Right? So, like again, you don't want to lose money, but everyone can understand it. Oh, there was this housing bubble and it popped, that's unfortunate. I can't believe the regulators didn't do A, B and C. But everyone's in the same bath",
+      "zh": "它。对吧？大家都和我在同一条船上，我们一起同病相怜。对吧？所以，你还是不想亏钱，但每个人都能理解它。哦，出现了房地产泡沫、它破了，真不幸。真不敢相信监管者没做 A、B、C。但每个人都和我泡在同一个澡盆里"
+    },
+    {
+      "i": 137,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:58",
+      "en": "as me saying, oh, there was this AI bubble. People spent way too much money, blah, blah, blah. It's like the equivalent of another tech bubble burst. So, I do think that is something that will allow people to stick with equities because they will understand why. Yeah. And I think that's actually a fair and a very realistic",
+      "zh": "说，哦，出现了这个 AI 泡沫，人们花了太多太多钱，blah blah。这就相当于又一次科技泡沫破裂。所以我确实认为，那是一种能让人们坚持持有股票的东西，因为他们会理解原因。是的，我觉得那其实是一个公允且非常现实的"
+    },
+    {
+      "i": 138,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:42",
+      "en": "outcome. Now that you've kind of very kindly moved us gently into trend following, which is of course something we really like to talk about on the podcast, it's rare that we get a chance to say this, but it feels to me like trend following is becoming a little bit more popular again. It's had a couple of great",
+      "zh": "结果。既然你已经如此好心地、轻轻地把我们带进了趋势跟踪——这当然是我们在播客里非常爱聊的话题，难得有机会这么说——但在我看来，趋势跟踪正重新变得流行一点。它有过几年很棒的"
+    },
+    {
+      "i": 139,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:27",
+      "en": "years. This year is actually pretty solid, as well, in a very uncertain world. Is that how you see it? And also, we had a discussion the other day on the show about trend following in a… I mean the world seemed very managed, right now, for various reasons, and by certain organizations or even individuals. So, maybe people",
+      "zh": "表现。今年在一个非常充满不确定的世界里，其实也相当稳健。你是这么看的吗？另外，我们前几天在节目里讨论过，在一个……我是说，此刻这个世界因为种种原因、被某些组织甚至个人高度「管控」的环境里，趋势跟踪该怎么办。所以也许大家"
+    },
+    {
+      "i": 140,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:12",
+      "en": "have questions about what should we think about trend following in this highly managed world we live in? And the whole popularity question… I’d love to hear your thoughts about that. Yeah, so, trend following is becoming more popular. Again, people swore it off after the 2010s. And so, unfortunately, people's willingness",
+      "zh": "会想问，在我们生活的这个高度受管控的世界里，该怎么看待趋势跟踪？还有那个流行度的问题……我很想听听你对此的看法。是的，趋势跟踪正变得更流行。同样，人们在 2010 年代之后曾对它发誓不再碰。所以，不幸的是，人们投资"
+    },
+    {
+      "i": 141,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:16",
+      "en": "to invest in trend following has some trend following behaviors in the performance of trend following. And while we would love even sophisticated institutions to not be backward looking, it's like, this is the one thing where the lawyers are right; past performance is not a predictor of future performance.",
+      "zh": "趋势跟踪的意愿，本身也带着一些「趋势跟踪式」的行为——跟着趋势跟踪的业绩走。虽然我们巴不得连成熟机构都不要向后看，但这恰恰是那件「律师说得对」的事：过往业绩并不预示未来表现。"
+    },
+    {
+      "i": 142,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:38",
+      "en": "This is the one thing people should be actually respecting. And so, there is this element of when it does well, it attracts capital just like any other strategy. And when it does poorly, people will redeem for the wrong reasons. But I, again, I just step back and I say, what is the argument for trend following? So, when you",
+      "zh": "这恰恰是人们真正应当尊重的一条。所以，存在这样一个因素：当它表现好时，它就像任何其它策略一样吸引资本；当它表现差时，人们会因为错误的理由赎回。但我还是退一步说：趋势跟踪的立论依据是什么？所以，当你"
+    },
+    {
+      "i": 143,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:15",
+      "en": "look at the long run evidence, by taking advantage of underreaction to news (which there's a lot of evidence for) trend following can, one, produce an attractive long-run return on par in terms of risk adjusted as 60/40 stock/bond. If that's something you're willing to hold, then trend following seems to be in line",
+      "zh": "看长期证据时，通过利用人们对新闻的反应不足（这方面有大量证据），趋势跟踪能够，第一，产出一个有吸引力的长期回报，其风险调整后水平与 60/40 股债组合相当。如果那是你愿意持有的东西，那么趋势跟踪在回报上似乎就与"
+    },
+    {
+      "i": 144,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:45",
+      "en": "with that objective on returns. And it is long-run, lowly correlated with 60/40, the main risks in your portfolio of stocks and bonds. So, now it checks the second box as being a boxed general diversifier. Then the third box is, does it have the protective properties? Because being a diversifier doesn't mean it has protective",
+      "zh": "那个目标相符。而且它在长期上与 60/40——也就是你股债组合里的主要风险——低相关。所以，现在它勾上了第二个框：作为一个笼统的分散化工具。然后第三个框是：它是否具有保护属性？因为当一个分散化工具，并不意味着它就具有保护"
+    },
+    {
+      "i": 145,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:01",
+      "en": "properties. Protective properties mean that during challenging market environments you have above average base case returns - above average base case. Trend following has those characteristics. And for those reasons, since people care about return, they care about diversification, they care about tail risk, and any reasonable",
+      "zh": "属性。保护属性意味着，在艰难的市场环境里，你能获得高于基准情形的回报——高于基准情形。趋势跟踪具备这些特征。而由于这些原因，既然人们在乎回报、在乎分散化、在乎尾部风险，而任何合理的"
+    },
+    {
+      "i": 146,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "49:08",
+      "en": "asset allocation process will try to incorporate that, then any implementation of an asset allocation process will want to have an allocation to trend. And that's why we always encourage trend following to be stripped out of hedge funds. There are a lot of people I'll talk to who will be like, well we have this 10% allocation",
+      "zh": "资产配置流程都会试图把这些纳入进来，那么任何资产配置流程的实现，都会想要给趋势配置一块。这就是为什么我们总是鼓励把趋势跟踪从对冲基金里剥离出来。我和很多人聊，他们会说，嗯，我们有这个 10% 的"
+    },
+    {
+      "i": 147,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "50:19",
+      "en": "to hedge funds and then within hedge funds we have a 10% allocation to trend. And I'm like, so you have 1% in trend? Are you sure that's actually sized up properly? Let it be a standalone line item in your asset allocation and if it turns out 1% is the optimal, so be it. But don't have it be buried when it actually has strategically",
+      "zh": "对冲基金配置，然后在对冲基金里我们有 10% 配给趋势。我就说，所以你在趋势上只有 1%？你确定那个规模真的配置得当吗？让它成为你资产配置里一个独立的条目，如果结果证明 1% 是最优的，那也无妨。但别把它埋没起来，因为它实际上拥有战略上"
+    },
+    {
+      "i": 148,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "51:40",
+      "en": "different tail risk properties. So, that's how I would motivate it, and that's how I would talk about it, and I would let people know upfront that this trend following can underperform 60/40 by a gazillion, over a 12 month period. Is that acceptable? And if it's not, then you can't handle the tracking error at",
+      "zh": "不同的尾部风险属性。所以这就是我会如何论证它、如何谈论它，而且我会事先让人们知道：这个趋势跟踪在 12 个月的时间里，可能比 60/40 跑输个十万八千里。这能接受吗？如果不能，那你就承受不了那种在"
+    },
+    {
+      "i": 149,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "51:18",
+      "en": "a line-item risk level. So, let me pause there.",
+      "zh": "条目风险层面上的跟踪误差。所以我先在这儿停一下。"
+    },
+    {
+      "i": 150,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "51:47",
+      "en": "Just to follow on from that popularity. We've seen a few times, in our industry, that the strategy becomes popular, individual firms become very popular and they grow like mad, and then suddenly performance starts to lag. And we've seen, in this space this year, some of the shorter-term managers really struggling, one going",
+      "zh": "就顺着那个流行度的话题往下说。我们在行业里已经见过好几次，某个策略变得流行，个别公司变得非常火爆、疯狂扩张，然后业绩突然开始落后。今年在这个领域，我们看到一些偏短周期的管理人真的很挣扎，一家倒闭，"
+    },
+    {
+      "i": 151,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:40",
+      "en": "out of business, another one with significant outflows of certain strategies, and so on, and so forth. But we've also seen it in the trend following space. So, now where TPA is becoming more popular, there are rumors out there that some of the very largest pension funds in the world are getting ready to allocate billions and billions",
+      "zh": "另一家在某些策略上出现大幅资金流出，等等等等。但我们在趋势跟踪领域也见过这种情况。所以现在，随着 TPA 变得更流行，坊间有传闻说，世界上一些最大型的养老基金正准备把数十亿数十亿"
+    },
+    {
+      "i": 152,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "52:13",
+      "en": "of dollars to this space because they, as you rightly put, they need this in their portfolio. So, just from a purely sort of overall capacity point of view, how much is too much? And do you think we might run, actually, into a problem with too little spare capacity, and I know it sounds crazy, but too little",
+      "zh": "美元配置到这个领域，因为——正如你恰当地指出的——他们的组合里需要它。所以，纯粹从整体容量的角度来看，多少算太多？你觉得我们会不会真的遇到「备用容量太少」的问题？我知道这听起来很疯狂，但这个行业的"
+    },
+    {
+      "i": 153,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "53:02",
+      "en": "spare capacity in this industry? Yeah. So good question. So, a couple of thoughts here. So, one is, some of the markets that are traded in trend following are super deep. And even if these… It would be like, these pension plans are moving money into public equity. It would be like, yeah, but",
+      "zh": "备用容量太少？是的。好问题。有几点想法。一是，趋势跟踪交易的一些市场超级深。即便这些……这就好比，这些养老计划把钱挪进公开股票。就好比说，是啊，但"
+    },
+    {
+      "i": 154,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:31",
+      "en": "those markets are massive, super liquid, super deep. So, I do think there is a segment of the trend following sort of opportunity set where it's going to be a nothing burger, okay? But there are alpha managers out there that, one of the ways they add alpha, some do it by adding in different types of signals, like economic trend",
+      "zh": "那些市场是巨大的、超级流动、超级深的。所以我确实认为，趋势跟踪机会集里有一部分，那些涌入的钱根本不值一提，好吗？但市面上有一些阿尔法管理人，他们增加阿尔法的方式之一——有些人是通过加入不同类型的信号，比如把经济趋势"
+    },
+    {
+      "i": 155,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "53:45",
+      "en": "signals to price trend signals (we can talk about that later). But other people are like, let's expand the opportunity set that we apply our trend following signals to. Right? And I always give people the casino analogy. Would you rather be a casino playing against 1,000 blackjack players or 10,000 blackjack players?",
+      "zh": "信号加到价格趋势信号里（这个我们可以稍后再谈）。但另一些人的思路是，让我们扩大应用趋势跟踪信号的机会集。对吧？我总是给大家举赌场的类比：你更愿意当一个赌场，跟 1,000 个玩 21 点（blackjack）的人对赌，还是跟 10,000 个玩 21 点的人对赌？"
+    },
+    {
+      "i": 156,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:57",
+      "en": "You'd want 10,000 because now you have 10,000 uncorrelated bets where you have a small edge on any single blackjack player. Right? So, by adding in more asset classes, that larger, more breadth in the cross section, you could get some more benefits from diversification. Now, some of those additional security types could",
+      "zh": "你会想要 10,000 个，因为现在你有 10,000 个互不相关的赌注，而你在任何单个 21 点玩家身上都有一点小优势。对吧？所以，通过纳入更多资产类别、更大的横截面广度，你能从分散化里多获得一些好处。当然，那些额外的证券类型里，有些可能"
+    },
+    {
+      "i": 157,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:06",
+      "en": "be alternative commodities, non-index commodities, Malaysian palm oil, European power. They might not be as deep. Right? So, you need to ask the questions, how important are those markets to your strategy, and what are the capacity limits of those types of markets? But barring, what we can call, those sort of alternative",
+      "zh": "是另类大宗商品、非指数大宗商品，比如马来西亚棕榈油、欧洲电力。它们可能没那么深。对吧？所以你得问这些问题：那些市场对你的策略有多重要，以及那类市场的容量上限是多少？但除了那些我们姑且称之为「另类"
+    },
+    {
+      "i": 158,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "53:24",
+      "en": "markets within sort of the trend following opportunity set but excluding that, and even within alternative markets, there are certain things that could actually be very high capacity, like trading equity market neutral stock selection factors, since they're trading large cap individual names. But barring that, I would",
+      "zh": "市场」的部分——它们在趋势跟踪机会集之内但先排除掉——而且即便在另类市场里，有些东西实际上可能容量非常高，比如交易股票市场中性（equity market neutral）的选股因子，因为它们交易的是大盘个股。但除此之外，我会"
+    },
+    {
+      "i": 159,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "54:42",
+      "en": "say the amount of money coming in, possibly through this TPA channel for the large bulk of those asset classes, it's not going to be a big deal.",
+      "zh": "说，可能通过 TPA 渠道涌入的资金量，对那绝大部分资产类别而言，不会是件大事。"
+    },
+    {
+      "i": 160,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:29",
+      "en": "One more question, then I'll pass it on to you, Alan, to wrap it all up with a set of questions. But I'm just curious and there's so many things I'd love to ask Pete about. And so, I heard you recently, a couple of months ago, maybe speak on another podcast and there was something that really stuck with",
+      "zh": "还有一个问题，然后我就把话筒交给你，Alan，由你用一组问题来收尾。只是我很好奇，有太多东西想问 Pete 了。我最近——大概几个月前——听到你在另一个播客上讲话，有一句话真的让我印象"
+    },
+    {
+      "i": 161,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "55:40",
+      "en": "me, and you can correct me, by the way, if I don't remember it correctly. But you said something like, if we can get something like 55% profitable trades in our stock selection, we're having a good year. I'm thinking, wow, 55%, that sounds great. In the trend following world, if we can get 30% that could be a great year. So, I was",
+      "zh": "深刻，如果我记错了你随时可以纠正我。你说了类似这样的话：如果我们在选股上能做到大约 55% 的交易盈利，那就是很好的一年了。我心想，哇，55%，听起来很棒。而在趋势跟踪的世界里，如果能做到 30%，那可能就是很好的一年了。所以我"
+    },
+    {
+      "i": 162,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "56:09",
+      "en": "just curious, why is it so difficult to get to 55% profitable trend trades compared with sort of stock selection?",
+      "zh": "只是好奇，为什么和选股相比，趋势交易要做到 55% 盈利会这么难？"
+    },
+    {
+      "i": 163,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "56:19",
+      "en": "So, I want to make sure we're actually comparing apples to apples. So, when I made that comment for stock selection, it was just like my hit rate. I made a bunch of long positions and a bunch of short positions. Someone says how what percent of them did you get right? And it's low 50s percent allows me to hit my return",
+      "zh": "所以，我想确认我们是在拿同类东西做比较。当我针对选股说那句话时，它指的只是我的命中率（hit rate）。我做了一堆多头仓位和一堆空头仓位。有人问，你把其中多少百分比做对了？而低 50% 出头的比例就能让我达到我的回报"
+    },
+    {
+      "i": 164,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "56:43",
+      "en": "target. And what you see is the sort of returns on the winners and losers maybe are somewhat symmetric. So, then it really does come out about the batting average. I'm calling that the hit rate. Right? Right. So, if we're using the same metric for trend following, it has to be the case that the winners have massive wins and the",
+      "zh": "目标。而你看到的是，赢家和输家的回报也许大致对称。所以那时它真的就取决于「打击率」了。我把它叫命中率。对吧？对。所以，如果我们对趋势跟踪用同样的指标，那就必然是：赢家有大赢，而"
+    },
+    {
+      "i": 165,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "57:23",
+      "en": "losers have just small losses. That is not the case in our stock selection process. Right? It's much more symmetric. And that might be because of, if we think of this sort of underreaction where you're trying to take advantage of underreaction to news. It could be a couple of those, the macro shocks that lead to certain",
+      "zh": "输家只有小亏。这在我们选股流程里并不成立，对吧？那里要对称得多。那可能是因为，如果我们想到这种「反应不足」——你试图利用人们对新闻的反应不足——那可能是其中几次宏观冲击，导致某些"
+    },
+    {
+      "i": 166,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "57:20",
+      "en": "contracts, really the catalyst for a trend that leads to massive wins, even though you're only getting it right 30% of the time. So, that would be my short explanation if we're comparing apples to apples in terms of the hit rate. True, yeah, it makes total sense. Alan, why don't you wrap up",
+      "zh": "合约真正成为一轮趋势的催化剂、带来大赢，即便你只有 30% 的时候做对。所以，如果我们是拿命中率在做同类比较，那就是我简短的解释。没错，是的，完全说得通。Alan，你不如用"
+    },
+    {
+      "i": 167,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "57:47",
+      "en": "with the last set of questions, unless we think of more, of course. Well, really just kind of circling back on where we started, the optimal portfolio and touching on some of those things we've addressed. I mean, you're obviously speaking to lots of different types of investors, presumably institutions,",
+      "zh": "最后一组问题来收尾，当然除非我们又想到别的。嗯，其实就是绕回到我们开始的地方——最优组合，并触及我们已经谈过的一些东西。我是说，你显然在和很多不同类型的投资者交流，想必包括机构、"
+    },
+    {
+      "i": 168,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "58:10",
+      "en": "family offices, etc. Given that we've already seen the growth of the kind of building blocks, what is the big behavioral challenge, do you think, in implementing them, like in running genuinely diversified portfolios? Is it just this behavioral bias of not wanting to fail unconventionally or is it something else?",
+      "zh": "家族办公室等等。既然我们已经看到这些「积木」的增长，你认为在落地它们、在运行真正分散化的组合时，最大的行为挑战是什么？仅仅是那种「不想以非常规方式失败」的行为偏差，还是别的什么？"
+    },
+    {
+      "i": 169,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "58:31",
+      "en": "Yeah, so again, I think people have definitely opened up to adding in long,/short strategies and, in fact, as part of their historical experience, investing in these before, they're actually now, all else equal, pursuing a multi strategy as that first core position because it doesn't have as much line item risk because there's",
+      "zh": "是的，所以，我确实认为人们已经明显更开放地愿意加入多空策略了，而且实际上，作为他们过去投资这类策略的历史经验的一部分，如今在其它条件相同的情况下，他们会把多策略（multi-strat）当作第一个核心仓位来追求，因为它的条目风险没那么大，因为"
+    },
+    {
+      "i": 170,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:44",
+      "en": "the embedded diversification in the multi-strat where some of the sub strategies in the multi strat are underperforming, but you don't see it. Right? So, I do think they are definitely open to it. I think the biggest… Then the next thing is being comfortable in explaining the role they play in the portfolio,",
+      "zh": "多策略里有内嵌的分散化——其中一些子策略在跑输，但你看不到。对吧？所以我确实认为他们对它是开放的。我觉得最大的……然后下一件事，是能否自在地解释它们在组合里扮演的角色，"
+    },
+    {
+      "i": 171,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:31",
+      "en": "and why they're in the portfolio in the first place, to getting the funding decision right. The mistake a lot of people made in the past was funding this hedge fund allocation partially out of stocks. And there was this massive tracking error where… I'm not saying equities… We knew they were going to go up… No,",
+      "zh": "以及它们一开始为什么在组合里，进而把「资金来源」这个决策做对。很多人过去犯的错，是部分用股票来为这个对冲基金配置提供资金。这就产生了巨大的跟踪误差……我并不是说股票……我们当时知道它们会涨……不，"
+    },
+    {
+      "i": 172,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:15",
+      "en": "I'm not saying that. I'm just saying they're volatile. And when you fund hedge funds that might be a 6% volatility multi-strat out of 15% vol equities, that's a lot of tracking error and a lot of people got burnt over the last decade. So, I always say, hey, look, if this hedge fund, 6% vol, if the reason why you're",
+      "zh": "我不是那个意思。我只是说它们波动大。当你用一个可能只有 6% 波动率的多策略，去承接来自 15% 波动率股票的资金时，那是很大的跟踪误差，过去十年里很多人因此被烧伤。所以我总是说，嘿，听着，如果这个对冲基金是 6% 波动率，如果你纳入它的"
+    },
+    {
+      "i": 173,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "59:18",
+      "en": "including it is the same reason why you include bonds to complement stocks, but you're trying to deal with the fact that bonds have this fatal flaw in an inflation shock (so, you're diversifying your traditional diversifiers), sell it out of boring bonds. So, I think that has solved a lot of the problems, making",
+      "zh": "理由，和你纳入债券来补充股票的理由是一样的，但你是想应对「债券在通胀冲击下有这个致命缺陷」这一事实（也就是说，你在分散你的传统分散化工具），那就把它从「无聊的债券」里卖出来筹资。所以我认为那解决了很多问题——确保"
+    },
+    {
+      "i": 174,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "61:51",
+      "en": "sure they get that funding decision. And then lastly, they need to be able to explain when it underperforms. Every strategy, there's a base case by definition. Sometimes it'll be above base case, sometimes it'll be below. That does not mean it's broken. Right? And they have a hard time understanding when it's below. Like",
+      "zh": "他们把那个资金来源决策做对。然后最后一点，他们得能够在它跑输时做出解释。每个策略按定义都有一个基准情形（base case）。有时它会高于基准情形，有时会低于。那并不意味着它坏掉了。对吧？而他们很难理解它低于基准的情形。就像"
+    },
+    {
+      "i": 175,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:54",
+      "en": "equities, again, they could point to CNBC, Bloomberg TV and say, yeah, did you see what Trump did with the tariff policy? That explains why. So, I think going in, one, speaking with the manager, understanding, not that it's predictable, but when you do ex post underperform, what are environments that maybe are correlated",
+      "zh": "股票，他们同样可以指着 CNBC、Bloomberg TV 说，是的，你看到 Trump 对关税政策做了什么了吗？那就解释了原因。所以我认为，在进场之前，第一，和管理人谈，理解——不是说它可预测——而是当你事后确实跑输时，哪些环境也许与之相关"
+    },
+    {
+      "i": 176,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:47",
+      "en": "with that? And you can't predict those environments in advance, otherwise you would just reverse your trades. Two, once you understand that, spending the time with your stakeholders and your board to explain, upfront, before you cut the check to the manager, we love this strategy for A, B and C, but when it underperforms",
+      "zh": "？而你没法提前预测那些环境，否则你干脆反向交易就好了。第二，一旦你理解了这点，就在你给管理人开支票之前，花时间向你的利益相关者和董事会事先解释清楚：我们因为这个策略的 A、B、C 而喜欢它，但当它低于"
+    },
+    {
+      "i": 177,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "60:01",
+      "en": "base case, these are the types of environments that it typically occurs, making sure. And again, most people don't want to spend too much time on that because you're like raining on my parade. Like, it's like if I spend too much time on when it would underperform, they'll never invest with me. So, those would be",
+      "zh": "基准情形时，通常是这些类型的环境会导致这种情况，确保讲清楚。同样，大多数人不想在这上面花太多时间，因为你会觉得「这是在扫我的兴」。就像，如果我花太多时间讲它什么时候会跑输，他们就永远不会投我了。所以这些就会是"
+    },
+    {
+      "i": 178,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "58:43",
+      "en": "my thoughts. Again, people are, I think, opening up to it. Too, they're solving the problem by not going in a single sub strategy with sub strategy risk, going with a multi strat, funding it properly (not out of equities), funding it out of boring bonds. And four, spending the time to understand when it underperforms",
+      "zh": "我的想法。同样，我觉得人们正在对它更开放。第二，他们在通过这样的方式解决问题：不去押注单一子策略、承担子策略风险，而是选一个多策略，用恰当的方式为它筹资（不是从股票里出），而是从「无聊的债券」里出。第四，花时间去理解它什么时候会跑输，"
+    },
+    {
+      "i": 179,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "61:39",
+      "en": "and communicating to your stakeholders up front about that. The last thing I was going to bring up, Pete, is that Alan and I, we could have gone in many different directions. Our list of questions is a lot longer. So, I just want to give you an opportunity if there's something you feel we didn't cover that you had been",
+      "zh": "并就此事先和你的利益相关者沟通。我最后想提的一点，Pete，是 Alan 和我，我们本可以往很多不同方向走。我们的问题清单要长得多。所以我只想给你一个机会，如果有什么是你觉得我们没谈到、而你一整天都"
+    },
+    {
+      "i": 180,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "62:22",
+      "en": "waiting all day to share with us on the podcast. If there's something like that you want to bring up before we wrap up, feel free.",
+      "zh": "等着想在播客上和我们分享的。如果有那样的东西你想在收尾前提出来，请便。"
+    },
+    {
+      "i": 181,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "62:29",
+      "en": "Again, I would just step back. We all are trying to figure out how we're going to deal with stretched equity valuations. Let's celebrate the past. We've crushed it with equities, but we're probably not going to get those types of returns over the next decade. We also know inflation risk is there. I'm not calling it",
+      "zh": "同样，我会退一步说。我们所有人都在想办法应对被拉高的股票估值。让我们庆祝过去吧。我们在股票上赚翻了，但未来十年我们大概不会再拿到那种回报。我们也知道通胀风险就在那里。我不是在叫它"
+    },
+    {
+      "i": 182,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:25",
+      "en": "inflation shock, I'm just saying the possibility is there. And people just have to go back to the drawing board and try to give up that pacifier of just equities to hit their returns and deal with the fact that right now their portfolio is exposed to an inflation shock. And there are ways to deal with that",
+      "zh": "通胀冲击，我只是说这种可能性存在。而人们必须回到起点，试着放弃「只靠股票就能达标回报」这个安慰奶嘴，直面当下他们的组合正暴露于通胀冲击这一事实。而应对它是有办法的，"
+    },
+    {
+      "i": 183,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "62:39",
+      "en": "by bringing in long short diversifiers. If you want the protective properties, you can add on the trend following. And if you really care about risk adjusted returns and total returns, there are, as we talked about during this podcast, ways of packaging long/short with beta one, that is, Portable Alpha, allowing you to achieve",
+      "zh": "就是引入多空分散化工具。如果你想要那些保护属性，你可以叠加趋势跟踪。而如果你真的很在乎风险调整后回报和总回报，那么正如我们在本期播客里谈到的，有一些把多空与 beta 1 打包的方式，也就是可移植阿尔法，让你能够实现"
+    },
+    {
+      "i": 184,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:49",
+      "en": "great total returns and great risk adjusted returns. Because we all know you can't eat a risk adjusted return. So, I think if we go back and just respect Harry Markowitz, you can call it TPA or you could say bring back the glory days of Harry Markowitz. The sort of foundational logic is all there. And today the manager",
+      "zh": "很棒的总回报和很棒的风险调整后回报。因为我们都明白，风险调整后回报是没法拿来当饭吃的。所以我认为，如果我们回过头去、就单纯地尊重 Harry Markowitz，你可以叫它 TPA，也可以说「让 Harry Markowitz 的荣耀岁月回归」。那种基础逻辑全都在那里。而今天，管理人"
+    },
+    {
+      "i": 185,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "63:23",
+      "en": "offerings are very diverse and rich that allow you to achieve all these outcomes in ways that don't expose you maybe to the standard behavioral biases that your organization might have. And that's where I would leave it.",
+      "zh": "提供的产品非常多样、非常丰富，让你能以种种方式实现所有这些结果，而这些方式也许不会让你暴露于你所在组织可能有的那些标准行为偏差。我就把话留在这儿。"
+    },
+    {
+      "i": 186,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "64:14",
+      "en": "It's a great way to leave it there. Thank you so much. So, on that note, we're going to wrap up this fascinating conversation. Pete, thanks so much for being with us today and for sharing your thoughts and your insights. And we really do hope that we can do this sometime again in the future. And to all of you listening",
+      "zh": "这是个很棒的收尾。非常感谢。那么，就到此为止，我们要为这场精彩的对话画上句号了。Pete，非常感谢你今天来到节目、分享你的思考和洞见。我们真心希望将来还能有机会再做一次。而今天在收听的"
+    },
+    {
+      "i": 187,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "64:21",
+      "en": "today, I hope you were able to take something from today's conversation onto your own investment journey. And if you did, please share these episodes with your friends and colleagues and make sure you follow the work that Pete and his colleagues do over at AQR. They really have some of the best resources. Oh, and speaking",
+      "zh": "各位，我希望你们能从今天的对话里带走一些东西，用到你们自己的投资旅程上。如果确实如此，请把这些节目分享给你的朋友和同事，也请务必关注 Pete 和他在 AQR 的同事们所做的工作。他们真的有一些最好的资源。哦，说到"
+    },
+    {
+      "i": 188,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "64:19",
+      "en": "about resources, make sure you sign up for the book launch list of the Trend Following Manifesto, the book I wrote with Richard Brennan that should be published in January with some substantial discount for those who are on the list. From Alan and me, thanks ever so much for listening. We look forward to being back with you",
+      "zh": "资源，请务必登记《The Trend Following Manifesto》的新书发布名单，那是我和 Richard Brennan 合写的书，应该会在 1 月出版，名单上的人会有相当可观的折扣。谨代表 Alan 和我，非常感谢你们的收听。我们期待在"
+    },
+    {
+      "i": 189,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "64:31",
+      "en": "on the next episode of Top Traders Unplugged as we continue our journey into the CTA industry. And in the meantime, go check out the show notes for this episode and all the resources you can find on the website. And of course, not least, take care of yourself and take care of each other.",
+      "zh": "Top Traders Unplugged 的下一期节目里与你们再会，继续我们深入 CTA 行业的旅程。在此期间，去看看本期节目的节目备注，以及网站上你能找到的所有资源。当然，最重要的，照顾好自己，也照顾好彼此。"
+    },
+    {
+      "i": 190,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "64:14",
+      "en": "Thanks flisteningtoTopTradersUnplugged.Ifyoufeelyoulearnedsomethingofvaluefromtoday'sepisode,thebestway tostayupdatedisto goonovertoyourfavorite podcastplatformandfollowtheshowsothatyou'llbesureto getall the newepisodesasthey'rereleased.Wehavesomeamazing guestslined",
+      "zh": "感谢收听 Top Traders Unplugged。如果你觉得从今天的节目里学到了有价值的东西，保持更新的最好方式，就是前往你最喜爱的播客平台关注本节目，这样你就能确保在所有新节目发布时第一时间收到。我们已经安排好了一些非常棒的嘉宾"
+    },
+    {
+      "i": 191,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "64:24",
+      "en": "hostsand theguests appearingonthepodcastasofthe dateofitsrecording,andsuchviewsare subjectto change withoutnotice.TopTradersUnplugged donothaveanydutyorobligationtoupdatetheinformationcontained herein.Furthermore,TopTraders Unpluggedmakenorepresentation to",
+      "zh": "（以下接免责声明）主持人与节目中出场的嘉宾在本节目录制当日所表达的观点，可能在不另行通知的情况下发生变化。Top Traders Unplugged 没有义务或责任更新此处所含的信息。此外，Top Traders Unplugged 不对"
+    },
+    {
+      "i": 192,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "64:28",
+      "en": "its accuracy anditshallnotbeassumedthatpastinvestmentperformanceisanindicationoffutureresults.Moreover,wherever thereis foreducational purposesonlyandshouldnotbeusedforanyotherpurpose.Theinformationcontained inthispodcastdoes concerningeconomic trends and performanceisbasedonorderivedfrom information",
+      "zh": "其准确性做出任何陈述，且不应假定过往投资业绩是未来结果的指示。此外，凡涉及经济趋势与业绩的信息，均基于或来源于相关信息，仅供教育目的，不得用于任何其它用途。本播客所含信息"
+    },
+    {
+      "i": 193,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "64:44",
+      "en": "providedby independentthird-partysources.TopTradersUnpluggedmaybelievethatthesourcesfromwhichsuchinformationareobtainedare reliable. information ortheassumptionsonwhichsuchinformation isbased.Thispodcast,includingtheinformationcontainedherein,maynotbereproduced,copied,republishedorpostedinwholeorinpart",
+      "zh": "由独立的第三方来源提供。Top Traders Unplugged 可能相信获取此类信息的来源是可靠的，但不对其信息或其所依据的假设负责。本播客（包括此处所含信息）未经 Top Traders Unplugged 事先书面同意，不得全部或部分地以任何形式复制、拷贝、重新发布或张贴，"
+    },
+    {
+      "i": 194,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "65:10",
+      "en": "inanyform,withoutthe priorwrittenconsentof TopTradersUnplugged.",
+      "zh": "以任何形式，未经 Top Traders Unplugged 事先书面同意。"
+    }
+  ]
+}

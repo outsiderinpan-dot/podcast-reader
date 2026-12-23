@@ -1,0 +1,760 @@
+{
+  "show": "behind-the-ticker",
+  "kind": "transcript",
+  "id": "352640737",
+  "slug": "2026-12-20-value-funds-are-not-dividend-funds-352640737",
+  "date": "2026-12-20",
+  "title_en": "Value Funds Are Not Dividend Funds: How VTVX Earns Its Income | David Nicholas, XFUNDS",
+  "title_zh": "价值基金不等于分红基金：VTVX 如何赚取收益",
+  "subtitle_zh": "XFUNDS 创始人兼首席投资官 David Nicholas 做客 Behind the Ticker，详解价值收益 ETF VTVX 如何用铁鹰式期权策略在价值股上获取收益，并分享一年发行 16 只 ETF 的扩张历程。",
+  "summary_zh": "本集是 Behind the Ticker 主播 Brad Roth 再次访谈 XFUNDS 创始人兼首席投资官 David Nicholas。David 经营财富管理业务逾 20 年，疫情期间创立 XFUNDS，今年从 3 只 ETF 扩展到 16 只。重点介绍新发行的价值收益 ETF VTVX：底层目前持有 Vanguard 的 VTV，叠加卖出铁鹰式期权（同时卖出看涨价差与看跌价差），行权价设在两侧约 15-20 delta 的虚值位置。David 强调价值基金不等于分红基金，许多价值公司并不派息，VTVX 的收益来自期权权利金而非股息。这种非方向性策略使基金在标的横盘、上涨或下跌时都可能获益，分配率目标约为标的隐含波动率的 70%，力争每年贡献约 4-6% 的额外收益；资本增值仍是首要任务，期权只是加成。VTVX 与 T3 的期权老将 Scott Synder、Quinn Beharry 共同管理：XFUNDS 团队设定目标，交易团队执行具体行权价。他预计明年发行 3-5 只新基金。组合上，VUE、VGTX、VTVX 构成核心持仓，黄金白银、核能、防务、加密货币等为卫星仓位。",
+  "description": "Value Funds Are Not Dividend Funds: How VTVX Earns Its Income | David Nicholas, XFUNDS",
+  "duration": "27:18",
+  "duration_seconds": 1638,
+  "episode_url": "https://www.iheart.com/podcast/269-behind-the-ticker-169761786/episode/value-funds-are-not-dividend-funds-how-vtvx-earns-its-income-david-nicholas-xfunds-352640737",
+  "audio_url": "https://www.buzzsprout.com/2162961/episodes/20270817-value-funds-are-not-dividend-funds-how-vtvx-earns-its-income-david-nicholas-xfunds.mp3?source=iheart",
+  "speakers": {
+    "1": "Brad Roth（主持）",
+    "2": "David Nicholas（嘉宾）",
+    "3": "片花/广告（旁白）"
+  },
+  "turn_count": 92,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:00",
+      "en": "Today's episode is brought to you by GlobalX ETFs. The AI ecosystem reaches far beyond the most visible names. Invest in the full value chain from copper to data centers to cybersecurity with GlobalX ETFs. Explore funds at globalxetf.com. This is a paid advertisement for GlobalX.",
+      "zh": "今天的节目由 GlobalX ETFs 赞助播出。AI 生态系统的范围远不止那些最知名的公司。用 GlobalX ETFs 投资从铜、数据中心到网络安全的完整价值链。欢迎访问 globalxetf.com 探索旗下基金。这是 GlobalX 的付费广告。"
+    },
+    {
+      "i": 1,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:21",
+      "en": "GlobalX Management Company pays ETF.com and behind the ticker to promote its ETFs. Neither of us is a GlobalX client or investor and we have a business relationship with GlobalX through this sponsorship.",
+      "zh": "GlobalX Management Company 向 ETF.com 和 Behind the Ticker 付费以推广其 ETF。我们双方都不是 GlobalX 的客户或投资者，我们只是通过这次赞助与 GlobalX 存在业务合作关系。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:40",
+      "en": "Welcome to Behind the Ticker. The podcast where we go beyond the symbol and into the strategy. I'm Brad Roth, founder and chief investment officer at Thor Funds. And in each episode, I sit down with ETF managers, CIOs, and industry leaders to break down how these funds are actually built, how they behave in real markets,",
+      "zh": "欢迎收听 Behind the Ticker，一档带你穿透代码、深入策略的播客。我是 Brad Roth，Thor Funds 的创始人兼首席投资官。在每一集节目里，我都会与 ETF 管理人、CIO 和行业领袖坐下来，拆解这些基金究竟是如何构建的、它们在真实市场中如何表现，"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:01",
+      "en": "and how advisors use them in real portfolios. Most people just see a ticker symbol, but we know much more goes on behind the ticker.",
+      "zh": "以及理财顾问如何在真实的投资组合中使用它们。大多数人只看到一个股票代码，但我们知道，代码背后还有更多内容。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:16",
+      "en": "Hey David, welcome back to the show. Brad, great to be here. So before we get going, congratulations. I mean, when we last spoke, you guys were in the middle going from like three funds to nine to what 16 ETFs, including FITs, which I had Mr. Keith Fitzgerald on the show. And so what's that growth been like? Yes, it's been crazy, right?",
+      "zh": "嘿 David，欢迎再次来到节目。Brad，很高兴来这里。在开始之前，先恭喜你。上次我们聊的时候，你们正处在从大约 3 只基金扩展到 9 只、再到 16 只 ETF（包括 FITs，我曾请 Keith Fitzgerald 上过节目）的过程中。这样的增长是什么感觉？是的，太疯狂了，对吧？"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:36",
+      "en": "Yeah, you know, we started the year going into January of this year. We had three ETFs. So yeah, we've had quite a few launches this year. It's a lot. It's a lot. You know, I told, I was joking with my wife. I was like, you know, it'll be, when we get to Christmas break, it'll be a nice little break from the year.",
+      "zh": "是的，今年 1 月的时候我们只有 3 只 ETF，所以今年我们发行了相当多的新产品。工作量非常大，真的很大。我还跟我妻子开玩笑说，等到圣诞假期的时候，正好可以从这一年的忙碌中好好休息一下。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:53",
+      "en": "All great things, but as you know, right, you've launched a few funds. It's, it's, it takes a lot to get it off the ground. There's a lot of planning. There's a lot that goes into the cost. It's just astronomical. So you put a lot of time and effort capital into these funds. You know, it's an, it's interesting, you know,",
+      "zh": "这些都是好事，但你也知道，你自己也发行过几只基金，把一只基金推上线要付出很多。大量的规划，成本投入也非常惊人。你在这些基金上投入了大量的时间、精力和资本。这其实很有意思，"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:11",
+      "en": "timing wise, a lot of these sectors, it's been a rough year for a lot of sectors. Right, gold, silver, crypto, defense. So, you know, a lot of our funds have launched at the time. It was probably not ideal for the sectors, but, you know, there's a lot of promise going forward, but we also have some unique funds like X Cash",
+      "zh": "从时机上看，很多板块今年都过得很艰难，对吧？黄金、白银、加密货币、国防。所以我们不少基金发行的时点，对这些板块来说可能并不理想，但展望未来还是很有前景的。而且我们也有一些独特的基金，比如 X Cash，"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:28",
+      "en": "is our, is our box spread trade, which I think is perfect for this environment. So we've got some unique stuff. We've always tried to come out with things that are not on the marketplace. So I know we're talking about, you know, the value fund today, but again, come one of the first value,",
+      "zh": "它是我们的盒式价差（box spread）交易基金，我觉得非常适合当前的环境。所以我们有一些独特的产品。我们一直致力于推出市场上没有的东西。我知道今天我们谈的是价值基金，但同样是首批之一，"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:43",
+      "en": "I would say covered call, put spread income ETFs out there. So we're always looking for ways that we don't want to do something that's just out there. So if we can find something that's different or unique, you know, whether right or wrong, you know, that's really where we're going to hopefully try to land when it comes to launching ETFs.",
+      "zh": "我会说我们是市场上最早的备兑看涨（covered call）、看跌价差（put spread）收益型 ETF 之一。所以我们一直在寻找差异化的方式，我们不想做那种市场上已经有的东西。如果能找到不同或独特的方向，不管对错，那才是我们发行 ETF 时真正想要落脚的地方。"
+    },
+    {
+      "i": 10,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:58",
+      "en": "So for anybody who may be missed our first conversation, can you guys just, can you just give a quick version of your background? Unless 20 years running a wealth management practice in Atlanta, and then, I think COVID really sparked the idea for Fi8X. And so like, can you just walk everybody",
+      "zh": "对于可能错过了我们第一次对话的听众，能简单介绍一下你的背景吗？你在亚特兰大经营了 20 年财富管理公司，然后我记得是新冠疫情真正催生了 XFUNDS 的想法。能给大家讲讲"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:13",
+      "en": "we got through your background underneath yourself? Yeah, yeah, so a little over 20 years ago, about 20 years ago, got in the industry, started young, got licensed. So really private wealth background, a lot of it was insurance, worked with retirees. And so most of our clients, they built their wealth",
+      "zh": "你的经历、介绍一下你自己吗？好的好的。20 多年前，大概 20 年前，我进入这个行业，起步很早，考取了执照。所以是私人财富背景，其中很大一部分是保险，服务退休人群。我们的大多数客户，他们先积累起财富，"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:29",
+      "en": "and then they would hire us to help them preserve it, right? When you're at that stage of your life and you spend years building, building, building, you want to preserve capital and you want to get income. And so the transition was really, really good into the fund space, really started during COVID. You had low interest rates forever,",
+      "zh": "然后雇我们帮他们守住财富，对吧？当你处在人生的那个阶段，花了多年时间不断积累，你想要的是保全资本、获得收益。所以向基金领域的转型非常顺理成章，真正起步是在疫情期间。低利率持续了很久，"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:48",
+      "en": "interest rates shot up with inflation. That gave us an opportunity with treasuries. And so we came out with Fi8X, our first fixed income fund. I would say it's boring on the surface, but it really acts almost like a long short hedge fund where we can use, we use spread. So, so defined risk, so 98% of the fund is in treasuries.",
+      "zh": "后来利率随通胀飙升，这给了我们做国债的机会。于是我们推出了 FIX，我们的第一只固定收益基金。我会说它表面上很无聊，但实际运作起来几乎像一只多空对冲基金，我们使用价差策略，也就是风险限定的策略，基金 98% 的资产都在国债上。"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:09",
+      "en": "So you really have this base of capital preservation. And then we take some of the interest that we earn on our treasuries and we go and we get to really explore a broad range of indices. We can go long short, like we just had a long ball trade on. We just took profits on that. We can go long market, short market,",
+      "zh": "所以你有这样一个资本保全的底仓。然后我们拿国债赚到的部分利息，去探索非常广泛的指数。我们可以做多或做空，比如我们刚做了一笔做多市场的交易，刚刚获利了结。我们可以做多市场，也可以做空市场，"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:28",
+      "en": "but it's all defined risk. And we generally never risk more than the interest that we generate from the treasuries. So really in a year, our worst case should be right around zero and hopefully higher than that and beating treasuries with the spread. It's been unique, so that started when we launched GIX",
+      "zh": "但全部都是风险限定的。我们通常动用的风险资本不会超过国债产生的利息。所以在一年之内，我们的最坏情况应该在零附近，而希望能高于零，并且靠价差策略跑赢国债。这很独特。这一切始于我们发行 GIAX，"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:46",
+      "en": "and then blocks and then this was the big year for all of our launches. So it's been a great run so far, really excited. I, you know, I, there's been a lot of volatility this year, Brad, but I really am excited for the future, just for investors with markets. There's still a lot of growth with AI,",
+      "zh": "然后是 BLOKS，之后今年就是我们所有产品集中发行的大年。所以到目前为止这一段旅程非常棒，真的很兴奋。今年市场波动很大，Brad，但我对未来真的充满期待，无论是对投资者还是对市场。AI 仍有很大的增长空间，"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:01",
+      "en": "but there's also these parts of the market that we've kind of maybe forgotten about, which is the value sector as well. So really grateful to be able to provide access to both tech, crypto, gold, silver, new industrials and then also add this value fund. And I think it was a missing piece in the marketplace.",
+      "zh": "但市场上还有一些我们可能已经遗忘的部分，也就是价值板块。所以很感激能够提供对科技、加密货币、黄金、白银、新工业股的敞口，同时还加上这只价值基金。我认为这是市场上缺失的一块拼图。"
+    },
+    {
+      "i": 18,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:18",
+      "en": "Well, let's just get right into the value fund. The new fund is VTVX. It's the X fund value income ETF. Guys launched this, I don't know, a month ago. So at a high level, what's the fun? What's the problem it's solving? Yeah, so obviously, you know, value is a sector that's done very well this year. It's outperform technology.",
+      "zh": "好，那我们直接进入价值基金的话题。新基金是 VTVX，即 XFUNDS 价值收益 ETF，你们大概一个月前发行的。从宏观层面看，这只基金解决的是什么问题？是的，显然价值是今年表现非常好的板块，跑赢了科技。"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:39",
+      "en": "And so, you know, there's so much focus on tech and tech's done fantastic the last couple of years. We don't want to get away from tech, but there's also this other area of the market that we kind of don't have a lot of tension to. You don't see a lot on TV. There's a lot of analysts talking much about it and it's the value sector.",
+      "zh": "大家的注意力都集中在科技股上，科技过去几年表现确实出色。我们不想离开科技，但市场的另一个领域我们关注得不多。你在电视上看不到多少相关内容，分析师也很少谈论它，那就是价值板块。"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:56",
+      "en": "There's a lot of companies that are strong balance to each growing earnings that are reasonably valued that really still have some really good upside and have had good upside. So for us, it was really exciting to bring a fund like this to market. Really unique, we can own both equities and ETFs.",
+      "zh": "有很多公司资产负债表强劲、盈利在增长、估值合理，仍然有非常好的上行空间，而且一直有不错的上行空间。所以对我们来说，把这样一只基金带到市场上非常令人兴奋。它很独特，我们可以同时持有个股和 ETF。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:15",
+      "en": "Currently, we have an ETF and the VTV is the Vanguard ETF. We can change that at any time. We can add other value ETFs, we can own individual positions. Really like the way that Vanguard actively tracks their index, which is a really unique index when they acquired a firm recently, they took over the index",
+      "zh": "目前我们持有的 ETF 是 VTV，也就是 Vanguard 的那只 ETF。我们随时可以更换，可以加入其他价值 ETF，也可以持有单个股票。我们很喜欢 Vanguard 主动跟踪其指数的方式，那是一个相当独特的指数——当他们最近收购了一家基金公司时，也接管了这个指数，"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:37",
+      "en": "so it's not the Morningstar Value Index. So really good index that I think does a good job of filtering through and finding names at the right value that really has some good upside as well. So most of your lineup, as you've already alluded to, we've got gold silver, nuclear fans, crypto techs.",
+      "zh": "所以它不是 Morningstar 价值指数。这是一个非常好的指数，我认为它在筛选、以合理价值找到真正有不错上行空间的股票方面做得很好。你们的产品线里，正如你已经提到的，有黄金白银、核能基金、加密货币、科技。"
+    },
+    {
+      "i": 23,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:55",
+      "en": "So what's the point of adding value at this point in time?",
+      "zh": "那么在这个时候加入价值，意义何在？"
+    },
+    {
+      "i": 24,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:01",
+      "en": "Yeah, so I think that's a couple of things, right, if you just look at the fund, right? If I just look at the where the exposure is, 53% of the fund is financials, industrials, and healthcare. And so all those sectors that we name, they're all great, but this one also kind of fills in the blank so those missing sectors.",
+      "zh": "是的，我觉得有几个方面。如果只看这只基金，看它的敞口分布，53% 的基金资产在金融、工业和医疗板块。我们刚才提到的那些板块都很好，但这只基金正好补上了空白，覆盖了那些缺失的板块。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:20",
+      "en": "And so I think that's also unique, but technology still, value doesn't mean X tech, right? And so I would say value investing still includes technology, MU is one of the largest positions inside the fund, but it's really gonna find those companies filter through all the names, where if you look at just some of the tech names, right?",
+      "zh": "我觉得这也很独特。而且价值并不意味着剔除科技，对吧？价值投资仍然包括科技股，Micron（MU）就是基金里最大的持仓之一。但它真正要做的是在所有股票中筛选，如果你只看其中一些科技股，"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:39",
+      "en": "Not as much today as they were six months ago, but you were trading hefty premiums, right? 28 times forward, 30, 40 times, some of the more AI speculative names were trading 50, 60 times forward, and we sell a lot of growth there. So this one really looks for, if you look at the top holdings, MU, JP Morgan,",
+      "zh": "现在没有六个月前那么夸张，但当时它们的交易溢价非常高，对吧？28 倍前瞻市盈率、30 倍、40 倍，一些更具 AI 投机色彩的股票甚至交易在 50 倍、60 倍的前瞻估值上，那里存在大量成长性溢价。所以这只基金真正寻找的是——如果你看前十大持仓，Micron、JP Morgan，"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:58",
+      "en": "Bertrand Halfaway is the third largest position of the fund, you've got two out of the top 10 funds being energy companies, Exxon and Chevron. Obviously, energy's had a great year, I don't think that's changing any time soon. Proctor and gamble, Walmart, Johnson and Johnson. So again, you just saw the companies,",
+      "zh": "Berkshire Hathaway 是基金的第三大持仓，前十大里有两只是能源公司，Exxon 和 Chevron。显然能源今年表现很好，我认为这短期内不会改变。Procter & Gamble、Walmart、Johnson & Johnson。所以你看这些公司，"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:14",
+      "en": "and I think as you're building out your portfolio, I think probably the last month was a good reset for investors that may have been overly exposed to technology and AI stocks. Like, what exposure do I really want in my portfolio? And if I want to diversify and really add some, I would say safety to a degree,",
+      "zh": "我觉得在构建投资组合时，过去一个月对投资者来说可能是一次很好的重置，尤其是那些此前过度暴露于科技和 AI 股票的人。我到底想在组合里保留多少这类敞口？如果我想分散化，真正加入一些——我会说一定程度的安全性，"
+    },
+    {
+      "i": 29,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:33",
+      "en": "but really just a balance to maybe my tech or AI stocks, I think values the right play for that. So you kind of talked about what's in the portfolio, how do you get to that point, right? Like, what's the process of selecting those names to get that exposure inside the portfolio? Like, how often are you re-weighting,",
+      "zh": "或者说只是为我的科技股、AI 股加一个平衡，我认为价值就是正确的选择。你谈到了组合里有什么，那你是怎么得到这个结果的？也就是说，选股流程是什么样的，如何获得组合内的这些敞口？你们多久重新调整一次权重，"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:53",
+      "en": "how often are you re-scanning? Like, can you talk about the portfolio construction process a bit? Yeah, so the way that, and again, we're currently using VTV as our underlying position, but I would just tell you the kind of thoughts around that is VTV is going to start with a universe of equities.",
+      "zh": "多久重新扫描一次？能谈谈组合构建流程吗？好的。再说一次，我们目前用 VTV 作为底层持仓，我讲讲背后的思路。VTV 会从一个股票池开始，"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:10",
+      "en": "So you kind of start at this broad universe, and then they kind of run through these different metrics, they've got a book value to price. So you're gonna say, hey, look, how inexpensive is the stock relative to the book value of the company? Right, so you've got the value of the company on a straight before.",
+      "zh": "先从这个广泛的股票池出发，然后用一系列不同的指标进行筛选，包括账面价值与价格之比。也就是说，看这只股票相对于公司账面价值有多便宜，对吧？你先得对公司价值有个基准判断。"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:26",
+      "en": "Obviously, forward earnings compared to price, historical earnings, so what is the PE relative to its historical average, right? Something can be trading at 12 times forward, but if it historically trades at nine and nothing's changed on the company from an earnings growth standpoint, we'd argue that that company's overvalued.",
+      "zh": "显然还有前瞻盈利与价格之比、历史盈利，也就是市盈率相对于其历史均值处于什么水平，对吧？一只股票可能交易在 12 倍前瞻市盈率，但如果它历史上一直是 9 倍，而且公司盈利增长方面没有任何变化，我们会认为这家公司被高估了。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:45",
+      "en": "It may not be overvalued relative to the market, but overvalued relative to what that company should trade forward the sector. Dividends to price, cash to the yield relative to share price, and also sales to price. What, how expensive are we paying for every dollar revenue? And so I would say that those are the main six growth",
+      "zh": "它相对于市场可能不算高估，但相对于这家公司、这个板块应有的估值水平是高估的。还有股息与价格之比、现金流收益率相对于股价，以及销售额与价格之比——我们为每一美元营收付出了多高的代价。我会说这些就是 VTV 基金考察的六大主要"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:05",
+      "en": "factors that VTV fund looks at. I tend to think that's covering pretty much all of your bases. And so I think it's really important just to look at that, the funds well diversified, so you can have this really, I would say, active monitoring process. So you know, at least this part of the portfolio, you're not overpaying for companies.",
+      "zh": "价值因子。我认为这基本上覆盖了所有角度。所以很重要的一点是，这只基金分散度很好，你可以进行这种非常主动的监控流程。至少在组合的这个部分，你不会为公司支付过高的价格。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:26",
+      "en": "And when a company gets to a price where it's trading at a premium, you're gonna see that get traded out of the fund. So you're really only owning the names that are trading at reasonable values, relative to those six different inputs that we just went through. So VTV or VTVX mainly from reading this correctly,",
+      "zh": "当一家公司的价格上涨到出现溢价时，你会看到它被调出基金。所以你真正持有的，只是那些相对于我们刚才讲的六项指标而言、估值合理的股票。如果我没理解错的话，VTVX 或者说 VTV，"
+    },
+    {
+      "i": 36,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:45",
+      "en": "mainly uses put spreads and call spreads with short calls and cash secured puts available, depending on condition. So can you walk us through like the option side, the other side of this fund? Yeah, so that's a really, that's really the point. So value funds are not dividend funds. And I want to make that distinction",
+      "zh": "主要使用看跌价差和看涨价差，卖出看涨期权和现金担保看跌期权视市场情况而定。能带我们过一遍这只基金的期权部分，也就是另一半吗？好的，这正是关键所在。价值基金不是分红基金。我想强调这个区别，"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:03",
+      "en": "because a dividend fund can be gray, but a dividend fund is really could be a company that's not a big growth company. They've just been paying a dividend for a long time. So that quantifies as a company you want to own. Value is not that, right? Many value companies may not pay a dividend. So dividends don't drive that.",
+      "zh": "因为分红基金可能不错，但分红基金持有的往往不是高成长公司，只是一家长期以来持续派息的公司，这就让它符合你持有的标准。价值不是这样，对吧？很多价值型公司可能根本不派息，所以股息并不是驱动因素。"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:22",
+      "en": "So how do you get income if you want access to value and really before VTVX, there hasn't been a really clean way to do that. And so, right, so we use both call spreads and put spreads are iron condors. So we can change that. We can go just call spreads. We can go just put spreads. We can do just cover calls if we want to.",
+      "zh": "那么如果你想获得价值敞口，同时又想要收益，该怎么做？其实在 VTVX 之前，市场上没有一种很干净的方式做到这一点。所以我们同时使用看涨价差和看跌价差，也就是铁鹰式（iron condor）策略。我们可以调整，可以只做看涨价差，可以只做看跌价差，想的话也可以只做备兑看涨。"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:41",
+      "en": "But I think there's a lot of value in the iron condor strategy. We're also running this in our movie strategy as well. So if you look kind of where the current strikes our VTV positions are sitting almost right in the middle of our iron condor, that's the best case scenario. And so really, we try to get if we can two to three percent",
+      "zh": "但我认为铁鹰式策略很有价值。我们的 VUE 策略也在用同样的方法。如果你看当前行权价的位置，VTV 的持仓几乎正好落在我们铁鹰式的中间，这是最理想的情形。所以我们尽量争取在两侧"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:59",
+      "en": "out of the money on either side, we're looking somewhere between that 15 and 20 delta options positions. So again, it's, you've got to really get odds of these options expiring worthless, which is what we want when we're selling options premiums. But let's just say it goes against us. Let's say it take VUE for example right now.",
+      "zh": "虚值 2% 到 3% 的位置，也就是 delta 大约在 15 到 20 之间的期权头寸。说到底，你必须让期权到期作废的概率足够大，这正是我们卖出期权权利金时想要的结果。但假设行情对我们不利，就拿现在的 VUE 举例，"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:18",
+      "en": "Again, at the time that we're talking now, markets had a really big snapback rally. So our long S&P, so the S&P is through our short strike. Well, if we were just selling covered calls, that would be a debit for the fund. But the great thing about the iron condor is we've matched exactly the premium that we're going to receive",
+      "zh": "在我们谈话的这个时点，市场刚刚经历了一轮很猛的反弹。我们做多 S&P，也就是说 S&P 涨穿了我们的短端行权价。如果我们只卖备兑看涨，这对基金来说是损失。但铁鹰式的好处在于，我们把两条期权腿将收到的权利金做了精确匹配，"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:39",
+      "en": "from both legs of those options positions. That's a good two technical. But if I lose money on my call spread, I'm still going to make money on my put spread. And those two premiums will cancel each other out. So the options positions didn't detract from the fund. And then I still get all the underline,",
+      "zh": "这在技术层面上是个很好的对冲。如果我在看涨价差上亏钱，我在看跌价差上仍然会赚钱，两笔权利金相互抵消。所以期权头寸没有拖累基金，而我仍然获得全部底层资产"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:55",
+      "en": "or the movement of the underlying positions. So what happens is in a lot of covered call funds, but I know you know this, I know you're viewers of this too, but if I'm selling a call spread or a cover call or call spread, market or the underlying runs up through that short strike, I'm capping my gain or offsetting a lot of my gain.",
+      "zh": "的价格变动。在很多备兑看涨基金里会发生的情况是——我知道你也了解，我知道你也关注这类基金——如果我卖出看涨价差或备兑看涨，而市场或底层资产涨穿短端行权价，我的收益就被封顶了，或者说很大一部分收益被抵消了。"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:10",
+      "en": "So there's going to be a lag there. But if you have both sides, it's really nice. So I would tell you, if it stays in the range, you win. If it drops, you win because you're going to break even from the call side. And if it goes up, you win. So it's really just a, I would say, a lower risk tray to make.",
+      "zh": "所以那里会出现滞后。但如果两边都有，就非常好了。我会这么说：如果价格在区间内，你赢；如果下跌，你也赢，因为看涨那一侧会让你打平；如果上涨，你还是赢。所以这是一个风险更低的交易。"
+    },
+    {
+      "i": 45,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:29",
+      "en": "And I think in the world of income, you know, it's great to have income. But if you're going to underperform the underlying by a significant amount, then I don't think it's really worth it. So we're just trying to give investors a way of a high probability chance of owning the underlying, getting income, but not lagging by a big degree.",
+      "zh": "我认为在收益这个领域，有收益当然很好，但如果你要大幅跑输底层资产，我觉得那就不值得了。我们只是想给投资者一种高概率的方式：既持有底层资产、获得收益，又不会大幅落后。"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:46",
+      "en": "So you've run a couple of these option strategies on a number of your funds. So like, how does running option strategies on value stocks different? How does it differ than running them on something that, you know, some of your higher-vol themes? Yeah, it's a great, it's a great point. So I think if you look at the implied vol for BTV,",
+      "zh": "你们已经在多只基金上运行了这类期权策略。那么在价值股上运行期权策略有什么不同？和你们那些高波动的主题相比有何差异？是的，这是个好问题。如果你看 VTV 的隐含波动率，"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:05",
+      "en": "it's coming in somewhere right around 14. It is historically the volatility on VTVs around 11. So if you think about that, right. So if there's a value fund and a distribution rate is, you know, 14, 15, 16, 70%. There's just no real way. You can generate that from the value sector.",
+      "zh": "大概在 14 左右。历史上 VTV 的波动率大约是 11。你想想看，如果一只价值基金的分配率是 14%、15%、16%、17%，那是不可能的，价值板块根本没有办法产生那么高的收益。"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:24",
+      "en": "So just from the start, value is going to be a lower vol asset class. It's not a good, it's not a bad thing, not necessarily a good thing. I mean, we want ball and we're trading opposite positions. But the great thing about where we set our distribution rate, you know,",
+      "zh": "所以从一开始，价值就是一个低波动的资产类别。这不是坏事，也不一定是好事。我们想要波动率，因为我们交易的是相反方向的头寸。但我们设定分配率的方式很好，"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:37",
+      "en": "it's going to be well, it's well below what the implied vol is the fun. We definitely, we typically try to fall somewhere on 70% of the implied vol of the portfolio of the underlying. So it just gives us that cushion in it. So, but you're right. I mean, historically, you're not going to be able to generate the premiums",
+      "zh": "它会远低于基金标的的隐含波动率。我们通常尽量把分配率定在标的组合隐含波动率的 70% 左右。这就给了我们一个缓冲垫。但你说得对，从历史来看，你不可能像在 QQQ 基金或 Nasdaq 基金上那样"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:54",
+      "en": "like you would on a QQ fund or NASAC fund. But that's okay. Because again, the total, the first mandate of the fund is capital appreciation. So we want to grow our portfolios. If you're buying a fund like VTBX or Vui or VGTX, you won't grow, right? That's driving the fund. And then the options overlay is going to be additive.",
+      "zh": "赚取权利金。但没关系，因为基金的第一要务是资本增值。我们要让组合增长。如果你买的是像 VTVX、VUE 或 VGTX 这样的基金，增长才是驱动基金的核心，然后期权叠加层是额外的加成。"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:15",
+      "en": "And if we can consistently get, you know, 8 to 9% from a distribution on top of growth for the fund, you know, I think that's a, that's a pretty good deal for investors. So you're right. It's something that we watch. And then we're also looking at, we've got a, our system that kind of monitors our trades.",
+      "zh": "如果我们能持续地在增长之外，通过分配再拿到 8% 到 9%，我认为这对投资者来说是一笔相当划算的交易。所以你说得对，这是我们会关注的。我们还有一个系统来监控我们的交易，"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:32",
+      "en": "One's the best time to do put spreads versus call spreads. We've kept it simple as we started the fund. But as you see more AUM come into the fund, you're going to see it's got a lot more active, meaning we may only have call spreads on at one point. We may only have put spreads, right?",
+      "zh": "判断什么时候做看跌价差更好、什么时候做看涨价差更好。基金起步阶段我们保持简单，但随着更多资金流入、基金规模扩大，你会看到它变得更加主动，也就是说某个时点我们可能只持有看涨价差，某个时点可能只持有看跌价差，对吧？"
+    },
+    {
+      "i": 53,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:45",
+      "en": "So we're going to have the ability to be active or do ratios where maybe where if we're bullish, maybe we're 70% on our put spreads, 30% on our call spreads. So we're still hedging our beds, but our buys is more upside. So you will have the ability to do that.",
+      "zh": "我们会有能力进行主动管理，或者做比例配置，比如如果我们看多，可能 70% 放在看跌价差上，30% 放在看涨价差上。这样我们仍然在两边对冲，但仓位偏向上行空间。我们会有能力这样做。"
+    },
+    {
+      "i": 54,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:57",
+      "en": "So again, that's the active nature of the fund that investors will get when they buy the VTBX. Interesting. I actually see your co-managing this fund alongside Scott Snyder, Quinn Berry over a title. It's funny. I just had Dan Wyskoff on from title, probably an episode or two before this one comes out.",
+      "zh": "这也是投资者买入 VTVX 时能获得的主动管理特性。有意思。我看到你与 T3 的 Scott Synder、Quinn Beharry 共同管理这只基金。真巧，就在这一集播出前的一两期，我刚请了 Titulus 的 Dan Weiskopf 上节目。"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:13",
+      "en": "But how does that partnership work day to day? Yeah, so Scott and Quinn are great. So if any of you know Scott's bracket, I mean Scott's been an absolute legend in the options market. Been a TD Ameritrade for I can't tell you how many decades. It was part of running part of the options floor over there.",
+      "zh": "那么这种合作在日常是如何运作的？是的，Scott 和 Quinn 都非常出色。如果你们了解 Scott 的背景，他是期权市场的一位绝对的传奇人物。他在 TD Ameritrade 待了不知道多少年，参与运营那边的期权交易台。"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:29",
+      "en": "So if the guy is just, when it comes to options string, he's fantastic. Quinn as well is another great options trader. So I've worked with both of them for a very long time. So I will say on VT, on our index, in our sector-based funds, the option strategy, it is, I would say, unique, but it's a lot simpler than some of our other funds,",
+      "zh": "所以在期权交易这件事上，他非常出色。Quinn 同样是一位优秀的期权交易员。我和他们俩都合作了很长时间。我会说，在 VTVX 上，在我们的指数型和板块型基金里，期权策略虽然独特，但比我们其他一些基金简单得多，"
+    },
+    {
+      "i": 57,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:52",
+      "en": "like blocks or GIX or even FiX. So the way that we work with Scott and Quinn on this is really, we set our targets. So on VT, VX, the goal is to try to set our pricing for our options, to try to generate about 46% a year of additional yield from our options positions. So we know where our strikes are.",
+      "zh": "比如 BLOKS、GIAX 甚至 FIX。所以我们和 Scott、Quinn 的合作方式是：我们来设定目标。在 VTVX 上，目标是为我们的期权定价，争取通过期权头寸每年产生大约 4% 到 6% 的额外收益。所以我们知道行权价应该设在哪里。"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:12",
+      "en": "So the trading team is going to go out and set those strikes based on our input. But I'll tell you like recently, we had a sell off. You know, we said, hey, let's generate a little bit more premium. Now that Vol has jumped, right? So VT, VX is at 15. Let's try to generate some more.",
+      "zh": "交易团队会根据我们的输入去设定这些行权价。但比如最近市场出现抛售，我们会说，好，波动率跳升了，VTVX 的隐含波动率到了 15，让我们试着多赚一些权利金。"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:25",
+      "en": "So we'll maybe sell some more put spreads that we normally would. So really, they're taking orders from us, but they're really able to go in and find which strikes meet our criteria of the yield that we're trying to generate. And then also when we have changes, so say we don't want to do a call spread, we only want to do a put spread,",
+      "zh": "所以我们会比平时多卖一些看跌价差。他们确实是在执行我们的指令，但他们真正有能力去找到符合我们目标收益率标准的具体行权价。另外当我们要做调整时，比如我们不想做看涨价差、只想做看跌价差，"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:43",
+      "en": "we will let the trading team know, and they can make those adjustments accordingly. So they're fantastic, but as far as the active management of what options we purchase, you know, what premium we're trying to generate, whether call spreads are put spreads, that's coming from our team here at Expons. Yeah, that's great.",
+      "zh": "我们会通知交易团队，他们会相应调整。所以他们非常出色，但至于买什么期权、想要产生多少权利金、用看涨价差还是看跌价差这些主动管理决策，都来自我们在 XFUNDS 这边的团队。好的，这很棒。"
+    },
+    {
+      "i": 61,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "17:59",
+      "en": "So as we all know, as you know, there are plenty of value funds out there. There are plenty of income funds out there. Is that the uniqueness of VTVX? This is the combination is what's differentiating it from everything else that's out there? Yeah, it's a great point. And there's some good funds out there,",
+      "zh": "我们都知道，市面上的价值基金很多，收益型基金也很多。那么 VTVX 的独特之处，是不是就在于这种组合让它区别于其他所有产品？是的，这是个很好的观点。市场上确实有一些不错的基金，"
+    },
+    {
+      "i": 62,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:15",
+      "en": "but I actually don't know of any ETF, income ETF, Brad, that's running both call spreads and put spreads currently. So I think that does make it unique. And I think maybe most investors may not realize the real benefit to that is, you really are eliminating directional bias by doing an iron condor,",
+      "zh": "但据我所知，Brad，目前没有任何一只收益型 ETF 同时运行看涨价差和看跌价差。所以我认为这确实让它独一无二。而且也许很多投资者没有意识到，这样做的真正好处是，通过铁鹰式策略，你彻底消除了方向性偏差，"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:37",
+      "en": "and especially if those iron condors were equal on either side. And I think that's a big challenge, but we can't control the direction of the market. We may believe in a sector, but again, that sector could be out of favor one month, out of favor the next month. And if you're someone that's living off of income,",
+      "zh": "尤其是当两侧的铁鹰完全对等的时候。我认为这是个大难题，因为我们无法控制市场的方向。你可能看好某个板块，但这个板块可能这个月失宠、下个月又失宠。如果你是靠收益生活的人，"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:51",
+      "en": "every single month, for example, if you're either someone that's younger, that's living off of income, or you're someone with retirement, if you're wrong in the market's rip and you've got to cover call strategy, it feels good to get that income, but you're gonna see your nav potentially decrease over time,",
+      "zh": "比如每个月都要从组合里取钱，无论你是靠收益生活的年轻人，还是已经退休的人，如果你判断错了而市场大涨，用备兑看涨策略，拿到收益的感觉是不错，但你会看到净值可能随时间不断下降，"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:06",
+      "en": "at least in a fund like this, regardless, I don't really care the direction that the underlying goes whether that's VUE, whether that's VTVX or that's VGTX. But yeah, obviously we want it to go up, but even if it doesn't, and we stay in the middle of our ranges, we're gonna generate our income. If the market's sell off,",
+      "zh": "至少在这样的基金里是这样。说到底，我并不太在意底层资产往哪个方向走，无论是 VUE、VTVX 还是 VGTX。当然我们希望它上涨，但即使不涨，只要我们停留在区间中部，我们照样产生收益。如果市场下跌，"
+    },
+    {
+      "i": 66,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:23",
+      "en": "we're gonna lose on our put sprite, but we're more than likely make it on our call sprite, call side, so it's gonna offset those losses. So yeah, I mean, take your question, I think that's the uniqueness of this fund. And also, there hasn't been an income fund that has exposure. I think there's one other,",
+      "zh": "我们会在看跌价差上亏损，但很可能在看涨那一侧赚钱，从而抵消那些损失。所以回到你的问题，我认为这就是这只基金的独特之处。另外，还没有哪只收益型基金有这样的敞口，我记得可能还有一只，"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:40",
+      "en": "maybe state street came out with a technology covered call ETF, but really, I think we're the only other technology-driven options fund where the only that I know strictly value based options are really fun. And then obviously with VUE, we're the only one that's running the hiring corners as well.",
+      "zh": "也许 State Street 出过一只科技备兑看涨 ETF，但我认为我们是唯一另一只以科技驱动的期权基金，而据我所知严格基于价值的期权基金只有我们。再加上 VUE，我们也是唯一运行铁鹰式策略的。"
+    },
+    {
+      "i": 68,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "19:57",
+      "en": "So from that sense, yeah, I would say we are unique and the only ones doing that currently. So up to 16 funds now, how do you start looking at your lineup and thinking, how do these things work together? How can I create a diversified portfolio? Or are you not thinking about it like that? And I guess the second part of that question",
+      "zh": "从这个意义上说，是的，我们是独特的，也是目前唯一这样做的。现在已经有 16 只基金了，你会怎么审视自己的产品线，思考它们如何协同、如何构建一个多元化的组合？还是说你并不这么想？我想这个问题的第二部分"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:15",
+      "en": "is advisors like to think in buckets, specifically if they're only owning VTVX, where are they putting it? Yep. So again, as we know, VTVX is all equities. So it would sit in that equity sleeve portion of the portfolio. And you're right. I mean, when you look at our suite of funds, we've essentially now,",
+      "zh": "是，理财顾问喜欢按类别（bucket）思考，特别是如果他们只持有 VTVX，会把它放在哪个格子里？是的。我们知道 VTVX 全部是股票，所以它会放在组合中的股票部分。你说得对，看看我们的产品系列，我们现在基本上，"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:36",
+      "en": "we've got fixed income through FIX, which FIX is outperforming the majority of bonds that I would say is outperforming AGG, is outperforming treasuries, it's outperforming midterm, longterm treasuries. So you've got this fixed income piece that's able to provide some alpha and outward term there.",
+      "zh": "有通过 FIX 提供的固定收益敞口，FIX 跑赢了大多数债券，我会说它跑赢了 AGG，跑赢了国债，跑赢了中期和长期国债。所以你有这个能够提供一定超额收益和期限价值的固定收益部分。"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:55",
+      "en": "You've also got GIAX with a broad global exposure. And then you've got crypto, which obviously crypto has had a rough year and year to date as well. But then you have these other sectors, right? Industrials like weapon with defense. You've got nuclear and energy with NukeX. And then you've also got the index series",
+      "zh": "你还有提供广泛全球敞口的 GIAX。然后是加密货币，显然加密货币今年以及年初至今表现都很艰难。但接着你还有这些其他板块，对吧？工业板块，比如 WEAPN 覆盖国防，NUKEX 覆盖核能和能源。然后你还有指数系列，"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:12",
+      "en": "between broad-based VUE, VGTX and VTVX. So I would say that, yeah, I think it allows us to have a core exposure through VUE and VTVX, add in a technology sleeve of VGTX. If you're typically a QQ investor, I would say I would much rather have exposure to just technology and then pair that with S&P and VUE, VUE.",
+      "zh": "包括宽基的 VUE、VGTX 和 VTVX。所以我会说，是的，这让我们可以通过 VUE 和 VTVX 获得核心敞口，再加上 VGTX 这个科技板块。如果你通常是 QQQ 投资者，我会说，我更愿意只持有科技敞口，然后把它与 S&P、也就是 VUE 搭配。"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:35",
+      "en": "So if you think of it as like a breakdown, we always say, you know, crypto could be anywhere between five to 10% of a portfolio, depending on your age, fixed income could be anywhere between 10 to 56% of a portfolio if there's someone in retirement. Gold and silver commodities, we love having a 10 to 20% sleeve there.",
+      "zh": "如果你把它理解成一个分解框架，我们一直说，加密货币可以占组合的 5% 到 10%，取决于你的年龄；固定收益可以占组合的 10% 到 50%、60%，如果是已经退休的人；黄金、白银等大宗商品，我们喜欢配置 10% 到 20% 的仓位。"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:53",
+      "en": "But then these index funds, VUE, VGTX and VTVX, those are your core holdings. So I think those could be 50, 60% of a portfolio. And then you add in these what we call satellite positions, industrials, gold, silver, nuclear energy, crypto. And I think you have a really balanced portfolio. That's driving growth,",
+      "zh": "然后是这些指数基金——VUE、VGTX 和 VTVX——它们是你的核心持仓。所以我认为这些可以占组合的 50%、60%。再加上我们所说的卫星仓位：工业、黄金白银、核能、加密货币。这样你就有了一个非常均衡的组合，既驱动增长，"
+    },
+    {
+      "i": 75,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:13",
+      "en": "but giving you access to these satellites as well. So David, are we going to see in 2027 as a aggressive launch schedule as we've seen in 2026? Like, is there more coming from X funds? Can I expect more funds in the near future? Well, you know, we will be as aggressive as the market allows us to be, right?",
+      "zh": "又让你获得这些卫星敞口。那么 David，2027 年我们会看到像 2026 年这样激进的发行节奏吗？XFUNDS 还会有更多产品吗？近期可以期待更多基金吗？嗯，你知道，我们会在市场允许的范围内尽量激进，对吧？"
+    },
+    {
+      "i": 76,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:34",
+      "en": "And so I say that obviously this is a free market and you know, we will continue to put out funds if investors want to buy them. And so I would say that I think we've probably hit a good, we made a lot of progress to see as far as launching funds. I don't think you're going to see the same amount of funds launching next year.",
+      "zh": "我这么说，是因为这显然是一个自由市场，只要投资者愿意买，我们就会继续发行基金。所以我会说，在发行基金方面我们可能已经达到了一个不错的进度，取得了很大进展。我不认为明年你会看到同样数量的基金发行。"
+    },
+    {
+      "i": 77,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:55",
+      "en": "We don't have plans for that next year. We have a few unique ones on the docket. We have one that I'm really excited about that we should be filing in the first quarter of next year. Nothing else like it on the market. So we're really excited about that. Hopefully we can talk more about that when it launches. But we've got that.",
+      "zh": "我们没有那样的计划。明年日程上有几只独特的产品。有一只我非常兴奋，我们应该会在明年第一季度提交申报，市场上没有任何类似的东西。我们非常期待，希望等到发行时能多谈谈。这个先记着。"
+    },
+    {
+      "i": 78,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:09",
+      "en": "We'll also potentially look at some other more internal funds or fund of funds, ETS potentially as well.",
+      "zh": "我们还可能考虑其他更偏内部的基金，或者 FOF 形式的 ETF。"
+    },
+    {
+      "i": 79,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:17",
+      "en": "We love some of the capital preservation space as well. So we're looking at that also. But I think where we stand today, we could see three to five funds launched next year but certainly probably not 60 like we saw this year or 14 like we saw this year. So let's pivot for a second here. I've been starting to ask asks like,",
+      "zh": "我们也很喜欢资本保全这个领域，所以也在研究。但就我们目前的位置而言，明年可能发行 3 到 5 只基金，肯定不会像今年这样发 60 只，或者今年实际发行的 14 只。那我们换个话题。最近我一直在问嘉宾这样的问题："
+    },
+    {
+      "i": 80,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:35",
+      "en": "there's been so many launches. People were launching cool stuff, people were launching dumb stuff. Maybe what's an ETS for two that you like? It has been launched. Maybe there's something you're using with your clients that's not yours that you like. But it can't be in your lineup. Anything that brings a bell?",
+      "zh": "今年发行了这么多产品，有人发行很酷的东西，也有人发行很糟糕的东西。有没有哪只已经上市的 ETF 是你喜欢的？也许是你给客户用的、但不是你们自家的产品，但不能在你们的产品线里。有什么想到的吗？"
+    },
+    {
+      "i": 81,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:52",
+      "en": "Yeah, that's a good question. We don't have a buffer ETF. And so I think we use buffer ETFs that our wealth management firm here. And I think the challenge with some of the buffer ETFs is just keeping up with what month you have and where you're at. And so if there was a way for us to make a better buffer,",
+      "zh": "是的，这是个好问题。我们没有缓冲型（buffer）ETF，所以我们在自己的财富管理公司里使用别人家的缓冲 ETF。我觉得一些缓冲 ETF 的挑战在于，你得记住自己持有的是哪个月份的、目前处在什么位置。所以如果有办法做一个更好的缓冲产品，"
+    },
+    {
+      "i": 82,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:10",
+      "en": "that would be something I would be very interested in building. We don't have one yet in our series. So I would say probably a buffer because it's a use in our private wealth firm. And I also think the last month again has maybe reset some investors of like, you know, maybe I do need a little bit more safety my portfolio.",
+      "zh": "那会是我非常有兴趣去构建的东西。我们的产品系列里还没有。所以我会说可能是缓冲型 ETF，因为我们的私人财富公司在用它。而且我觉得过去一个月可能也让一些投资者重新意识到，我的组合也许确实需要多一点安全性。"
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:25",
+      "en": "But if you can do it in a way that's hatched and give you some upside, I think is pretty unique. And then any podcasts or books you're reading right now listening to anything you think people need to listen to or read? Yeah, you know, I don't listen to a lot of podcasts. Mainly because, you know, I most of my research and data",
+      "zh": "但如果能用一种既有对冲、又给你一些上行空间的方式做到，我觉得相当独特。那你现在在读什么播客或书吗？有没有在听什么？你觉得大家需要听或者需要读的？嗯，我听的播客不多。主要是因为，你知道，我的大部分研究和数据，"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:43",
+      "en": "is just, you know, important to the market as much as I can. But there is a podcast that I do listen to by a friend of mine, Cody Foster. His podcast is Business of Advice, Business of Advice. So it's really geared more towards if you're in the financial advisory industry or you run a wealth management practice.",
+      "zh": "就是尽可能多地关注市场。但确实有一个播客我会听，是我朋友 Cody Foster 做的。他的播客叫 Business of Advice。它主要面向金融行业从业者，如果你在做财务咨询或者经营财富管理公司。"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:01",
+      "en": "He runs, I mean, one of the most, he runs a $50 billion RIA. They've got an insurance arm that does, I don't know, $13, $14 billion a year of new assets gather. So he is just a Cody Foster, he's a great friend, but he's just an absolute, just incredible businessman. He's a leader, he's a great father, husband.",
+      "zh": "他经营的是一家——可以说是最大的之一——500 亿美元规模的 RIA。他们还有一个保险业务线，每年新募集资金大概有 130 亿、140 亿美元。所以 Cody Foster，他是我的好朋友，也是一位绝对出色的商业领袖。他是一位领导者，也是很好的父亲、丈夫。"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:24",
+      "en": "He's just a great source of knowledge for someone that's built something great, right? Went from, I think he started his RIA, if they are, maybe six years ago and he's already had, they're at 50 billion. So it's a, again, it's someone that's very successful, but just a great leader. So Business of Advice is great.",
+      "zh": "对于一个建立起伟大事业的人来说，他就是一个很棒的知识来源，对吧？我记得他大概六年前创立自己的 RIA，现在已经达到 500 亿美元规模了。所以这是一位非常成功、同时也是伟大领导者的人。Business of Advice 非常棒。"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:39",
+      "en": "So if you're in the financial advisory industry, has on breakass, he just had the CEO or the founder of Remax on, I think, just talking about struggles, building a business. So I think it's a great, so Business of Advice, I think he's on X as well at Business of Advice, where you can follow Cody at at Cody G Foster as well.",
+      "zh": "如果你身处财务咨询行业，他最近还请了 Remax 的 CEO 或者说创始人上节目，谈创业过程中的种种挣扎。所以我觉得非常好。Business of Advice，他在 X 上的账号是 Business of Advice，你也可以关注 Cody，账号是 Cody G Foster。"
+    },
+    {
+      "i": 88,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:56",
+      "en": "So love the Business of Advice podcasts. Awesome. Well, David, I always appreciate our time to have the other things for being with me. Before I let you go, where can people learn more about X funds and this new fund, VTVX? Yeah, so you can go to the website for VTVX, which is VTVXETF.com, or you can go to NicholasX.com or follow us on X,",
+      "zh": "所以我很喜欢 Business of Advice 这档播客。太好了。David，我一直很珍惜我们的交流，感谢你来参加节目。在结束之前，大家可以在哪里了解更多关于 XFUNDS 和这只新基金 VTVX 的信息？好的，你可以访问 VTVX 的网站，也就是 VTVXETF.com，或者访问 NicholasX.com，也可以在 X 上关注我们，"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:15",
+      "en": "which is X funds underscore, or David and Nicholas on X as well. All right, David, thanks again, man. Yeah, thanks for having me. Today's episode is brought to you by GlobalXETFs.",
+      "zh": "账号是 XFUNDS_，David Nicholas 在 X 上也有个人账号。好的，David，再次感谢。是的，谢谢邀请。今天的节目由 GlobalX ETFs 赞助播出。"
+    },
+    {
+      "i": 90,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:37",
+      "en": "GlobalX knows that investing in AI doesn't just mean investing in the household names. That's why their experts look beyond the headlines to uncover opportunities across the entire AI ecosystem. From foundational resources like copper and uranium, to structural and digital infrastructure, to robotics and cybersecurity,",
+      "zh": "GlobalX 深知，投资 AI 不只是投资那些家喻户晓的名字。这就是为什么他们的专家会穿透新闻头条，在整个 AI 生态系统中发掘机会。从铜、铀等基础资源，到结构和数字基础设施，再到机器人和网络安全，"
+    },
+    {
+      "i": 91,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:55",
+      "en": "broaden your exposure and explore conviction-led thematic ETFs at globalXETFs.com. This is a paid advertisement for GlobalX. GlobalX Management Company pays ETF.com and behind the ticker to promote its ETFs. Neither of us is a GlobalX client or investor and we have a business relationship with GlobalX through this sponsorship.",
+      "zh": "拓展你的投资敞口，访问 globalXETFs.com 探索以坚定信念为导向的主题 ETF。这是 GlobalX 的付费广告。GlobalX Management Company 向 ETF.com 和 Behind the Ticker 付费以推广其 ETF。我们双方都不是 GlobalX 的客户或投资者，我们只是通过这次赞助与 GlobalX 存在业务合作关系。"
+    }
+  ]
+}

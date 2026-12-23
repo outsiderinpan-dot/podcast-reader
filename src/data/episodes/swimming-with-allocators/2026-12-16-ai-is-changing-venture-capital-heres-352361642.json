@@ -1,0 +1,1233 @@
+{
+  "show": "swimming-with-allocators",
+  "kind": "transcript",
+  "id": "352361642",
+  "slug": "2026-12-16-ai-is-changing-venture-capital-heres-352361642",
+  "date": "2026-12-16",
+  "title_en": "AI Is Changing Venture Capital: Here’s Who’s Winning",
+  "title_zh": "AI 正在改变风险投资：谁在胜出",
+  "subtitle_zh": "Peakline 的 James Danforth 谈 AI 时代 VC 格局：蓝筹基金与新兴管理人的分化、跟投估值纪律、QSBS 税务优化与 RIA 资金涌入。",
+  "summary_zh": "本期 Swimming with Allocators 由 Alexa Binns 与 Earnest Sweat 主持，嘉宾是从 Cresset 分拆独立的风投配置机构 Peakline Partners 董事总经理 James Danforth。他介绍了 Peakline 母基金加跟投的双轨策略：母基金 80% 投管理人、20% 做跟投，整体 AUM 约 15 亿美元，四大持仓为 OpenAI、Databricks、Anduril 和 Anthropic。他坦言 AI 时代蓝筹 VC 表现强劲，Andreessen Horowitz 凭 SpaceX 和 OpenAI 今年分配约 100 亿美元，而新兴管理人数量过多，多数本周期或难以回本。跟投上 Peakline 设定严格的估值纪律：一般不超过 60 倍收入，多数交易在 30 倍以下，不看 100 倍以上的项目，并强调跨年份分散配置、承认无法择时。中插环节由 Sidley 的 Idan Netser 讲解 QSBS（合格小企业股票）税收优惠：Delaware 公司前 1500 万美元利润免联邦税，还可通过 LLC 转 C-Corp 等策略把豁免叠加至十倍，建议创始人和投资人尽早在公司架构与员工激励上做税务规划。",
+  "description": "AI Is Changing Venture Capital: Here’s Who’s Winning",
+  "duration": "50:51",
+  "duration_seconds": 3051,
+  "episode_url": "https://www.iheart.com/podcast/269-swimming-with-allocators-126968343/episode/ai-is-changing-venture-capital-heres-whos-winning-352361642",
+  "audio_url": "https://traffic.megaphone.fm/TGL3897934428.mp3?source=iheart",
+  "speakers": {
+    "1": "Alexa Binns / Earnest Sweat（主持）",
+    "2": "James Danforth（嘉宾）",
+    "3": "Idan Netser（广告嘉宾）",
+    "4": "片花/广告（旁白）"
+  },
+  "turn_count": 151,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:00",
+      "en": "Some people just see groceries, we see memorable holiday dinners. With fries delivery and pickup, your holiday favorites are just a few clicks away. And right now, you can get $20 off your first online order of $75 or more. It's an easy way to save on everything from fresh ingredients to seasonal favorites.",
+      "zh": "有些人看到的只是日常买菜，我们看到的却是难忘的节日大餐。通过 Frys 的配送和自提服务，你心仪的节日美食只需点几下鼠标就能到手。而且现在，首笔满 75 美元的线上订单可立减 20 美元。从新鲜食材到应季好物，省钱就是这么简单。"
+    },
+    {
+      "i": 1,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:18",
+      "en": "All picked with care and backed by the quality you can trust. More holiday magic, less holiday errands. Fresh for everyone, restrictions apply, see site for details. If I was Benchmarker Sequoia, I would do that too.",
+      "zh": "每一份商品都经过用心挑选，并有值得信赖的品质保障。多一些节日的魔法，少一些节日的奔波。Frys，为每个人带来新鲜。条款适用，详情请见网站。如果我是 Benchmark 或者 Sequoia，我也会这么做。"
+    },
+    {
+      "i": 2,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "00:33",
+      "en": "We're setting the price, and you know what, everybody else who does a fall work and come in at a different price, frankly makes sense to me. So I don't, I actually don't mind it, especially when I can get into the first trance. Welcome to Swing with Allicators. See podcast from the LP Perspective with your host, Alexa Bans and Ernest.",
+      "zh": "价格是我们定的，你知道吗，其他跟进的人以不同的价格进来，坦白说我觉得很合理。所以我其实并不介意，尤其是当我能进入第一批 tranche（分批交割）的时候。欢迎收听 Swimming with Allocators，一档站在 LP 视角的播客，主持人是 Alexa Binns 和 Earnest Sweat。"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:59",
+      "en": "You ready? Let's dive in. Welcome to today's episode. We're thrilled to have James Danforth here. He's the inventor investor behind PeakLine Partners. They've got a dual strategy of a fund of funds and co-investment. And we're really intrigued to hear the story behind where you got started, James. Welcome.",
+      "zh": "准备好了吗？我们开始吧。欢迎收听今天的节目。我们非常高兴请到了 James Danforth。他是 Peakline Partners 背后的投资人。他们采用母基金（fund of funds）加跟投（co-investment）的双轨策略。James，我们非常想听听你是从哪里起步的。欢迎。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:18",
+      "en": "Thank you for having me on. I appreciate it. I got to know James initially as a LP of a fund that I worked at. And so I know a little bit of your career path. But do you mind sharing with us where you started? It has been many years, Alexa. So yeah, I appreciate the friendship over the years.",
+      "zh": "感谢你们邀请我上节目，我很荣幸。我最早认识 James，是他在一家我曾供职的基金里做 LP 的时候，所以我对你的职业路径有一些了解。你介意跟我们分享一下你是从哪里起步的吗？已经很多年了，Alexa。是的，感谢这些年来的友谊。"
+    },
+    {
+      "i": 5,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:41",
+      "en": "Yeah, I'll start back in, I guess I graduated college in 2005. So it's been over 20 years. I started in the public markets because venture capital wasn't the thing that was on my radar back then. So I did a CFA MBA and used that MBA to, I guess, shift into the private markets because I saw the value creation happening in venture capital.",
+      "zh": "好，我就从头说起。我大概是 2005 年大学毕业，所以已经过去 20 多年了。我最早是从公开市场入行的，因为当时风险投资（venture capital）还没进入我的视野。所以我考了 CFA、读了 MBA，然后借助这个 MBA 转向了私募市场，因为我看到了风险投资中正在发生的价值创造。"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:07",
+      "en": "Versus, you know, eaking out a few basis points in the public markets was frankly very difficult. I was watching that on a daily basis.",
+      "zh": "相比之下，在公开市场里辛辛苦苦抠出几个基点（basis points）的收益，坦白说非常难，我每天都在目睹这一点。"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:17",
+      "en": "So shifted to venture capital in 2015 and have been pursuing this dual pronged approach of investing in funds and then co-investing into later stage growth opportunities alongside those VCs for a decade now.",
+      "zh": "于是我在 2015 年转向风险投资，十年来一直在走双轨路线：一方面投资基金，另一方面与这些 VC 一起跟投后期成长阶段的机会。"
+    },
+    {
+      "i": 8,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "02:34",
+      "en": "That's awesome. James, you know, looking at your background, you've touched a number of different asset classes like consumer sports companies and like. What did those other asset classes teach you about or give you a different perspective when entering venture capital?",
+      "zh": "太棒了。James，看看你的背景，你涉足过不少不同的资产类别，比如消费和体育类公司。在进入风险投资时，这些其他资产类别教给了你什么，或者给了你什么不一样的视角？"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:53",
+      "en": "Yeah, so I did approach consumer in sports from a venture capital lens at the older company I joined in 2015 called True Capital. We had a bunch of professional athlete clients which drew us into sports into that ecosystem. We were pitched sports tech deals every day. Frankly, it's a tough asset class.",
+      "zh": "是这样的，我确实是带着风险投资的视角去做消费和体育的。当时是在我 2015 年加入的一家老牌公司 True Capital。我们有一批职业运动员客户，这把我们带进了体育这个生态圈。每天都有人向我们推介体育科技项目。坦白说，这是个很难做的资产类别。"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:21",
+      "en": "This sports tech in particular, we found that they all want to sell into pro sports teams or college teams and neither of them have much budget, frankly.",
+      "zh": "尤其是体育科技，我们发现这些公司都想把产品卖给职业球队或者大学球队，而坦白讲，这两类客户都没有多少预算。"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:33",
+      "en": "They might trial some software but I guess there's actually two real problems is willingness to pay and then secondarily the market size just doesn't produce venture scale outcomes very often. So sports tech was very tough. Consumer tech, a little bit of a different story, very hits driven business.",
+      "zh": "他们可能会试用一些软件，但其实有两个真正的问题：一是付费意愿，二是市场规模往往撑不起风险投资级别的回报。所以体育科技非常难做。消费科技则是另一个故事，这是一个极度依赖爆款的行业。"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:01",
+      "en": "You know, we were early into coin base and fan dual. So we did have some massive success but the vast majority of the companies that we saw did not make it to exit.",
+      "zh": "我们很早就投了 Coinbase 和 FanDuel，所以确实有过一些巨大的成功，但我们看到的绝大多数公司都没能走到退出那一步。"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:15",
+      "en": "And so I think we learned some valuable lessons on just how difficult consumer investing is in venture capital and you really, there's only a few companies that matter every few years. And so if you're not in those companies, don't waste your time. It's too difficult.",
+      "zh": "所以我们学到了宝贵的一课：在风险投资里做消费投资有多难。真正重要的公司每隔几年就只有那么几家，如果你没能投进这些公司，就别浪费时间了，太难了。"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:35",
+      "en": "Yeah, I can't help but think that we are on the verge of another round of those big massive winners. There's a bunch of categories that are sort of still open in the consumer tech sphere. So I think a couple of those household names, they're just getting funded today. We'll see. You then were sort of spun out following your LinkedIn.",
+      "zh": "是的，我不禁觉得我们又站在一轮超级大赢家的起点上。消费科技领域还有一些赛道基本是敞开的，所以我觉得其中几个未来家喻户晓的名字，现在才刚刚拿到融资。拭目以待吧。后来你就分拆出来了，从你的 LinkedIn 上能看到，"
+    },
+    {
+      "i": 15,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "05:01",
+      "en": "It was like, and now we're our own standalone fund. Now we're called peak line. Can you share what that process sort of coming to coming to formulate what you want to be going to be and sort of a logic behind it? Yep. So transitioning to truth from true capital that I mentioned.",
+      "zh": "就像在说，现在我们是一家独立的基金了，现在叫 Peakline。你能分享一下这个过程吗——你们是怎么想清楚自己要成为什么样的机构，背后的逻辑是什么？是的。刚才说到我从 True Capital 的转换，"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:22",
+      "en": "That business was acquired by Crescent, a multifamily office based in Chicago. Crescent has seen tremendous success. It was founded in 2017 alongside peak line. At the time, peak line was called Crescent Partners and was the private market's arm of Crescent.",
+      "zh": "那家公司被 Cresset 收购了，这是一家总部位于芝加哥的联合家族办公室（multi-family office）。Cresset 取得了巨大的成功。2017 年，Peakline 与它一同创立。当时 Peakline 还叫 Cresset Partners，是 Cresset 的私募市场部门。"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:42",
+      "en": "And so we restarted under Crescent's banner, the venture capital practice started fresh with a Crescent Ventures one. And from that, we invested into founders fund, the entries. It might be Y Combinator, a bunch of the big blue chip names, Inventure. And then we kind of tried to provide one stop shop for venture capital to our clients.",
+      "zh": "所以我们在 Cresset 旗下重启了风险投资业务，从 Cresset Ventures One 全新起步。借此我们投进了 Founders Fund、Andreessen，可能还有 Y Combinator，一大批顶级蓝筹名字，还有 Inventure。然后我们试图为客户提供风险投资的一站式解决方案。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:09",
+      "en": "So we were also investing in small emerging managers and established but smaller funds. And so the business started as this fund of funds providing this broad exposure to the best of the best, no matter the size. And then we started co-investing, as mentioned in 2024, to great success. One of our biggest early investments was open AI.",
+      "zh": "所以我们也会投资小型的新兴管理人，以及已成型但规模较小的基金。业务最初就是以母基金的形式起步，不论规模大小，都为客户提供对最优秀管理人的广泛敞口。然后如我所说，我们从 2024 年开始做跟投，成果非常好。我们最早的最大手笔投资之一是 OpenAI。"
+    },
+    {
+      "i": 19,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:34",
+      "en": "And then Databricks and Anderoll and Thropic as our four largest positions. But then we, as mentioned, we were within this multi-family office. We spun out in 2025 to form our own firm. And so that has been, I guess, the last 18 months of Crescent Partners now peak lines life,",
+      "zh": "然后是 Databricks、Anduril 和 Anthropic，这是我们的四大持仓。但如我所说，当时我们在一家联合家族办公室体系内。我们在 2025 年分拆出来，成立了自己的公司。所以这就是 Cresset Partners——现在的 Peakline——过去 18 个月的历程，"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:59",
+      "en": "and hence the multiple rebrands that you have seen along the way here. This was the, this was the right time to have you on the shop. It's like, you want to know peak line folks, that's the gutter call. That's exactly right. And we, to your point, there's been a lot of evolution over the last few years.",
+      "zh": "也因此有了你们一路上看到的多次品牌更名。现在正是请你上节目的好时机。想认识 Peakline 团队的话，这就是那个故事。完全正确。而且如你所说，过去几年确实经历了非常多的演变。"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:17",
+      "en": "And so we are finally hitting our stride here. We, you know, Anthropic just went public yesterday, which we were celebrating across the peak line funds. On roughly 300 million of Anthropic here, which is good for a platform our size. We've only invested about 300 million directly into companies and another 250 million into funds.",
+      "zh": "现在我们终于进入了自己的节奏。Anthropic 昨天刚刚上市，Peakline 旗下各基金都在庆祝。我们持有大约 3 亿美元的 Anthropic，这对我们这种规模的平台来说很不错。我们直接投进公司的资金只有大约 3 亿美元，另有 2.5 亿美元投进了基金。"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:46",
+      "en": "And so the platform now overall is worse. The RAO is about 1.5 billion, despite roughly, you know, just less than 600 million invested. So performance has been good, and we are growing in the right direction now that we are peak line partners. So James, I'm curious on the differences between 2017 and about 18 months ago.",
+      "zh": "所以整个平台目前的价值——AUM（资产管理规模）约为 15 亿美元，尽管实际投入还不到 6 亿。所以业绩一直不错，而且成为 Peakline Partners 之后，我们正在朝正确的方向成长。那么 James，我很好奇 2017 年和大约 18 个月前有什么不同。"
+    },
+    {
+      "i": 23,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:15",
+      "en": "You kind of got a start of like, okay, we're going to start from scratch in 2017, rebuild this practice, then you're spinning out. Although they seem like they're close in time, they're very different markets.",
+      "zh": "你等于是经历了这样一个起点：好，我们要在 2017 年从零开始重建这项业务；然后你又要分拆出来。虽然这两件事在时间上看起来很近，但它们面对的是完全不同的市场。"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:29",
+      "en": "When you're starting in, you know, 18 months ago to spin out, how do you even think about the landscape of what's the right positions to go into from a fun perspective? Is the barbell approach still the right one? Barbell looks a lot more. I don't know if you can call it a barbell anymore if one side just weighs a lot more.",
+      "zh": "当你在大约 18 个月前起步分拆时，你是怎么思考基金层面的布局的——什么样的仓位才是对的？杠铃策略（barbell approach）还是正确的方法吗？杠铃现在看起来可不太平衡了。如果一边重得多，我不知道还能不能叫它杠铃。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:47",
+      "en": "But whatever that term is, just how was your, what was your thinking about this new market? Great question because a lot to tackle in there. The markets are extremely different. I guess in terms of our strategy and how the spin out affected us, it actually didn't change our strategy at all, right?",
+      "zh": "但不管这个术语叫什么，你对这个新市场是怎么思考的？好问题，因为里面有很多可以展开的。市场确实完全不同了。就我们的策略以及分拆对我们的影响而言，其实分拆根本没有改变我们的策略，对吧？"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:07",
+      "en": "I guess from us as portfolio managers, thinking through how we're approaching venture capital, being within a multi-family office press it or being independent, did not change our strategy at all. We brought our funds with us, we kept our same strategies, we still did fund funds, we still did co-invest.",
+      "zh": "对我们这些组合管理人来说，思考如何布局风险投资时，是在一家联合家族办公室 Cresset 内部还是独立运营，完全没有改变我们的策略。我们把基金都带了过来，保留了同样的策略，继续做母基金，也继续做跟投。"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:25",
+      "en": "So the strategy didn't change at all. Of course, the markets to your point have changed dramatically. Over, you know, even 2022 was a down year for venture capital. We are, of course, accelerating to massive investment into venture capital these days. And so the market is very different. Our approach has stayed the same.",
+      "zh": "所以策略完全没变。当然，如你所说，市场发生了剧变。2022 年曾是风险投资的低谷年，而如今我们正加速向风险投资投入巨额资金。所以市场非常不同，但我们的方法始终如一。"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:47",
+      "en": "And frankly, we have no plans to change our strategy and venture capital at all. We're still going to do the big funds, the blue chips are still winning the deals that they need to provide good returns. And the emerging managers still have that chance for massive out performance that we also like in emerging managers.",
+      "zh": "坦白说，我们完全没有改变风险投资策略的计划。我们仍然会投大基金，蓝筹机构仍然在赢下那些能带来好回报的交易；而新兴管理人仍然具备我们看重的巨大超额回报的可能性。"
+    },
+    {
+      "i": 29,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "10:07",
+      "en": "So we're going to keep allocating across the board to those types of strategies. Follow up to that. Is there anything that you look differently for in emerging managed today that, you know, maybe you didn't look for 10 years ago?",
+      "zh": "所以我们会继续对这两类策略全面配置。顺着这个话题追问一下：如今你在看新兴管理人时，有没有什么是和 10 年前不一样、当时不会去看的？"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:23",
+      "en": "Yes and no. Like 10 years ago, venture capital was still a little bit of a cottage industry that we still, you know, we're still driven by by brands as it is today. But the plethora of the abundance of emerging managers didn't exist, right?",
+      "zh": "是也不是。10 年前，风险投资还有点像一个家庭作坊式的小行业，和今天一样由品牌驱动。但当时并不存在如今这样数量庞大的新兴管理人，对吧？"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:46",
+      "en": "There are thousands and thousands of smaller emerging managers right now that didn't really exist in 2015 when we started allocating to emerging managers. Back then, frankly, it was frankly a lot easier. There was a few small funds that we really like, but the breadth of offering just wasn't there.",
+      "zh": "现在有数千家小型新兴管理人，而 2015 年我们刚开始配置新兴管理人时，它们基本还不存在。那时候坦白说容易得多。有几只我们很喜欢的小基金，但可选的广度根本不够。"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:09",
+      "en": "So we didn't have as hard of a time picking managers back then as we do now. Frankly, there's just a lot of compelling emerging managers that have good track records, good stories, good focus.",
+      "zh": "所以那时候挑管理人没有现在这么难。坦白讲，现在有太多很有吸引力的新兴管理人：业绩记录好、故事好、专注度高。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:27",
+      "en": "You know, they have strong ability to win and the problem is there are just too many just to put it bluntly. There are too many emerging managers and it is. I think there's that's the biggest issue with that space, the emerging manager space is there's too many managers for not as many deals.",
+      "zh": "他们有很强的制胜能力，问题就在于——直说吧——实在太多了。新兴管理人太多，我认为这是这个领域最大的问题：管理人太多，而交易没有那么多。"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:47",
+      "en": "We can talk through this shift in venture capital landscape because, you know, I guess to make, to talk through the market more directly, you know, three, four years ago, people said, there's no way Andreessen is going to return, you know, a $10 billion fund seems.",
+      "zh": "我们可以聊聊风险投资格局的这种转变，因为更直接地说市场，三四年前人们还在说，Andreessen 绝不可能把一只 100 亿美元的基金赚回来。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:09",
+      "en": "They're literally distributing $10 billion this year of SpaceX and opening up. Well, opening up hasn't got public. So that's a misspeaking there, but. And Andreessen Horowitz is performing incredibly well, right. They are winning the seed deals that matter because the seed manager, the startups needs scale in this AI era.",
+      "zh": "结果今年他们光靠 SpaceX 和 OpenAI 就实实在在分配了 100 亿美元。好吧，OpenAI 还没上市，这句话说得不严谨。但 Andreessen Horowitz 的表现极其出色，对吧。他们赢下了那些真正重要的种子轮交易，因为在这个 AI 时代，初创公司需要的种子轮投资人是有规模的。"
+    },
+    {
+      "i": 36,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:35",
+      "en": "Capital for compute, you need capital to scale quickly in this highly dynamic and highly or a very fast changing environment. And so those blue chip managers are actually outperforming in many cases the seed stage funds that we've been looking at.",
+      "zh": "你需要资本来买算力，你需要资本在这个高度动态、变化极快的环境中迅速扩张。所以那些蓝筹管理人在很多情况下，实际表现甚至超过了我们一直在关注的一些种子阶段基金。"
+    },
+    {
+      "i": 37,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:56",
+      "en": "And sort of drawback of going into these blue chip funds is it's harder to have, you know, dives on the great co investment. You don't necessarily have a ton of access or the closest relationships because because they're, you know, they've got giant IR teams between you and the GPs, etc.",
+      "zh": "而进入这些蓝筹基金的一个弊端是，很难拿到好的跟投机会。你不一定有大量接触渠道或者最紧密的关系，因为他们有庞大的 IR（投资者关系）团队隔在你和 GP 之间，等等。"
+    },
+    {
+      "i": 38,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "13:17",
+      "en": "When you're doing co investment, what have you found are the ways to build those inroads and, and like, how do you, how do you basically like make sure that you're the call when some of these companies have allocation available?",
+      "zh": "那你们做跟投的时候，发现有哪些办法能建立起这些通路？基本上说，当这些公司有额度放出来的时候，你们怎么确保自己是接到电话的那一个？"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:36",
+      "en": "Yeah, every VC approaches this very differently. Some, some VCs, the big blue chips offer zero co invest some, you know, only offer it to the largest LPs. I think I mentioned that, you know, we're allocated across a bunch of funds, frankly, our ticket size is not that lucky.",
+      "zh": "是的，每家 VC 在这件事上的做法都非常不同。有些大蓝筹 VC 完全不提供跟投，有些只给最大的 LP。我想我提过，我们配置了一大批基金，坦白说，我们的单笔规模并不算大。"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:58",
+      "en": "You know, we're generally writing five to ten million dollar checks into individual funds. That does not place us on the top of a list for, you know, light speed, andries and founders fund in terms of getting the calls.",
+      "zh": "我们投单只基金一般写 500 万到 1000 万美元的支票。这让我们在 Lightspeed、Andreessen、Founders Fund 这些机构那里，绝排不到接到跟投电话名单的最前面。"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:12",
+      "en": "But that's where the relationships that were been built over the last decade coming handy. They, you know, those funds know that we really appreciate co invest because we have this dual pronged approach.",
+      "zh": "但这就是过去十年积累的关系发挥作用的地方。这些基金知道我们非常看重跟投，因为我们就是这种双轨策略。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:26",
+      "en": "And frankly, we get those calls way up more often than we should. Andries and, for example, you would think, you know, 50 billion dollar platform, they don't have time for a 10 million dollar fund investor, but they are sending us deal flow all the time.",
+      "zh": "坦白说，我们接到这类电话的频率远远超出我们规模应得的水平。比如 Andreessen，你可能会想，一个 500 亿美元的平台，哪有时间理会一个 1000 万美元级别的基金投资人，但他们一直在给我们发交易流。"
+    },
+    {
+      "i": 43,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:44",
+      "en": "So, you know, I think it's going to be a great partner, just as one call it, same with light speed. I think that they have to your point large IR teams. And so it's pretty easy to get a hold of the partners there on the IR side who are very on top of the portfolio is who's raising and who's coming to market.",
+      "zh": "所以，你知道，我觉得做一个好的合作伙伴——就以 Andreessen 为例，Lightspeed 也一样。我想正如你所说，他们有庞大的 IR 团队。所以很容易联系上 IR 端的合伙人，他们对组合了如指掌：谁在募资、谁要出来融资。"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:04",
+      "en": "And so leveraging those relationships has been very fruitful for us. And we're very lucky to have those solid partnerships that we do have.",
+      "zh": "所以善用这些关系让我们收获颇丰。我们非常幸运，拥有这些稳固的合作关系。"
+    },
+    {
+      "i": 45,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:13",
+      "en": "James, you've spoken about, and even in that example, your ability to underwrite people who are spun out of, you know, institutional, institutional grade experience, you know, throughout our conversations with all these LPs, both on mic and off mic, there has been some hesitancy of spinouts. And we've heard from some LPs that they've even just like categorize them as their own different type of emerging manager.",
+      "zh": "James，你谈到过——刚才那个例子也体现了——你们有能力去评估那些从机构级平台分拆出来的人。在我们与众多 LP 的对话中，无论是节目里还是节目外，大家对分拆出来（spinout）的新机构都有一些犹豫。我们还听说有些 LP 甚至把它们单独归为一种类型的新兴管理人。"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:42",
+      "en": "What can you share with our audience of allocators who are looking at spinouts, whether they're hesitant or not? What are some tips and tricks on how to underwrite their experience? It's a good question. And to your point, I think there's a line on the allocator side. Either you require a great long track record or you don't.",
+      "zh": "对于那些正在考察 spinout、无论是否犹豫的配置者，你能给我们的听众分享一些评估他们经验的技巧和诀窍吗？这是个好问题。正如你所说，我认为配置者这边有一条分界线：要么你要求很长的优秀业绩记录，要么不要求。"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:08",
+      "en": "We are on the, on the side of there are so many emerging managers out there that if you don't have a track record, we're not going to look at your funds, put it bluntly.",
+      "zh": "我们属于这一边：外面的新兴管理人太多了，如果你没有业绩记录，直说吧，我们不会看你的基金。"
+    },
+    {
+      "i": 48,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:19",
+      "en": "And frankly, if you're not even, if you're not top core style or frankly more likely top desk aisle over a multi year period, unfortunately, there's another 500 funds that are top desk aisle over the last few years.",
+      "zh": "而且坦白讲，如果你不是前四分之一（top quartile），或者更可能是多年期里的前十分之一（top decile），很遗憾，另外还有 500 只基金在过去几年里做到了前十分之一。"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:35",
+      "en": "Well, we generally won't consider that. And just to put that in perspective, we've invested into 22 fund managers before VC funds, our re-up pipeline of just those existing funds is taking up 80% of our fund bandwidth as like a rough proxy.",
+      "zh": "那种情况我们一般不会考虑。给你个参照：我们已经投了 22 位基金管理人的 VC 基金，光是这些存量基金的续投（re-up）管道，就占掉了我们大约 80% 的基金端带宽——这只是个粗略的近似值。"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:58",
+      "en": "60 to 90% between the ventages, but we only have room for maybe two, three new fund managers per year, maximum. And as you know, we're talking to hundreds of these funds. And so it really does come down to you have to be exceptional for us to get.",
+      "zh": "按年份（vintage）不同在 60% 到 90% 之间，但我们每年最多只有空间接纳两三位新的基金管理人。你要知道，我们在跟数百家基金谈。所以归结起来就是：你必须极其出色，我们才会考虑。"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:23",
+      "en": "And not only that, frankly, you have to be a cannot miss fund manager for us to write you a check, because even if you are truly exceptional VC and we are very convinced that you will five extra fund, there's probably a handful of others that are just as exceptional.",
+      "zh": "不仅如此，坦白说，你必须是我们绝不能错过的基金管理人，我们才会给你写支票。因为即便你真的是极其出色的 VC，我们也坚信你能让下一只基金回报整个基金，可能还有另外几家同样出色。"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:46",
+      "en": "So, yeah, we've got a tough job of making those types of decisions, to be honest. I mean, you wouldn't call it LP allocator job tough generally, but it is tough to make those decisions. Now we're going to take a quick break to speak with our sponsor.",
+      "zh": "所以，是的，说实话我们要做这类决定挺难的。我是说，LP、配置者的工作一般算不上多难，但做这些决定确实不容易。现在我们稍作休息，跟我们的赞助商聊聊。"
+    },
+    {
+      "i": 53,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:03",
+      "en": "On the show today, we have industry expert Edan Netzer, co-leader of Sidley's emerging companies and venture capital practice, ECVC. Welcome, Edan. Edan, you are a tax expert, and so I would be remiss not to ask you about tax-efficient exit planning.",
+      "zh": "今天来到节目的是行业专家 Idan Netser，Sidley 新兴公司与风险投资业务（ECVC）的联合负责人。欢迎，Idan。Idan，你是税务专家，所以我要是不问问税务高效的退出规划，那就太失礼了。"
+    },
+    {
+      "i": 54,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:19",
+      "en": "So I like this question because it's one of those questions that we urge our founders and quite frankly, our VC's as well and investors to get ahead of early in the life cycle of their operations.",
+      "zh": "我很喜欢这个问题，因为这是我们一直敦促创始人——坦白说还有 VC 和投资人——在运营生命周期的早期就提前考虑的问题之一。"
+    },
+    {
+      "i": 55,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:32",
+      "en": "So, if you're setting up the company as a founder, if you're investing in the company as a VC, do you considerations should be given to the structure of the company, the location of the company, the type of equity, the type of entity, right?",
+      "zh": "如果你是创始人正在设立公司，如果你是 VC 正在投资公司，都应该考虑公司的结构、公司的注册地、股权的类型、实体的类型，对吧？"
+    },
+    {
+      "i": 56,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "18:47",
+      "en": "You know, not only in the context of what is the right governance and the right entity to operate the company, but also in the view of what could be beneficial from a tax saving standpoint where we exit. I'm sure everybody on the call is aware of what the term QSBS, quantified small business stock.",
+      "zh": "不仅是从什么才是运营公司的正确治理结构和正确实体的角度，还要从退出时什么安排在节税方面更有利的角度来考虑。我相信线上的每个人都熟悉 QSBS 这个术语，合格小企业股票（Qualified Small Business Stock）。"
+    },
+    {
+      "i": 57,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:05",
+      "en": "But quantified small business stock is a pretty important benefit for founders and GPs and allocators and individuals, LPs as well, when it comes to investing in U.S. companies. Now, that benefit is only applicable to a U.S. Delaware company yet another reason to have a U.S. Delaware top co, even if the operations are in another country.",
+      "zh": "合格小企业股票对创始人、GP、配置者以及个人 LP 来说，在投资美国公司时都是相当重要的税收优惠。这项优惠只适用于美国 Delaware 公司——这是设立美国 Delaware 顶层控股公司的又一个理由，哪怕实际运营在别的国家。"
+    },
+    {
+      "i": 58,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:26",
+      "en": "What does that mean? It means that the first $15 million of profit is actually tax-free, exempted from tax, and that's true for federal taxation. At the state level, some states do conform, so some states also grant the QSBS exemption. New York is one of them.",
+      "zh": "这意味着什么呢？意味着前 1500 万美元的利润实际上是免税的，免征所得税，这在联邦税层面是成立的。在州层面，有些州是跟随联邦的，所以有些州也给予 QSBS 豁免，New York 就是其中之一。"
+    },
+    {
+      "i": 59,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "19:44",
+      "en": "Obviously, New Jersey is not one, not California, unfortunately for people like me, but many other states as well. The benefit up to $15 million are exempted from income, and that's a pretty big benefit when you consider the highest federal income tax rate.",
+      "zh": "显然 New Jersey 不是，California 也不是——很遗憾，对我这样的人是这样——但很多其他州也有。最高 1500 万美元的收益可以免征所得税，考虑到最高的联邦所得税率，这是相当大的优惠。"
+    },
+    {
+      "i": 60,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:01",
+      "en": "Interestingly enough, there are opportunities to optimize the QSBS. It's called stacking or multiplying the QSBS exemption. Some of those strategies are really more advanced, they're related to starting a company's LLC, running it for a little bit and then converting it into a C-Corp.",
+      "zh": "有意思的是，还有优化 QSBS 的操作空间，叫做叠加（stacking）或倍增 QSBS 豁免。其中一些策略比较进阶，跟先用 LLC 形式设立公司、运营一段时间、再转换成 C-Corp 有关。"
+    },
+    {
+      "i": 61,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:19",
+      "en": "You can get a multiplication of a QSBS exemption, potentially up to 10 times what would otherwise be the exemption. So really now we're dealing with tens or hundreds of millions of dollars in a potential tax-free, again from a federal standpoint in some states, but that's something that people should be aware of.",
+      "zh": "这样可以实现 QSBS 豁免额的倍增，最高可以达到原本豁免额的 10 倍。所以我们现在谈论的是数千万甚至数亿美元的潜在免税空间——同样是从联邦层面以及部分州的角度——这是大家应该了解的。"
+    },
+    {
+      "i": 62,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:38",
+      "en": "There are circumstances where it makes sense to do it, and of course there are circumstances where it doesn't make sense to do it. But just doing it investing without thinking about it is something that doesn't make any sense to me.",
+      "zh": "有些情况下这么做是合理的，当然也有些情况下不合理。但投资时完全不考虑这些，在我看来是毫无道理的。"
+    },
+    {
+      "i": 63,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "20:49",
+      "en": "One of the trends that we've noticed in the past, I would say maybe five to seven years, is a lot of the accelerators and the white combinator is a good example, but a lot of the bogons and the VCs are now requiring their companies to incorporate or re-incorporate as a U.S. federal company.",
+      "zh": "我们注意到过去大约五到七年的一个趋势是，很多加速器——Y Combinator 就是个好例子——以及很多天使和 VC，现在都要求他们的公司以美国联邦公司的形式注册或重新注册。"
+    },
+    {
+      "i": 64,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:09",
+      "en": "That's called an inversion or a flip. If a company started outside of the U.S., they will say, we will invest in you, but we need you to be a U.S. company. By the time we close the transactions, so the shares we buy are shares of a U.S. company. QSBS is one big reason for that.",
+      "zh": "这叫倒置（inversion）或者翻转（flip）。如果一家公司起初设立在美国之外，他们会说：我们会投你，但在交易交割时，你必须是一家美国公司，这样我们买到的股份才是一家美国公司的股份。QSBS 是这么做的一大原因。"
+    },
+    {
+      "i": 65,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:25",
+      "en": "There are other reasons, tax reporting, foreign financial asset reporting, of course governance, we talked about some of those issues earlier in this session. But the point is that QSBS and tax optimization of the exit stage is certainly consideration for structuring the company in the right foreign shape.",
+      "zh": "还有其他原因：税务申报、境外金融资产申报，当然还有治理问题，我们在本节前面谈过其中一些。但要点是，QSBS 和退出阶段的税务优化，确实是为公司设计正确架构时的一个考量因素。"
+    },
+    {
+      "i": 66,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "21:45",
+      "en": "Other considerations include where you are based when you're setting your company. Do you want to be based in New York City or do you want to move to a zero income tax state? We can have those conversations. We move a lot of founders at the right time so that they can establish domestic and other state or country to optimize the taxation.",
+      "zh": "其他考量还包括：设立公司时你本人在哪里。你想待在 New York City，还是想搬到一个零所得税的州？这些我们都可以聊。我们会在合适的时机帮很多创始人搬家，让他们在其他州或其他国家建立居住地，以优化税负。"
+    },
+    {
+      "i": 67,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:05",
+      "en": "But that's certainly something to think about, because again, the amounts are high.",
+      "zh": "但这绝对值得考虑，因为还是那句话，金额很高。"
+    },
+    {
+      "i": 68,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:09",
+      "en": "We have a lot of instances with founders when they tend to waive those considerations, but when the cut time comes to actually write a check, and you're writing those many, many, many zeros after the one or the two or the three, then it becomes a real issue.",
+      "zh": "我们见过很多创始人往往忽略这些考量，但到了真正写支票的时候，当你在 1、2、3 后面写上那么多那么多的零时，这就成了一个现实问题。"
+    },
+    {
+      "i": 69,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:25",
+      "en": "The question typically comes up, could we have done anything to potentially avoid or minimize the tax outcome of this transaction? The answer typically is yes, actually. There are a few things you could have done. And we've learned over the years that those conversations are better made earlier in the life cycle.",
+      "zh": "这时候问题通常就来了：我们本来有没有办法避免或最小化这笔交易的税务后果？答案通常是：有，其实有好几件事你本来可以做。我们多年来的经验是，这些对话最好在生命周期更早的时候进行。"
+    },
+    {
+      "i": 70,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "22:45",
+      "en": "So at the very least, we can say, hey, we told you so, and you chose to do something else. But I think it's a conversation worth having. By the way, it's similarly true for your employees. So options are fair, a fairable tax treatment, at least some type of options. And a lot of people tend to default to ISOs, incentive stock options.",
+      "zh": "这样至少我们可以说，嘿，我们告诉过你了，是你自己选择了别的做法。但我认为这是值得进行的对话。顺便说一句，对你的员工也是一样。期权可以有更有利的税务处理，至少某些类型的期权是这样。很多人会默认选 ISO，即激励性股票期权（incentive stock options）。"
+    },
+    {
+      "i": 71,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:03",
+      "en": "But ISOs, at least in the US, are not taxed very favorably, right? They're taxed on an ordinary income rates.",
+      "zh": "但 ISO 至少在美国的税务待遇并不优惠，对吧？它们按普通所得税率征税。"
+    },
+    {
+      "i": 72,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:09",
+      "en": "So the question, could you create a program or a plan, at least to the founding employees, like those first, the first layer of employees that are coming in early, to allow them to receive shares, or different types of interest, such as profits interest, for example, that will give them potentially long term capital.",
+      "zh": "所以问题在于：你能不能设计一个方案或计划，至少针对创始员工——就是最早加入的第一批员工——让他们能够拿到股份，或者不同形式的权益，比如利润权益（profits interest），从而可能获得长期资本利得待遇，"
+    },
+    {
+      "i": 73,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:27",
+      "en": "And potentially, the US BS exemption, up to the $15 million limit, potentially higher. The answer is yes, they're always to do it. You just need to be open to slightly more complex incentive plan that is being structured with your console.",
+      "zh": "甚至可能拿到 QSBS 豁免，最高到 1500 万美元的限额，甚至可能更高。答案是可以的，总有办法做到。你只需要愿意接受一个稍微复杂一点的激励计划，和你的顾问一起把它设计出来。"
+    },
+    {
+      "i": 74,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:42",
+      "en": "Again, those costs a little bit more, but not dramatically more. We've done those plenty of times now. We have a best practice and a playbook to do those. You just need to, some of the founders just need to be open up for this.",
+      "zh": "同样，这会多花一点钱，但不会贵得离谱。这类方案我们已经做过很多次了，有成熟的最佳实践和操作手册。你只需要——有些创始人只需要对此持开放态度。"
+    },
+    {
+      "i": 75,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "23:54",
+      "en": "From a VC standpoint, carried interest or taxed high, like unless they're being held for three years, and unless they're being structured properly, to result in the intended capital gains treatment, those can be very favourable.",
+      "zh": "从 VC 的角度看，附带权益（carried interest）的税负很高，除非持有满三年，除非结构设计得当，从而实现预期的资本利得待遇——那样可以非常优惠。"
+    },
+    {
+      "i": 76,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:10",
+      "en": "As I'm sure everybody knows on the call that because of the nature of the flow through structure of most of our investors in VCs, an investment in a QSBS eligible corporation will flow through to not just the GP, but the relevant LPs that can benefit from these mainly individuals.",
+      "zh": "我相信线上每个人都知道，由于我们大多数 VC 投资载体是流转（flow-through）结构，对一家符合 QSBS 资格的公司的投资，其收益会流转到不只是 GP，还有相关的能享受这项优惠的 LP——主要是个人。"
+    },
+    {
+      "i": 77,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:27",
+      "en": "It's not relevant for corporate LPs or for tax exempts or pension funds, etc. But if you have an individual LP, I'm sure they will very much appreciate the opportunity to not just report, to take into account income that is not subject to tax at all. It also helps interestingly enough in the ability of the VC to recycle.",
+      "zh": "这跟公司型 LP、免税机构或养老基金等没有关系。但如果你有个人 LP，我相信他们会非常乐意把完全不用纳税的收入纳入考量。有意思的是，这还有助于 VC 的资金循环再投资（recycle）能力。"
+    },
+    {
+      "i": 78,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "24:48",
+      "en": "It's much easier to recycle gain that is QSBS eligible, because in that case you don't need to make a mandatory tax distributions to your LP. Gain that it's not QSBS eligible, you can recycle, but you probably want to recycle it after tax, because your LPs are going to incur an item of income and will be liable to tax on that amount.",
+      "zh": "循环再投资符合 QSBS 资格的收益要容易得多，因为那种情况下你不需要向 LP 做强制性的税务分配。不符合 QSBS 资格的收益你也可以循环，但你可能想在税后再循环，因为你的 LP 会产生一项应税收入，并需要就这笔金额纳税。"
+    },
+    {
+      "i": 79,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "25:08",
+      "en": "So there are all kinds of efficiencies that result from just being a little bit more mindful and careful about tax planning in a wake of a potential exit for a company.",
+      "zh": "所以说，只要在公司潜在退出之前，对税务规划多一分留意和谨慎，就能带来各种各样的效率提升。"
+    },
+    {
+      "i": 80,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:20",
+      "en": "Thank you for joining us on the show. If you are a VC LP or working with some founders looking for expert guidance, please visit Sidley's website to find Edons contact info and get in touch. And now back to our LP interview.",
+      "zh": "感谢你来到我们的节目。如果你是 VC 的 LP，或者与一些创始人合作、正在寻找专家指导，请访问 Sidley 的网站，找到 Idan 的联系方式并与他取得联系。现在回到我们的 LP 访谈。"
+    },
+    {
+      "i": 81,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "25:35",
+      "en": "It seems like there is a lot of demand, particularly for the co-investment, the later stage opportunities that you've got access to. How is this packaged for your LPs? Between the fund of funds and the co-investments, how do they come in so that they are getting access to both or either?",
+      "zh": "看起来需求非常旺盛，尤其是你能拿到的那些后期跟投机会。这些是如何打包给你的 LP 的？在母基金和跟投之间，他们是怎么进来的，才能拿到其中一种或者两种的敞口？"
+    },
+    {
+      "i": 82,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:56",
+      "en": "So let me provide a little bit more details, because technically our fund of funds actually has co-invest too.",
+      "zh": "让我多讲一点细节，因为严格来说，我们的母基金里其实也有跟投。"
+    },
+    {
+      "i": 83,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:04",
+      "en": "So within the fund of funds, it's 80% managers, 20% co-invest. So there's some co-invest within that fund of funds that tends to be, because we're writing a million dollar co-invest checks generally out of that fund of funds, and this is a hundred million dollar fund.",
+      "zh": "母基金内部是 80% 投管理人、20% 做跟投。所以那只母基金里也有一些跟投，通常——因为从那只母基金里我们一般写 100 万美元的跟投支票，而它是一只 1 亿美元的基金——"
+    },
+    {
+      "i": 84,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:21",
+      "en": "We're doing a little bit earlier stage, because if three X is going to move the needle there, we are looking for series Bs and Cs where the 10X potential is still there.",
+      "zh": "我们做得稍微早一点阶段，因为要让 3 倍回报真正拉动整体业绩，我们会找那些还保留着 10 倍潜力的 Series B 和 C 轮。"
+    },
+    {
+      "i": 85,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:33",
+      "en": "And then, I guess, on the evolution of the co-invest platform, we started in the fund of funds doing those allocations, then we moved to SPVs before we launched a co-invest fund.",
+      "zh": "然后，我想说说跟投平台的演变：我们先在母基金里做这些配置，然后转向 SPV（特殊目的载体），之后才推出了一只跟投基金。"
+    },
+    {
+      "i": 86,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:45",
+      "en": "So we launched SPVs for, as I mentioned, OpenAI, Databricks, and Rural. Those were kind of 2024 SPVs, which we've been very fortunate to have been invested into those companies.",
+      "zh": "我们发过一些 SPV，如我所说，投的是 OpenAI、Databricks 和 Anduril。那些大概是 2024 年的 SPV，我们非常幸运能投进这些公司。"
+    },
+    {
+      "i": 87,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:02",
+      "en": "And then last year, in 2025, we launched our first co-invest in the fund. It was an AI-focused fund. Our AI was at the time starting to really ramp and be undidiable in terms of its progress.",
+      "zh": "然后去年，也就是 2025 年，我们推出了第一只跟投基金。它是一只聚焦 AI 的基金。当时 AI 开始真正提速，其进展已经让人无法忽视。"
+    },
+    {
+      "i": 88,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:20",
+      "en": "We started with the LLMs, and to mean a lot of work on them, as mentioned, we invested in the OpenAI in our AI fund, our first fund, our first and largest investment was into Anthropa, which we mentioned earlier. And frankly, at current share prices, that should return the fund, which were very fortunate to have again.",
+      "zh": "我们从 LLM（大语言模型）入手，在这方面做了大量功课。如我所说，我们的 AI 基金也投了 OpenAI，而第一只基金的第一大也是最大的一笔投资是 Anthropic，我们前面提到过。坦白说，按当前股价，这一笔就应该能让整只基金回本，我们再次感到非常幸运。"
+    },
+    {
+      "i": 89,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "27:45",
+      "en": "But that's kind of the evolution. Fund1 was AI-focused. Fund2 is going to have a lot of AI, but it's brought in. And the reason for that is, there's a lot of innovation in this world right now, and a lot of it is AI, but it's not all AI.",
+      "zh": "所以这大致就是演变过程。第一只基金聚焦 AI；第二只基金会有很多 AI，但范围更宽。原因是当下这个领域创新非常多，其中很多是 AI，但并不全是 AI。"
+    },
+    {
+      "i": 90,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:01",
+      "en": "As an example, we invested into Kalshi in 2025, and frankly, it wasn't AI, so we didn't invest from that fund. That's just one example of missing some innovation and progress, and we wanted to expand the remit of opportunity fund2 to include opportunities like that.",
+      "zh": "举个例子，我们 2025 年投了 Kalshi，坦白说它不是 AI，所以那只基金投不了。这只是错过一些创新和进展的一个例子，我们希望扩大第二只基金的机会范围，把这类机会也纳入进来。"
+    },
+    {
+      "i": 91,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "28:26",
+      "en": "Remind me how big your team is, James, because doing all these different things, it seems like I'm making an assumption, are you all stretched and then we're not.",
+      "zh": "James，提醒我一下你们团队有多少人，因为要做这么多不同的事情——这可能是我的假设——你们是不是人手很紧张？"
+    },
+    {
+      "i": 92,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:36",
+      "en": "We are stretched. I mean, between the funds, the fund of funds world, and talking to fund managers all the time, and then add on the fact that in every conversation you say, oh, we do co-invest too, and a lot of the managers like that attribute about us,",
+      "zh": "我们确实很紧张。我是说，在基金、母基金这一块，要一直不停地和基金管理人交流，再加上每次谈话你都会说，哦，我们也做跟投，而很多管理人非常看重我们这一点，"
+    },
+    {
+      "i": 93,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "28:53",
+      "en": "the fact that we can help their companies grow in series BCD, and invest pretty quickly, these kind of $10 million checks from the fund, and then frankly, you can scale up to $80 million checks at growth stage.",
+      "zh": "就是我们能帮助他们的公司在 Series B、C、D 成长，而且出手很快——从基金里写这种 1000 万美元左右的支票，坦白说到成长期还能加码到 8000 万美元。"
+    },
+    {
+      "i": 94,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:09",
+      "en": "And so, yeah, the inbound deal flow is significant on the fund side, and the co-invest side, as of today, we're five people dedicated to venture capital. Peacline broadly, which we haven't covered, is about 40 employees, and we cover real estate, private equity, private credit, and addition to venture capital.",
+      "zh": "所以，是的，主动找上门的交易流在基金端和跟投端都非常可观。截至今天，我们有 5 个人专职做风险投资。Peakline 整体——这部分我们还没聊到——大约有 40 名员工，除风险投资外还覆盖房地产、私募股权和私募信贷。"
+    },
+    {
+      "i": 95,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:29",
+      "en": "But the venture team is five people dedicated to this, which you could argue might not be enough. We are still adding to the team.",
+      "zh": "但风险投资团队是 5 个人专职在做，你可以说这可能不够。我们仍在给团队扩编。"
+    },
+    {
+      "i": 96,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "29:39",
+      "en": "I was curious because another kind of hesitancy that a number of allocators bring up is like, how do we build that market knowledge and underwriting ability to know which is the right co-invest to do? Have you all approached that?",
+      "zh": "我好奇是因为很多配置者提出的另一个顾虑是：我们如何建立那种市场认知和评估能力，知道哪一笔跟投才是对的？你们是怎么处理这个问题的？"
+    },
+    {
+      "i": 97,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "29:56",
+      "en": "I guess the biggest part of the co-invest job right now is the underwrite, because the deal flow is certainly not a problem for us right now. It is making the decisions in a timely manner. And so, yeah, especially in this market, where just in the last month we have seen 100-plus opportunities being able to filter them is tough.",
+      "zh": "我想现在跟投工作里最大的部分就是做判断（underwrite），因为交易流对我们来说完全不是问题。难的是及时做出决定。尤其是在当前这个市场，仅仅过去一个月我们就看到了 100 多个机会，要把它们筛出来很难。"
+    },
+    {
+      "i": 98,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:22",
+      "en": "Our thesis in co-investing is, frankly, it starts with the filter of, this is kind of like on the fund of fund side, where we have a performance filter. If you haven't done really, really, really well historically, there's plenty of people who have, so we're not going to even consider.",
+      "zh": "我们跟投的投资逻辑，坦白说，从第一道筛选开始就有点像母基金那边：我们有一个业绩筛选。如果你历史业绩不是非常非常好——而做得好的人多得是——我们根本不会考虑。"
+    },
+    {
+      "i": 99,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "30:43",
+      "en": "Same thing happens on the co-invest side. We look for great historical investors and great leads and investors in the current round. So that's kind of the first line of defense. If there's not a great lead or a great cap table, frankly, we won't even consider it.",
+      "zh": "跟投这边也一样。我们寻找历史上出色的投资人，以及本轮中出色的领投方。这是第一道防线。如果没有优秀的领投方或者优秀的股东结构（cap table），坦白说我们根本不会考虑。"
+    },
+    {
+      "i": 100,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:03",
+      "en": "And then that kind of starts the underwrite of, okay, what part of the market are they growing? Are they how fast are they growing?",
+      "zh": "然后就开始真正的评估：他们在市场的哪一块增长？增长有多快？"
+    },
+    {
+      "i": 101,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:13",
+      "en": "You know, there's so much to dig into beyond that. That's just one of the first filters, but we're effectively looking for very high growth investments with great cap tables at reasonable valuations, which is all one other conversation. But that's the high level. I would love to hear what you consider reasonable valuations, James.",
+      "zh": "这之外还有太多东西要深挖。那只是最初的筛选之一，但我们本质上是在寻找估值合理、股东结构优秀、增长非常快的投资——估值本身又是另一个话题。但这就是大框架。James，我很想听听你认为什么样的估值算合理。"
+    },
+    {
+      "i": 102,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "31:41",
+      "en": "You know, it is tough just to put it bluntly in terms of how to evaluate these really fast growing AI companies. Because we're looking at companies that are doing a thousand X growth or 10 X in a year at the earlier stages. How do you kind of forecast that growth going forward? And it is very tough.",
+      "zh": "坦白说这很难，就是怎么去评估这些增长极快的 AI 公司。因为我们面对的是早期阶段一年就实现 1000 倍或 10 倍增长的公司。你怎么去预测这种增长能不能持续？这非常难。"
+    },
+    {
+      "i": 103,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:11",
+      "en": "Yeah, we haven't paid more than a 60X revenue. Well, so there is a valuation discipline here that we use 60X is still a very high revenue multiple.",
+      "zh": "是的，我们付过的估值从没超过 60 倍收入。所以我们这里是有估值纪律的，尽管 60 倍已经是非常高的收入倍数了。"
+    },
+    {
+      "i": 104,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:27",
+      "en": "And we will only do that into effectively category creators, where they are the de facto up and coming winner in a new category or an existing category where they incumbents, you know, cannot compete with these AI native firms. And so those most of what we're doing is 30 X revenue and bulls bulls and below.",
+      "zh": "而且我们只会在真正的品类创造者身上用这个倍数——他们是某个新品类或现有品类中事实上的未来赢家，而在位者根本无法与这些 AI 原生公司竞争。所以我们做的大多数交易都在 30 倍收入及以下。"
+    },
+    {
+      "i": 105,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "32:54",
+      "en": "And valuation is a very sensitive subject and something that we take it very seriously. We generally will not look at things that are 100 X revenue, multiple bulls and above, even if it is growing really quickly and has a great cap table.",
+      "zh": "估值是一个非常敏感的话题，我们对待它极其认真。我们一般不看超过 100 倍收入的项目，哪怕它增长非常快、股东结构非常好。"
+    },
+    {
+      "i": 106,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "33:13",
+      "en": "So we for a co-investor who is looking for fast growing, which tends to invite momentum in hype investors, we add evaluation threshold on top of that. That a lot of these co-investors do not have. Does that translate to what you would ask of your GPs too?",
+      "zh": "所以，对于一个寻找高增长的跟投方来说——这往往会引来追逐动量和炒作的投资人——我们在这之上又加了一道估值门槛，这是很多跟投方没有的。那这套标准会不会也延伸到你对你的 GP 的要求上？"
+    },
+    {
+      "i": 107,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "33:39",
+      "en": "It's interesting that you're doing a little bit of co-investment out of the fund of funds as well. Are you asking your GPs to be equally disciplined or even more so because that's their role in the system? No, to put it bluntly, no, we, you know, one, we wouldn't ask them to do anything they don't already do.",
+      "zh": "很有意思的是你们在母基金里也做一些跟投。你会要求你的 GP 同样自律、甚至更自律吗？因为那才是他们在整个体系里的角色。不会，坦白说，不会。第一，我们不会要求他们做任何他们本来就不会做的事。"
+    },
+    {
+      "i": 108,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:02",
+      "en": "So we invest with our fund managers because we trust them. They have good track records. They've done this before. They've lived through previous cycles. So we would never provide guidance to our VCs in terms of evaluating new managers.",
+      "zh": "我们投资这些基金管理人，是因为我们信任他们。他们业绩记录好，做过这件事，经历过之前的周期。所以我们绝不会在估值方面给我们的 VC 什么指导。"
+    },
+    {
+      "i": 109,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:21",
+      "en": "Certainly, you know, valuation is a very interesting conversation right now because some of the best companies have what, you know, using a revenue multiple have insane valuation. You know, we're looking at a series B right now that's effectively, you know, they have a little bit of office space.",
+      "zh": "当然，估值眼下是个非常有意思的话题，因为一些最好的公司按收入倍数算，估值高得离谱。我们现在就在看一个 Series B，他们基本上只有一点点办公空间，"
+    },
+    {
+      "i": 110,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "34:45",
+      "en": "But revenues are tiny and they're raising up multiple billion dollars. And historically, I think we wouldn't have looked at that. But I think the opportunity set with AI has changed the landscape. You know, you never want to say this time is different because it's not.",
+      "zh": "收入很小，却要募集数十亿美元。放在过去，我想我们是不会看的。但我认为 AI 带来的机会集合已经改变了整个格局。你永远不想说这次不一样，因为其实并没有不一样。"
+    },
+    {
+      "i": 111,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "35:09",
+      "en": "But at the same time, the opportunity set right now in venture capital is so enormous for these startups that we are bullish overall on what these new companies that are being created right now are doing. James, I like the balance of the having the structure of like, hey, we do have parameters that we don't feel comfortable with.",
+      "zh": "但同时，当下风险投资的机会集合对这些初创公司来说太巨大了，所以整体上我们对现在正在创建的这批新公司持乐观态度。James，我很欣赏这种平衡：一方面有明确的结构，比如嘿，有些参数是我们无法接受的；"
+    },
+    {
+      "i": 112,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:37",
+      "en": "But also that space of like, if it's a category creator, we have to be open to this as well. This is part of our job.",
+      "zh": "但另一方面又保留了那样的空间：如果它是一个品类创造者，我们也必须对此持开放态度。这是我们工作的一部分。"
+    },
+    {
+      "i": 113,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "35:46",
+      "en": "I felt that in conversations with, you know, other investors, especially those that are downstream from me and the growth is where at a time where we don't have the right standardized metrics that we have before with the SaaS era, right? We don't have a technically we don't have a rule of 40 that we had for for SaaS.",
+      "zh": "我在和其他投资人——尤其是那些比我更靠下游、专注成长期的投资人——交流时也感受到了这一点。当下的问题是，我们没有了过去 SaaS 时代那套标准化的指标，对吧？严格来说，我们没有 SaaS 时代那个 40 法则（rule of 40）了。"
+    },
+    {
+      "i": 114,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "36:07",
+      "en": "How are you having conversations also with your managers to understand and maybe other co investors of like, where should things shape out and what should be kept in the like, okay, this is a special. This truly is something that could be special that we should not think about the rules for.",
+      "zh": "那你如何与你的管理人、也许还有其他跟投方去进行这类对话——判断哪些东西应该按规则来，哪些应该被保留为，好，这是个特例，这真的可能是特别的东西，不应该用规则去套？"
+    },
+    {
+      "i": 115,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:25",
+      "en": "It's a great question and it is highly dynamic in this environment. I think people are breaking the rules to your point to if somebody is tackling a new space that is enabled by AI and the opportunity set is absolutely massive in that category.",
+      "zh": "这是个很好的问题，而且在这个环境下情况是高度动态的。正如你所说，人们确实在打破规则——如果有人在攻克一个由 AI 赋能的新领域，而这个品类的机会集合极其巨大，"
+    },
+    {
+      "i": 116,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "36:48",
+      "en": "Then yeah, you're not looking at a traditional revenue multiple because the, the tam is so huge, you know, that, you know, if they get half a percent of the tam, this could be massive, which is, you know, what, what some of these VCs do tend to look at.",
+      "zh": "那么，是的，你就不会再看传统的收入倍数，因为 TAM（潜在市场规模）太大了。你知道，哪怕他们只拿到 TAM 的半个百分点，规模都可能是巨大的，这也确实是一些 VC 会去看的东西。"
+    },
+    {
+      "i": 117,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:07",
+      "en": "And so we try not to, I guess, you know, getting the way of the VCs doing their job, we want them to be taking those risks. You know, in it, we as co investors take a very different approach from our VCs. Our VCs have a, you know, let's just say they're making 40 core investments in one fund.",
+      "zh": "所以我们尽量不去妨碍 VC 做他们的工作，我们希望他们去承担那些风险。而我们作为跟投方，采取的方法与我们的 VC 非常不同。我们的 VC——就假设他们一只基金做 40 笔核心投资——"
+    },
+    {
+      "i": 118,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "37:31",
+      "en": "We want them to be shooting for a hundred thousand X returns, whereas as co investors at a later stage, that we're underwriting the three to five X base cases. So our risk tolerance is very different than the VCs. We do, you know, as a fund of fund investor, we want them to try and thousand X a single position and return the fund.",
+      "zh": "我们希望他们瞄准百倍、千倍（1000X）的回报；而我们作为后期跟投方，评估的基准情形是 3 到 5 倍。所以我们的风险承受能力和 VC 非常不同。作为母基金投资人，我们确实希望他们能在单个仓位上博出千倍回报、让整只基金回本。"
+    },
+    {
+      "i": 119,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "37:54",
+      "en": "That's what we're looking for. You've kind of been through this journey of, like, a smaller RIA, wealth management group with incredible, cool clients through the era of the RIA roll up. Yes. And the kind of democratization of, like, high net worth access to venture. And I'm curious, just your sort of opinion on this pattern.",
+      "zh": "这就是我们要找的。你算是经历了这样一段旅程：从服务高净值客户的小型 RIA（注册投资顾问）财富管理群体，到 RIA 并购整合的时代。是的。再到风险投资向高净值人群的普及。我很好奇你对这种模式的看法。"
+    },
+    {
+      "i": 120,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "38:22",
+      "en": "Since you've been doing venture throughout, and others are sort of just trying to figure out how they want to approach venture. What's, what are the things you've sort of been thinking to yourself about this trend?",
+      "zh": "因为你一直都在做风险投资，而其他人还在摸索他们想怎么切入风险投资。关于这个趋势，你自己都在想些什么？"
+    },
+    {
+      "i": 121,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "38:37",
+      "en": "A lot to tackle there because, you know, the RIA roll ups RIA beast in themselves democratization of private markets is frankly a great thing generally. It has led to an excess of capital and some asset classes. Generally, there's way more value being created in the private markets than in the public markets.",
+      "zh": "这里面有很多可以展开的。RIA 并购整合本身就是一个庞大的话题，而私募市场的普及化总体来说是件好事。它导致某些资产类别资金过剩，但总体而言，私募市场创造的价值远远多于公开市场。"
+    },
+    {
+      "i": 122,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:03",
+      "en": "And so the fact that retail can now access that is a great thing. And we're hoping to, frankly, that's what we seek to do for our clients. Our clients are mostly individual or clients of RIA. And so that's frankly the core market for our funds is these high net worth individuals. And so they need access, right?",
+      "zh": "所以散户现在能够接触到这些，是好事。坦白说这也是我们希望为客户做的事。我们的客户大多数是个人，或者 RIA 的客户。所以这些高净值个人就是我们基金的核心市场，他们需要获得准入，对吧？"
+    },
+    {
+      "i": 123,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:31",
+      "en": "And the problem is, I guess, to put it more explicitly. These guys are, you know, getting deals from their country clubs and their friends. And, you know, it's Joe Shmo's venture fund who has access to an opportunity. And, of course, it sounds good when you hear the pitch.",
+      "zh": "而问题在于，说得再直白一点：这些人从乡村俱乐部、从朋友那里拿到交易。你知道，就是张三李四的风投基金拿到了一个机会。当然，你听推介的时候觉得很不错。"
+    },
+    {
+      "i": 124,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "39:52",
+      "en": "But the problem is these individuals investing into these complex asset classes like venture capital is, you really need boots on the ground. You need to be focused. If you don't have somebody who's focused on venture capital every single day, you're not going to do it correctly to put it bluntly.",
+      "zh": "但问题是，这些个人去投资风险资本这样复杂的资产类别，你真的需要有人亲力亲为、扎根一线，需要专注。如果没有人每天都专注于风险投资，坦白说你是做不好的。"
+    },
+    {
+      "i": 125,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:11",
+      "en": "Like, you're going to invest, you're going to make some subpar investments. You're not going to invest with the right funds. You're not going to pick the right co-investments. If you're not doing it every day, frankly, there's even the people who do it every day. You know, it's tough to make the top tier returns in this asset class.",
+      "zh": "你会做出一些次优的投资，你不会投到对的基金，你不会选对跟投项目。如果你不是每天都在做这件事——坦白说，即便是每天都在做的人，想在这个资产类别里拿到顶级回报也很难。"
+    },
+    {
+      "i": 126,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "40:31",
+      "en": "And you really do need to have the right networks, have the boots on the ground, and have focus and dedication to be able to pick the winners. There's so much demand for this later stage stuff. Like, I got you into Kelsey. I got you into Anthropic. Like, nobody's going to raise an eyebrow.",
+      "zh": "你确实需要拥有对的人脉网络、扎根一线、保持专注和投入，才能挑出赢家。这类后期项目的需求太旺盛了。比如我把你带进了 Kalshi，我把你带进了 Anthropic，没有人会有意见。"
+    },
+    {
+      "i": 127,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "40:51",
+      "en": "What is the argument for also getting into your fund of funds? It's a great point. Our co-invests are massively outperforming our funds and our fund of funds. However, the counters, that's not going to continue forever. Hopefully, well, in that if our funds, our co-invest funds, outperform our funds, then that would be great for business.",
+      "zh": "那同样投你们的母基金，理由又是什么？说得好。我们的跟投确实大幅跑赢了我们的母基金。但反过来说，这种情况不会永远持续下去。当然，如果我们的跟投基金继续跑赢母基金，那对生意来说当然是好事。"
+    },
+    {
+      "i": 128,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:19",
+      "en": "But investing through cycles, you know, we're investing our co-invest at a late stage. That's a cyclical market, right? Once the IPO market closes, that window closes, it'll probably be a few years until it reopens. And so, I think that you have to be careful in times like these",
+      "zh": "但要跨越周期去投资。我们的跟投投在后期，那是一个周期性市场，对吧？一旦 IPO 市场关闭，那个窗口就关上了，可能要好几年才会重开。所以我认为在这样的时期，你在跟投端要小心，"
+    },
+    {
+      "i": 129,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "41:45",
+      "en": "on the co-invest side and keep allocating to the experts in VC because you want to invest with the funds that are, frankly, you know, both aware of the cycles and have three-year vintage windows where they are investing across cycles. And you don't want to miss a cycle.",
+      "zh": "同时要继续把钱配置给 VC 里的专家，因为你想投的，是那些既深谙周期、又有三年期建仓窗口的基金，他们会跨周期投资。而你不想错过任何一个周期。"
+    },
+    {
+      "i": 130,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "42:04",
+      "en": "This 2022, 2023, inventor capital, because markets are down, you know, you messed up. If you deployed all your assets in the late stage in 2021, you messed up. So, having that kind of vintage diversification is absolutely crucial. It's a constant. We hear you can't time the market. So, this is another validation for that point.",
+      "zh": "如果你 2022、2023 年因为市场低迷就不投风险资本，那你就搞砸了；如果你 2021 年把所有弹药都打在了后期，你也搞砸了。所以这种年份分散化是绝对关键的。这是我们一直听到的：你无法择时。这就是对这一点的又一次验证。"
+    },
+    {
+      "i": 131,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:31",
+      "en": "I'm curious from the RIA point of view, do you think this is going to be a constant subsector of capital for the, you know, venture capital as an asset class, or is it just a moment in time? It's a great question. I actually think it will continue to proliferate and there will continue to be more and more access for individuals.",
+      "zh": "我从 RIA 的角度好奇：你认为这会一直是风险投资这个资产类别的一个常设子板块，还是只是特定时间点的现象？好问题。我实际上认为它会继续扩张，个人能获得的准入渠道会越来越多。"
+    },
+    {
+      "i": 132,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "42:55",
+      "en": "So, I don't see that translucent. What I do see slowing is the capital flows. Right now, we're in a bull market as discussed. That draws a lot of capital into the late stage, pre-IPO names. And so, frankly, when the market turns, that will almost completely dry up. Can't predict when that happens,",
+      "zh": "所以我不认为这个趋势会消退。我确实看到会放缓的是资金流。正如我们讨论的，现在处于牛市，这会吸引大量资金进入后期、Pre-IPO 的标的。坦白说，一旦市场转向，这些资金几乎会完全枯竭。无法预测什么时候发生，"
+    },
+    {
+      "i": 133,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "43:19",
+      "en": "but that will certainly happen in the next few years. I can tell that you're a real like market hawk when it comes as being an allocator and understanding the dynamics of what's changing. And people always give venture like, oh, it's not innovating and, you know, there's nothing that's really changing,",
+      "zh": "但未来几年内肯定会发生。我看得出来，作为配置者，你是真正的市场观察者，对变化的动态理解得很透彻。人们总是这样评价风险投资：哦，它没什么创新，没什么真正的变化。"
+    },
+    {
+      "i": 134,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "43:40",
+      "en": "which I don't think is completely true. But there has been something that's happening over the last, I would say, year, that I wanted your take on. What's your point of view on tranche rounds? Do you like them? Do you think they're continuing to happen? As an investor, you kind of hate it in that, you know, if you get in early,",
+      "zh": "我不认为这完全正确。但过去一年里确实有一件事正在发生，我想听听你的看法。你对分批交割轮次（tranche rounds）的观点是什么？你喜欢它们吗？你觉得它们还会继续出现吗？作为投资人，你其实有点讨厌它：如果你早进场，"
+    },
+    {
+      "i": 135,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:02",
+      "en": "you get this valuation and there's a 10% hike for those coming into the second clothes. However, conceptually, it kind of makes sense. You know, if benchmark is pricing and leading around, you know, and then they have to wait a month for everybody else to get their ducks in a row and follow them in, you know,",
+      "zh": "你拿到这个估值，而第二批交割进来的人要多付 10%。不过从概念上讲，它又挺合理的。你想，如果是 Benchmark 在定价、在领投，然后他们要等一个月，等其他人把自己的事情理顺再跟进，"
+    },
+    {
+      "i": 136,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "44:24",
+      "en": "should they get the same price? I don't know, to be honest. So, I guess, I hate the dynamic, yet I totally understand why they would do that. If I was benchmarker Sequoia, I would do that too. We're setting the price. And, you know what, everybody else, who's a follower can come in at a different price, frankly, makes sense to me.",
+      "zh": "那这些人应该拿到同样的价格吗？说实话我也不知道。所以我讨厌这种机制，但我完全理解他们为什么这么做。如果我是 Benchmark 或 Sequoia，我也会这么干。价格是我们定的，你知道吗，其他所有跟进者以不同的价格进来，坦白说我觉得很合理。"
+    },
+    {
+      "i": 137,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "44:48",
+      "en": "So, I don't, I actually don't mind it. Especially when I can get into the first tranche. Is there anything that you're just, like, a total adork on that people would be surprised that you happen to know a lot, just, like, a personal interest? So, you know, I wish I could say I'm, like, like, an avid coder,",
+      "zh": "所以我其实并不介意，尤其是当我能进第一批 tranche 的时候。有没有什么领域是你彻头彻尾的狂热爱好者，别人会很惊讶你居然懂这么多——纯粹是个人兴趣的那种？好吧，我真希望我能说自己是个狂热的程序员，"
+    },
+    {
+      "i": 138,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:19",
+      "en": "but I'm not that good, to be honest. So, I'll have to go with water polo, and I still play water polo. Pretty good at knowing that sport as I still play. That's funny. I always think of water polo players as being, like, secretly beasts, because there's this, like, above, like, below the waterline,",
+      "zh": "但说实话我水平不行。所以我只能选水球了，我到现在还在打水球。要说了解一项运动，我还算在行，因为我还在打。这很有意思。我一直觉得水球运动员都是深藏不露的猛兽，因为水面上和水线以下，"
+    },
+    {
+      "i": 139,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "45:42",
+      "en": "there's this, there's this, like, violence that you have no visuals on. So, like, sharp elbows, literally sharp knees. That's my picture of water polo players. You have nailed it. It is effectively wrestling in the water with a ball. It's a great sport. And, yes, it can be quite fierce. I used to be a lot prettier,",
+      "zh": "有一种你完全看不到的暴力：尖锐的手肘，真的是尖锐的膝盖。这就是我对水球运动员的印象。你说得太准了。水球实际上就是在水里抱着球摔跤。这是一项很棒的运动。是的，它可以相当激烈。我以前要帅得多，"
+    },
+    {
+      "i": 140,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "46:05",
+      "en": "but I broke my nose two years ago.",
+      "zh": "但两年前我把鼻子打断了。"
+    },
+    {
+      "i": 141,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:11",
+      "en": "All good. I mean, any hot take on this industry, just when you zoom out on venture? Yes. I have always been a big proponent of emerging managers. I'm frankly concerned. Like, there's so much, there's so much innovation, but there's also so much scale that's needed right now. I keep seeing, you know, all the, you can call it overvalued,",
+      "zh": "都挺好。我是说，对这个行业有什么犀利的观点吗？把镜头拉远看整个风险投资？有的。我一直都是新兴管理人的坚定支持者。坦白说我有些担忧。现在有这么多创新，但同时需要的规模也这么大。我一直在看到——你可以说它估值过高——"
+    },
+    {
+      "i": 142,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "46:43",
+      "en": "but all of the hot deals are going to the big name brands. You know, they have the scale to be able to invest, you know, 10 million, 20, 30 million into a seed round. And that's the price of admission right now for the best companies. We can talk through how sustainable those valuations are, but I do think that returns in the AI era",
+      "zh": "但所有热门交易都在流向大牌机构。他们有这个规模，能在种子轮里投 1000 万、2000 万、3000 万美元。而这就是当下投进最好公司的入场券。这些估值是否可持续可以讨论，但我确实认为 AI 时代的回报"
+    },
+    {
+      "i": 143,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "47:08",
+      "en": "are concentrating into fewer companies, which we've seen. And I worry about the effect of that on the emerging managers. I would guess, if you took the average emerging manager, I'd guess that they do not return a fund this cycle. And so I am worried about, you know, I feel confident in emerging managers that you have picked,",
+      "zh": "正在向更少的公司集中，这一点我们已经看到了。我担心这对新兴管理人的影响。我猜如果取平均的新兴管理人来看，他们这个周期是回不了本的。所以我很担忧。当然，你挑选出来的那些新兴管理人我很有信心，"
+    },
+    {
+      "i": 144,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "47:39",
+      "en": "but as a broad swath of emerging manager venture capital, I think they're going to underperform despite smaller fund says. Yeah, you're a brilliant person considering your next step in life. One idea is you started me see fun. What's your second best idea? Oh, you know, I think, I think like go work for yourself",
+      "zh": "但从整体新兴管理人风险投资来看，我认为即便基金规模更小，他们还是会跑输。是的。假设你是个正在考虑人生下一步的聪明人。一个想法是去创立一只新兴管理人的小基金。那你的次优选择是什么？哦，你知道，我觉得应该是给自己打工，"
+    },
+    {
+      "i": 145,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "48:03",
+      "en": "and build something with a bunch of agents like live in Montana. Like there's so many other things you can do with your life rather than be a middleing venture capitalist. It's a great point. And a lot of them are turning towards entrepreneurial activities themselves, right? So a lot of them are trying to incubate companies.",
+      "zh": "带着一堆 agent（智能体）去创造点什么，比如住在 Montana。人生有很多其他事情可以做，而不是当一个平庸的风险投资人。说得好。而且很多新兴管理人自己也正在转向创业活动，对吧？很多人在尝试孵化公司。"
+    },
+    {
+      "i": 146,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "48:22",
+      "en": "I do like that idea. I think that is the hope is worst case, you come out being an expert in a sector where you're trying to apply AI and that knowledge set is going to be very valuable on how to deploy an agent in a certain sector or vertical. So I think that is a great recommendation and to your point,",
+      "zh": "我确实喜欢这个想法。我想最坏的情况是，你出来时成为一个正在尝试应用 AI 的某个领域的专家，而关于如何在特定行业或垂直领域部署 agent 的知识将会非常有价值。所以我认为这是个很好的建议，而且正如你所说，"
+    },
+    {
+      "i": 147,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "48:47",
+      "en": "go work on something and try and build it for yourself because you don't need to work for other people anymore. I don't know a better way to end other than asking you how should people get in touch with you. Yeah, I'm available. I e-mails jdm4th at pcline.com. You can visit our website pclinepartners. It's pcline.com.",
+      "zh": "去为自己做点什么、试着为自己打造点东西吧，因为你不再需要为别人打工了。我想不出比这更好的收尾方式了——最后一个问题：大家该怎么联系你？好的，我随时可以联系。我的邮箱是 jdm4th@peakline.com。可以访问我们的网站，是 peakline.com。"
+    },
+    {
+      "i": 148,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "49:13",
+      "en": "And we actually need to fix up our venture capital section of that website, but hopefully by the time this airs, it's good to go. Awesome, James. Thanks James for being on. Thank you guys for having me. I really appreciate it. You later, allocator. After portfolio tile, investing with a smile. When you shop pick up at fries,",
+      "zh": "我们网站的风险投资板块其实还需要修一修，但希望等这期节目播出的时候它已经就绪了。太棒了，James。感谢 James 做客节目。谢谢你们邀请我，我非常感激。回头见，配置者。让组合复利增长，微笑着投资。当你在 Frys 下单自提时，"
+    },
+    {
+      "i": 149,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "49:39",
+      "en": "you can expect the savings you love and fresh groceries selected just for you. Our associates are committed to getting every detail right. Carefully hand picking your items, checking for quality and freshness and packing your order with care. Because bringing you fresh quality groceries is what we do best.",
+      "zh": "你可以期待你喜爱的优惠，以及为你精心挑选的新鲜食材。我们的员工致力于把每个细节做对：精心手挑每一件商品，检查品质和新鲜度，并用心打包你的订单。因为为你带来新鲜、优质的食材，就是我们最擅长的事。"
+    },
+    {
+      "i": 150,
+      "speaker": 4,
+      "speaker_zh": 4,
+      "ts": "49:57",
+      "en": "And right now, enjoy $20 off your first online order of $75 or more. Restriction supplies, seasite for details. Fries, fresh for everyone.",
+      "zh": "现在下单，首笔满 75 美元的线上订单立减 20 美元。条款适用，详情请见网站。Frys，为每个人带来新鲜。"
+    }
+  ]
+}
