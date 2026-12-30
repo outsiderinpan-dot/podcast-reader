@@ -1,0 +1,648 @@
+{
+  "show": "behind-the-ticker",
+  "kind": "transcript",
+  "id": "353076736",
+  "slug": "2026-12-27-a-buffer-etf-that-is-not-353076736",
+  "date": "2026-12-27",
+  "title_en": "A Buffer ETF That Is Not Passive: Inside ACJL | Bernhard Koepp, CJ Lawrence",
+  "title_zh": "一只并不被动的缓冲 ETF：走进 ACJL | Bernhard Koepp、CJ Lawrence",
+  "subtitle_zh": "CJ Lawrence 的 Bernhard Koepp 解读 ACJL：等权重「斗牛犬」选股叠加季度缓冲，用主动超额收益把 5% 的上行封顶变成「基差机会」。",
+  "summary_zh": "Brad Roth 对话 CJ Lawrence 的 Bernhard Koepp，聊该公司为 Apollo 推出的首只 ETF——ACJL（Buffered Bulldog ETF）。他从 Deutsche Bank London 坏账处置组起步，1993 年赴 New York，在 ISI 做了 16 年卖方，2014 年重启 CJ Lawrence，后被 Apollo 收购。「斗牛犬（Bulldog）」选股看销量增长、市场份额与高 ROE，偏好医疗健康、科技与专业零售；组合为 30 至 40 只等权重股票，每季度再平衡，ETF 外壳使再平衡无税务后果。ACJL 按季度对 S&P 500 设置领口：上行封顶 5%，下行先承担 5%、其后 15% 受保护、超过 20% 再度暴露；主动组合跑赢指数的超额收益会加回缓冲结果，他称之为「基差机会」。产品贝塔约 0.5、波动率约为市场一半，定位为股票端的资本增值工具，而非收益型结构性产品。他更担心主权风险，偏好 BIL 这类短久期 ETF，也主张读 Wall Street 以外的内容理解地缘政治与 AI。",
+  "description": "A Buffer ETF That Is Not Passive: Inside ACJL | Bernhard Koepp, CJ Lawrence",
+  "duration": "27:17",
+  "duration_seconds": 1637,
+  "episode_url": "https://www.iheart.com/podcast/269-behind-the-ticker-169761786/episode/a-buffer-etf-that-is-not-passive-inside-acjl-bernhard-koepp-cj-lawrence-353076736",
+  "audio_url": "https://www.buzzsprout.com/2162961/episodes/20306084-a-buffer-etf-that-is-not-passive-inside-acjl-bernhard-koepp-cj-lawrence.mp3?source=iheart",
+  "speakers": {
+    "1": "Brad Roth（主持）",
+    "2": "Bernhard Koepp（嘉宾）",
+    "3": "片花/广告（旁白）"
+  },
+  "turn_count": 78,
+  "turns": [
+    {
+      "i": 0,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:00",
+      "en": "Today's episode is brought to you by GlobalX ETFs. The AI ecosystem reaches far beyond the most visible names. Invest in the full value chain from copper to data centers to cybersecurity with GlobalX ETFs. Explore funds at globalxetf.com. This is a paid advertisement for GlobalX.",
+      "zh": "本期节目由 Global X ETFs 赞助播出。AI 生态系统远远不止那些最引人注目的名字。通过 Global X ETFs，你可以投资从铜、数据中心到网络安全的完整价值链。欢迎到 globalxetf.com 探索旗下基金。这是 Global X 的付费广告。"
+    },
+    {
+      "i": 1,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "00:21",
+      "en": "GlobalX Management Company pays ETF.com and behind the ticker to promote its ETFs. Neither of us is a GlobalX client or investor and we have a business relationship with GlobalX through this sponsorship.",
+      "zh": "Global X Management Company 向 ETF.com 和 Behind the Ticker 支付费用以推广其 ETF。我们双方都不是 Global X 的客户或投资者，我们只是通过这次赞助与 Global X 存在商业合作关系。"
+    },
+    {
+      "i": 2,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "00:40",
+      "en": "Welcome to Behind the Ticker, the podcast where we go beyond the symbol and into the strategy. I'm Brad Roth, founder and chief investment officer at Thor Funds. And in each episode, I sit down with ETF managers, CIOs, and industry leaders to break down how these funds are actually built, how they behave in real markets,",
+      "zh": "欢迎收听 Behind the Ticker，这档播客带我们越过股票代码，深入策略本身。我是 Brad Roth，Thor Funds 的创始人兼首席投资官（CIO）。在每一期节目里，我都会和 ETF 管理人、CIO 以及行业领袖坐下来聊，拆解这些基金到底是怎么构建出来的、它们在真实市场中如何表现，"
+    },
+    {
+      "i": 3,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:01",
+      "en": "and how advisors use them in real portfolios. Most people just see a ticker symbol, but we know much more goes on behind the ticker.",
+      "zh": "以及投资顾问在真实的投资组合里如何使用它们。大多数人只看到一个代码，但我们知道，代码背后发生的事情远不止于此。"
+    },
+    {
+      "i": 4,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:16",
+      "en": "Hey, Bernhard, welcome to the show. Hi there, it's good to see you. So why don't we start by giving everybody a bit about your background. You started as a corporate banker at Deutsche and London, moved into New York City into Deutsche's asset management business and you've had quite a career. And you relaunched CJ Lawrence in 2014.",
+      "zh": "嗨，Bernhard，欢迎来到节目。——你好，很高兴见到你。——那我们先从你的背景聊起，给大家介绍一下。你最早在 London 的 Deutsche Bank 做企业银行家，后来搬到 New York City，进入 Deutsche 的资产管理业务，职业生涯相当丰富。你在 2014 年重新启动了 CJ Lawrence。"
+    },
+    {
+      "i": 5,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "01:35",
+      "en": "You kind of walk us through how your entire path unfolded?",
+      "zh": "能不能带我们走一遍，你这一路是怎么走过来的？"
+    },
+    {
+      "i": 6,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "01:39",
+      "en": "Yeah, I mean, look at my career path is not sort of the typical one. I mean, going way back to when I was in college, actually, I did international relations and economics and I actually wanted to see the world and learn as many languages as I could go into the foreign service, but I quickly realized by my last year at graduate school",
+      "zh": "好，说实话，我的职业路径并不是那种典型的路线。往回追溯到大学时代，我学的是国际关系和经济学，我其实想去看世界、尽可能多学几门语言，然后进入外交系统。但到了研究生最后一年，我很快意识到"
+    },
+    {
+      "i": 7,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:02",
+      "en": "that maybe the political side is too political and I kind of looked around what else is international? So that was right the time when we had the 87 crash and I found that kind of fascinating what happened there and a lot of the things I was studying at the time was political economy and so so I was very interested in markets.",
+      "zh": "政治这条路上政治味太重了，于是我就四处看看还有什么领域是国际化的。那正好是 1987 年股灾（the 87 crash）的时候，我觉得当时发生的事情特别迷人，而我那时研究的很多东西是政治经济学，所以我对市场非常感兴趣。"
+    },
+    {
+      "i": 8,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:24",
+      "en": "So then when I finished school, I was lucky enough to get a job at Deutsche Bank in London. I wanted to work internationally. I grew up in Washington DC in the Washington DC area, but I always wanted to work abroad first. So London was the place I started in something called structured finance at the time",
+      "zh": "所以毕业之后，我很幸运地在 London 的 Deutsche Bank 找到了一份工作。我想做国际化的工作。我是在 Washington DC 地区长大的，但我一直想先去海外工作。于是 London 就是我起步的地方，当时做的板块叫结构化融资（structured finance）"
+    },
+    {
+      "i": 9,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "02:45",
+      "en": "that was actually the code word for a workout group meaning these were bad loans. So we were looking at the covenants of various sectors where this was an economic, I mean the late 80s, early 90s was a tough economic period. So I learned a lot in sectors and really that got me sort of interested",
+      "zh": "这其实是个暗语，指的是问题资产处置小组（workout group），也就是说这些都是坏账。所以我们要盯各个行业的贷款契约条款（covenants），当时的经济环境——我是说 80 年代末、90 年代初——是一段很艰难的时期。所以我在行业研究上学到很多，这也真的让我产生了兴趣"
+    },
+    {
+      "i": 10,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:08",
+      "en": "in learning sectors and understanding business models and it was really interesting being a banker and maintaining and monitoring covenants on a weekly basis for companies that were not making their covenants was actually an interesting way to learn. But fast forward another three, four years",
+      "zh": "去研究行业、理解商业模式。作为一名银行家，每周为那些达不到契约条款的公司维护和监控这些条款，其实是一种非常有意思的学习方式。但再往后快进三四年，"
+    },
+    {
+      "i": 11,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:27",
+      "en": "I quickly realized that banking was a little bit too boring for me because it's very, it's always the same thing, same deal over and over again. So I discovered that asset management may be sort of the area where I can take all of the things that I learned from political science, international relations, economics,",
+      "zh": "我很快意识到，银行业对我来说有点太无聊了，因为它永远是同一件事，同样的交易一遍又一遍。于是我发现了资产管理，这可能正是那个能让我把政治学、国际关系、经济学学到的所有东西，"
+    },
+    {
+      "i": 12,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "03:47",
+      "en": "my international background, I speak four or five languages so and put all that together. So then I was lucky enough to move to New York in 1993 and that was at Deutsche Bank Securities and then the early 90s and then mid 90s were a very exciting time. I mean it all came to a head at the end of the 90s but it was a very fascinating time",
+      "zh": "把我的国际背景——我会说四五门语言——全部融合在一起的领域。后来我很幸运地在 1993 年搬到了 New York，在 Deutsche Bank Securities 工作。90 年代初到中期是非常激动人心的时期。我是说，一切在 90 年代末达到了顶点，但那是一段非常迷人的时光"
+    },
+    {
+      "i": 13,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:10",
+      "en": "and as a young banker at the time I was lucky enough to start this Bulldog strategy that we're gonna talk about and this was really focusing again on business models and so forth so at that time we launched the Bulldog Portfolios. It was a strategy we did for the private client side of Deutsche Bank at the time",
+      "zh": "作为一名年轻的银行家，我当时有幸开创了这套我们待会儿要聊的 Bulldog（斗牛犬）策略，它同样聚焦于商业模式等等。那时候我们推出了 Bulldog Portfolios。这是当时我们为 Deutsche Bank 私人客户部门做的一套策略，"
+    },
+    {
+      "i": 14,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:33",
+      "en": "but we also did it in a co-mingled 40 act fund. So fast forward again, 1999 we decided to leave the Almighty Deutsche Bank and venture out on our own. We joined a lot of our old colleagues from Cedal Lawrence. If you remember the history of Cedal Lawrence it's a firm that was founded back in 1864 and was acquired by Morgan Grenfell,",
+      "zh": "但我们也把它做成了一只混合型的《1940 年投资公司法》基金（40 Act fund）。再往后快进，1999 年我们决定离开无所不能的 Deutsche Bank，自己出去闯。我们加入了很多 CJ Lawrence 的老同事。如果你还记得 CJ Lawrence 的历史，这家公司成立于 1864 年，后来被 Morgan Grenfell 收购，"
+    },
+    {
+      "i": 15,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "04:59",
+      "en": "the British Merchant Bank in 86 and then the whole thing was acquired by Deutsche Bank. So all the equities expertise at Deutsche Bank in New York was actually the old Cedal Lawrence and my mentor Jim Moltz at the time he was one of the great strategists in the 90s and Charlie Maxwell and on the energy side",
+      "zh": "那家英国商人银行在 1986 年收购了它，随后整个公司又被 Deutsche Bank 收购。所以 Deutsche Bank 在 New York 的股票研究专长，其实全都来自老的 CJ Lawrence。我当时的导师 Jim Maltz 是 90 年代最伟大的策略师之一，还有能源行业的 Charlie Maxwell，"
+    },
+    {
+      "i": 16,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:19",
+      "en": "and on the tech side Frank Patrone came in to the fold at that time. So these were very exciting times. So when then we decided to leave the Almighty Deutsche Bank we actually joined our former Cedal Lawrence colleagues at ISI. ISI is a firm that still exists today as a part of Evercore. So again fast forward another 16 years",
+      "zh": "以及科技行业的 Frank Patrone 当时也加入了进来。所以那是非常激动人心的时期。后来当我们决定离开无所不能的 Deutsche Bank 时，我们其实又和以前 CJ Lawrence 的同事们在 ISI 会合了。ISI 这家公司今天依然存在，是 Evercore 的一部分。再往后快进 16 年，"
+    },
+    {
+      "i": 17,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "05:43",
+      "en": "that we spent there on the cell side and by side. We didn't want to be part of another big bank. So I relaunched Cedal Lawrence in 2014 when ISI when we sold that to Evercore. So fast forward another 10 years that's the end of the story which or the beginning of the news story which is really when we were acquired by Apollo.",
+      "zh": "这是我们在卖方（sell side）度过的时光，我们不想再成为另一家大银行的一部分。所以 2014 年，当我们把 ISI 卖给 Evercore 之后，我重新启动了 CJ Lawrence。再快进 10 年，这就是故事的结尾——或者说，是新故事的开始——那就是我们被 Apollo 收购的时候。"
+    },
+    {
+      "i": 18,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:06",
+      "en": "And this is an interesting fit for us. We've been a boutique asset management firm here in New York City and catering to both private clients and institutional investors. So we combine our institutional expertise and that background for private clients. So we're very excited. It's our second year with Apollo and it's a fast growing RIA",
+      "zh": "这对我们来说是一次很有意思的契合。我们一直是 New York City 的一家精品资产管理公司，同时服务私人客户和机构投资者。所以我们把机构层面的专业能力和背景带到私人客户服务中。我们非常兴奋。这是我们加入 Apollo 的第二年，而 Apollo 是一家快速增长的 RIA（注册投资顾问），"
+    },
+    {
+      "i": 19,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "06:30",
+      "en": "now 20 billion and growing very fast and we're happy that we're bringing to the market for the first time in ETF for Apollo. Yeah, well we're gonna talk about that ETF in a minute. I asked every guest though before we do a game in your background, but what do you like to do outside of work?",
+      "zh": "现在规模 200 亿美元，增长非常快，我们很高兴第一次为 Apollo 给市场带来一只 ETF。——好，我们待会儿就聊那只 ETF。不过在深入你的背景之前，我会问每位嘉宾一个问题：工作之外你喜欢做什么？"
+    },
+    {
+      "i": 20,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "06:46",
+      "en": "I know you've been president of the Opera Foundation in New York since about 2006. So I'd like you to tell me a little bit about that but any other hobbies? Yeah, yeah. So I have two things that may seem very different. One is the Opera. I've been the president of the Opera Foundation now for 20 years and there we look for new talent",
+      "zh": "我知道你从 2006 年前后就一直担任 New York 的 Opera Foundation 主席。所以想请你讲讲这件事，另外还有别的爱好吗？——是的，是的。我有两样爱好，看起来可能非常不同。一个是歌剧。我担任 Opera Foundation 主席已经 20 年了，我们在那里寻找新人，"
+    },
+    {
+      "i": 21,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:06",
+      "en": "in the Opera world that I very much evolved here in New York and the Opera world. So we have auditions every year in January, where we recruit and find new opera singers. We support over 100 singers at Opera Houses all over the world. We work with some of the biggest opera houses in Europe. That's my one hobby.",
+      "zh": "也就是在这个我非常投入、在 New York 和整个歌剧界深耕的领域里发掘人才。我们每年 1 月都会举行试音，招募和发现新的歌剧演员。我们支持着世界各地歌剧院的 100 多位歌手。我们与欧洲一些最大的歌剧院合作。这是我的一个爱好。"
+    },
+    {
+      "i": 22,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:26",
+      "en": "The other hobby which I have is actually cars. I'm a car guy. So I just, one of my bucket list things that I just did was I did the Vintage Baja, which is where you take old trucks off-road and go along the Baja 1000 race slowly, not quite as fast as the super trucks, but that's my other hobby. And that was something we launched.",
+      "zh": "我的另一个爱好其实是汽车。我是个车迷。我刚刚完成了一件人生清单上的事，就是参加了 Vintage Baja，也就是开着老式卡车走越野路线，沿着 Baja 1000 拉力赛的赛道慢慢跑，虽然没有那些超级卡车那么快，但那是我的另一个爱好。"
+    },
+    {
+      "i": 23,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "07:53",
+      "en": "Actually, when we launched the ETF, I did the Baja the week before. So there were a lot of similarities actually being off-road and launching the Bufford ETF. I thought, you know, being off-road, it's a little bit like the market today. It's, we've gone off-road. I love it. That sounds like a lot of fun. Honestly, I'm kind of jealous.",
+      "zh": "其实，我们发行这只 ETF 的前一周，我刚跑完 Baja。所以越野和发行这只缓冲型（buffer）ETF 之间其实有很多相似之处。我觉得，你知道，越野有点像今天的市场——我们已经开出铺装路面了。——我太喜欢这个说法了。听起来非常有意思。说实话，我有点嫉妒。"
+    },
+    {
+      "i": 24,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "08:14",
+      "en": "I am a car guy too, but I've not raced them or done a Baja so very, very cool. So let's get into that ETF, right? ACJL, the Bufford Bulldog ETF. You guys launched this early November at a high level. What's this fun in the problem that it's on? Yeah, look, I mean, look, I've been a long, only core equity manager for 30 years.",
+      "zh": "我也是个车迷，但我没有赛过车，也没跑过 Baja，所以真的非常酷。那我们来聊聊这只 ETF 吧。ACJL，Buffered Bulldog ETF。你们在 11 月初发行了它。从大的层面看，这只基金要解决的是什么问题？——是这样，我做纯多头（long-only）核心股票投资经理已经 30 年了。"
+    },
+    {
+      "i": 25,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:35",
+      "en": "So I, and again, you know, as I said, you know, what is really important to us is business models and our Bulldog equity approach. I mean, we got this nickname Bulldog in the 90s because we called our companies, the kind of companies we want to invest in are Bulldogs. And by that, we mean companies that when they take market share,",
+      "zh": "就像我说的，对我们真正重要的是商业模式，以及我们的 Bulldog 股票投资方法。我们是在 90 年代得到 Bulldog 这个绰号的，因为我们把想要投资的那类公司称为 Bulldog（斗牛犬）。我们的意思是，这类公司在夺取市场份额之后，"
+    },
+    {
+      "i": 26,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "08:57",
+      "en": "they hold on to it. And they aggressively pursue market share. And these are kind, the kind of companies you don't want to compete against. So the business model really important, but also the sector, you know, there's a lot of market share, dominant companies out there that are in sectors that aren't interesting.",
+      "zh": "会牢牢守住份额，而且会激进地追求市场份额。这类公司是你不想与之竞争的那种。所以商业模式非常重要，但行业也很重要。市场上有很多份额占主导地位的公司，可它们所在的行业并不有意思。"
+    },
+    {
+      "i": 27,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:17",
+      "en": "So the growth aspect of the sector is also very important. And the kind of work we do is can a company dominate in a certain sector. So, you know, the, the sort of sector, Dujour is, of course, AI and the technology sector. And you see, there's a lot of competitive shifts going on. So, you know, what we do every day is try to figure out",
+      "zh": "所以行业的增长属性同样非常重要。我们做的工作就是判断一家公司能否在某个行业里占据主导地位。当下最热门的行业（sector du jour）当然就是 AI 和科技板块。你会看到那里正在发生很多竞争格局的变化。所以我们每天要做的，就是想办法弄清楚"
+    },
+    {
+      "i": 28,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:38",
+      "en": "is a company like Nvidia or like Broadcom still competitive. I mean, you know, Nvidia was the only game in town when it came to CPUs or GPUs. Now, you know, there's all kinds of companies develop their own ships. So the competitive position of companies is very important to us. So the ETF, what is the ETF to?",
+      "zh": "像 Nvidia 或 Broadcom 这样的公司是否还有竞争力。要知道，在 CPU 或 GPU 上，Nvidia 曾经是唯一的选择。现在各种各样的公司都在开发自己的芯片。所以公司的竞争地位对我们非常重要。——那这只 ETF 呢，ETF 起什么作用？"
+    },
+    {
+      "i": 29,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "09:59",
+      "en": "The ETF just puts a collar on our bulldog. It's very simple. And for us, you know, we still like the market. We like the bottom-up earnings power of our companies from technology to everything is going on in industrials with AI and digital transformation in healthcare. You know, we spend a lot of time in biotech and healthcare.",
+      "zh": "这只 ETF 就是给我们的斗牛犬套上一个领口期权（collar）。很简单。对我们来说，我们仍然看好市场。我们看好这些公司自下而上的盈利能力，从科技，到 AI 和数字化转型给工业板块带来的一切变化，再到医疗。我们在生物科技和医疗健康上花了很多时间。"
+    },
+    {
+      "i": 30,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:22",
+      "en": "There's a lot of the go-to market in R&D. It's just accelerating with all these new technologies. So we like the market and our company's bottom-up. But here we are at the point in the cycle where, you know, at the beginning of the year, we were thinking that interest rates are we're going to come down.",
+      "zh": "从研发（R&D）到产品上市（go-to-market）的进程正在随着所有这些新技术而加速。所以我们看好市场，也自下而上地看好我们的公司。但我们现在处在周期的这样一个节点上：年初的时候，我们还以为利率会往下走。"
+    },
+    {
+      "i": 31,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "10:41",
+      "en": "Here we now are in a cycle with Kevin Worsh, where interest rates are going up. So it's the opposite of that. We thought oil prices would be coming down. We didn't anticipate we would get into another quagmire when it comes to, you know, geopolitical conflicts. You know, we have two hot wars going on in the world.",
+      "zh": "而现在我们处在 Kevin Warsh 时代的周期里，利率在往上走。所以完全相反。我们原以为油价会下跌。我们也没预料到地缘政治冲突上又会陷入另一个泥潭。要知道，世界上有两场热战正在进行。"
+    },
+    {
+      "i": 32,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:00",
+      "en": "We are elevating obviously oil and gas prices and creating this supply shock, which is inflationary. All those things are putting a lid on multiples. So for us to put a better suspension on our portfolio, to take an off-road sort of image here, we wanted a much softer suspension under our long-only portfolio.",
+      "zh": "这显然在推高油气价格，制造供给冲击，从而带来通胀。所有这些因素都在压制估值倍数。所以，为了给组合装上更好的悬挂系统——借用一下越野的说法——我们希望在我们的纯多头组合下面装一套软得多的悬挂。"
+    },
+    {
+      "i": 33,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:27",
+      "en": "So when we hit those potholes, we're not going to be taken out. And that was the, and I started working on this ETF probably two, three years ago, because I thought we always go through these cycles where multiples peak. And, you know, we've had massive multiple compression this year already, but that won't get easier.",
+      "zh": "这样当我们碾过那些坑洼时，就不会被甩出局。我大概两三年前就开始做这只 ETF 了，因为我认为我们总会经历估值倍数见顶的周期。今年我们已经经历了大幅的倍数压缩，但接下来不会更轻松。"
+    },
+    {
+      "i": 34,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "11:48",
+      "en": "And if we have a little bit of a buffer in there and the buffer is very simple, so we're capping on the upside 5%, so that's on the index, on the downside, you're exposed the first 5%, and the next 15% you're buffered, and then you're exposed again. So if the market is down 20, you're down 5, but now comes the fun part.",
+      "zh": "如果我们在里面加一点缓冲，这个缓冲机制很简单：上行方面我们对指数封顶 5%；下行方面，前 5% 你要承担，接下来的 15% 有缓冲保护，然后再往下你又重新暴露。所以如果市场跌 20%，你只跌 5%。但现在才是有意思的部分。"
+    },
+    {
+      "i": 35,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:10",
+      "en": "If in the active part of the portfolio, which is the part that I manage, versus the buffered index, if we outperform, if we have any generate any alpha there, you add that back to the outcome on the buffer. And that's where I think we have a pretty good product here versus a lot of the competitors that are just looking at the index.",
+      "zh": "如果组合中主动管理的部分——也就是我管理的那部分——相对于有缓冲的指数跑赢了，如果我们在那里创造出了任何超额收益（alpha），你就把这部分加回到缓冲的结果上。我认为这正是我们的产品相比很多只盯着指数的竞争对手相当出色的地方。"
+    },
+    {
+      "i": 36,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "12:32",
+      "en": "Yeah, I would agree. And so we talked it kind of, I get the bulldog reference, but how does one become a bulldog in your eyes? Meaning can you walk us through a little bit of the specifics of how a company actually earns a spot in the portfolio of your 30 or 40 names? Absolutely, so look for us, unit growth, number one.",
+      "zh": "是的，我同意。我们聊了这些——我理解斗牛犬这个说法，但在你眼里，一家公司怎样才算斗牛犬？也就是说，能不能给我们讲讲具体的标准：一家公司究竟要怎么才能进入你那 30 到 40 只股票的组合？——当然。对我们来说，第一条是销量增长（unit growth）。"
+    },
+    {
+      "i": 37,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "12:57",
+      "en": "So we want a company that has very special unit growth, because unit growth is the only thing you can't kind of fudge. I mean, you know, earnings per share or all these things, you can, there's all sorts of accounting tricks you can do to boost your earnings per share, but unit growth on the top line growth is very important.",
+      "zh": "我们想要一家销量增长非常出色的公司，因为销量增长是唯一你没法作假的东西。每股收益（EPS）之类的指标，你可以用各种会计手段去美化，但销量增长、也就是营收端（top line）的增长，是非常重要的。"
+    },
+    {
+      "i": 38,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:16",
+      "en": "Number one, number two, market share. So we want a company that is either a market share leader or taking market share. So that's incredibly important. And the third thing is return on equity. So we want businesses, we want good businesses. And you know, a lot of people say, we invest in quality companies,",
+      "zh": "第一是销量增长，第二是市场份额。我们要的公司要么是市场份额的领导者，要么正在夺取份额。这一点极其重要。第三是净资产收益率（ROE）。我们想要好生意。很多人会说“我们投资优质公司”，"
+    },
+    {
+      "i": 39,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:39",
+      "en": "but for us that means something very specific. These need to be higher ROE type businesses and especially in an inflationary environment. We have, you know, we've had a whole generation of portfolio managers that haven't ever managed money during an inflationary period. And you know, I talked to my mentors who did this",
+      "zh": "但对我们来说，这有非常具体的含义：这些必须是 ROE 更高类型的生意，尤其是在通胀环境下。我们有整整一代投资组合经理从来没有在通胀时期管过钱。我和那些在"
+    },
+    {
+      "i": 40,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "13:58",
+      "en": "in the 70s and things like that. If you don't have a high ROE, you're not going to make it. And you know, cost of capital is going up. So if you don't earn your cost to capital and more, you're not going to be a bulldog. And for us, so unit growth or ROE is the bulldog operating in a sector where they can dominate?",
+      "zh": "70 年代等时期做过投资的导师聊过。如果你的 ROE 不高，你就撑不下去。而且资本成本正在上升。所以如果你赚不到超过资本成本的回报，你就成不了斗牛犬。对我们来说，销量增长、ROE，再加上在一个自己能够主导的行业里经营，这就是斗牛犬。"
+    },
+    {
+      "i": 41,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:19",
+      "en": "All these things are important. So I'll give you a couple of examples of a sector like apparel. I mean, I have no idea whether, you know, Lulu Lemon or whoever can have any competitive edge in their space. So these are, the automobile sector, also very difficult sector. Margins are already very low. It's capital intensive.",
+      "zh": "所有这些都很重要。我给你举几个例子，比如服装行业。我完全不知道 Lululemon 或者别的什么品牌，能不能在自己的领域里拥有竞争优势。汽车行业也是一个非常困难的行业，利润率本来就很低，而且是资本密集型的。"
+    },
+    {
+      "i": 42,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "14:43",
+      "en": "And, you know, the competitive threats inside that sector are very intense. So these are, so it gives you a sense of where we tend to grab it. It's health care, technology, specialty retail. That's kind of our go-to sectors. So as I said, the portfolio, 30, 40 names, equally weighted. You're rebalancing it quarterly.",
+      "zh": "而且这个行业内部的竞争威胁非常激烈。所以这能让你大致了解我们倾向于在哪里下手：医疗健康、科技、专业零售，这些算是我们的首选行业。——正如我说的，这个组合有 30 到 40 只股票，等权重，你们每季度再平衡一次。"
+    },
+    {
+      "i": 43,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "15:04",
+      "en": "So you're bringing those back in line. But how often is a bulldog coming in and coming back out? Like I'm assuming there's not a ton of turnover given the metrics that you're looking at in the actual names in the portfolio. Absolutely right. So if we can find a bulldog that is, can hold for 20 years, I mean, there are some stocks",
+      "zh": "也就是把权重拉回到一致。但一只斗牛犬多久会进出一次？我猜换手率不会太高，考虑到你筛选的那些指标和组合里的实际持仓。——完全正确。如果我们能找到一只可以持有 20 年的斗牛犬——我是说，有些股票"
+    },
+    {
+      "i": 44,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:23",
+      "en": "like Apple, okay, or Home Depot. I mean, Home Depot is one of the few retailers that can't be Amazon. I mean, if you think about when you go into that store and look at, you know, lumber or whatever, it's kind of hard to buy that online. So that's kind of the thing we're looking for.",
+      "zh": "像 Apple，或者 Home Depot。Home Depot 是少数几家不会被 Amazon 冲垮的零售商之一。你想，当你走进那家店，看着木材或者其他什么东西，这些东西其实很难在网上买。所以这就是我们要找的那种东西。"
+    },
+    {
+      "i": 45,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "15:44",
+      "en": "So if we can find comp.no1 that has competitive position that is untouched, it'll be in the portfolio. The weights, we do change. I mean, the, as you said, the ETF is equal weighted. And the reason we're doing that is because inside the ETF wrapper, we can rebalance on a quarterly basis without any task consequences.",
+      "zh": "所以如果我们能找到一家竞争地位无人能撼动的公司，它就会进入组合。权重我们确实会调整。就像你说的，这只 ETF 是等权重的。我们这么做的原因是，在 ETF 这个外壳（wrapper）里面，我们可以每季度再平衡一次，而不产生任何税务后果。"
+    },
+    {
+      "i": 46,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:05",
+      "en": "The SMAs we run outside of the long only portfolios are weighted. So with there we do have an active weight advantage. But the beauty of the ETF is we can rebalance to equal weight a recorder without any tax consequences. And that's another feature of the ETF that we find quite unique that actually helps",
+      "zh": "我们在纯多头组合之外管理的 SMA（独立管理账户）则是带主动权重的，所以在那些账户里我们确实有主动权重的优势。但 ETF 的美妙之处在于，我们可以在季度末把权重再平衡回等权，而没有任何税务后果。这是我们觉得相当独特的另一个 ETF 特性，它确实有助于"
+    },
+    {
+      "i": 47,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "16:26",
+      "en": "with the performance, especially in this kind of market where we're trying to reduce the concentration risk in the portfolio because a lot of people own lots of Apple or lots of Nvidia and they can't sell it because of a tax problem. So inside the ETF, we have this wonderful flexibility",
+      "zh": "提升业绩，尤其是在当前这种市场里，我们想降低组合的集中度风险，因为很多人持有大量 Apple 或大量 Nvidia，却因为税务问题卖不掉。所以在 ETF 内部，我们有这种极好的灵活性，"
+    },
+    {
+      "i": 48,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "16:45",
+      "en": "where at the end of each quarter we can reset the buffer but we can also rebalance to equal weight in the underlying portfolio. So most buffer ETFs as you alluded to own the index and hedge the index, you own the bulldogs and you hedge the S&P 500. So that gap is very deliberate. Can you explain in like plain language",
+      "zh": "在每个季度末，我们既可以重置缓冲，也可以把底层组合再平衡回等权重。——就像你提到的，大多数缓冲型 ETF 是持有指数并对冲指数，而你们是持有斗牛犬、对冲 S&P 500。所以这个错配是刻意为之的。能不能用大白话"
+    },
+    {
+      "i": 49,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:08",
+      "en": "to an advisor listening to why that mechanic is chosen here? Yeah, so I mean, this is called the basis risk. And I turn it around and say this is the basis opportunity. So that mismatch of the buffer, so the buffer at the beginning of the quarter matches the NAV but then during the quarter, the buffer will have a life of its own",
+      "zh": "给正在收听的顾问解释一下，为什么这里要选这种机制？——好。这被称为基差风险（basis risk），而我反过来说，这是基差机会（basis opportunity）。所谓缓冲的错配是这样：季度初缓冲与净值（NAV）是匹配的，但在季度当中，缓冲会有自己的走势，"
+    },
+    {
+      "i": 50,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:33",
+      "en": "and the portfolio will have a life of its own. So if we can then add value in the underlying portfolio, then we have this opportunity to add alpha to the overall strategy. And what's interesting is, I mean, not that we're forecasting that the market will broaden out but we think, you know,",
+      "zh": "组合也会有自己的走势。所以如果我们能在底层组合中创造价值，我们就有机会为整体策略增加超额收益。有意思的是——并不是说我们在预测市场会普涨——但我们认为，"
+    },
+    {
+      "i": 51,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "17:55",
+      "en": "especially if you get into bumpy or tight markets, then you get other sectors that start performing other than, you know, the mag seven or things that were used to these very concentrated markets. So for us, solving for an equal weighted portfolio of, you know, the companies that we find most attractive with that buffer on it,",
+      "zh": "尤其是当市场变得颠簸或者紧绷时，除了 Magnificent Seven（科技七巨头）那些大家已经习惯的、高度集中的市场主角之外，其他行业会开始有表现。所以对我们来说，用一个等权重、装着我们认为最有吸引力公司的组合，再套上那层缓冲，"
+    },
+    {
+      "i": 52,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:18",
+      "en": "I think is a good combination. I mean, look, we only just launched, we have a month and a half of performance to show but, you know, even if we're looking at the daily performance, it's acting the way we're hoping it would. Yeah, so let me try to put this in the way that I'm hearing it. So if a bulldog stocks outperform the index,",
+      "zh": "我认为是一个很好的组合。要知道，我们才刚刚发行，只有一个半月的业绩可以展示，但即便只看每日表现，它的运作方式也正是我们所期望的。——好，那我试着用我听到的方式复述一遍。如果这些斗牛犬股票跑赢指数，"
+    },
+    {
+      "i": 53,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "18:38",
+      "en": "that can add return in both up and down markets, obviously. So when anybody or an advisor sees the word buffer, they immediately think this is a passive product but this is far from passive. So this makes this a massive differentiator in the space. And so I think that distinction here is important. Absolutely.",
+      "zh": "那显然在上涨和下跌的市场中都能增加回报。所以当任何人、或者一位顾问看到“缓冲”这个词时，会立刻觉得这是一个被动产品，但这只产品远远不是被动的。这使它在这个领域成为一个巨大的差异化优势。所以我认为这里的区分很重要。——完全正确。"
+    },
+    {
+      "i": 54,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "18:59",
+      "en": "So again, just to give you an example. So if the market in the quarter is up 10%, the buffer is gonna be at five, right? So if the underlying portfolio is up 12%, so it outperform the index by 2%, you then add the 2% to the five and you get seven. So you can actually, and a lot of the anxiety about buffers as well is, oh,",
+      "zh": "再举个例子。如果一个季度里市场涨了 10%，缓冲的封顶就是 5%，对吧？如果底层组合涨了 12%，也就是跑赢指数 2%，那你就把这 2% 加到 5% 上，得到 7%。所以其实——很多人对缓冲产品的焦虑也在于：“哦，"
+    },
+    {
+      "i": 55,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:29",
+      "en": "why you're capping all of my upside? Or you may cap, we've had this wonderful market where we've been up 10%, 20% in the last three, four years. So you're giving away a lot of that upside. If we get it right, we can substantially improve that upside, but also on the downside, if you think about it, typically an actively managed portfolio",
+      "zh": "”为什么要封顶我所有的上行空间？”是的，你可能会封住一部分。过去三四年我们经历了这么棒的市场，涨了 10%、20%，所以你确实让渡了不少上行收益。如果我们做对了，我们可以大幅改善那个上行空间；而在下行方面，你想一想，通常一个主动管理的组合"
+    },
+    {
+      "i": 56,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "19:52",
+      "en": "on the downside tends to do quite well. And it's just because it's more diversified. And if you think of the index, these are cap-weighted indices. So a lot of the heavy weights in the index sort of determine the performance on the downside as well. So we hope that this combination of equal-weighted actively managed portfolio",
+      "zh": "在下跌时往往表现得相当不错，只是因为它更分散。而如果你想到指数，这些都是市值加权指数，指数里那些大权重的股票在很大程度上也决定了下跌时的表现。所以我们希望，这种等权重、主动管理的组合，"
+    },
+    {
+      "i": 57,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "20:14",
+      "en": "that we tweak every quarter with that buffer shouldn't have a pretty good outcome. So for an advisor thinking about ACJL, advisors like to think in buckets, right? You know, is this a core equity replacement? Is this a lower beta sleeve? Like how do you think about it in terms of an advisor using this?",
+      "zh": "加上我们每季度微调一次，再配上那层缓冲，应该会有相当不错的结果。——那么对于一位在考虑 ACJL 的顾问来说，顾问们喜欢用“桶”来思考，对吧？这是一个核心股票的替代品吗？还是一个低贝塔（beta）的配置部分？从顾问使用它的角度，你会怎么定位？"
+    },
+    {
+      "i": 58,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "20:37",
+      "en": "Yeah, think of if the market has a beta one with the buffer, you're basically getting a 0.5 beta. But you're getting a portfolio that over time is correlated to the S&P 500 for sure. But you're getting a growth-tilted portfolio but add a much lower beta 0.5 and a much lower volatility. I mean, when we did our back testing on this,",
+      "zh": "可以这么想：如果市场的贝塔是 1，加上缓冲之后，你基本上得到的是 0.5 的贝塔。但你拿到的是一个长期来看肯定与 S&P 500 相关的组合，而且是一个偏成长的组合，同时贝塔低得多，只有 0.5，波动率也低得多。我们做回测的时候，"
+    },
+    {
+      "i": 59,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:07",
+      "en": "we found that we could reduce the volatility about half and the beta at about half. And if the underlying beta of our active portfolio is very similar to the S&P 500, it's slightly higher than the S&P 500. So we're not really taking a big beta bet in here.",
+      "zh": "发现我们能把波动率降低大约一半，贝塔也降低大约一半。而我们主动组合的底层贝塔与 S&P 500 非常接近，只是略高于 S&P 500。所以我们在这里并没有押注大的贝塔风险。"
+    },
+    {
+      "i": 60,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:29",
+      "en": "But again, it's a lower of all capital appreciation story. It's not one of the buffers out there as well are basically using structured products",
+      "zh": "但再说一次，这完全是一个资本增值（capital appreciation）的故事，只是风险更低。它不像市面上其他一些缓冲产品那样，基本上是在用结构性产品（structured products）"
+    },
+    {
+      "i": 61,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "21:44",
+      "en": "or converting capital appreciation or into income.",
+      "zh": "或者把资本增值转换成收益（income）。"
+    },
+    {
+      "i": 62,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "21:50",
+      "en": "That's not what we're doing. This is to be on your equity side of the ledger. Love it. So let's pivot here for just a couple of minutes. We've got a few minutes left. I started asking guests, what are a couple other ETFs you might be looking at or using that are not on your lineup, right? You have your own, or there's four thousand ETFs",
+      "zh": "那不是我们在做的事。这个产品是要放在你配置里股票那一侧的。——很好。那我们换个话题聊几分钟，我们还剩几分钟时间。我开始问嘉宾这样一个问题：有哪些不在你们自己产品线里的 ETF，是你在关注或者在使用的？你有自己的产品，但市场上已经发行了四千只 ETF，"
+    },
+    {
+      "i": 63,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:11",
+      "en": "that have been launched. Anything out there that's peaked your interest, that's cool, that's different, or something should be a staple in people's portfolios. Look, I think there's so many bad ETFs out there. So it's really hard to say. The one that I actually use a lot is BIL, which is just cash. And that's a great utility.",
+      "zh": "有没有什么让你眼前一亮、很酷、很不一样，或者你觉得应该成为大家组合常备的东西？——说实话，市面上有太多糟糕的 ETF 了，所以真的很难讲。我自己用得很多的一只是 BIL，它就是现金。这是一个很好的工具型产品。"
+    },
+    {
+      "i": 64,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:31",
+      "en": "And I think people over-engineer on the fixed income side. So I think on the fixed income side, there are a lot of solutions that actually for the investment advisor are good solutions. It makes your life easier. So short duration type, any short duration type product right now on the fixed income side.",
+      "zh": "我觉得人们在固定收益这一侧过度设计了。在固收方面，其实有很多解决方案对投资顾问来说是好的方案，能让你的工作更轻松。所以短久期（short duration）类型的产品，目前固收端任何短久期类型的产品，"
+    },
+    {
+      "i": 65,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "22:55",
+      "en": "That's, I think, a very good utility for ETFs. And especially, if you ask me like, what do I worry about these days? I'm not really worried too much about the equity market. I'm more worried about sovereign risk and things like that. So if you can run short duration through an ETF, I think that's you're in the right place.",
+      "zh": "我认为都是 ETF 非常好的工具型用途。特别是，如果你问我这些天我在担心什么——我其实并不太担心股票市场，我更担心主权风险（sovereign risk）之类的事情。所以如果你能通过 ETF 来做短久期，我认为你就站在了正确的位置上。"
+    },
+    {
+      "i": 66,
+      "speaker": 1,
+      "speaker_zh": 1,
+      "ts": "23:15",
+      "en": "You make me laugh about a lot of bad ETFs out there. I get pitched more than probably anybody to get people on the show. And I see my fair share of great ETFs. And I see my fair share of head scratchers. And then anything you're reading right now, anything you're listening to, you would listen or should maybe pay attention to?",
+      "zh": "你说市面上有很多糟糕的 ETF，这让我发笑。为了请人上节目，我大概是被推销得最多的人。我见过不少很棒的 ETF，也见过不少让人摸不着头脑的。那么，你现在在读什么、在听什么？有什么是你会推荐、或者觉得大家也许应该关注的？"
+    },
+    {
+      "i": 67,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "23:36",
+      "en": "Yeah, look, I mean, I try to read a lot of non-wall street stuff. And that's probably also my political science background. So I think, you know, understanding geopolitics and what's going on in the rest of the world. I mean, you had an election in Spain. You have an election coming up in France in April. Understanding sovereign debt.",
+      "zh": "是这样，我尽量读很多跟 Wall Street 无关的东西，这可能也和我政治学的背景有关。我认为理解地缘政治、理解世界其他地方正在发生什么很重要。比如 Spain 刚举行了选举，France 4 月将有选举。理解主权债务，"
+    },
+    {
+      "i": 68,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:00",
+      "en": "I think these days is very important. I mean, I, I, I listened to podcasts to the rest as politics, which is a great one. There's a British one in a US version of that, which gives you, it goes into everything from geopolitical to economics and all kinds of things. So it's important to have a year outside of our echo chamber,",
+      "zh": "我觉得这些天是非常重要的。我听播客 The Rest Is Politics，那是一档很棒的节目。它有英国版，也有美国版，内容从地缘政治到经济，什么都谈。所以重要的是对我们的回音室之外——也就是 Wall Street 之外——有一只耳朵。"
+    },
+    {
+      "i": 69,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:23",
+      "en": "which is Wall Street. And I think if you don't have that, you're not going to understand, okay, what is the conflict in Iran? What's the impact on the going to have on our stocks or the Venezuelan? I mean, there was a contract announced today, Chevron giving it to Slumberger. So what are the opportunities for our US energy companies",
+      "zh": "我觉得如果没有这一点，你就没法理解：Iran 的冲突是什么？它会对我们的股票产生什么影响？或者 Venezuela 呢？今天宣布了一份合同，Chevron 把它给了 Schlumberger。那么对于我们美国的能源公司来说，"
+    },
+    {
+      "i": 70,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "24:46",
+      "en": "in the rest of the world? All these things are very, very important. I mean, the AI discussion, look, I mean, we're living at this watershed moment in AI and it's really, are we going to have sort of a, a arms race in AI between the Chinese and us? Or perhaps it may be more sustainable if we get onto a level where we can discuss",
+      "zh": "在世界其他地方的机会是什么？所有这些事情都非常非常重要。再说 AI 的讨论，我们正处在 AI 的这个分水岭时刻，真正的问题是：中美之间会不会在 AI 上展开一场军备竞赛？或者，如果我们能达到一个可以讨论"
+    },
+    {
+      "i": 71,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:13",
+      "en": "what are the global standards for AI? Because if AI gets out of hand, we may not be around to figure all these things out. So these are the things that are very important to understand as an investor as well. And again, these are the things I try to read to better understand what we're doing here in the portfolio.",
+      "zh": "AI 全球标准的层面，也许会更可持续。因为如果 AI 失控，我们可能都不在了，也就无从去搞清楚这些事情。所以这些也是作为投资者非常重要、需要理解的东西。而这些正是我努力去阅读的内容，以便更好地理解我们在组合里做的事情。"
+    },
+    {
+      "i": 72,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:34",
+      "en": "Well, I really appreciate our time here together, but before I can let you go, where can people learn more about CJ Lawrence and ACJL? Yeah, so we have a website for the buffer. So it's the Buffered Bulldog ETF. That is acjletf.com. So that has everything on it there. Look, we have a website, CJ Lawrence.",
+      "zh": "我很珍惜我们今天在一起的时间，但在放你走之前，人们可以在哪里了解更多关于 CJ Lawrence 和 ACJL 的信息？——好，我们为这只缓冲产品建了一个网站，就是 Buffered Bulldog ETF，网址是 acjletf.com，上面什么都有。另外我们有 CJ Lawrence 的网站，"
+    },
+    {
+      "i": 73,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "25:58",
+      "en": "You can go to, we have a YouTube channel, that's CJ Lawrence, where we, my partner and I, Jerry Gardner and I post stories as well. So there's plenty of ways as long as you, you have Google or a search for CJ Lawrence or a pollen, you will find us on the web. Well, again, thanks for spending some time with me today.",
+      "zh": "你可以去看看。我们还有一个 YouTube 频道，就叫 CJ Lawrence，我和我的合伙人 Jerry Gardner 会在那上面发布一些内容。所以只要你用 Google 搜索 CJ Lawrence 或者播客，途径很多，你会在网上找到我们。——好，再次感谢你今天花时间跟我聊。"
+    },
+    {
+      "i": 74,
+      "speaker": 2,
+      "speaker_zh": 2,
+      "ts": "26:19",
+      "en": "Great, thank you, Brad.",
+      "zh": "太好了，谢谢你，Brad。"
+    },
+    {
+      "i": 75,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:32",
+      "en": "Today's episode is brought to you by GlobalX ETFs. GlobalX knows that investing in AI doesn't just mean investing in the household names. That's why their experts look beyond the headlines to uncover opportunities across the entire AI ecosystem. From foundational resources like copper and uranium to structural and digital infrastructure,",
+      "zh": "本期节目由 Global X ETFs 赞助播出。Global X 明白，投资 AI 并不意味着只投资那些家喻户晓的名字。这正是他们的专家超越头条新闻、在整个 AI 生态系统中发掘机会的原因。从铜和铀这样的基础资源，到结构和数字基础设施，"
+    },
+    {
+      "i": 76,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "26:52",
+      "en": "to robotics and cybersecurity, broaden your exposure and explore conviction-led thematic ETFs at globalxetf.com. This is a paid advertisement for GlobalX. GlobalX Management Company pays ETF.com and behind the ticker to promote its ETFs. Neither of us is a GlobalX client or investor and we have a business relationship",
+      "zh": "再到机器人和网络安全，拓宽你的敞口，在 globalxetf.com 探索以信念驱动的主题 ETF。这是 Global X 的付费广告。Global X Management Company 向 ETF.com 和 Behind the Ticker 支付费用以推广其 ETF。我们双方都不是 Global X 的客户或投资者，我们存在商业合作关系"
+    },
+    {
+      "i": 77,
+      "speaker": 3,
+      "speaker_zh": 3,
+      "ts": "27:15",
+      "en": "with GlobalX through this sponsorship.",
+      "zh": "即通过本次赞助与 Global X 建立的商业合作关系。"
+    }
+  ]
+}
